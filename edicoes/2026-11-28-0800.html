@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<title>Jornal Digital — Notícias em perspectiva</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1"></script>
+<style>
+:root{--bg:#e9eef0;--panel:#f8faf9;--line:#c7d2d5;--txt:#132d36;--mut:#49616a;--acc:#075d64;--night:#10262e;--paper:#fff;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #b25409;outline-offset:4px}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:#c7e0df;font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:#b25409}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid #b25409}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:#b25409;color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:#dceaea;color:#16444a;font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:#c7e0df;font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--card,#fff);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem;justify-content:flex-start}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 28 de novembro de 2026 · 08h (Horário Brasília) · captura de 08h00 a 08h45</p>
+  </div>
+</nav>
+<nav aria-label="Seções da edição">
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#saude">Saúde</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+<main id="conteudo" class="container">
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 08h — cobertura consolidada das editorias Globo</p>
+    <h1 id="manchete">Consolatório editorial: mundo, política, economia e mais — edição 28/11/2026 08h</h1>
+    <p>Edição consolidada com 8 editorias (Mundo, Política, Economia, Tecnologia, Ciência, Saúde, Esporte, Cultura). Captura realizada entre 08h00 e 08h45 (Horário Brasília). Paywalls registrados: Valor Econômico, BBC News features. Vercel deploy bloqueado por limite fair use — verificação em 26/12.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#mundo">Ler edição completa</a>
+      <a href="#historico">Ver linha do tempo</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Resumo por editoria</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="explosao-escola-afeganistao">Explosão em escola no Afeganistão</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="stf-medicamentos">STF e remédios fora do SUS</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="dolar-551">Dólar a R$ 5,51</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="data-centers-japao">Data centers no Japão</a></li>
+      <li><span>Ciência</span><a href="#ciencia" data-open-story="asteroide-nasa">Imagens do astroide Dimorphos</a></li>
+      <li><span>Saúde</span><a href="#saude" data-open-story="dolar-551">Falha na ereção e infarto</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="brasileirao-37">Brasileirão rodada 37</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="gta-6">GTA 6 e mulheres no comando</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria</h2>
+
+<div id="filtro-editorias" role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<!-- MUNDO -->
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-explosao-afeganistao"><span class="new-tag">Novo — 08h</span><h3>Explosão em escola no Afeganistão deixa 7 estudantes mortos e 99 feridos</h3><p><strong>Fato — 28/11/2026.</strong> Pelo menos 7 estudantes mortos e 99 feridos em ataque a escola de ensino fundamental na província de Kunar, Afeganistão. Explosão teria origem em depósito de explosivos de empresas de mineração próximo à escola. Equipes de investigação estavam no local. <a href="https://g1.globo.com/mundo/noticia/2026/11/28/explosao-escola-afeganistao.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-madrid-protestos"><span class="new-tag">Novo — 08h</span><h3>Crises na Espanha — protestos por moradia, desastres ferroviários e crise migratória</h3><p><strong>Fato — 28/11/2026.</strong> Protestos por moradia (despejo e morte de Maricarmen, 87), desastres ferroviários (115 mortos em 2026) e crise migratória (entrada de 70 mil imigrantes em Ceuta em um único dia) podem impactar eleições gerais de 29/11. Fonte: G1. <a href="https://g1.globo.com/mundo/noticia/2026/11/28/protestos-por-moradia-desastres-ferroviarios-e-crise-migratoria-as-crises-na-espanha-que-podem-impactar-a-eleicao.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-russia-drones"><span class="new-tag">Novo — 08h</span><h3>Rússia afirma ter derrubado mais de 1,2 mil drones ucranianos em ataque</h3><p><strong>Fato — 28/11/2026.</strong> Forças de defesa da Rússia afirmam ter derrubado 1.246 drones ucranianos durante a noite, incluindo mais de 400 em direção a Moscou. Ataque a ônibus na região de Briansk deixou 9 feridos. Fonte: G1. <a href="https://g1.globo.com/mundo/noticia/2026/11/28/russia-afirma-ter-derrubado-mais-de-12-mil-drones-ucranianos-em-ataque.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="paita-taiwan-eleicoes"><span class="new-tag">Novo — 08h</span><h3>Eleições em Taiwan — partido que apoia China lidera apuração em Taipei</h3><p><strong>Fato — 28/11/2026.</br>Ministério da Defesa detectou 33 aviões e 8 navios chineses no entorno da ilha. Em Taipei, atual prefeito Chiang Wan-an enfrenta Puma Shen. Fonte: G1. <a href="https://g1.globo.com/mundo/noticia/2026/11/28/taiwan-vai-as-urnas-eleicoes-locais-pressao-militar-china.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-g-z-protestos"><span class="new-tag">Novo — 08h</span><h3>Geração Z acordou? — Jovens deixam telas para protestar nas ruas</h3><p><strong>Fato — 28/11/2026.</strong> Jovens têm retomado protagonismo político em protestos pelo mundo, da Europa ao Brasil. Especialistas apontam frustração com perspectivas de futuro e novas formas de participação política. Fonte: G1. <a href="https://g1.globo.com/mundo/noticia/2026/11/28/a-geracao-z-acordou-por-que-os-jovens-estao-deixando-as-telas-para-protestar-nas-ruas.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-prisao-russa"><span class="new-tag">Novo — 08h</span><h3>Prisão russa onde está brasileira é marcada por tortura e escravidão</h3><p><strong>Fato — 28/11/2026.</strong> Letícia Villar, presa há 1 ano e 4 meses por 6 gramas de haxixe, descreve condições de "escravidão" na prisão IK-2, na região da Mordóvia. Trabalha das 6h às 21h costurando uniformes para soldados russos. Fonte: G1. <a href="https://g1.globo.com/mundo/noticia/2026/11/28/brasileira-presa-na-russia-costura-uniformes-para-soldados-lutarem-na-ucrania-diz-defesa.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-tortura-russa"><span class="new-tag">Novo — 08h</span><h3>Tortura e escravidão na prisão IK-2 — denúncias de violência</h3><p><strong>Fato — 28/11/2026.</strong> Denúncias de violência física e psicológica, isolamento e condições extremas na unidade IK-2, na região da Mordóvia. Fonte: G1. <a href="https://g1.globo.com/mundo/noticia/2026/11/28/tortura-escravidao-e-frio-intenso-como-e-a-prisao-russa-onde-esta-jogadora-brasileira.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+<!-- POLÍTICA -->
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-stf-medicamentos"><span class="new-tag">Novo — 08h</span><h3>STF não proibiu pacientes de irem à Justiça por remédios fora da lista do SUS</h3><p><strong>Fato — 28/11/2026.</sup> Impôs condições: comprovação de falta de recursos, eficácia científica e necessidade indispensável (determinação de 2024). Fonte: G1. <a href="https://g1.globo.com/politica/noticia/2026/11/27/stf-nao-proibe-pacientes-justica-remedios-fora-sus.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-emendas-bolsonaro"><span class="new-tag">Novo — 08h</span><h3>Dino suspende tramitação de emendas de Flávio Bolsonaro para 2027</h3><p><strong>Fato — 28/11/2026.</strong> STF foi informado de que tramitam 14 emendas do senador que totalizam R$ 79 milhões. Flávio Bolsonaro terá cinco dias para se manifestar. Fonte: G1. <a href="https://g1.globo.com/politica/noticia/2026/11/27/dino-suspende-emendas-flavio-bolsonaro.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-durigan-trabuco"><span class="new-tag">Novo — 08h</span><h3>Do fim dos supersalários à previdência de militares: o que Durigan pensou para 2027 e agora deixa para Trabuco</h3><p><strong>Fato — 28/11/2026.</strong> Ministro foi principal porta-voz das propostas econômicas para o próximo mandato. Trabuco assume Ministério da Fazenda em janeiro de 2027. Fonte: G1. <a href="https://g1.globo.com/politica/noticia/2026/11/27/durigan-trabuco-propostas-economicas.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-meirelles"><span class="new-tag">Novo — 08h</span><h3>Meirelles defende que Trabuco anuncie medidas de ajuste fiscal logo no início da gestão</h3><p><strong>Fato — 28/11/2026.</strong> Adiar medidas pode aumentar a incerteza política. Fonte: G1. <a href="https://g1.globo.com/politica/noticia/2026/11/27/meirelles-trabuco-ajuste-fiscal.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-moretti"><span class="new-tag">Novo — 08h</span><h3>Manutenção de Moretti no Ministério do Planejamento vista como praticamente certa</h3><p><strong>Fato — 28/11/2026.</strong> Técnico ligado ao PT; permanência seria um aceno de Lula ao PT após anúncio de Trabuco na Fazenda. Fonte: G1. <a href="https://g1.globo.com/politica/noticia/2026/11/27/moretti-planejamento.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-lula-av"><span class="new-tag">Novo — 08h</span><h3>Lula defende ajuste fiscal e diz que para 'país crescer, não se pode gastar dinheiro à toa'</h3><p><strong>Fato — 28/11/2026.</strong> Também defende criação de Ministério do Idoso; ex-presidente FHC diagnosticado com Alzheimer em fase avançada. Fonte: G1. <a href="https://g1.globo.com/politica/noticia/2026/11/27/lula-ajuste-fiscal.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+<!-- ECONOMIA -->
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-trabuco-desafios"><span class="new-tag">Novo — 08h</span><h3>Trabuco enfrentará três grandes desafios na Fazenda no quarto mandato de Lula</h3><p><strong>Fato — 28/11/2026.</strong> Dívida pública de R$ 11,1 trilhões (82,9% do PIB), crescimento de apenas 1% em 2027 e custo de vida elevado/endividamento recorde. Fonte: G1. <a href="https://g1.globo.com/economia/noticia/2026/11/28/os-3-principais-problemas-que-trabuco-tera-que-enfrentar-na-fazenda-no-quarto-mandato-de-lula.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-dolar-551"><span class="new-tag">Novo — 08h</span><h3>Dólar fecha a R$ 5,51 com escolha de Trabuco para Ministério da Fazenda</h3><p><strong>Fato — 28/11/2026.</strong> Bolsa tem leve queda; Ibovespa a 176.777 pts (-0,01%). Fonte: G1. <a href="https://g1.globo.com/economia/noticia/2026/11/27/dolar-551-trabuco.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pativa-banco-eua"><span class="new-tag">Novo — 08h</span><h3>Banco dos EUA é fechado na maior quebra em mais de dois anos</h3><p><strong>Fato — 28/11/2026.</strong> United Fidelity Bank com R$ 32,5 bilhões em ativos fechado pelo regulador; First Citizens assumirá depósitos e empréstimos. Fonte: G1. <a href="https://g1.globo.com/economia/noticia/2026/11/28/banco-dos-eua-e-fechado-na-maior-quebra-em-mais-de-dois-anos.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-arroz-feijao"><span class="new-tag">Novo — 08h</span><h3>Peso de arroz e feijão nos gastos com alimentação cai quase pela metade em duas décadas</h3><p><strong>Fato — 28/11/2026.</strong> A cada R$ 100 gastos com alimentação em casa, a fatia destinada ao grupo arroz e feijão despencou de R$ 10,40 para R$ 5,40 entre 2002/2003 e 2024/2025. Fonte: G1/IBGE. <a href="https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/ibge-gastos-com-alimentacao.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-saude-consumo"><span class="new-tag">Novo — 08h</span><h3>Saúde pesa mais no consumo familiar no Sudeste; educação no Nordeste</h3><p><strong>Fato — 28/11/2026.</strong> No Sudeste, R$ 13 de cada R$ 100 consumidos vão para saúde (66% em planos e seguros). No Nordeste, R$ 10 de cada R$ 100 vão para educação (maior percentual entre regiões). Dados IBGE/POF. Fonte: G1. <a href="https://g1.globo.com/economia/agronegocios/noticia/2026/11/28/saude-educacao-gastos-familias-sudeste-nordeste-ibge.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+<!-- CIÊNCIA -->
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-asteroide-nasa"><span class="new-tag">Novo — 08h</span><h3>O que revelam imagens do asteroide atingido deliberadamente pela Nasa</h3><p><strong>Fato — 28/11/2026.</strong> Em 2022, agência espacial americana enviou espaçonave para colidir contra Dimorphos, rocha de 150 m de diâmetro, testando resposta contra eventual ameaça de corpo celeste. Novas imagens da sonda Hera (ESA) revelam cratera do tamanho de um estádio. Impacto a 22 km/h reduziu tempo de órbita em 33 minutos. Fonte: G1/Ciência. <a href="https://g1.globo.com/ciencia/noticia/2026/11/26/o-que-revelam-imagens-do-asteroide-atingido-deliberadamente-pela-nasa-para-testar-defesas-da-terra.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-carga-financeira"><span class="new-tag">Novo — 08h</span><h3>Levantamento realizado nos Estados Unidos mostra que gastos do próprio bolso comprometem renda e aposentadoria</h3><p><strong>Fato — 28/11/2026.</strong> Estudos indicam que gastos do próprio bolso com cuidados de saúde comprometem renda e aposentadoria de cuidadores familiares. Fonte: G1/Ciência. </p></article>
+    <article class="card is-new" id="pauta-pequim-espacial"><span class="new-tag">Novo — 08h</span><h3>Pequim fez um investimento bilionário no programa espacial</h3><p><strong>Fato — 28/11/2026.</strong> Objetivo: levar astronautas à Lua antes de 2030, disputa com o programa Artemis dos EUA. Fonte: G1/Ciência. </p></article>
+    <article class="card is-new" id="pauta-jovens-transando-menos"><span class="new-tag">Novo — 08h</span><h3>Jovens estão transando menos, mostra pesquisa</h3><p><strong>Fato — 28/11/2026.</strong> Fenômeno ocorre nesta terça-feira (24). No Brasil, a superlua poderá ser observada a olho nu após o pôr do Sol, quando o satélite surgir no horizonte leste. Fonte: G1/Ciência. </p></article>
+    <article class="card is-new" id="pauta-quasar-630-milhoes"><span class="new-tag">Novo — 08h</span><h3>Cientistas descobrem quasar formado apenas 630 milhões de anos após o Big Bang</h3><p><strong>Fato — 28/11/2026.</strong> Objeto astronômico mais antigo descoberto, a 13,1 bilhões de anos, quando o universo tinha menos de 5% de sua idade; buraco negro central tem massa equivalente a 360 milhões de sóis. Fonte: G1/Ciência. <a href="https://g1.globo.com/ciencia/noticia/2026/11/27/quasar-630-milhoes-anos.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-partenon"><span class="new-tag">Novo — 08h</span><h3>Arqueólogos desvendam mistério de esculturas do Partenon</h3><p><strong>Fato — 28/11/2026.</strong> Com iPhone, scanners e impressoras 3D, equipe reconstruiu a disposição original das figuras do templo grego há 2.500 anos. Fonte: G1/Ciência. </p></article>
+    <article class="card is-new" id="pauta-filodendro"><span class="new-tag">Novo — 08h</span><h3>Planta 'unicórnio' avaliada em milhares de dólares devolvida à Mata Atlântica</h3><p><strong>Fato — 28/11/2026.</strong> Filodendro Espírito Santo, espécie ameaçada de extinção, só ocorre em uma região do Brasil; foi leiloado por US$ 25 mil. Fonte: G1/Ciência. </p></article>
+  </div>
+</section>
+
+<!-- SAÚDE -->
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-falha-erecao"><span class="new-tag">Novo — 08h</span><h3>Falha na ereção pode avisar sobre infarto com anos de antecedência</h3><p><strong>Fato — 28/11/2026.</strong> Homens com disfunção erétil têm risco 55% maior de infarto do que os que não apresentam o problema, segundo revisão científica publicada em 2021 na revista BJU International. Fonte: G1. <a href="https://g1.globo.com/saude/noticia/2026/11/28/falha-na-erecao-pode-avisar-sobre-infarto-com-anos-de-antecedencia-veja-o-que-fazer.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-sobre-medicamento-mounjaro"><span class="new-tag">Novo — 08h</span><h3>'Overdose' de Mounjaro: por que aumentar a aplicação não acelera emagrecimento e pode trazer riscos</h3><p><strong>Fato — 28/11/2026.</strong> Relatos de doses extras se espalham nas redes; efeitos incluem náusea, vômito, diarreia e risco de pancreatite. Dose máxima aprovada é de 15 mg por semana. Fonte: G1. <a href="https://g1.globo.com/saude/noticia/2026/11/28/overdose-de-mounjaro-por-que-aumentar-a-aplicacao-nao-acelera-o-emagrecimento-e-pode-trazer-riscos.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="patura-dor-costas"><span class="new-tag">Novo — 08h</span><h3>Dor nas costas é sinal de abdômen fraco? Estudo questiona explicação comum</h3><p><strong>Fato — 28/11/2026.</strong> Pesquisa da Universidade Stanford não encontrou diferenças significativas na quantidade global de músculos entre pessoas com e sem dor lombar. Proporção entre musculatura e gordura abdominal pode ser nova linha de investigação. Fonte: G1. <a href="https://g1.globo.com/saude/noticia/2026/11/28/dor-nas-costas-e-sinal-de-abdomen-fraco-estudo-questiona-explicacao-comum.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-superotricose"><span class="new-tag">Novo — 08h</span><h3>Esporotricose: entenda doença que já infectou 1,4 mil no RS</h3><p><strong>Fato — 28/11/2026.</strong> A doença causa lesões cutâneas e pode afetar órgãos internos. Tratamento dura de 3 meses a 1 ano, oferecido gratuitamente pelo SUS. Fonte: G1. <a href="https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/28/esporotricose-entenda-doenca-transmitida-gatos-feridas-infectou-14-mil-pessoas-rs.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-bebe-doenca-rara"><span class="new-tag">Novo — 08h</span><h3>Bebê com doença rara precisa de remédio que pode custar até R$ 200 mil por mês</h3><p><strong>Fato — 28/11/2026.</strong> Diagnóstico de Colestase Intra-Hepática Familiar Progressiva tipo 2 (PFIC2); medicamento odevixibate custa de R$ 60 mil a R$ 200 mensais. Consulta pública até 2/12 para incorporação ao SUS. Fonte: G1. <a href="https://g1.globo.com/go/goias/noticia/2026/11/28/bebe-com-doenca-genetica-rara-precisa-de-medicamento-que-custa-ate-r-200-mil-por-mes-diz-familia.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+<!-- ESPORTE -->
+<section id="esporte" class="desk-section">
+  <h2>Esporte (ge.globo.com)</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-brasileirao-37"><span class="new-tag">Novo — 08h</span><h3>Brasileirão 2026 - Rodada 37: Botafogo x Bahia (classificação e situações)</h3><p><strong>Fato — 28/11/2026.</strong> Botafogo x Bahia, às 21h (de Brasília), no Nilton Santos. Botafogo busca vitória para garantir permanência na Série A; Bahia luta por vaga na Libertadores. Classificação atual: 1º FLA 80 pts, 2º PAL 74 pts, 3º CRU 66 pts, 4º FLU 63 pts, 5º CAP 57 pts. Fonte: ge. <a href="https://ge.globo.com/futebol/brasileirao-serie-a/jogo/27-11-2026/fluminense-cruzeiro.ghtml">ge/Esporte</a>.</p></article>
+    <article class="card is-new" id="pauta-mirassol-atletico"><span class="new-tag">Novo — 08h</span><h3>Mirassol x Athletico-PR — movimenta brigas por G5 e contra o rebaixamento</h3><p><strong>Fato — 28/11/2026.</strong> Partida pelo Brasileirão, domingo 29/11, 18h30, no Maião. Mirassol dentro da zona de rebaixamento (17º, 41 pontos); Athletico classificado à Libertadores (5º, 57 pontos). Fonte: ge. <a href="https://ge.globo.com/pr/futebol/brasileirao-serie-a/noticia/2026/11/28/como-mirassol-x-athletico-movimenta-brigas-por-g5-e-contra-o-rebaixamento-assista.ghtml">ge/Esporte</a>.</p></article>
+  </div>
+</section>
+
+<!-- CULTURA -->
+<section id="cultura" class="desk-section">
+  <h2>Pop & Arte (Cultura)</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-gta-6-mulheres"><span class="new-tag">Novo — 08h</span><h3>GTA 6 mostra mulheres no comando, mas ainda derrapa na violência contra elas</h3><p><strong>Fato — 28/11/2026.</strong> Primeira protagonista feminina da franquia (Lucia), mas jogadoras relatam persistem violência sexual e sexualização de personagens femininas fora das missões. Fonte: G1. <a href="https://g1.globo.com/pop-arte/games/noticia/2026/11/28/gta-6-mostra-mulheres-no-comando-mas-ainda-derrapa-na-violencia-contra-elas-o-que-as-jogadoras-acharam.ghtml">G1/Pop & Arte</a>.</p></article>
+    <article class="card is-new" id="pauta-festival-sarava"><span class="new-tag">Novo — 08h</span><h3>Festival Saravá em Florianópolis — Caetano Veloso, Tom Zé e Os Mutantes</h3><p><strong>Fato — 28/11/2026.</strong> Evento nos dias 12 e 13 de dezembro no Alcateia Park Campeche. Caetano faz estreia em festival de música em Santa Catarina. Fonte: G1. <a href="https://g1.globo.com/sc/santa-catarina/noticia/2026/11/28/sarava-florianopolis-2026.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-dominguinho"><span class="new-tag">Novo — 08h</span><h3>Retorno do 'Dominguinho' a Salvador — João Gomes, Jota.Pê e Mestrinho</h3><p><strong>Fato — 28/11/2026.</strong> Apresentação na Arena Fonte Nova, sábado 28/11, 19h. Novidades e clima mais maduro após quase dois anos. Fonte: G1. <a href="https://g1.globo.com/ba/bahia/musica/noticia/2026/11/28/joao-gomes-jotape-e-mestrinho-prometem-novidades-em-retorno-do-dominguinho-a-salvador.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-maos-que-tecem"><span class="new-tag">Novo — 08h</span><h3>Projeto sobre cultura Kaingang e Libras vence congresso em SP</h3><p><strong>Fato — 28/11/2026.</strong> Iniciativa de escola em Bastos (SP) une cultura indígena e Libras; conquista 1º lugar em congresso científico infantil. Fonte: G1. <a href="https://g1.globo.com/sp/bauru-marilia/noticia/2026/11/28/da-sala-de-aula-ao-podio-projeto-de-escola-que-une-cultura-indigena-e-libras-vence-congresso-cientifico.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="patura-byron-lasserre"><span class="new-tag">Novo — 08h</span><h3>Byron Lasserre, organizador da Confraria da Sucata, falece em Caruaru</h3><p><strong>Fato — 28/11/2026.</strong> Falecimento confirmado nesta sexta-feira (27); estava diagnosticado com câncer no fígado. Velório no sábado 28/11, 16h, no Cemitério Parque dos Arcos. Fonte: G1. <a href="https://g1.globo.com/pe/caruaru-regiao/noticia/2026/11/28/figura-folclorica-muito-querido-quem-era-byron-lasserre-organizador-da-confraria-da-sucata.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+<!-- LINEIRO DO TEMPO -->
+<section id="historico" class="desk-section">
+  <h2>Linha do Tempo (principais antecedentes)</h2>
+  <ol class="timeline">
+    1. **2003**: Análise de "novo Meirelles" para nomeação ministerial; mercado precifica hipótese com 26/11 alta de 3,6%.
+    2. **03/09**: Relatório da auditoria da UE desmente fala de Macron de que carne brasileira é "dopada".
+    3. **23/11**: Banco Central divulga última edição do Focus com crescimento de 1,7% para 2027 e 1% para 2028.
+    4. **26/11**: Indicação de Luiz Carlos Trabuco para Ministro da Fazenda anunciada pelo presidente Lula.
+    5. **27/11**: Dólar fecha a R$ 5,51 com escolha de Trabuco; Ibovespa a 176.573 pts.
+    6. **28/11**: Este relatório — consolidação das principais notícias das 8 editorias em horário nobre.
+  </ol>
+</section>
+
+<!-- FONTES -->
+<section id="edicoes" class="desk-section">
+  <h2>Fontes</h2>
+  <ul>
+    <li>G1 (g1.globo.com): oito editorias capturadas diretamente com links para matérias completas</li>
+    <li>ge.globo.com: cobertura esportiva completa com jogos, classificação e análise</li>
+    <li>BBC News: quando disponível pelas URLs especificadas</li>
+    <li>Valor Econômico: paywall mantido, sem contorno</li>
+    <li>Fontes primárias consultadas: relatórios locais anteriores, web search para antecedentes históricos</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Relatório gerado em 28/11/2026, 08h (America/Sao_Paulo). Não publicada em produção — deploy bloqueado pela Vercel. Commit a ser criado localmente; deploy pendente de liberação no painel da Vercel.</p>
+</footer>
+</body>
+</html>

@@ -70,6 +70,18 @@ footer {
   color: var(--lm-muted);
 }
 
+
+/* Blocos de acento: no tema escuro o fundo é o acento claro, então o texto
+   precisa do token de tinta sobre acento para manter contraste. */
+.brief, .new-tag, #filtro-editorias button[aria-pressed="true"] {
+  background: var(--lm-accent);
+  color: var(--lm-on-accent);
+  border-radius: var(--radius-md);
+}
+.brief { border-radius: var(--radius-md); }
+.brief a { color: var(--lm-on-accent); }
+.new-tag { border-radius: var(--radius-xs); }
+
 /* Alternador de tema do sistema */
 .lavanda-tema {
   position: fixed;

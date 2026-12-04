@@ -1,21 +1,49 @@
 window.pautasArquivadas = [
   {
-    "title": "Sánchez renuncia à liderança do PSOE e ao mandato de deputado na Espanha",
-    "body": "Depois da apuração de 30/11 (PP 132, PSOE 116, Vox 52), Sánchez deixa o partido e o mandato e segue como primeiro-ministro até a posse do sucessor; o PSOE será comandado por uma mulher ainda sem nome. G1 .",
+    "title": "Milei assume a presidência do Mercosul e defende acordos fora do bloco, após o ultimato de Lula",
+    "body": "A Argentina recebeu do Uruguai a presidência rotativa do bloco, em Montevidéu. No discurso de transmissão do cargo, Milei defendeu que os sócios tenham \"mais liberdade para negociar com o mundo\". Pouco antes, Lula criticou países que fecham acordos por conta própria. O que muda nas regras do bloco ainda não foi decidido: a presidência é rotativa e não altera o tratado por si. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Milei é o único líder do Mercosul a não parabenizar Lula pela reeleição",
-    "body": "Na cúpula do Mercosul, os demais presidentes cumprimentaram Lula; o argentino não o fez. A captura é de manchete: a íntegra não foi lida. G1 .",
+    "title": "\"Uma linha vermelha foi cruzada\": leia a íntegra do discurso de Lula na cúpula",
+    "body": "O G1 publicou o texto integral da fala de Lula em Montevidéu, em que ele diz que o Brasil não aceitará burla às regras do bloco e ameaça negociar sozinho. É discurso, não decisão formal do Mercosul; a íntegra foi publicada, mas não foi confrontada com a ata oficial da cúpula. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Cúpula do Mercosul inverte ordem de chegada e evita encontro entre Lula e Milei",
-    "body": "A organização da cúpula, no Uruguai, mudou a ordem de chegada dos presidentes; o G1 relata que o encontro entre os dois foi evitado. G1 .",
+    "title": "Presidentes não interagem durante a \"foto de família\" do Mercosul",
+    "body": "O registro do G1 mostra Lula, Milei e os presidentes do Paraguai e do Uruguai posando sem interação. A cena é descrição de imagem; não há relato oficial de incidente. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "John Bolton, ex-assessor de Trump, é condenado a 6 meses de prisão por reter documentos classificados",
+    "body": "A sentença foi dada nesta sexta nos EUA: seis meses de prisão, além da multa de US$ 2,25 milhões já acordada. Bolton, 78, foi conselheiro de segurança nacional no primeiro mandato de Trump e se declarou culpado em junho. BBC e G1 registram a decisão. BBC .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Suprema Corte dos EUA rejeita suspender execução por fuzilamento do autor do massacre de Fort Hood",
+    "body": "A execução está marcada para este sábado (5). A decisão é da mais alta corte americana e encerra, por ora, o pedido de suspensão; o G1 não detalha os votos na manchete. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Explosão em centro nuclear de Sarov mata cinco, dizem autoridades russas; agência afirma que não houve explosivo atômico",
+    "body": "A BBC informa que uma \"carga de pólvora\" se detonou sozinha numa área do centro onde se produzia munição convencional, em Sarov, região de Nizhny Novgorod. O centro diz que não há ameaça a pessoas ou ao ambiente. A capa anterior, das 15h, trazia \"incêndio\" com base na manchete de então; o texto da BBC foi atualizado para explosão. Não há confirmação independente do número de mortos. BBC .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Polícia alemã alerta para o avanço da \"Máfia da Geração Z\" no país",
+    "body": "Manchete do G1 sobre o alerta policial; os casos citados e o alcance do fenômeno não foram apurados nesta captura. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
@@ -28,13 +56,6 @@ window.pautasArquivadas = [
     "url": "#mundo"
   },
   {
-    "title": "Incêndio em instalação nuclear na Rússia: cinco mortos, dizem autoridades; agência diz que não houve explosivo atômico",
-    "body": "A BBC relata cinco mortos no local, e a agência internacional afirma que o incidente não envolveu explosivos atômicos. A cidade não é identificada na manchete; os números são preliminares. BBC .",
-    "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
-  },
-  {
     "title": "Partido Democrata chega a 260 cadeiras na Câmara dos EUA",
     "body": "O G1 registra a marca da bancada democrata; a composição final e o efeito na agenda do governo não foram apurados nesta captura. G1 .",
     "topic": "mundo",
@@ -42,57 +63,50 @@ window.pautasArquivadas = [
     "url": "#mundo"
   },
   {
-    "title": "Restos mortais de 6 indígenas mortos em 'zoológico humano' de Paris retornam à América do Sul após 134 anos",
+    "title": "Restos mortais de 6 indígenas mortos em \"zoológico humano\" de Paris retornam à América do Sul após 134 anos",
     "body": "A repatriação ocorre 134 anos depois; países de destino e cerimônias não estão detalhados na manchete. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Força de paz apoiada pelos EUA entrará em Gaza dentro de 60 dias, diz comandante",
-    "body": "Declaração de comandante da força, registrada pelo Valor em manchete; o corpo está sob assinatura. Valor .",
-    "topic": "mundo",
+    "title": "STF começa a julgar a Lei da Dosimetria com 4 votos pela validade; norma pode reduzir a pena de Bolsonaro",
+    "body": "Moraes votou pela constitucionalidade e foi acompanhado por Toffoli, Gilmar Mendes e Zanin. O plenário virtual vai até 15/12. A lei reduz penas de crimes cometidos em multidão, mas veta o benefício a líderes e financiadores, e a redução não é automática: depende de pedido da defesa, do MP ou do juiz. Segundo o G1, pode alcançar 455 condenados. G1 .",
+    "topic": "politica",
     "date": "capa vigente",
-    "url": "#mundo"
+    "url": "#politica"
   },
   {
-    "title": "Paquistão planeja enviar primeiro trem de carga para a Rússia em janeiro",
-    "body": "Manchete do Valor sobre o plano logístico; detalhes operacionais e volumes não foram lidos. Valor .",
-    "topic": "mundo",
+    "title": "PGR faz a primeira denúncia da Operação Sem Desconto, sobre fraudes no INSS",
+    "body": "Primeira denúncia oferecida no caso; nomes, valores e o número de investigados não constam na manchete capturada. G1 .",
+    "topic": "politica",
     "date": "capa vigente",
-    "url": "#mundo"
+    "url": "#politica"
   },
   {
-    "title": "VÍDEO: fogo transforma área de floresta amazônica em cinzas no Amapá",
-    "body": "Único item verificado do relatório das 14h de 2/12, capturado no G1: vídeo mostra área queimada que seguia em chamas. G1 .",
-    "topic": "mundo",
+    "title": "Lula lê cartaz por ministra negra no STF e diz que não precisa de \"pressa\", porque terá 4 indicações a fazer",
+    "body": "Declaração dada em Montevidéu, segundo o G1. Não há indicação anunciada nem data para o anúncio. G1 .",
+    "topic": "politica",
     "date": "capa vigente",
-    "url": "#mundo"
+    "url": "#politica"
+  },
+  {
+    "title": "Planalto confirma Roger Waters na posse de Lula; lista de artistas ainda tem nomes em negociação",
+    "body": "O Planalto confirmou o show do ex-Pink Floyd e de outros artistas, segundo o G1. A programação completa não está fechada. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "TSE forma maioria para aprovar as contas da chapa de Lula e Alckmin",
+    "body": "Registro do Valor sobre o julgamento das contas de campanha; o placar e eventuais ressalvas estão na reportagem, sob assinatura. Valor .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
   },
   {
     "title": "Câmara aprova PEC que estabelece a primeira infância como prioridade no Brasil",
     "body": "O texto foi aprovado na Câmara; o teor completo da PEC e a votação nominal não foram apurados na captura. G1 .",
-    "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
-  },
-  {
-    "title": "Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel",
-    "body": "Declaração do presidente, segundo o G1; a fala é dele e não há verificação independente do conteúdo político que ela atribui aos resultados. G1 .",
-    "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
-  },
-  {
-    "title": "Sem citar nomes, Lula critica membros do Mercosul, ameaça revisar regras e negociar 'sozinho'",
-    "body": "O discurso na cúpula, no Uruguai, está publicado na íntegra pelo G1; a ameaça de revisão é declarada, sem decisão formal do bloco. G1 .",
-    "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
-  },
-  {
-    "title": "Presidente do MDB diz que se reunirá com Lula na próxima semana",
-    "body": "A reunião ainda não ocorreu; a pauta não foi divulgada na manchete. G1 .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
@@ -112,25 +126,53 @@ window.pautasArquivadas = [
     "url": "#politica"
   },
   {
-    "title": "Governo avalia incluir a taxação das big techs no novo pacote fiscal",
-    "body": "Avaliação de governo registrada pelo Valor, sem decisão anunciada; corpo sob assinatura. Valor .",
-    "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
-  },
-  {
-    "title": "Lula define ministros do Centrão, e o MDB terá pasta no Planalto",
-    "body": "Definição de ministros do Centrão registrada pelo Valor; a lista completa está na reportagem. Valor .",
-    "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
-  },
-  {
     "title": "Ao adiar a escolha para o STF, Lula sinaliza limites a Alcolumbre",
     "body": "Análise do Valor sobre o adiamento da indicação; é leitura do colunista, não anúncio oficial. Valor .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
+  },
+  {
+    "title": "Banco Central decreta liquidação extrajudicial de duas instituições do conglomerado BMP",
+    "body": "O BC aponta \"violações graves, reiteradas e persistentes\" de deveres legais e regulamentares. O Valor publica a decisão dentro da cobertura do \"Caso Master\" e lembra que o controlador da BMP foi indiciado por suposto envolvimento com crime organizado e que o conglomerado foi alvo de operação da PF e de ataque hacker. O corpo da reportagem está sob assinatura. Valor .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%",
+    "body": "Dado oficial do comércio exterior divulgado nesta sexta, segundo o G1. É o resultado do mês, não do ano; revisões são possíveis. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "4 em cada 10 brasileiros de 60 a 69 anos não recebem aposentadoria nem pensão",
+    "body": "Pesquisa divulgada nesta sexta e registrada pelo G1; a nota metodológica e o recorte por renda não foram lidos nesta captura. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "FGC afasta o presidente após reportagem sobre diálogos com Vorcaro; caso pode travar a federalização do BRB",
+    "body": "O Valor informa que o afastamento do presidente do fundo garantidor de depósitos pode prejudicar as negociações para federalizar o BRB. O conteúdo das conversas e a defesa não foram apurados; o corpo está sob assinatura. Valor .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial após a saída de Klaus Schwab",
+    "body": "Eleição registrada pelo G1; data de posse e duração do mandato não constam na manchete. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Lula acusa a Europa de \"difamar\" a carne do Mercosul para mascarar baixa competitividade",
+    "body": "Declaração dada na cúpula, em Montevidéu, registrada pelo G1. Não há, na captura, decisão europeia nova citada nem resposta oficial da UE. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
   },
   {
     "title": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
@@ -147,29 +189,8 @@ window.pautasArquivadas = [
     "url": "#economia"
   },
   {
-    "title": "Brasil passa de 47 para 61 bilionários em um ano; patrimônio do grupo supera R$ 1 trilhão",
-    "body": "Levantamento citado pelo G1; é o mesmo movimento que o Valor registrou em 3/12 como alta de 55,5% na fortuna dos bilionários no ano. G1 .",
-    "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
-  },
-  {
     "title": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
     "body": "A regulamentação define jornada e folga para categorias com regime próprio; o detalhamento está na reportagem do G1. G1 .",
-    "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
-  },
-  {
-    "title": "Supermercados vão fechar até 2h mais cedo no ES com o fim da escala 6x1",
-    "body": "Efeito prático já anunciado no Espírito Santo: horários de fechamento mudam. A data de início está na reportagem regional. G1/ES .",
-    "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
-  },
-  {
-    "title": "FGC afasta presidente após divulgação de conversas com Daniel Vorcaro",
-    "body": "Afastamento do presidente do fundo garantidor de depósitos; o conteúdo das conversas e a defesa não foram apurados. G1 .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
@@ -182,29 +203,36 @@ window.pautasArquivadas = [
     "url": "#economia"
   },
   {
-    "title": "Investimentos sinalizam cenário pior em 2027",
-    "body": "Manchete do Valor sobre o comportamento do investimento; o corpo está sob assinatura e os números não foram capturados. Valor .",
+    "title": "Brasil passa de 47 para 61 bilionários em um ano; patrimônio do grupo supera R$ 1 trilhão",
+    "body": "Levantamento citado pelo G1; é o mesmo movimento que o Valor registrou em 3/12 como alta de 55,5% na fortuna dos bilionários no ano. G1 .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
-    "body": "Explicação do G1 sobre oferta e preço; projeções são do setor e não foram conferidas em fonte primária. G1 .",
-    "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
-  },
-  {
-    "title": "Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Congresso",
-    "body": "O G1 registra a defesa pública de Trump; a BBC confirma a oitiva de Huang no dia anterior. O conteúdo do depoimento não é público. G1 .",
+    "title": "Ações da Nvidia caem e mercados dos EUA recuam com preocupações sobre IA",
+    "body": "A BBC registra a queda das ações da Nvidia e o recuo dos índices americanos no mesmo dia em que o CEO Jensen Huang depôs no Senado. A relação entre a oitiva e a queda é leitura do mercado; a BBC não a estabelece como causa única. BBC .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
-    "body": "A queda é atribuída pelo G1 ao receio de que avanços de IA afetem a criptografia; preços e percentuais não foram capturados. G1 .",
+    "title": "IA da Meta pode mostrar quem não te segue de volta no Instagram",
+    "body": "Reportagem do G1 sobre um recurso que usa IA para listar contas que não seguem o usuário de volta. O texto descreve como fazer; não há confirmação de disponibilidade para todos os usuários. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Especialistas alertam que carros conectados podem ser alvo de hackers",
+    "body": "Material da BBC sobre segurança automotiva: o risco cresce com a conectividade dos veículos. Não há, na captura, número de incidentes nem modelo específico afetado. BBC .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Senado",
+    "body": "A BBC publicou o que se aprendeu da audiência tensa de Huang; o G1 registra a defesa pública de Trump. O conteúdo do depoimento não é público na íntegra. G1 .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
@@ -212,6 +240,13 @@ window.pautasArquivadas = [
   {
     "title": "Supermercado australiano diz que dados de até 14 milhões de clientes podem ter sido expostos",
     "body": "Ataque hacker admitido pela rede varejista; a extensão real ainda não está confirmada de forma independente. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
+    "body": "A queda é atribuída pelo G1 ao receio de que avanços de IA afetem a criptografia; preços e percentuais não foram capturados. G1 .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
@@ -238,18 +273,18 @@ window.pautasArquivadas = [
     "url": "#tecnologia"
   },
   {
-    "title": "Empresas de tecnologia pedem segurança avançada diante da ameaça da IA",
-    "body": "Manchete da BBC, com link acessível; o conteúdo detalhado das recomendações não foi lido. BBC .",
-    "topic": "tecnologia",
+    "title": "Ronco ao envelhecer é inevitável? As causas do problema e como evitar",
+    "body": "Reportagem do G1 sobre por que o ronco aumenta com a idade e o que ajuda a reduzir o risco. Não há, na captura, dado de prevalência nem estudo citado com números. G1 .",
+    "topic": "saude",
     "date": "capa vigente",
-    "url": "#tecnologia"
+    "url": "#saude"
   },
   {
-    "title": "Google e Monashees escolhem primeiras apostas conjuntas em IA no Brasil",
-    "body": "Registro do Pipeline/Valor sobre o fundo; aportes e valores não foram apurados. Valor .",
-    "topic": "tecnologia",
+    "title": "Sábado terá mobilizações contra o câncer de pele em 21 estados e no DF",
+    "body": "A ação ocorre neste sábado (5), segundo o G1; é a mesma campanha que oferece consultas gratuitas e aparece no cartão sobre o mutirão. O número de vagas não foi divulgado na captura. G1 .",
+    "topic": "saude",
     "date": "capa vigente",
-    "url": "#tecnologia"
+    "url": "#saude"
   },
   {
     "title": "Anvisa proíbe a venda de body splash da marca Enaldinho e determina apreensão",
@@ -280,8 +315,8 @@ window.pautasArquivadas = [
     "url": "#saude"
   },
   {
-    "title": "'Plasma gel': entenda o procedimento estético feito por mulher que morreu após passar mal em clínica",
-    "body": "Caso investigado na Grande BH; a causa da morte não está confirmada na captura. G1/MG .",
+    "title": "\"Plasma gel\": entenda o procedimento estético feito por mulher que morreu após passar mal em clínica",
+    "body": "Caso investigado na Grande BH; a causa da morte não está confirmada na captura. G1 .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
@@ -295,7 +330,7 @@ window.pautasArquivadas = [
   },
   {
     "title": "Gravidez reorganiza o cérebro das mães por anos após o parto",
-    "body": "Reportagem da BBC Future sobre estudo de neuroimagem; amostra e revista não foram conferidas. BBC Future .",
+    "body": "Reportagem da BBC sobre estudo de neuroimagem; amostra e revista não foram conferidas. BBC .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
@@ -316,7 +351,7 @@ window.pautasArquivadas = [
   },
   {
     "title": "VÍDEO: homem é flagrado ateando fogo em área de mata no Amapá; polícia investiga",
-    "body": "A Polícia investiga o incêndio registrado em vídeo às margens de rodovia no Amapá — mesma frente de fogo acompanhada desde 2/12. G1/AP .",
+    "body": "A Polícia investiga o incêndio registrado em vídeo às margens de rodovia no Amapá — mesma frente de fogo acompanhada desde 2/12. G1 .",
     "topic": "ciencia",
     "date": "capa vigente",
     "url": "#ciencia"
@@ -343,15 +378,50 @@ window.pautasArquivadas = [
     "url": "#ciencia"
   },
   {
-    "title": "GP de Abu Dhabi: Norris lidera o 2º treino livre; Bortoleto é 11º e Câmara, 16º",
-    "body": "Tempos do segundo treino no circuito de Yas Marina, segundo o ge; a classificação ainda não ocorreu na captura. ge .",
+    "title": "Rafinha ameaça agredir jornalista por matéria sobre lesão de Buta; veja vídeo",
+    "body": "O ge publicou o vídeo da discussão. A ameaça é registrada em imagem; não há, na captura, resposta do São Paulo nem do jornalista. ge .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
   },
   {
-    "title": "Mattos nega fama de gastão, relata luta contra o câncer e alerta: 'o futebol está caro e desumano'",
-    "body": "Entrevista do executivo ao ge; as declarações são dele, sem verificação independente. ge .",
+    "title": "Massis admite buraco de R$ 180 milhões no São Paulo por não vender jogadores",
+    "body": "Declaração do dirigente ao ge; o número é dele e não foi confrontado com o balanço do clube nesta captura. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Grêmio x Palmeiras: como está o novo gramado do Mané Garrincha para a final da Copa do Brasil",
+    "body": "O ge descreve a troca do gramado do estádio em Brasília para a final. A data do jogo e o horário estão na reportagem; o estado do campo é relato do veículo, sem laudo. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Sergio Pérez critica fala do presidente da FIA sobre México e Brasil: \"Piada de mau gosto\"",
+    "body": "Reação do piloto a declaração do presidente da federação internacional, registrada pelo ge; a fala original não foi transcrita na captura. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Palmeiras bate R$ 1 bilhão em receita acumulada até outubro, mostra balanço",
+    "body": "Número do balanço financeiro do clube, segundo o ge; é receita acumulada no ano, não lucro. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Norris lidera o 2º treino do GP de Abu Dhabi; Bortoleto é 11º e Câmara, 16º",
+    "body": "Tempos do segundo treino em Yas Marina, segundo o ge; a BBC registra Norris à frente de Verstappen. A classificação ainda não ocorreu na captura. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Série de Walter Salles sobre Sócrates estreia; veja oito motivos para assistir",
+    "body": "O ge lista a produção sobre o jogador e a democracia corintiana; a resenha é do veículo, não uma avaliação independente. ge .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
@@ -371,18 +441,46 @@ window.pautasArquivadas = [
     "url": "#esporte"
   },
   {
-    "title": "Torcedor do Santos morre após briga com torcida do Botafogo em rodovia de SP",
-    "body": "Episódio de violência antes do jogo; a investigação e as circunstâncias não estão detalhadas na captura. G1 Santos .",
-    "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
-  },
-  {
     "title": "Classificação da era dos pontos corridos tem novo líder",
     "body": "Ranking histórico do ge; a metodologia está na reportagem e não foi conferida. ge .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
+  },
+  {
+    "title": "Globo de Ouro 2027: quem são os favoritos e onde um filme brasileiro pode surpreender",
+    "body": "Lista de cotados publicada pelo G1; é previsão do veículo, não indicação oficial. Os indicados ainda não foram anunciados na captura. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Chefe da BBC alerta para \"risco real\" à mídia britânica com a decisão sobre a licença de TV",
+    "body": "A BBC informa que a decisão sobre a taxa de licença se aproxima e que o diretor-geral fala em risco ao setor. É declaração de parte interessada, não decisão do governo. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Apresentador do tempo Tomasz Schafernaker deixa a BBC após 25 anos",
+    "body": "A BBC registra a saída; o motivo e o destino profissional não estão detalhados na captura. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Blackpool recebe os jurados na disputa por Cidade da Cultura 2029",
+    "body": "A BBC relata a visita do painel que avalia a candidatura britânica; o resultado não foi anunciado. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Rodrigo Bittencourt e Zeca Baleiro juntam vozes no álbum \"Cinema brasileiro\"",
+    "body": "Resenha de Mauro Ferreira no G1; a avaliação é do crítico, não um dado verificável. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
   },
   {
     "title": "Sylvester Stallone cancela participação na CCXP 2026",
@@ -392,14 +490,14 @@ window.pautasArquivadas = [
     "url": "#cultura"
   },
   {
-    "title": "'Avenida Brasil 2': veja fotos da família de Tufão",
+    "title": "\"Avenida Brasil 2\": veja fotos da família de Tufão",
     "body": "Material de divulgação da nova fase da novela; elenco e estreia estão na reportagem. G1 .",
     "topic": "cultura",
     "date": "capa vigente",
     "url": "#cultura"
   },
   {
-    "title": "'Resenha dos Amigos' usou a lógica das redes sociais para dominar o Spotify e o YouTube",
+    "title": "\"Resenha dos Amigos\" usou a lógica das redes sociais para dominar o Spotify e o YouTube",
     "body": "Análise do G1 sobre estratégia de lançamento musical; números de audição não foram conferidos. G1 .",
     "topic": "cultura",
     "date": "capa vigente",
@@ -413,32 +511,452 @@ window.pautasArquivadas = [
     "url": "#cultura"
   },
   {
-    "title": "David Jason diz que alegações online de que seria predador sexual são 'nojentas e falsas'",
+    "title": "David Jason diz que alegações online de que seria predador sexual são \"nojentas e falsas\"",
     "body": "Declaração do ator britânico à BBC; as alegações não foram apuradas por fonte independente. BBC .",
     "topic": "cultura",
     "date": "capa vigente",
     "url": "#cultura"
   },
   {
+    "title": "Sánchez renuncia à liderança do PSOE e ao mandato de deputado na Espanha",
+    "body": "Depois da apuração de 30/11 (PP 132, PSOE 116, Vox 52), Sánchez deixa o partido e o mandato e segue como primeiro-ministro até a posse do sucessor; o PSOE será comandado por uma mulher ainda sem nome. G1 .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Milei é o único líder do Mercosul a não parabenizar Lula pela reeleição",
+    "body": "Na cúpula do Mercosul, os demais presidentes cumprimentaram Lula; o argentino não o fez. A captura é de manchete: a íntegra não foi lida. G1 .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Cúpula do Mercosul inverte ordem de chegada e evita encontro entre Lula e Milei",
+    "body": "A organização da cúpula, no Uruguai, mudou a ordem de chegada dos presidentes; o G1 relata que o encontro entre os dois foi evitado. G1 .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Jato é visto sobrevoando Cuba, que denuncia violação de seu espaço aéreo",
+    "body": "O governo cubano denunciou a violação; a nacionalidade e a origem do voo não constam na manchete capturada. G1 .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Incêndio em instalação nuclear na Rússia: cinco mortos, dizem autoridades; agência diz que não houve explosivo atômico",
+    "body": "A BBC relata cinco mortos no local, e a agência internacional afirma que o incidente não envolveu explosivos atômicos. A cidade não é identificada na manchete; os números são preliminares. BBC .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Partido Democrata chega a 260 cadeiras na Câmara dos EUA",
+    "body": "O G1 registra a marca da bancada democrata; a composição final e o efeito na agenda do governo não foram apurados nesta captura. G1 .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Restos mortais de 6 indígenas mortos em 'zoológico humano' de Paris retornam à América do Sul após 134 anos",
+    "body": "A repatriação ocorre 134 anos depois; países de destino e cerimônias não estão detalhados na manchete. G1 .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Força de paz apoiada pelos EUA entrará em Gaza dentro de 60 dias, diz comandante",
+    "body": "Declaração de comandante da força, registrada pelo Valor em manchete; o corpo está sob assinatura. Valor .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Paquistão planeja enviar primeiro trem de carga para a Rússia em janeiro",
+    "body": "Manchete do Valor sobre o plano logístico; detalhes operacionais e volumes não foram lidos. Valor .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "VÍDEO: fogo transforma área de floresta amazônica em cinzas no Amapá",
+    "body": "Único item verificado do relatório das 14h de 2/12, capturado no G1: vídeo mostra área queimada que seguia em chamas. G1 .",
+    "topic": "mundo",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#mundo"
+  },
+  {
+    "title": "Câmara aprova PEC que estabelece a primeira infância como prioridade no Brasil",
+    "body": "O texto foi aprovado na Câmara; o teor completo da PEC e a votação nominal não foram apurados na captura. G1 .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel",
+    "body": "Declaração do presidente, segundo o G1; a fala é dele e não há verificação independente do conteúdo político que ela atribui aos resultados. G1 .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Sem citar nomes, Lula critica membros do Mercosul, ameaça revisar regras e negociar 'sozinho'",
+    "body": "O discurso na cúpula, no Uruguai, está publicado na íntegra pelo G1; a ameaça de revisão é declarada, sem decisão formal do bloco. G1 .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Presidente do MDB diz que se reunirá com Lula na próxima semana",
+    "body": "A reunião ainda não ocorreu; a pauta não foi divulgada na manchete. G1 .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Congresso promulga a PEC da Segurança e viabiliza o novo ministério; Alckmin cuidará da área",
+    "body": "Promulgada em 3/12, a PEC cria a base do Ministério da Segurança Pública do quarto mandato — pasta que era promessa de campanha. G1 .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Câmara aprova projeto que permite ao Cade regular a concorrência das big techs",
+    "body": "Aprovado sem regras de moderação de conteúdo; o que muda está detalhado na reportagem do G1. G1 .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Governo avalia incluir a taxação das big techs no novo pacote fiscal",
+    "body": "Avaliação de governo registrada pelo Valor, sem decisão anunciada; corpo sob assinatura. Valor .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Lula define ministros do Centrão, e o MDB terá pasta no Planalto",
+    "body": "Definição de ministros do Centrão registrada pelo Valor; a lista completa está na reportagem. Valor .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Ao adiar a escolha para o STF, Lula sinaliza limites a Alcolumbre",
+    "body": "Análise do Valor sobre o adiamento da indicação; é leitura do colunista, não anúncio oficial. Valor .",
+    "topic": "politica",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#politica"
+  },
+  {
+    "title": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
+    "body": "Dado do G1 com base em pesquisa divulgada em 4/12; a nota metodológica não foi lida nesta captura. G1 .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "OCDE reduz a previsão de crescimento do Brasil e vê desaceleração em 2027",
+    "body": "Revisão de projeção da OCDE; os números estão na reportagem, não foram extraídos para esta edição. G1 .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "Brasil passa de 47 para 61 bilionários em um ano; patrimônio do grupo supera R$ 1 trilhão",
+    "body": "Levantamento citado pelo G1; é o mesmo movimento que o Valor registrou em 3/12 como alta de 55,5% na fortuna dos bilionários no ano. G1 .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
+    "body": "A regulamentação define jornada e folga para categorias com regime próprio; o detalhamento está na reportagem do G1. G1 .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "Supermercados vão fechar até 2h mais cedo no ES com o fim da escala 6x1",
+    "body": "Efeito prático já anunciado no Espírito Santo: horários de fechamento mudam. A data de início está na reportagem regional. G1/ES .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "FGC afasta presidente após divulgação de conversas com Daniel Vorcaro",
+    "body": "Afastamento do presidente do fundo garantidor de depósitos; o conteúdo das conversas e a defesa não foram apurados. G1 .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "Emprego nos EUA cai 6.000 em novembro, contra expectativa de alta de 90 mil, antes da decisão do Fed",
+    "body": "Segundo a BBC, economistas esperavam criação de 90 mil vagas. Dado mensal oficial; revisões costumam ocorrer. BBC .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "Investimentos sinalizam cenário pior em 2027",
+    "body": "Manchete do Valor sobre o comportamento do investimento; o corpo está sob assinatura e os números não foram capturados. Valor .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+    "body": "Explicação do G1 sobre oferta e preço; projeções são do setor e não foram conferidas em fonte primária. G1 .",
+    "topic": "economia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#economia"
+  },
+  {
+    "title": "Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Congresso",
+    "body": "O G1 registra a defesa pública de Trump; a BBC confirma a oitiva de Huang no dia anterior. O conteúdo do depoimento não é público. G1 .",
+    "topic": "tecnologia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#tecnologia"
+  },
+  {
+    "title": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
+    "body": "A queda é atribuída pelo G1 ao receio de que avanços de IA afetem a criptografia; preços e percentuais não foram capturados. G1 .",
+    "topic": "tecnologia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#tecnologia"
+  },
+  {
+    "title": "Supermercado australiano diz que dados de até 14 milhões de clientes podem ter sido expostos",
+    "body": "Ataque hacker admitido pela rede varejista; a extensão real ainda não está confirmada de forma independente. G1 .",
+    "topic": "tecnologia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#tecnologia"
+  },
+  {
+    "title": "IA ajuda a provar hipótese matemática de 167 anos e reacende o debate sobre o papel humano",
+    "body": "A hipótese de Riemann é o pano de fundo da reportagem; a participação da IA é descrita pelo veículo, sem revisão por pares citada na captura. G1 .",
+    "topic": "tecnologia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#tecnologia"
+  },
+  {
+    "title": "TikTok mostra o que mais fez sucesso em 2026; confira os rankings do Brasil e do mundo",
+    "body": "Retrospectiva da plataforma; é uma curadoria da própria empresa, não medição independente de audiência. G1 .",
+    "topic": "tecnologia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#tecnologia"
+  },
+  {
+    "title": "Fusão entre Tesla e SpaceX: conflitos de interesse e resistência da China podem barrar o negócio",
+    "body": "Análise do G1 sobre obstáculos regulatórios; nenhuma operação foi anunciada nesta captura. G1 .",
+    "topic": "tecnologia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#tecnologia"
+  },
+  {
+    "title": "Empresas de tecnologia pedem segurança avançada diante da ameaça da IA",
+    "body": "Manchete da BBC, com link acessível; o conteúdo detalhado das recomendações não foi lido. BBC .",
+    "topic": "tecnologia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#tecnologia"
+  },
+  {
+    "title": "Google e Monashees escolhem primeiras apostas conjuntas em IA no Brasil",
+    "body": "Registro do Pipeline/Valor sobre o fundo; aportes e valores não foram apurados. Valor .",
+    "topic": "tecnologia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#tecnologia"
+  },
+  {
+    "title": "Anvisa proíbe a venda de body splash da marca Enaldinho e determina apreensão",
+    "body": "Decisão sanitária por irregularidades; o motivo técnico está na reportagem do G1. G1 .",
+    "topic": "saude",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#saude"
+  },
+  {
+    "title": "Câncer de pele: 32% dos brasileiros nunca verificam pintas; mutirão terá consultas gratuitas no sábado (5)",
+    "body": "Campanha nacional em 21 estados e no DF, segundo o G1; os percentuais vêm da entidade promotora. G1 .",
+    "topic": "saude",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#saude"
+  },
+  {
+    "title": "Casos de mpox em crianças: como diferenciar sintomas de catapora, herpes e mão-pé-boca",
+    "body": "Guia do G1 sobre diagnóstico diferencial; não há contagem de casos na manchete. G1 .",
+    "topic": "saude",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#saude"
+  },
+  {
+    "title": "Pesquisadores encontram coronavírus em amostras de morcegos preservadas em museu nos EUA",
+    "body": "Achado em acervo de museu; relevância clínica não é afirmada na manchete. G1 .",
+    "topic": "saude",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#saude"
+  },
+  {
+    "title": "'Plasma gel': entenda o procedimento estético feito por mulher que morreu após passar mal em clínica",
+    "body": "Caso investigado na Grande BH; a causa da morte não está confirmada na captura. G1/MG .",
+    "topic": "saude",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#saude"
+  },
+  {
+    "title": "Gripe no Reino Unido: como pode ser a temporada de inverno em cinco gráficos",
+    "body": "Material da BBC com projeções de temporada; números não foram transcritos. BBC .",
+    "topic": "saude",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#saude"
+  },
+  {
+    "title": "Gravidez reorganiza o cérebro das mães por anos após o parto",
+    "body": "Reportagem da BBC Future sobre estudo de neuroimagem; amostra e revista não foram conferidas. BBC Future .",
+    "topic": "saude",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#saude"
+  },
+  {
+    "title": "Por que cientistas querem redefinir o segundo — e mudar a forma como medimos o tempo",
+    "body": "Discussão metrológica relatada pelo G1; a decisão não é imediata nem foi tomada nesta captura. G1 .",
+    "topic": "ciencia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#ciencia"
+  },
+  {
+    "title": "Chuva pode aliviar as queimadas no Norte; veja a previsão",
+    "body": "Previsão do G1 indica queda de temperatura no Sul e Sudeste e chuva no Norte, onde o fogo segue ativo. G1 .",
+    "topic": "ciencia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#ciencia"
+  },
+  {
+    "title": "VÍDEO: homem é flagrado ateando fogo em área de mata no Amapá; polícia investiga",
+    "body": "A Polícia investiga o incêndio registrado em vídeo às margens de rodovia no Amapá — mesma frente de fogo acompanhada desde 2/12. G1/AP .",
+    "topic": "ciencia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#ciencia"
+  },
+  {
+    "title": "Ex-funcionário da Nasa rouba roda de robô lunar avaliada em mais de US$ 40 mil e tenta vender no Facebook",
+    "body": "Caso relatado pelo G1; valor é estimativa da peça, não prejuízo final. G1 .",
+    "topic": "ciencia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#ciencia"
+  },
+  {
+    "title": "El Niño mais forte já registrado deve durar até março de 2027, diz ONU",
+    "body": "Previsão da ONU divulgada em 3/12 e registrada pelo G1 em manchete; a série histórica não foi conferida. G1 .",
+    "topic": "ciencia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#ciencia"
+  },
+  {
+    "title": "Dados do telescópio Gaia oferecem o levantamento mais abrangente já feito da Via Láctea",
+    "body": "Catálogo divulgado em 3/12; a dimensão do conjunto de dados está na reportagem. G1 .",
+    "topic": "ciencia",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#ciencia"
+  },
+  {
+    "title": "GP de Abu Dhabi: Norris lidera o 2º treino livre; Bortoleto é 11º e Câmara, 16º",
+    "body": "Tempos do segundo treino no circuito de Yas Marina, segundo o ge; a classificação ainda não ocorreu na captura. ge .",
+    "topic": "esporte",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#esporte"
+  },
+  {
+    "title": "Mattos nega fama de gastão, relata luta contra o câncer e alerta: 'o futebol está caro e desumano'",
+    "body": "Entrevista do executivo ao ge; as declarações são dele, sem verificação independente. ge .",
+    "topic": "esporte",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#esporte"
+  },
+  {
+    "title": "Inter e Botafogo são rebaixados; Grêmio e Mirassol escapam",
+    "body": "Resultado da última rodada do Brasileirão, em 2/12: Inter e Botafogo caíram; Grêmio e Mirassol permaneceram. ge .",
+    "topic": "esporte",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#esporte"
+  },
+  {
+    "title": "Flamengo anuncia as saídas de Leonardo Jardim e José Boto",
+    "body": "Comunicado do clube em 3/12, segundo o ge; substitutos não foram anunciados na captura. ge .",
+    "topic": "esporte",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#esporte"
+  },
+  {
+    "title": "Torcedor do Santos morre após briga com torcida do Botafogo em rodovia de SP",
+    "body": "Episódio de violência antes do jogo; a investigação e as circunstâncias não estão detalhadas na captura. G1 Santos .",
+    "topic": "esporte",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#esporte"
+  },
+  {
+    "title": "Classificação da era dos pontos corridos tem novo líder",
+    "body": "Ranking histórico do ge; a metodologia está na reportagem e não foi conferida. ge .",
+    "topic": "esporte",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#esporte"
+  },
+  {
+    "title": "Sylvester Stallone cancela participação na CCXP 2026",
+    "body": "Cancelamento anunciado em 4/12; o motivo não está detalhado na manchete. G1 .",
+    "topic": "cultura",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#cultura"
+  },
+  {
+    "title": "'Avenida Brasil 2': veja fotos da família de Tufão",
+    "body": "Material de divulgação da nova fase da novela; elenco e estreia estão na reportagem. G1 .",
+    "topic": "cultura",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#cultura"
+  },
+  {
+    "title": "'Resenha dos Amigos' usou a lógica das redes sociais para dominar o Spotify e o YouTube",
+    "body": "Análise do G1 sobre estratégia de lançamento musical; números de audição não foram conferidos. G1 .",
+    "topic": "cultura",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#cultura"
+  },
+  {
+    "title": "Chris Hemsworth é alvo de abordagem em evento dos Vingadores; australiana é indiciada",
+    "body": "A BBC relata que uma pessoa de 27 anos foi indiciada por perturbação pública; o ator não se pronunciou na captura. BBC .",
+    "topic": "cultura",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#cultura"
+  },
+  {
+    "title": "David Jason diz que alegações online de que seria predador sexual são 'nojentas e falsas'",
+    "body": "Declaração do ator britânico à BBC; as alegações não foram apuradas por fonte independente. BBC .",
+    "topic": "cultura",
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#cultura"
+  },
+  {
     "title": "Tributos a Chi McBride, ator de Hawaii Five-0, morto aos 65 anos",
     "body": "Registro da BBC; causa da morte não divulgada. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#cultura"
   },
   {
     "title": "Sítio-laboratório de Burle Marx abriga exposição com artistas contemporâneos",
     "body": "Reportagem do Valor (Eu &) sobre a mostra; período e horários não foram capturados. Valor .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#cultura"
   },
   {
     "title": "Trump condena retirada do nome de John Wayne de aeroporto da Califórnia",
     "body": "Registro da BBC sobre a decisão local e a reação do presidente dos EUA. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "04/12/2026 às 15:00",
+    "url": "edicoes/2026-12-04-1500.html#cultura"
   },
   {
     "title": "Força de paz apoiada pelos EUA entrará em Gaza dentro de 60 dias, diz comandante",

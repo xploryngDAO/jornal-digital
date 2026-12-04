@@ -1,2579 +1,3300 @@
 window.pautasArquivadas = [
   {
-    "title": "Sánchez renuncia à liderança do PSOE e como deputado após a derrota na Espanha",
-    "body": "Fato — 30/11/2026, 05h25. Apuração final: PP 132, PSOE 116, Vox 52 — PP e Vox somam 184 , oito acima das 176 necessárias. O comparecimento chegou a 79,52%, o maior em mais de quatro décadas , segundo o Ministério do Interior (votos do exterior ainda não incluídos). Sánchez renunciou ao mandato de deputado e à secretaria-geral do PSOE, seguirá como primeiro-ministro até a posse do novo governo e disse que o partido \"será comandado por uma mulher\", sem indicar nome: \"A partir de hoje, serei um militante a mais\". Correção da edição anterior: a contagem preliminar de ontem (92,5%) registrava PP 133 e PSOE 115, somando 185; os números finais não mudam a leitura — o Vox cresceu de 33 para 52 cadeiras, enquanto PP e PSOE encolheram cinco cadeiras cada. G1 · BBC .",
+    "title": "Sánchez renuncia à liderança do PSOE e ao mandato de deputado na Espanha",
+    "body": "Depois da apuração de 30/11 (PP 132, PSOE 116, Vox 52), Sánchez deixa o partido e o mandato e segue como primeiro-ministro até a posse do sucessor; o PSOE será comandado por uma mulher ainda sem nome. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
+  },
+  {
+    "title": "Milei é o único líder do Mercosul a não parabenizar Lula pela reeleição",
+    "body": "Na cúpula do Mercosul, os demais presidentes cumprimentaram Lula; o argentino não o fez. A captura é de manchete: a íntegra não foi lida. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Cúpula do Mercosul inverte ordem de chegada e evita encontro entre Lula e Milei",
+    "body": "A organização da cúpula, no Uruguai, mudou a ordem de chegada dos presidentes; o G1 relata que o encontro entre os dois foi evitado. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Jato é visto sobrevoando Cuba, que denuncia violação de seu espaço aéreo",
+    "body": "O governo cubano denunciou a violação; a nacionalidade e a origem do voo não constam na manchete capturada. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Incêndio em instalação nuclear na Rússia: cinco mortos, dizem autoridades; agência diz que não houve explosivo atômico",
+    "body": "A BBC relata cinco mortos no local, e a agência internacional afirma que o incidente não envolveu explosivos atômicos. A cidade não é identificada na manchete; os números são preliminares. BBC .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Partido Democrata chega a 260 cadeiras na Câmara dos EUA",
+    "body": "O G1 registra a marca da bancada democrata; a composição final e o efeito na agenda do governo não foram apurados nesta captura. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Restos mortais de 6 indígenas mortos em 'zoológico humano' de Paris retornam à América do Sul após 134 anos",
+    "body": "A repatriação ocorre 134 anos depois; países de destino e cerimônias não estão detalhados na manchete. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Força de paz apoiada pelos EUA entrará em Gaza dentro de 60 dias, diz comandante",
+    "body": "Declaração de comandante da força, registrada pelo Valor em manchete; o corpo está sob assinatura. Valor .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Paquistão planeja enviar primeiro trem de carga para a Rússia em janeiro",
+    "body": "Manchete do Valor sobre o plano logístico; detalhes operacionais e volumes não foram lidos. Valor .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "VÍDEO: fogo transforma área de floresta amazônica em cinzas no Amapá",
+    "body": "Único item verificado do relatório das 14h de 2/12, capturado no G1: vídeo mostra área queimada que seguia em chamas. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Câmara aprova PEC que estabelece a primeira infância como prioridade no Brasil",
+    "body": "O texto foi aprovado na Câmara; o teor completo da PEC e a votação nominal não foram apurados na captura. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel",
+    "body": "Declaração do presidente, segundo o G1; a fala é dele e não há verificação independente do conteúdo político que ela atribui aos resultados. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Sem citar nomes, Lula critica membros do Mercosul, ameaça revisar regras e negociar 'sozinho'",
+    "body": "O discurso na cúpula, no Uruguai, está publicado na íntegra pelo G1; a ameaça de revisão é declarada, sem decisão formal do bloco. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Presidente do MDB diz que se reunirá com Lula na próxima semana",
+    "body": "A reunião ainda não ocorreu; a pauta não foi divulgada na manchete. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Congresso promulga a PEC da Segurança e viabiliza o novo ministério; Alckmin cuidará da área",
+    "body": "Promulgada em 3/12, a PEC cria a base do Ministério da Segurança Pública do quarto mandato — pasta que era promessa de campanha. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Câmara aprova projeto que permite ao Cade regular a concorrência das big techs",
+    "body": "Aprovado sem regras de moderação de conteúdo; o que muda está detalhado na reportagem do G1. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Governo avalia incluir a taxação das big techs no novo pacote fiscal",
+    "body": "Avaliação de governo registrada pelo Valor, sem decisão anunciada; corpo sob assinatura. Valor .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Lula define ministros do Centrão, e o MDB terá pasta no Planalto",
+    "body": "Definição de ministros do Centrão registrada pelo Valor; a lista completa está na reportagem. Valor .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Ao adiar a escolha para o STF, Lula sinaliza limites a Alcolumbre",
+    "body": "Análise do Valor sobre o adiamento da indicação; é leitura do colunista, não anúncio oficial. Valor .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
+    "body": "Dado do G1 com base em pesquisa divulgada em 4/12; a nota metodológica não foi lida nesta captura. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "OCDE reduz a previsão de crescimento do Brasil e vê desaceleração em 2027",
+    "body": "Revisão de projeção da OCDE; os números estão na reportagem, não foram extraídos para esta edição. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Brasil passa de 47 para 61 bilionários em um ano; patrimônio do grupo supera R$ 1 trilhão",
+    "body": "Levantamento citado pelo G1; é o mesmo movimento que o Valor registrou em 3/12 como alta de 55,5% na fortuna dos bilionários no ano. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Fim da escala 6x1: governo define regras de jornada e folgas para profissões com regimes especiais",
+    "body": "A regulamentação define jornada e folga para categorias com regime próprio; o detalhamento está na reportagem do G1. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Supermercados vão fechar até 2h mais cedo no ES com o fim da escala 6x1",
+    "body": "Efeito prático já anunciado no Espírito Santo: horários de fechamento mudam. A data de início está na reportagem regional. G1/ES .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "FGC afasta presidente após divulgação de conversas com Daniel Vorcaro",
+    "body": "Afastamento do presidente do fundo garantidor de depósitos; o conteúdo das conversas e a defesa não foram apurados. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Emprego nos EUA cai 6.000 em novembro, contra expectativa de alta de 90 mil, antes da decisão do Fed",
+    "body": "Segundo a BBC, economistas esperavam criação de 90 mil vagas. Dado mensal oficial; revisões costumam ocorrer. BBC .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Investimentos sinalizam cenário pior em 2027",
+    "body": "Manchete do Valor sobre o comportamento do investimento; o corpo está sob assinatura e os números não foram capturados. Valor .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+    "body": "Explicação do G1 sobre oferta e preço; projeções são do setor e não foram conferidas em fonte primária. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Congresso",
+    "body": "O G1 registra a defesa pública de Trump; a BBC confirma a oitiva de Huang no dia anterior. O conteúdo do depoimento não é público. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
+    "body": "A queda é atribuída pelo G1 ao receio de que avanços de IA afetem a criptografia; preços e percentuais não foram capturados. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Supermercado australiano diz que dados de até 14 milhões de clientes podem ter sido expostos",
+    "body": "Ataque hacker admitido pela rede varejista; a extensão real ainda não está confirmada de forma independente. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "IA ajuda a provar hipótese matemática de 167 anos e reacende o debate sobre o papel humano",
+    "body": "A hipótese de Riemann é o pano de fundo da reportagem; a participação da IA é descrita pelo veículo, sem revisão por pares citada na captura. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "TikTok mostra o que mais fez sucesso em 2026; confira os rankings do Brasil e do mundo",
+    "body": "Retrospectiva da plataforma; é uma curadoria da própria empresa, não medição independente de audiência. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Fusão entre Tesla e SpaceX: conflitos de interesse e resistência da China podem barrar o negócio",
+    "body": "Análise do G1 sobre obstáculos regulatórios; nenhuma operação foi anunciada nesta captura. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Empresas de tecnologia pedem segurança avançada diante da ameaça da IA",
+    "body": "Manchete da BBC, com link acessível; o conteúdo detalhado das recomendações não foi lido. BBC .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Google e Monashees escolhem primeiras apostas conjuntas em IA no Brasil",
+    "body": "Registro do Pipeline/Valor sobre o fundo; aportes e valores não foram apurados. Valor .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Anvisa proíbe a venda de body splash da marca Enaldinho e determina apreensão",
+    "body": "Decisão sanitária por irregularidades; o motivo técnico está na reportagem do G1. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Câncer de pele: 32% dos brasileiros nunca verificam pintas; mutirão terá consultas gratuitas no sábado (5)",
+    "body": "Campanha nacional em 21 estados e no DF, segundo o G1; os percentuais vêm da entidade promotora. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Casos de mpox em crianças: como diferenciar sintomas de catapora, herpes e mão-pé-boca",
+    "body": "Guia do G1 sobre diagnóstico diferencial; não há contagem de casos na manchete. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Pesquisadores encontram coronavírus em amostras de morcegos preservadas em museu nos EUA",
+    "body": "Achado em acervo de museu; relevância clínica não é afirmada na manchete. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "'Plasma gel': entenda o procedimento estético feito por mulher que morreu após passar mal em clínica",
+    "body": "Caso investigado na Grande BH; a causa da morte não está confirmada na captura. G1/MG .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Gripe no Reino Unido: como pode ser a temporada de inverno em cinco gráficos",
+    "body": "Material da BBC com projeções de temporada; números não foram transcritos. BBC .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Gravidez reorganiza o cérebro das mães por anos após o parto",
+    "body": "Reportagem da BBC Future sobre estudo de neuroimagem; amostra e revista não foram conferidas. BBC Future .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Por que cientistas querem redefinir o segundo — e mudar a forma como medimos o tempo",
+    "body": "Discussão metrológica relatada pelo G1; a decisão não é imediata nem foi tomada nesta captura. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Chuva pode aliviar as queimadas no Norte; veja a previsão",
+    "body": "Previsão do G1 indica queda de temperatura no Sul e Sudeste e chuva no Norte, onde o fogo segue ativo. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "VÍDEO: homem é flagrado ateando fogo em área de mata no Amapá; polícia investiga",
+    "body": "A Polícia investiga o incêndio registrado em vídeo às margens de rodovia no Amapá — mesma frente de fogo acompanhada desde 2/12. G1/AP .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Ex-funcionário da Nasa rouba roda de robô lunar avaliada em mais de US$ 40 mil e tenta vender no Facebook",
+    "body": "Caso relatado pelo G1; valor é estimativa da peça, não prejuízo final. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "El Niño mais forte já registrado deve durar até março de 2027, diz ONU",
+    "body": "Previsão da ONU divulgada em 3/12 e registrada pelo G1 em manchete; a série histórica não foi conferida. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Dados do telescópio Gaia oferecem o levantamento mais abrangente já feito da Via Láctea",
+    "body": "Catálogo divulgado em 3/12; a dimensão do conjunto de dados está na reportagem. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "GP de Abu Dhabi: Norris lidera o 2º treino livre; Bortoleto é 11º e Câmara, 16º",
+    "body": "Tempos do segundo treino no circuito de Yas Marina, segundo o ge; a classificação ainda não ocorreu na captura. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Mattos nega fama de gastão, relata luta contra o câncer e alerta: 'o futebol está caro e desumano'",
+    "body": "Entrevista do executivo ao ge; as declarações são dele, sem verificação independente. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Inter e Botafogo são rebaixados; Grêmio e Mirassol escapam",
+    "body": "Resultado da última rodada do Brasileirão, em 2/12: Inter e Botafogo caíram; Grêmio e Mirassol permaneceram. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Flamengo anuncia as saídas de Leonardo Jardim e José Boto",
+    "body": "Comunicado do clube em 3/12, segundo o ge; substitutos não foram anunciados na captura. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Torcedor do Santos morre após briga com torcida do Botafogo em rodovia de SP",
+    "body": "Episódio de violência antes do jogo; a investigação e as circunstâncias não estão detalhadas na captura. G1 Santos .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Classificação da era dos pontos corridos tem novo líder",
+    "body": "Ranking histórico do ge; a metodologia está na reportagem e não foi conferida. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Sylvester Stallone cancela participação na CCXP 2026",
+    "body": "Cancelamento anunciado em 4/12; o motivo não está detalhado na manchete. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "'Avenida Brasil 2': veja fotos da família de Tufão",
+    "body": "Material de divulgação da nova fase da novela; elenco e estreia estão na reportagem. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "'Resenha dos Amigos' usou a lógica das redes sociais para dominar o Spotify e o YouTube",
+    "body": "Análise do G1 sobre estratégia de lançamento musical; números de audição não foram conferidos. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Chris Hemsworth é alvo de abordagem em evento dos Vingadores; australiana é indiciada",
+    "body": "A BBC relata que uma pessoa de 27 anos foi indiciada por perturbação pública; o ator não se pronunciou na captura. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "David Jason diz que alegações online de que seria predador sexual são 'nojentas e falsas'",
+    "body": "Declaração do ator britânico à BBC; as alegações não foram apuradas por fonte independente. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Tributos a Chi McBride, ator de Hawaii Five-0, morto aos 65 anos",
+    "body": "Registro da BBC; causa da morte não divulgada. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Sítio-laboratório de Burle Marx abriga exposição com artistas contemporâneos",
+    "body": "Reportagem do Valor (Eu &) sobre a mostra; período e horários não foram capturados. Valor .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Trump condena retirada do nome de John Wayne de aeroporto da Califórnia",
+    "body": "Registro da BBC sobre a decisão local e a reação do presidente dos EUA. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Força de paz apoiada pelos EUA entrará em Gaza dentro de 60 dias, diz comandante",
+    "body": "Declaração de comandante da força, registrada pelo Valor em manchete; o corpo está sob assinatura. Valor .",
+    "topic": "mundo",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#mundo"
+  },
+  {
+    "title": "Paquistão planeja enviar primeiro trem de carga para a Rússia em janeiro",
+    "body": "Manchete do Valor sobre o plano logístico; detalhes operacionais e volumes não foram lidos. Valor .",
+    "topic": "mundo",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#mundo"
+  },
+  {
+    "title": "Congresso promulga a PEC da Segurança e viabiliza o novo ministério; Alckmin cuidará da área",
+    "body": "Promulgada em 3/12, a PEC cria a base do Ministério da Segurança Pública do quarto mandato — pasta que era promessa de campanha. G1 .",
+    "topic": "politica",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#politica"
+  },
+  {
+    "title": "Câmara aprova projeto que permite ao Cade regular a concorrência das big techs",
+    "body": "Aprovado sem regras de moderação de conteúdo; o que muda está detalhado na reportagem do G1. G1 .",
+    "topic": "politica",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#politica"
+  },
+  {
+    "title": "Governo avalia incluir a taxação das big techs no novo pacote fiscal",
+    "body": "Avaliação de governo registrada pelo Valor, sem decisão anunciada; corpo sob assinatura. Valor .",
+    "topic": "politica",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#politica"
+  },
+  {
+    "title": "Lula define ministros do Centrão, e o MDB terá pasta no Planalto",
+    "body": "Definição de ministros do Centrão registrada pelo Valor; a lista completa está na reportagem. Valor .",
+    "topic": "politica",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#politica"
+  },
+  {
+    "title": "Ao adiar a escolha para o STF, Lula sinaliza limites a Alcolumbre",
+    "body": "Análise do Valor sobre o adiamento da indicação; é leitura do colunista, não anúncio oficial. Valor .",
+    "topic": "politica",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#politica"
+  },
+  {
+    "title": "Investimentos sinalizam cenário pior em 2027",
+    "body": "Manchete do Valor sobre o comportamento do investimento; o corpo está sob assinatura e os números não foram capturados. Valor .",
+    "topic": "economia",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#economia"
+  },
+  {
+    "title": "Empresas de tecnologia pedem segurança avançada diante da ameaça da IA",
+    "body": "Manchete da BBC, com link acessível; o conteúdo detalhado das recomendações não foi lido. BBC .",
+    "topic": "tecnologia",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#tecnologia"
+  },
+  {
+    "title": "Google e Monashees escolhem primeiras apostas conjuntas em IA no Brasil",
+    "body": "Registro do Pipeline/Valor sobre o fundo; aportes e valores não foram apurados. Valor .",
+    "topic": "tecnologia",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#tecnologia"
+  },
+  {
+    "title": "Gripe no Reino Unido: como pode ser a temporada de inverno em cinco gráficos",
+    "body": "Material da BBC com projeções de temporada; números não foram transcritos. BBC .",
+    "topic": "saude",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#saude"
+  },
+  {
+    "title": "Gravidez reorganiza o cérebro das mães por anos após o parto",
+    "body": "Reportagem da BBC Future sobre estudo de neuroimagem; amostra e revista não foram conferidas. BBC Future .",
+    "topic": "saude",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#saude"
+  },
+  {
+    "title": "El Niño mais forte já registrado deve durar até março de 2027, diz ONU",
+    "body": "Previsão da ONU divulgada em 3/12 e registrada pelo G1 em manchete; a série histórica não foi conferida. G1 .",
+    "topic": "ciencia",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#ciencia"
+  },
+  {
+    "title": "Dados do telescópio Gaia oferecem o levantamento mais abrangente já feito da Via Láctea",
+    "body": "Catálogo divulgado em 3/12; a dimensão do conjunto de dados está na reportagem. G1 .",
+    "topic": "ciencia",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#ciencia"
+  },
+  {
+    "title": "Inter e Botafogo são rebaixados; Grêmio e Mirassol escapam",
+    "body": "Resultado da última rodada do Brasileirão, em 2/12: Inter e Botafogo caíram; Grêmio e Mirassol permaneceram. ge .",
+    "topic": "esporte",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#esporte"
+  },
+  {
+    "title": "Flamengo anuncia as saídas de Leonardo Jardim e José Boto",
+    "body": "Comunicado do clube em 3/12, segundo o ge; substitutos não foram anunciados na captura. ge .",
+    "topic": "esporte",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#esporte"
+  },
+  {
+    "title": "Torcedor do Santos morre após briga com torcida do Botafogo em rodovia de SP",
+    "body": "Episódio de violência antes do jogo; a investigação e as circunstâncias não estão detalhadas na captura. G1 Santos .",
+    "topic": "esporte",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#esporte"
+  },
+  {
+    "title": "Tributos a Chi McBride, ator de Hawaii Five-0, morto aos 65 anos",
+    "body": "Registro da BBC; causa da morte não divulgada. BBC .",
+    "topic": "cultura",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#cultura"
+  },
+  {
+    "title": "Sítio-laboratório de Burle Marx abriga exposição com artistas contemporâneos",
+    "body": "Reportagem do Valor (Eu &) sobre a mostra; período e horários não foram capturados. Valor .",
+    "topic": "cultura",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#cultura"
+  },
+  {
+    "title": "Trump condena retirada do nome de John Wayne de aeroporto da Califórnia",
+    "body": "Registro da BBC sobre a decisão local e a reação do presidente dos EUA. BBC .",
+    "topic": "cultura",
+    "date": "03/12/2026 às 20:00",
+    "url": "edicoes/2026-12-03-2000.html#cultura"
+  },
+  {
+    "title": "Paquistão planeja enviar primeiro trem de carga para a Rússia em janeiro",
+    "body": "Manchete do Valor sobre o plano logístico; detalhes operacionais e volumes não foram lidos. Valor .",
+    "topic": "mundo",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#mundo"
+  },
+  {
+    "title": "VÍDEO: fogo transforma área de floresta amazônica em cinzas no Amapá",
+    "body": "Único item verificado do relatório das 14h de 2/12, capturado no G1: vídeo mostra área queimada que seguia em chamas. G1 .",
+    "topic": "mundo",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#mundo"
+  },
+  {
+    "title": "Congresso promulga a PEC da Segurança e viabiliza o novo ministério; Alckmin cuidará da área",
+    "body": "Promulgada em 3/12, a PEC cria a base do Ministério da Segurança Pública do quarto mandato — pasta que era promessa de campanha. G1 .",
+    "topic": "politica",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#politica"
+  },
+  {
+    "title": "Câmara aprova projeto que permite ao Cade regular a concorrência das big techs",
+    "body": "Aprovado sem regras de moderação de conteúdo; o que muda está detalhado na reportagem do G1. G1 .",
+    "topic": "politica",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#politica"
+  },
+  {
+    "title": "Governo avalia incluir a taxação das big techs no novo pacote fiscal",
+    "body": "Avaliação de governo registrada pelo Valor, sem decisão anunciada; corpo sob assinatura. Valor .",
+    "topic": "politica",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#politica"
+  },
+  {
+    "title": "Lula define ministros do Centrão, e o MDB terá pasta no Planalto",
+    "body": "Definição de ministros do Centrão registrada pelo Valor; a lista completa está na reportagem. Valor .",
+    "topic": "politica",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#politica"
+  },
+  {
+    "title": "Ao adiar a escolha para o STF, Lula sinaliza limites a Alcolumbre",
+    "body": "Análise do Valor sobre o adiamento da indicação; é leitura do colunista, não anúncio oficial. Valor .",
+    "topic": "politica",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#politica"
+  },
+  {
+    "title": "Investimentos sinalizam cenário pior em 2027",
+    "body": "Manchete do Valor sobre o comportamento do investimento; o corpo está sob assinatura e os números não foram capturados. Valor .",
+    "topic": "economia",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#economia"
+  },
+  {
+    "title": "Empresas de tecnologia pedem segurança avançada diante da ameaça da IA",
+    "body": "Manchete da BBC, com link acessível; o conteúdo detalhado das recomendações não foi lido. BBC .",
+    "topic": "tecnologia",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#tecnologia"
+  },
+  {
+    "title": "Google e Monashees escolhem primeiras apostas conjuntas em IA no Brasil",
+    "body": "Registro do Pipeline/Valor sobre o fundo; aportes e valores não foram apurados. Valor .",
+    "topic": "tecnologia",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#tecnologia"
+  },
+  {
+    "title": "Gripe no Reino Unido: como pode ser a temporada de inverno em cinco gráficos",
+    "body": "Material da BBC com projeções de temporada; números não foram transcritos. BBC .",
+    "topic": "saude",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#saude"
+  },
+  {
+    "title": "Gravidez reorganiza o cérebro das mães por anos após o parto",
+    "body": "Reportagem da BBC Future sobre estudo de neuroimagem; amostra e revista não foram conferidas. BBC Future .",
+    "topic": "saude",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#saude"
+  },
+  {
+    "title": "El Niño mais forte já registrado deve durar até março de 2027, diz ONU",
+    "body": "Previsão da ONU divulgada em 3/12 e registrada pelo G1 em manchete; a série histórica não foi conferida. G1 .",
+    "topic": "ciencia",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#ciencia"
+  },
+  {
+    "title": "Dados do telescópio Gaia oferecem o levantamento mais abrangente já feito da Via Láctea",
+    "body": "Catálogo divulgado em 3/12; a dimensão do conjunto de dados está na reportagem. G1 .",
+    "topic": "ciencia",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#ciencia"
+  },
+  {
+    "title": "Flamengo anuncia as saídas de Leonardo Jardim e José Boto",
+    "body": "Comunicado do clube em 3/12, segundo o ge; substitutos não foram anunciados na captura. ge .",
+    "topic": "esporte",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#esporte"
+  },
+  {
+    "title": "Torcedor do Santos morre após briga com torcida do Botafogo em rodovia de SP",
+    "body": "Episódio de violência antes do jogo; a investigação e as circunstâncias não estão detalhadas na captura. G1 Santos .",
+    "topic": "esporte",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#esporte"
+  },
+  {
+    "title": "Tributos a Chi McBride, ator de Hawaii Five-0, morto aos 65 anos",
+    "body": "Registro da BBC; causa da morte não divulgada. BBC .",
+    "topic": "cultura",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#cultura"
+  },
+  {
+    "title": "Sítio-laboratório de Burle Marx abriga exposição com artistas contemporâneos",
+    "body": "Reportagem do Valor (Eu &) sobre a mostra; período e horários não foram capturados. Valor .",
+    "topic": "cultura",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#cultura"
+  },
+  {
+    "title": "Trump condena retirada do nome de John Wayne de aeroporto da Califórnia",
+    "body": "Registro da BBC sobre a decisão local e a reação do presidente dos EUA. BBC .",
+    "topic": "cultura",
+    "date": "03/12/2026 às 08:00",
+    "url": "edicoes/2026-12-03-0800.html#cultura"
+  },
+  {
+    "title": "VÍDEO: fogo transforma área de floresta amazônica em cinzas no Amapá",
+    "body": "Único item verificado do relatório das 14h de 2/12, capturado no G1: vídeo mostra área queimada que seguia em chamas. G1 .",
+    "topic": "mundo",
+    "date": "02/12/2026 às 14:00",
+    "url": "edicoes/2026-12-02-1400.html#mundo"
+  },
+  {
+    "title": "Sánchez renuncia à liderança do PSOE e como deputado após a derrota na Espanha",
+    "body": "Fato — 30/11/2026, 05h25. Apuração final: PP 132, PSOE 116, Vox 52 — PP e Vox somam 184 , oito acima das 176 necessárias. O comparecimento chegou a 79,52%, o maior em mais de quatro décadas , segundo o Ministério do Interior (votos do exterior ainda não incluídos). Sánchez renunciou ao mandato de deputado e à secretaria-geral do PSOE, seguirá como primeiro-ministro até a posse do novo governo e disse que o partido \"será comandado por uma mulher\", sem indicar nome: \"A partir de hoje, serei um militante a mais\". Correção da edição anterior: a contagem preliminar de ontem (92,5%) registrava PP 133 e PSOE 115, somando 185; os números finais não mudam a leitura — o Vox cresceu de 33 para 52 cadeiras, enquanto PP e PSOE encolheram cinco cadeiras cada. G1 · BBC .",
+    "topic": "mundo",
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Duterte se declara inocente no 1º dia de julgamento por crimes contra a humanidade no TPI",
     "body": "Fato — 30/11/2026, 06h23, Haí. \"Eu me declaro inocente das três acusações\", afirmou o ex-presidente filipino, 81 — o primeiro ex-líder asiático julgado pelo TPI . A promotoria selecionou 84 assassinatos como ilustração de um \"ataque amplo e sistemático\" que matou milhares, primeiro em Davao, depois na presidência; promotores disseram à BBC que Duterte \"usou a polícia e matadores\". A defesa nega ataque sistemático ou política estatal de assassinatos. Até 100 testemunhas em 150 horas ; o julgamento pode levar meses ou anos. O tribunal enfrenta sanções dos EUA e saídas de países. Antecedente: preso em 11/03/2025 no aeroporto de Manila, ao voltar de Hong Kong — o primeiro ex-líder asiático detido pelo TPI. Famílias de vítimas viajaram a Haia, como Llore Pasco, 72, que perdeu dois filhos. G1/AFP · BBC · Observador, 11/03/2025 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Terremoto de grande magnitude no Alasca gera alerta breve de tsunami",
     "body": "Fato — 30/11/2026. Alerta emitido e depois retirado. Magnitude e localização exatas não detalhadas na captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Visita de Kim Jong-un à China pode preparar encontro com Trump, avalia BBC",
     "body": "Reportado — 30/11/2026. Análise em vídeo da correspondente Laura Bicker sobre a viagem de Kim à China e o possível efeito nas relações EUA-Coreia do Norte. É avaliação jornalística, não anúncio oficial. Detalhes do encontro não constam da captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Suíça aprova venda de armas a 36 países ocidentais mesmo em guerra",
     "body": "Fato — 29/11/2026, 54,3% a 45,7%. A emenda permite exportar para 36 países — toda a UE e a EFTA (exceto Liechtenstein), além de Argentina, Austrália, Japão, Canadá, Nova Zelândia, EUA e Reino Unido — e dispensa a autorização prévia para revenda a terceiros. A Ucrânia continua excluída e a Rússia segue sob embargo. Opositores dizem que a neutralidade fica esvaziada; apoiadores alegam competitividade da indústria. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Houthis dizem ter atingido instalações de gás da Arábia Saudita e o porto de Jeddah",
     "body": "Reportado — 29/11/2026. A reivindicação é do próprio grupo; danos e vítimas não confirmados por fonte independente nesta captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Cerca de 2.000 migrantes chegam a Creta de barco desde sexta-feira",
     "body": "Fato — 29/11/2026. O volume é o informado por autoridades gregas; a nacionalidade predominante e a origem das embarcações não constam na captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Moderado, Feijóo precisa da direita radical para ser primeiro-ministro",
     "body": "Fato — 30/11/2026. Feijóo prometeu \"trabalho duro, seriedade e boa gestão\", não mencionou aliança com o Vox, mas parabenizou Abascal diante de apoiadores que gritaram \"Santi, Santi!\". Abascal comemorou: \"Missão cumprida. Tiramos Pedro Sánchez do poder\". O rei Felipe VI consulta os partidos e indica o candidato; sem investidura em dois meses, há nova eleição. A campanha girou em torno do custo de vida, da crise habitacional (imóveis subiram 43% entre 2015 e 2025, contra 25% na UE, segundo Eurostat) e da crise migratória de Ceuta, quatro meses antes do pleito. G1, análise · G1, razões · BBC, winners & losers .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Trump celebra vitória da direita na Espanha e volta a criticar Sánchez; Nobel da Paz parabeniza líder do Vox",
     "body": "Fato — 30/11/2026. Trump chamou o resultado de vitória da direita e classificou a gestão Sánchez de \"desastre de liderança\". A Nobel da Paz María Corina Machado, venezuelana, parabenizou Santiago Abascal, dizendo que o líder do Vox \"defende a liberdade\" — o Vox advoga políticas contra imigrantes. A leitura de cruzamento global é editorial; nenhuma fonte capturada estabelece relação causal entre os episódios. G1 · G1, Machado .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Duterte se declara inocente no 1º dia de julgamento por crimes contra a humanidade no TPI",
     "body": "Fato — 30/11/2026, 06h23, Haia. \"Eu me declaro inocente das três acusações\", afirmou o ex-presidente filipino, 81 — o primeiro ex-líder asiático julgado pelo TPI . A promotoria selecionou 84 assassinatos como ilustração de um \"ataque amplo e sistemático\" que matou milhares, primeiro em Davao, depois na presidência; promotores disseram à BBC que Duterte \"usou a polícia e matadores\". A defesa nega ataque sistemático ou política estatal de assassinatos. Até 100 testemunhas em 150 horas ; o julgamento pode levar meses ou anos. O tribunal enfrenta sanções dos EUA e saídas de países. Antecedente: preso em 11/03/2025 no aeroporto de Manila, ao voltar de Hong Kong — o primeiro ex-líder asiático detido pelo TPI. Famílias de vítimas viajaram a Haia, como Llore Pasco, 72, que perdeu dois filhos. G1/AFP · BBC · Observador, 11/03/2025 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "'Temo pela vida dela', diz mãe de jogadora brasileira presa na Rússia",
     "body": "Fato — 29/11/2026, Fantástico. Letícia Villar, atleta de futebol de areia, está presa na Rússia desde julho de 2025 , após entrar no país com 6 gramas de haxixe ; foi condenada a 5 anos e 2 meses . A mãe, Joelma Villar, disse: \"Eu temo muito pela vida dela\". Desdobramentos da semana: a defesa afirmou que ela costura uniformes para soldados que lutam na Ucrânia e classificou o caso como humanitário; o g1 publicou a carta dela a Lula (\"muitas coisas cruéis juntas\") e a mãe disse que a filha \"virou moeda de troca\". G1/Fantástico · G1, defesa · G1, carta .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Chile prende 14 atletas franceses acusados de profanar sítio arqueológico no Atacama",
     "body": "Fato — 30/11/2026. O Gigante de Atacama, geoglifo estimado entre 600 e 1.000 anos, fica em área protegida do deserto; os atletas franceses foram detidos por suposta profanação do sítio. Os detalhes da prisão e da investigação não constam da captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Terremoto de grande magnitude no Alasca gera alerta breve de tsunami",
     "body": "Fato — 30/11/2026. O alerta foi emitido e depois retirado; magnitude e localização exatas não constam da captura . BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Visita de Kim Jong-un à China pode preparar encontro com Trump, avalia BBC",
     "body": "Reportado — 30/11/2026. Análise em vídeo da correspondente Laura Bicker sobre a viagem de Kim à China e o possível efeito nas relações entre EUA e Coreia do Norte. É avaliação jornalística, não anúncio oficial; detalhes do encontro não constam da captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Suíça aprova venda de armas a 36 países ocidentais mesmo em guerra",
     "body": "Fato — 29/11/2026, 54,3% a 45,7%. A emenda permite exportar para 36 países — toda a UE e a EFTA (exceto Liechtenstein), além de Argentina, Austrália, Japão, Canadá, Nova Zelândia, EUA e Reino Unido — e dispensa a autorização prévia para revenda a terceiros. A Ucrânia continua excluída e a Rússia segue sob embargo. Opositores dizem que a neutralidade fica esvaziada; apoiadores alegam competitividade da indústria. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Houthis dizem ter atingido instalações de gás da Arábia Saudita e o porto de Jeddah",
     "body": "Reportado — 29/11/2026. A reivindicação é do próprio grupo; danos e vítimas não confirmados por fonte independente nesta captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Cerca de 2.000 migrantes chegam a Creta de barco desde sexta-feira",
     "body": "Fato — 29/11/2026. O volume é o informado por autoridades gregas; a nacionalidade predominante e a origem das embarcações não constam na captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Terremoto em Los Angeles: mais de 100 réplicas registradas, dizem especialistas",
     "body": "Fato — 30/11/2026. Especialistas ouvidos pela BBC dizem que as réplicas do abalo de sábado podem continuar por uma ou duas semanas, enfraquecendo com o tempo. Na edição anterior: magnitude 5,0, danos a janelas no LAX e sem balanço oficial de feridos . BBC, réplicas · BBC, 29/11 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Argentina: Senado suspende as primárias (PASO) para 2027 e acaba com o debate obrigatório",
     "body": "Fato — 26/11/2026, 20h09, 43x29. A reforma eleitoral suspende as PASO no ano presidencial, reduz o financiamento partidário e reserva o debate obrigatório ao 2º turno; falta a Câmara para virar lei. Favorece a reeleição de Milei (aprovação caiu de mais de 40% em janeiro a ~35%, com recessão técnica no 3º tri) ao eliminar um teste antecipado do eleitorado e dificultar a união do peronismo fragmentado. Críticos falam em \"sistema de partido único\". Antecedente: as PASO foram criadas em 2009 e aplicadas desde 2011; já haviam sido suspensas para 2025 em 20/02/2025 (43x20), com argumento de economia de US$ 150 milhões. G1/Reuters · LA NACION · AP, 20/02/2025 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Hackers invadem plataforma de dados da Força Aérea dos EUA, diz agência",
     "body": "Reportado — 27/11/2026. O alcance do acesso e a autoria não constam na captura; vem na mesma semana de incidentes no DWP britânico e no FinCEN americano — nenhuma fonte liga os episódios . G1 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Quênia: líder de culto do fim dos tempos é condenado por mais 123 mortes",
     "body": "Fato — 27/11/2026. A condenação soma-se às penas do caso Shakahola, descoberto em 2023, que chocou o país. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "#FAKE: vídeo de balões da Dora e agentes do ICE no desfile de NY foi criado com IA",
     "body": "Fato — 27/11/2026. A checagem do Fato ou Fake desmente a cena circundada nas redes durante a semana do Ação de Graças. G1/Fato ou Fake .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Zelensky critica à BBC a amizade \"estranha\" entre Trump e Putin",
     "body": "Fato — 27/11/2026. Em entrevista à BBC, o presidente ucraniano diz que os EUA não pressionam a Rússia nas conversas de paz para encerrar a guerra. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Espanha encerra campanha; eleição antecipada é no domingo, com moradia no centro",
     "body": "Fato — 27/11/2026. No último debate, o custo da habitação dominou a disputa. Antecedente: Sánchez antecipou o pleito em 05/10 , depois de o Congresso derrubar dois decretos habitacionais (178x172 e 184x166) no rastro do despejo de Maricarmen Abascal, 87, em Madri — aluguel que ia de €500 a €2.650/mês e levou multidões às ruas. A eleição estava marcada para 2027. G1 · BBC · BBC, 05/10 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Guiné-Bissau: junta adia eleições de 6/12 para 26/11/2028",
     "body": "Fato — 27/11/2026. O decreto do presidente de transição, general Horta Inta-a, alegou condições \"técnicas, materiais e financeiras\" insuficientes. Antecedente: o golpe é de 26/11/2025 , três dias depois de eleições cujos resultados nunca foram divulgados; a promessa era de transição de 12 meses. BBC · Observador .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Trump declara apoio à decisão do Iraque de enviar tropas para fora do país",
     "body": "Fato — 27/11/2026. O alcance e os destinos do desdobramento não constam na captura. G1 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Venezuela vai revogar lei que tornava opositores inelegíveis e previa até 30 anos de prisão",
     "body": "Reportado — 26/11/2026. A declaração é do chefe do Parlamento, controlado pelo chavismo; a lei de dois anos atrás era apontada como instrumento de perseguição política. G1 · BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Canadá: Suprema mantém, em sua maior parte, a proibição do Quebec de servidores usarem símbolos religiosos",
     "body": "Fato — 27/11/2026. A decisão tem efeito nacional e refere-se à Lei 21 (2019), em disputa judicial desde então; o texto integral do acórdão não foi detalhado na captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Tempestades de Ação de Graças deixam quase 1 milhão sem energia nos EUA",
     "body": "Fato — 27/11/2026. O g1 atualizou para quase 1 milhão de pessoas sem luz na costa leste , com voos cancelados (às 8h, a BBC falava em centenas de milhares); Pensilvânia e vizinhos seguem afetados. G1 · BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Orcamento da UE trava: líderes não fecham acordo; ajuda à Ucrânia entre as disputas",
     "body": "Fato — 27/11/2026. Os países esperam concluir as conversas até o fim do ano. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Uganda anuncia retirada de tropas de cidade na RDC em meio a crise diplomática",
     "body": "Fato — 27/11/2026. O exército ugandês apoiava o congelês contra grupo islamista no leste do país. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Macron diz que carne brasileira é \"dopada\" e comemora veto da União Europeia",
     "body": "Fato — 26/11/2026. As vendas de produtos de origem animal do Brasil para a UE estão suspensas desde 3 de setembro . Exportadores rebateram que a fala \"reforça que o veto é político\"; desdobramento em 27/11: auditoria da própria UE contraria a fala — veja em Economia. G1 · G1, exportadores .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Trump pede a Putin que recue com ataques \"por toda a Europa\"",
     "body": "Fato — 26/11/2026. O pedido foi feito na véspera do aniversário de quase quatro anos da invasão em grande escala da Ucrânia. G1 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Brasileiros foram atraídos para lutar pela Rússia e roubados pelos recrutadores, relata NYT",
     "body": "Reportado — 26/11/2026. Repasse de reportagem do New York Times feita pelo g1; sem confirmação independente na captura . G1/NYT .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Migração líquida no Reino Unido é a menor desde 1997; pedidos de asilo também caem",
     "body": "Fato — 26/11/2026. O dado cobre o período de 12 meses e é a menor migração líquida anual desde 1997 . BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Itália diz que dois cidadãos morreram em ataque iraniano no Kuwait",
     "body": "Reportado — 26/11/2026. A informação é do governo italiano; o ataque é atribuído ao Irã. A versão iraniana não consta na captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Mulheres são condenadas à morte no Irã em números inéditos há décadas, diz grupo de direitos",
     "body": "Reportado — 26/11/2026. Protestantes e dissidentes estão entre as sentenciadas após os protestos; o dado é de uma organização de direitos humanos. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Centenas de voos cancelados nos EUA na véspera do Ação de Graças",
     "body": "Fato — 26/11/2026. Tempestades atingem as costas leste e oeste; mais de 80 milhões de pessoas devem viajar no feriado. Na edição de ontem, a Macy's já havia adiado pela primeira vez o desfile por clima. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Kim Jong-un diz que o status nuclear é \"absolutamente inviolável\" e ameaça tratar contestação como guerra",
     "body": "Fato — 25/11/2026, 18h57. A agência estatal KCNA divulgou as declarações, feitas em visita a instalações de produção e pesquisa de armas. Kim afirmou que o país vai ampliar \"sistematicamente\" a produção de materiais nucleares e priorizar a implantação de armas nucleares táticas em diferentes áreas. Disse também que os esforços de \"forças hostis\" contra o regime devem crescer conforme o país avança. G1 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Caminhão-tanque tomba e pega fogo na região metropolitana do Cairo: ao menos 30 mortos",
     "body": "Preliminar — 25/11/2026, 15h34. O veículo transportava derivados de petróleo e tombou na Rodovia Circular, em Al-Warraq, província de Gizé. O Ministério da Saúde egípcio informou 15 feridos , nove com queimaduras graves e um com intoxicação por fumaça; 23 ambulâncias foram mobilizadas e o fogo foi controlado. Os números divergem: a BBC fala em 31 mortos e 21 feridos. G1 · BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Juízes israelenses recomendam arquivar a acusação mais grave contra Netanyahu",
     "body": "Fato — 25/11/2026. Os magistrados disseram ao procurador-geral que há pouca chance de condenação no primeiro dos três casos — suborno em troca de cobertura favorável. Questionaram se o segundo configura crime e sugeriram acordo no terceiro. Netanyahu pediu o fim imediato do julgamento: \"dez anos de sofrimento terrível\". Ele foi denunciado em 2019 ; o processo se arrastou em parte pela guerra em Gaza. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Macy's adia o 100º desfile de Ação de Graças para sábado por causa de um nor'easter",
     "body": "Fato — 25/11/2026. É a primeira vez que o desfile é adiado por clima ; a única suspensão anterior foi na Segunda Guerra Mundial. Em 1971 os balões foram aterrados por mau tempo. A previsão de chuva forte e vento levou o atraso, com 100 infláveis previstos para o centenário. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Colômbia: polícia liberta 76 reféns após 17 horas em supermercado; dois policiais mortos em emboscada",
     "body": "Fato — 25/11/2026. Um homem armado morreu na operação, descrita pelo presidente como assalto a um carro-forte. No norte do país, dois policiais foram mortos em emboscada — episódios tratados como parte da crise de segurança. BBC · G1 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Ucrânia diz ter atingido cinco caças russos em ataque a aeródromo",
     "body": "Reportado — 25/11/2026. A informação é da parte ucraniana e não foi confirmada por fonte independente nesta captura. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Contexto: cerca de 2.000 migrantes chegam em um único dia a El Hierro, nas Canárias",
     "body": "Fato — 24 e 25/11/2026. O resgate ocorreu no cais de La Restinga; a ilha tem quase 12 mil habitantes e declarou emergência social no início de novembro. No ano, são 24.364 chegadas ao arquipélago, contra 14.690 em igual período de 2025. G1/AFP .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Contexto: dados vazados do Rosstat indicam ao menos 490 mil soldados russos mortos",
     "body": "Fato — 25/11/2026. São 11 milhões de registros de óbitos (2021 a setembro de 2026), com 90% de correspondência com a lista do Mediazona; a estimativa real fica entre 527 mil e 644 mil . BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Contexto: Exército dos EUA detona 68 barris de azida de chumbo em Iowa",
     "body": "Fato — 25/11/2026. A substância é usada na fabricação de munições; a detonação só ocorreu após disputa judicial sobre riscos à saúde e ao meio ambiente. O Exército chamou a operação de \"grande sucesso\". BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Contexto: 570 desertores norte-coreanos relatam vigilância, prisão e tortura por serem cristãos",
     "body": "Fato — 25/11/2026. O relatório da ONG britânica Korea Future foi feito ao longo de cinco anos; Pyongyang afirma permitir liberdade religiosa. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#mundo"
   },
   {
     "title": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado, aos 74 anos",
     "body": "Fato — 29/11/2026, Brasília. O deputado (MDB-CE)tratava leucemia e mielodisplasia nos últimos meses, confirmou a assessoria; em 2026, enfrentara anemia profunda. O velório será na terça (1º) no Salão Negro do Congresso ; Câmara, Senado e governo do Ceará decretaram três dias de luto. Trajetória: deputado federal desde 1998, líder do MDB na Câmara, ministro das Comunicações entre 2004 e 2005 no primeiro governo Lula , senador de 2011 a 2019 e presidente do Senado eleito em 02/02/2017, com 61 votos, no governo Temer — à época, citado na Lava Jato, com acusação pública de propina para liberar medidas provisórias; nenhuma condenação foi verificada nesta captura . G1 · UOL · Poder360 · Época Negócios, 2017 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Fora do ajuste fiscal, emendas parlamentares devem crescer R$ 7,8 bilhões em 2027",
     "body": "Fato — 30/11/2026. O relatório da PLOA 2027 do senador Eduardo Braga (MDB-AM) prevê R$ 57,5 bilhões para emendas — +15,7% sobre 2026 (R$ 49,7 bi), três vezes o IPCA de 12 meses (4,63%). Individuais: R$ 28,6 bi ( R$ 43,2 mi por deputado; R$ 79,4 mi por senador ); de bancada: R$ 16,3 bi ( +45,6% ); de comissão: R$ 12,7 bi. As emendas ficaram fora do pacote de ajuste fiscal . Camilo Santana (PT), cotado para a Casa Civil, defendeu cortar 20% a 30%; Uczai (PT) quer incluí-las no próximo ajuste; Efraim Filho (PL) prevê dificuldade do governo. Antecedente: a última queda foi entre 2022 e 2023 (de R$ 30 bi para R$ 26,7 bi); as emendas de comissão ganharam força após o STF declarar inconstitucionais as emendas de relator — o \"orçamento secreto\". G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Valdemar cancela reunião com Lula e diz que o PL não fará parte da base do governo",
     "body": "Fato — 29/11/2026. A reunião estava marcada para terça (1º), às 16h, no Planalto . Em nota, o presidente do PL acusou integrandes do PT de distorcerem o objetivo do encontro, que seria tratar só da anistia aos condenados pela tentativa de golpe , incluindo Bolsonaro: \"Nossa oposição ao governo é inegociável. Nossa luta pela anistia também\". Antecedente: um dia antes, Edinho Silva (PT) disse que o partido dialoga com outras legendas, mas que a anistia é inegociável para os petistas. G1/Andréia Sadi · Valor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Fachin chama de \"inadequada\" a participação do STF na escolha de nomes para o Supremo",
     "body": "Fato — 29/11/2026. O presidente do STF afirmou que a consulta de ministros sobre nomes \"contraria um princípio republicano basilar consagrado na Constituição: a separação dos poderes\". O contexto é a vaga aberta com a aposentadoria de Luís Roberto Barroso, em outubro de 2025 ; Lula ainda terá ao menos outras três nomeações até o fim do próximo mandato. G1/Ana Flor · Valor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Primeira fala após indicar Trabuco: Lula defende ajuste fiscal — \"não se pode gastar dinheiro à toa\"",
     "body": "Fato — 27/11/2026. O presidente disse que não haverá cortes em benefícios sociais; o Valor registra, em visita à UFF, a promessa de ajustar o gasto sem cortá-los. Reforço público do rumo econômico do Lula 4, no dia em que o dólar caiu abaixo de R$ 5,60. G1 · Valor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Fora do ajuste fiscal, emendas parlamentares devem crescer R$ 7,8 bilhões em 2027",
     "body": "Fato — 30/11/2026. O relatório da PLOA 2027 do senador Eduardo Braga (MDB-AM) prevê R$ 57,5 bilhões para emendas — +15,7% sobre 2026 (R$ 49,7 bi), três vezes o IPCA de 12 meses (4,63%). Individuais: R$ 28,6 bi ( R$ 43,2 mi por deputado; R$ 79,4 mi por senador ); de bancada: R$ 16,3 bi ( +45,6% ); de comissão: R$ 12,7 bi. As emendas ficaram fora do pacote de ajuste fiscal . Camilo Santana (PT), cotado para a Casa Civil, defendeu cortar 20% a 30%; Uczai (PT) quer incluí-las no próximo ajuste; Efraim Filho (PL) prevê dificuldade do governo. Antecedente: a última queda foi entre 2022 e 2023 (de R$ 30 bi para R$ 26,7 bi); as emendas de comissão ganharam força após o STF declarar inconstitucionais as emendas de relator — o \"orçamento secreto\". G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Violência doméstica: 26 mil agressores usaram tornozeleira no 1º semestre; monitoramento cresceu 191%",
     "body": "Fato — 30/11/2026, Senappen/Ministério da Justiça. 26.529 pessoas usaram tornozeleira eletrônica por medidas protetivas de urgência entre janeiro e junho; o número de monitorados passou de 1.780 em janeiro para 5.179 em junho (+191%) . Segundo o Observatório da Mulher contra a Violência (Senado), 17 estados e o DF não registraram feminicídios entre mulheres acompanhadas por programas públicos de monitoramento. Os dados integram o Painel do Pacto Nacional Brasil Contra o Feminicínio. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Valdemar cancela reunião com Lula e diz que o PL não fará parte da base do governo",
     "body": "Fato — 29/11/2026. A reunião estava marcada para terça (1º), às 16h, no Planalto . Em nota, o presidente do PL acusou integrantes do PT de distorcerem o objetivo do encontro, que seria tratar só da anistia aos condenados pela tentativa de golpe , incluindo Bolsonaro: \"Nossa oposição ao governo é inegociável. Nossa luta pela anistia também\". Antecedente: um dia antes, Edinho Silva (PT) disse que o partido dialoga com outras legendas, mas que a anistia é inegociável para os petistas. G1/Andréia Sadi · Valor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Fachin chama de \"inadequada\" a participação do STF na escolha de nomes para o Supremo",
     "body": "Fato — 29/11/2026. O presidente do STF afirmou que a consulta de ministros sobre nomes \"contraria um princípio republicano basilar consagrado na Constituição: a separação dos poderes\". O contexto é a vaga aberta com a aposentadoria de Luís Roberto Barroso, em outubro de 2025 ; Lula ainda terá ao menos outras três nomeações até o fim do próximo mandato. G1/Ana Flor · Valor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Primeira fala após indicar Trabuco: Lula defende ajuste fiscal — \"não se pode gastar dinheiro à toa\"",
     "body": "Fato — 27/11/2026. O presidente disse que não haverá cortes em benefícios sociais; o Valor registra, em visita à UFF, a promessa de ajustar o gasto sem cortá-los. Reforço público do rumo econômico do Lula 4, no dia em que o dólar caiu abaixo de R$ 5,60. G1 · Valor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Lula convida Camilo Santana para ministro da Casa Civil, dizem fontes",
     "body": "Relato de bastidor — 27/11/2026. Segundo o blog Ana Flor; sem confirmação oficial na captura. O nome era tratado como favorito para a pasta desde o escopo do Lula 4. G1/Ana Flor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Ministério da Justiça tirou do ar 86 mil sites e perfis com publicidade ilegal de bets",
     "body": "Fato — 27/11/2026. Número oficial desde a entrada em vigor da proibição; a distribuição por tipo de irregularidade não consta na captura. Vem no dia em que o Senado argentino aprovou proibição análoga no esporte. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Entidades manifestam preocupação com projeto que flexibiliza indicação de dirigentes de agências reguladoras",
     "body": "Reportado — 27/11/2026. O texto e as entidades signatárias não são detalhados na captura. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Trabuco é confirmado como ministro da Fazenda a partir de 2027",
     "body": "Fato — 26/11/2026, 20h04. O Planalto confirmou o aceite em nota, após reunião de cerca de duas horas na Alvorada; o Bradesco emitiu fato relevante à CVM na mesma noite. É o primeiro nome oficializado do governo Lula 4 ; ele assume em janeiro, no lugar de Durigan. Desdobramentos do dia: resistência de setores do PT , leitura de que o nome facilita a 2ª etapa do ajuste fiscal (Valdo Cruz) e blindagem da Fazenda (Sadi). Antecedente: em 2014 ele recusou o mesmo convite de Dilma e apoiou Joaquim Levy. G1 · Planalto · G1, Valdo Cruz · G1, Sadi .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Alcolumbre deve se reunir com Lula para decidir a indicação ao STF",
     "body": "Relato de fontes — 27/11/2026. O presidente do Senado aparece como intermediário do martelo; sem nome decidido na captura. G1, Valdo Cruz .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Relatório do Senado retira redução de prazo para dirigentes de partidos assumirem estatais",
     "body": "Fato — 27/11/2026. A emenda é retirada do texto em análise; o restante do projeto não está detalhado na captura. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Com Trabuco confirmado, futuro de Durigan no novo governo fica incerto",
     "body": "Reportado — 27/11/2026. O atual ministro atuou como porta-voz da economia na campanha; quem o substituirá na condução da transição não está definido na captura. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Haddad diz a Lula que deve ficar fora do governo",
     "body": "Fato — 26/11/2026. O ministro da Fazenda havia comunicado a decisão na terça (24); a USP já confirmou o retorno dele à pós-graduação em Ciência Política em 2027. Não houve convite formal de outro cargo nem recusa a ele. Valor, manchete .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Lula aposta em Trabuco para ter um \"novo Meirelles\", escreve Ana Flor",
     "body": "Relato de fontes — 26/11/2026. A coluna detalha a estratégia de atrair o ex-presidente do Bradesco para a Fazenda repetindo o efeito da chegada de Meirelles ao BC em 2003. Nada foi anunciado ; a análise do Valor estima baixa a probabilidade de aceitação. G1/Ana Flor · Valor, análise .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Alckmin é cotado para comandar o Ministério da Segurança Pública no 4º mandato",
     "body": "Relato de fontes — 26/11/2026. A pasta é promessa de campanha e ganhou força com a PEC da Segurança Pública aprovada pelo Senado em novembro; reunião com ex-ministros da Justiça já havia sido feita na véspera. Sem nome definido. G1/Sadi · Valor, manchete .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Câmara aprova perda da herança para quem tentar tomar bens de idoso",
     "body": "Fato — 26/11/2026. O texto trata da deserdação em casos de tentativa de apropriação de bens de pessoas idosas; segue para o Senado. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Aprovado projeto que prevê alertas sonoros em tornozeleiras de agressores de mulheres",
     "body": "Fato — 26/11/2026. A Câmara aprovou o texto; os detalhes de operacionalização não constam na captura. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Lula prepara novas medidas fiscais com foco em despesas obrigatórias; Durigan discute na quinta",
     "body": "Reportado — 26/11/2026. O líder do PT na Câmara defende gatilho para reduzir a meta fiscal. Manchetes do Valor — corpos sob assinatura, sem detalhamento capturado. Valor · Valor, Durigan .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "PGR denuncia Gustavo Gayer por suposto desvio",
     "body": "Reportado — 26/11/2026. Manchete apenas : o corpo está atrás da assinatura no Valor; o tipo de desvio não é detalhado na captura. Valor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Câmara aprova o Marco Nacional da Educação em Tempo Integral: no mínimo 7 horas por dia",
     "body": "Fato — 25/11/2026, 18h57. O piso é de 7 horas diárias ou 35 semanais . A adesão será progressiva, com cronograma de cada sistema de ensino; a coordenação e o monitoramento ficam com a União, o apoio aos municípios com os estados e a oferta com municípios e DF. O projeto é de João Daniel (PT-SE), tramita desde 2015 e foi analisado com mais de 60 propostas apensadas. Segue para o Senado. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "TSE cria grupo para mapear a atuação do crime organizado nas eleições",
     "body": "Fato — 25/11/2026, 18h30. A resolução de Nunes Marques dá quatro meses para estudar infiltração em estruturas políticas, financiamento ilícito de campanhas, coação de eleitores e intimidação de candidatos. Neste ano, o Ministério Público Eleitoral questionou 42 candidaturas em 10 estados ; 22 foram barradas ou renunciaram. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Quem é Luiz Trabuco, o executivo do Bradesco cotado para a Fazenda",
     "body": "Relato de fontes — 25/11/2026. O g1 publicou o perfil do nome que ganhou força depois do encontro com Lula. Aliados tratam a conversa como \"aconselhamento\", mas não descartam convite; nada foi anunciado . Camilo Santana segue como favorito para a Casa Civil. G1, perfil · Valor, manchete .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "USP confirma que Haddad volta a dar aulas na pós-graduação em Ciência Política em 2027",
     "body": "Fato — 25/11/2026. A universidade confirma o plano que o ministro da Fazenda comunicou a Lula na terça (24): voltar à USP e não morar em Brasília. Não houve convite nem recusa formal; a decisão vinha sendo amadurecida havia cerca de 60 dias. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Paulinho da Força diz que se reuniu com Moraes e espera apoio unânime do STF à lei que reduz penas do 8/1",
     "body": "Reportado — 25/11/2026. O relator da proposta no Congresso afirma que todo o STF deve apoiar o texto. A declaração é dele; não há confirmação de posição do tribunal nesta captura. G1/Andréia Sadi .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Moraes rejeita pedido para o STF indicar como custear R$ 324 milhões em \"penduricalhos\" no MPU",
     "body": "Fato — 25/11/2026. O pedido queria que o tribunal definisse a fonte de custeio dos valores; o ministro recusou. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Contexto: Lula desenha o Ministério da Segurança Pública com ex-ministros da Justiça",
     "body": "Fato — 25/11/2026. Estavam Flávio Dino, Ricardo Lewandowski e Tarso Genro, além do atual ministro e de Alckmin. Sem data nem nome definido. A pasta é promessa de campanha e ganhou força com a PEC da Segurança Pública aprovada pelo Senado em novembro. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Contexto: governo bloqueia 3.941 celulares usados por presos em 47 dias",
     "body": "Fato — 09/10 a 25/11/2026. Com o Programa Nacional de Neutralização de Comunicações Ilícitas, o bloqueio administrativo passou a ser feito em cerca de 30 minutos após a identificação do IMEI pela Anatel. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Contexto: contenção cai para R$ 12,6 bi e déficit projetado sobe a R$ 89,3 bi",
     "body": "Fato — 24/11/2026, 23h38. O relatório do 5º bimestre reduziu o bloqueio porque o Congresso excluiu R$ 10,5 bilhões em subsídios ao diesel do cálculo da meta. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#politica"
   },
   {
     "title": "Trabuco é confirmado como ministro da Fazenda a partir de 2027",
     "body": "Fato — 26/11/2026, 20h04. O Planalto confirmou o aceite em nota, após reunião de cerca de duas horas na Alvorada; o Bradesco emitiu fato relevante à CVM na mesma noite. É o primeiro nome oficializado do governo Lula 4 ; ele assume em janeiro, no lugar de Durigan. Desdobramentos do dia: resistência de setores do PT , leitura de que o nome facilita a 2ª etapa do ajuste fiscal (Valdo Cruz) e blindagem da Fazenda (Sadi). Antecedente: em 2014 ele recusou o mesmo convite de Dilma e apoiou Joaquim Levy. G1 · Planalto · G1, Valdo Cruz · G1, Sadi .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Dólar comercial a R$ 5,587 e Ibovespa a 175.071 pts",
     "body": "Fato — 30/11/2026. Dólar comercial: R$ 5,587 (0,33%). Dólar Turismo: R$ 5,800 (0,27%). Euro Comercial: R$ 6,067 (0,08%). Euro Turismo: R$ 6,313 (0,01%). B3 Ibovespa: 175.071 pts (-1,84%). Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Projeções apontam 1ª queda do PIB no 3º trimestre desde 2021",
     "body": "Manchete — 30/11/2026 (Valor). O corpo está sob assinatura e os números não foram capturados. O título indica que projeções para o 3º trimestre apontam a primeira queda desde 2021; o dado oficial do IBGE não foi verificado nesta captura. Vem na mesma manhã em que o mercado discute cortes na Selic após a escolha de Trabuco. Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Juros elevados pressionam empresas a vender negócios; alavancagem de alvo de aquisições é a maior desde 2014",
     "body": "Manchete — 30/11/2026 (Valor). Corpo sob assinatura; o recorte setorial e os valores não constam da captura. A leitura de ciclo de fusões e aquisições pressionado por juros e dívida é do título do jornal. Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Black Friday fraca coloca Natal sob pressão no varejo; Cyber Monday é hoje",
     "body": "Manchete — 30/11/2026 (Valor). O corpo está sob assinatura; números de vendas não foram capturados. Na sequência da Black Friday, o comércio entra hoje na Cyber Monday , data de ofertas exclusiva do comércio eletrônico — o guia do g1 traz dicas para evitar golpes. Contexto: na sexta (27), o g1 havia registrado alta de 29% no uso do PIX nas primeiras horas da Black Friday. Valor · G1, Cyber Monday .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Com Trabuco na Fazenda, mercado retoma debate de cortes na Selic",
     "body": "Manchete — 30/11/2026 (Valor intraday). O jornal registra a reapertura do debate sobre cortes na Selic após a nomeação; a gestora Reach Capital lê \"pragmatismo à la Lula 1\" na escolha. Cenário, não fato: o primeiro pregão após a nomeação abria na manhã da captura, sem fechamento novo a reportar — as cotações da home do g1 seguem no fechamento de 27/11. Valor, Selic · Valor, Reach Capital .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "STF e STJ desenham sistema para julgamentos do IBS e CBS; alíquota da CBS pode ser revista em maio",
     "body": "Manchetes — 30/11/2026 (Valor). Duas frentes da reforma tributária na capa do jornal: os tribunais começam a desenhar o sistema de julgamentos dos novos impostos, e a alíquota da CBS pode ser revista em maio, junto com a definição final do Imposto Seletivo. Corpos sob assinatura; detalhes regulatórios não constam da captura. Valor, STF/STJ · Valor, CBS .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Hoje terminam dois prazos: 1ª parcela do 13º salário e inscrições do concurso do IBGE",
     "body": "Fato — 30/11/2026. O prazo para receber a 1ª parcela (ou a parcela única) do 13º salário termina nesta segunda; a calculadora do g1 mostra os valores. Também encerra-se, após prorrogação, a inscrição no concurso do IBGE, com 27 mil vagas . G1, 13º · G1, IBGE .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Após a euforia, os desafios de Trabuco na Fazenda: juros, Previdência e emprego",
     "body": "Fato — 29/11/2026. Com os mercados fechados no domingo, o último fechamento (27/11, Valor Data, atraso de 15 min) traz Ibovespa a 176.573 pts (−0,13%) e dólar comercial a R$ 5,5140 (−4,00%) . O Valor registra que a indicação fez o mercado retomar a discussão de cortes na Selic ; a agenda de Previdência e a resistência no PT seguem abertas. G1 · Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Bancada do PT na Câmara diz que não tolerará \"circunscrever governo a interesses do mercado\"",
     "body": "Reportado — 29/11/2026 (Valor, manchete). A reação ocorre após o anúncio de Trabuco para a Fazenda; o corpo da matéria está sob assinatura e o texto da nota da bancada não foi lido na íntegra. Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões",
     "body": "Fato — 29/11/2026. Nenhum apostador acertou as seis dezenas do concurso; os números sorteados estão na matéria da Caixa via g1. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Dólar cai a R$ 5,544 (−3,49%) e Ibovespa sobe para 177.024 pontos no pregão de 14h",
     "body": "Preliminar — 27/11/2026, 14h, pregão aberto. A projeção do Valor de queda de \"ao menos 3,5%\" no dólar se cumpria na captura; o movimento continua a alta de +5,27% da véspera, na primeira rodada inteira após a confirmação de Trabuco. Fechamento depende do fim do pregão. Painel do g1 · Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Contas do governo têm superávit de R$ 52 bilhões em outubro, o melhor saldo para o mês em dez anos",
     "body": "Fato — 27/11/2026. Dado do Tesouro Nacional repassado pelo g1; o detalhamento primário não foi aberto na captura. Vem dois dias após a sanção do plano de ajuste fiscal (24/11). G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Black Friday: uso do PIX cresce 29% nas primeiras horas em relação a 2025",
     "body": "Fato — 27/11/2026. Levantamento citado pelo g1; a metodologia não consta na captura. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Manchetes do Valor: crédito com menor crescimento desde fev/2020, França em recessão técnica",
     "body": "Reportado — 27/11/2026. O BC aponta o menor crescimento do saldo de crédito em 12 meses desde fevereiro de 2020; a França entra em recessão técnica enquanto tenta conter o déficit; o Ibre avalia que mercado de trabalho mais fraco em 2027 pode afetar a renda média. Corpos sob assinatura — termos não verificáveis na captura. Valor, crédito · Valor, França · Valor, Ibre .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Com Trabuco confirmado, bolsa fecha em alta de 5,27% (175.467 pontos) e dólar a R$ 5,74",
     "body": "Fato — fechamento de 26/11/2026. O painel do g1 registra Ibovespa +5,27%, a 175.467 (o intradiário chegou a +6,07%, 176.800) e dólar comercial R$ 5,7441 (−1,25%) . Na sexta, o EWZ (fundo de ações brasileiras nos EUA) subiu mais de 9% , e operadores ouvidos pelo Valor veem espaço para o dólar cair \"ao menos 3,5%\". Obs: o fechamento vem do painel do g1, sem matéria específica de fechamento aberta na captura. G1 · G1, EWZ · BBC Brasil · Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Auditoria da própria UE contraria Macron: controles de frango e mel do Brasil atendem às exigências",
     "body": "Fato — 27/11/2026. A suspensão (em vigor desde 03/09 ) não foi motivada por irregularidade na carne, mas pela avaliação de que os controles de antimicrobianos eram insuficientes; o relatório de 28/09 , da missão que esteve no Brasil entre 24/08 e 04/09, aprovou frango e mel. A carne bovina ainda não foi inspecionada — a exigência de \"vida inteira sem antimicrobianos\" é mais dura. A reunião que pode reautorizar as exportações está marcada para 8 e 9/12 (uma chamada de 26/11 citava 7 e 8). O Mapa rebate Macron: \"desinformação\". G1 · G1, Mapa .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Após proposta de taxar aviões, Mauro Vieira oferece apoio à Embraer para buscar novos mercados",
     "body": "Fato — 27/11/2026. Desdobramento da reação do governo à proposta de 10% sobre aeronaves apresentada pelo USTR na véspera; o Itamaraty entra na articulação junto ao esforço já anunciado pela Embraer. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Setores industriais e de infraestrutura pedem adiamento da reforma tributária",
     "body": "Reportado — 27/11/2026. Manchete do Valor — corpos sob assinatura; os termos do pedido e quem assina não constam na captura. Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "No dia da Black Friday, 58% dos itens checados têm desconto real; 33% estão mais caros",
     "body": "Fato — 27/11/2026. Monitoramento do g1 em tempo real. O Valor aponta que a data será o primeiro teste das novas regras do SAC . G1 · Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Bolsa dispara mais de 3,6% e dólar se aproxima de R$ 5,70 com chance de Trabuco na Fazenda",
     "body": "Preliminar — 26/11/2026, ~14h, pregão aberto. Ibovespa +3,62%, a 172.714 pontos; dólar R$ 5,733–5,739. Confirmado depois: o aceite saiu às 20h04 e o fechamento foi em alta de 5,27% — veja o card no topo desta editoria. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Alckmin chama tarifaço de Trump sobre aviões de \"completamente descabido\"; Embraer vai articular nos EUA",
     "body": "Fato — 26/11/2026. O vice-presidente disse que o Brasil tentará reverter a proposta de 10% sobre aeronaves, apresentada na véspera pelo USTR. A Embraer disse que vai se articular nos EUA e que confia no \"bom senso\", lembrando seus ativos e funcionários no país. G1 · Valor · Valor, Embraer .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Taxa extra sobre o açúcar deve ter impacto \"praticamente nulo\", diz analista; avião pode encarecer passagens nos EUA",
     "body": "Declaração — 26/11/2026. A cota brasileira de açúcar é de 100 mil toneladas por ano e a proposta taxa o excedente — com a cota intocada, o efeito tende a ser pequeno. No caso das aeronaves, o g1 aponta risco de repasse ao preço das passagens nos EUA. G1, açúcar · G1, passagens .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "IPCA-15 sobe 0,22% em novembro e acumula 4,64% em 12 meses",
     "body": "Fato — 26/11/2026. Prévia oficial da inflação; o resultado segue acima do centro do regime de metas. Manchete do Valor — o detalhamento por grupos está sob assinatura. Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Medidas do BC para cartão e crédito sem garantias atingem 20 milhões de clientes",
     "body": "Fato — 26/11/2026. O diretor do BC detalha o alcance do pacote anunciado ontem pelo CMN, que manda reduzir o limite de quem reincide no rotativo. Manchete do Valor — o número cobre também modalidades sem garantias, não só o rotativo. Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Justiça bloqueia até R$ 4,3 bilhões do grupo Fictor, que tentou comprar o Banco Master",
     "body": "Fato — 26/11/2026. Operação da Polícia de São Paulo contra o grupo, suspeito de pirâmide e em recuperação judicial; a Faria Lima vive sucessivas operações policiais desde o ano passado. Valor · Valor, perfil .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Véspera da Black Friday: 60% dos produtos monitorados já estão mais baratos; 39% já caíram em golpes",
     "body": "Fato — 26/11/2026. O monitoramento é do g1 (celulares lideram os descontos no PIX); a pesquisa sobre golpes foi citada pelo Valor. G1 · Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Banco da Coreia sobe juros 0,25 ponto, para 3,25% ao ano",
     "body": "Fato — 25/11/2026. Primeiro movimento do tipo no ciclo; o comunicado detalhado não consta na captura (manchete do Valor). Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Governo diz que decisão do USTR é \"inaceitável\" e que não cederá a \"ameaça\"",
     "body": "Fato — 25/11/2026, 18h10. A nota do Planalto \"expressa indignação\" com a recomendação de taxar aeronaves e açúcar. Afirma que o Brasil negocia de boa-fé há mais de um ano, que os EUA ficaram de enviar uma proposta e não o fizeram antes da recomendação, e que a decisão \"constitui uma ação inaceitável dentro do processo negociador bilateral em curso\". G1 · Valor, manchete .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Por que o PIX está na mira dos EUA na investigação que embasa as tarifas",
     "body": "Fato — 25/11/2026, 18h11. A investigação comercial aberta em julho de 2025 abrange comércio digital e serviços de pagamentos; Washington questiona as condições de concorrência entre o sistema público do Banco Central e empresas privadas estrangeiras do setor. O comunicado desta quarta justificou as tarifas pelo volume de exportações de aviões e açúcar e não citou o PIX . O governo rejeita as acusações e diz que as regras do PIX são regulação nacional. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Secretária de Agricultura dos EUA defende as tarifas e acusa o Brasil de \"práticas desleais\"",
     "body": "Fato — 25/11/2026, 18h35. Brooke Rollins, aliada histórica de Trump e chefe do Departamento de Agricultura, disse que a medida protege agricultores americanos do \"excesso de importações\". A cota brasileira de açúcar é de 100 mil toneladas por ano ; a proposta taxa o que exceder a cota, bruto e refinado. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "CMN manda bancos reduzirem o limite do cartão de quem vive no rotativo",
     "body": "Fato — 25/11/2026, 19h10. A regra obriga as emissores a reduzir gradualmente o limite de clientes que, em seis meses, deixaram de pagar o total de três ou mais faturas em meses diferentes e financiaram o saldo. Os critérios devem estar em contrato e o cliente ser comunicado; a restrição cai após seis faturas integrais seguidas ou quitação. A maior parte vale em 1º/07/2027 ; a regra sobre negociação de direitos creditórios, a partir de \"1º de novembro do ano que vem\" (o texto não converte a data). O endividamento atinge 81,6% das famílias , com recuo pelo 2º mês seguido. G1 · Valor, manchete .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "EUA propõem 10% sobre aviões brasileiros e taxa extra sobre o açúcar; decisão fica para janeiro",
     "body": "Fato — 25/11/2026, 11h26. A proposta altera as medidas de julho , quando Washington confirmou tarifa de 25% sobre produtos brasileiros com exceções para aeronaves prontas e açúcar acima das cotas. O representante comercial Jamieson Greer disse que o Brasil não respondeu às reclamações em mais de um ano e que os EUA seguem abertos a acordo. Consulta pública até 05/01/2027 ; audiências a partir de 25/01/2027 . G1 · Valor, manchete .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Dólar fecha a R$ 5,8167 (−1,58%) e Ibovespa sobe 1,58%, a 166.675 pontos",
     "body": "Fato — 25/11/2026, fechamento. A moeda virou para queda depois de chegar a R$ 5,9703 na máxima. Pesaram a expectativa de medidas fiscais do governo e os dados americanos: o PCE de outubro subiu 0,3%, em linha com o esperado, e o PIB do 3º trimestre cresceu 4,3% anualizado. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Embraer fecha em queda de 4%, a R$ 103,20, depois de cair 9,6% no pregão",
     "body": "Fato — 25/11/2026. No pior momento, o papel foi a R$ 97,15. Ainda assim, acumula mais de 16% de alta em 2026 . A empresa pediu manutenção da isenção para a indústria aeroespacial global e lembrou os 45 anos de operação nos EUA, com US$ 3,5 bi em ativos e 2.500 funcionários . G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Contexto: tarifas de 15% a 35% sobre 14 economias; China com três faixas",
     "body": "Fato — 25/11/2026. Para a China, 20% como regra geral, 10% para uma lista e isenção para outra; Vietnã (20%), Índia (17%) e Singapura (10%) teriam desconto com acordo. México e Noruega ficaram fora. Os percentuais descontam tarifas já cobradas. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Contexto: subsídios a combustíveis somam cerca de R$ 75 bi em 2026",
     "body": "Fato — 25/11/2026. O valor é sobretudo de diesel; a renovação por mais um mês deve acrescentar até R$ 10,5 bilhões — o mesmo valor que o Congresso autorizou abater da meta. O benefício é de R$ 2,12 por litro. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Contexto: Nasdaq cai quase 4% com o medo da IA",
     "body": "Fato — 25/11/2026. Nvidia e Anthropic recuaram com força; a leitura da BBC liga a volatilidade ao custo dos investimentos em IA e às promessas eleitorais de regulação mais dura. BBC .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Contexto: Appy diz que a reforma tributária tende a gerar inflação em 2027, com efeito temporário",
     "body": "Declaração — 25/11/2026. O secretário extraordinário da reforma falou também que a alíquota da CBS tem \"grau de incerteza razoável\". Manchete apenas : o corpo está atrás da assinatura no Valor. Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#economia"
   },
   {
     "title": "Jensen Huang enfrenta Congresso dos EUA sobre alegações de espionagem chinesa",
     "body": "Fato — 02/12/2026. O CEO da Nvidia enfrenta perguntas de dois comitês congressuais sobre suposta compartilhamento de informações com alegada espionadora chinesa. Anupam Anand (Canadá) alerta sobre ameaças cibernéticas a websites públicos. BBC · Valor .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Análise: Anthropic diz ter encontrado falhas teóricas na tecnologia de criptografia",
     "body": "Fato — 30/11/2026. A empresa diz que os resultados não têm consequências para sistemas atuais mas levantam questões sobre a segurança online futura. BBC .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Parlamentares dos EUA vão ouvir Jensen Huang atrás de portas fechadas sobre segurança nacional",
     "body": "Reportado — 30/11/2026, BBC. O presidente-executivo reconduzido da Nvidia será ouvido por legisladores americanos em sessão fechada — a pergunta que abre a reportagem é se ele \"ameaçou a segurança nacional\" . É o desdobramento direto do ciclo documentado no acervo: reportagem do NYT (29/10) sobre o caso Alice Huang e contatos com agente chinês; renúncia em 11/11 (documento à SEC); recondução por unanimidade em 23/11 , com alta superior a 30% das ações. A audiência é fechada; o conteúdo não foi divulgado nesta captura. BBC · SEC, 11/11 · G1, 23/11 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Gigabyte investiga desvio de servidores com chips da Nvidia para a China",
     "body": "Manchete — 30/11/2026 (Valor). O corpo está sob assinatura; o alcance do desvio e os responsáveis não constam da captura. Nenhuma fonte liga este episódio ao caso Huang — e esta edição também não o faz. Valor .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Google interrompe construção 'ilegal' de data center de IA na Bélgica",
     "body": "Fato — 29/11/2026, BBC. Decisão judicial parou a obra; a BBC liga o caso ao backlash global contra data centers por critérios ambientais. Contexto: na semana passada, o g1 reportou revolta de moradores contra data centers em bairros residenciais no Japão. Os episódios compartilham agenda, não cadeia causal única. BBC · G1, Japão .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Muse, a grande aposta da Meta na corrida de IA: \"útil, mas atrapalhado\"",
     "body": "Relato de uso — 29/11/2026. A repórter do g1 testou o assistente por uma semana. O texto é experiência pessoal, não benchmark: não há medição independente de desempenho na captura. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "OpenAI processa a Apple por suposto roubo de segredos comerciais e bloqueio de fornecedores",
     "body": "Reportado — 27/11/2026 (G1) e 29/11/2026 (Valor). As acusações são da OpenAI; a defesa da Apple não consta nas capturas , e o processo não tem decisão. G1 · Valor .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são vítimas",
     "body": "Fato — 28/11/2026 (estudo Safernet, divulgado pelo g1). O dado é de pesquisa com estudantes e não equivale a prevalência nacional ; a metodologia e a amostra não foram detalhadas na captura. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Reino Unido: quase todos os serviços online do DWP (aposentadorias e benefícios) saem do ar após \"incidente cibernético\"",
     "body": "Fato — 27/11/2026. O órgão é o Department for Work and Pensions ; atividade incomum foi detectada na quinta e os sistemas derrubados preventivamente a partir de ~21h, afetando Universal Credit ( 8,4 milhões de usuários ), PIP, pensão estatal e \"Tell Us Once\". Pagamentos regulares seguem normais, diz o DWP; Downing Street não descarta ataque malicioso, não vê evidência de perda de dados nem de outros órgãos atingidos; o NCSC investiga. Sanções por journals não atualizados serão dispensadas. GOV.UK · BBC · Guardian .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Nvidia barra envio de servidores ao Sudeste Asiático em meio à suspeita de espionagem e desvio de chips",
     "body": "Reportado — 26/11/2026. Desdobramento da crise de governança: Jensen Huang renunciou em 12/11 após relatos de caso com executiva suspeita de espionagem chinesa via Megaspeed, foi reintegrado em 23/11 (ações +31,5%, maior alta diária em 23 anos) e depõe no Congresso em 03/12 . No intervalo, o Commerce Department ampliou controles de exportação para Cingapura, Tailândia, Indonésia, Malásia e Brasil . O Valor aponta outro executivo em romance e suspeita de desvio (WSJ). G1 · Valor · Fortune, contexto .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Governo dá 10 dias para o Google ampliar informações sobre anúncios, com multa de R$ 200 mil/dia",
     "body": "Fato — 26/11/2026. A exigência vale a partir da notificação; o objeto exato da prestação de contas não está detalhado na captura. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Musk promete duas ações da SpaceX para cada criança dos EUA, em iniciativa de US$ 18 bilhões",
     "body": "Reportado — 26/11/2026. Manchete do Valor — corpo sob assinatura; a estrutura da promessa e suas condições não são detalhadas na captura. Vem um dia depois da FCC autorizar o projeto Starmind, de 1 milhão de satélites para data centers. Valor .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Fifa confirma que dados internos foram roubados em ataque cibernético",
     "body": "Fato — 26/11/2026. A entidade admite o roubo de informações pessoais e de negócios; o autor do ataque não foi informado na captura. BBC .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "FinCEN, órgão do Tesouro dos EUA que monitora crimes financeiros, retira sistemas do ar",
     "body": "Fato — 25/11/2026. A unidade detectou acesso não autorizado e tirou os sistemas do ar; vem na mesma semana de relatos de ataque a agências de inteligência americanas — nenhuma fonte liga os episódios . Valor .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Acesso restrito a chips de IA: regra americana passa a exigir relatórios sobre clientes de data centers",
     "body": "Reportado — 26/11/2026. A análise do Valor examina os efeitos sobre o Brasil. Manchete — corpo sob assinatura; os detalhes da exigência não constam na captura. Valor .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Japão planeja exigir diversificação de cadeias de suprimentos para chips e bens críticos",
     "body": "Reportado — 26/11/2026. Manchete do Valor — detalhes sob assinatura. Valor .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "FCC autoriza a SpaceX a lançar até 1 milhão de satélites para data centers no espaço",
     "body": "Fato — 25/11/2026, 18h17. A licença vale até 2040 e cobre o projeto Starmind , que prevê satélites em órbita formando centros de dados. A empresa tem foguetes próprios; Musk prometeu o primeiro lançamento no 4º trimestre de 2027 e acelerar a implantação em 2028. Há acordo com a Nvidia para processadores Vera Rubin desenvolvidos para operar no espaço. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Contas de Trump negociaram ações da Nvidia 44 vezes em 2026, mostram declarações",
     "body": "Fato — 25/11/2026. Entre janeiro e setembro, os portfólios compraram de US$ 5,2 mi a US$ 17 mi e venderam de US$ 4,4 mi a US$ 12 mi ; no fim de 2025, tinham de US$ 12,5 mi a US$ 58 mi em papéis. O período da crise de governança da Nvidia (12 a 23/11) não está coberto pelas declarações. A Casa Branca diz que o portfólio é gerido por terceiros, sem interferência dele ou da família. BBC .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Contexto: Austrália aprova o \"Dever de Cuidado Digital\", com multa de até 5% da receita global",
     "body": "Fato — 25/11/2026. A lei obriga plataformas a identificar e remover proativamente conteúdos prejudiciais; entra em vigor em um ano e substitui códigos de conduta. Em 2025, o país já havia proibido redes sociais para menores de 16 anos. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Contexto: Huang pede desculpas por \"traição\" e diz fazer terapia após voltar à Nvidia",
     "body": "Fato — 24/11/2026. Em entrevista, o CEO falou do episódio que o afastou por 11 dias e terminou com sua recondução por unanimidade. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Contexto: Huawei é condenada nos EUA por negócios no Irã e roubo de segredos; absolvida de racketeering",
     "body": "Fato — 24 e 25/11/2026. O veredicto encerra um julgamento de mais de dois meses em Nova York, originado de um processo de 2018. BBC · G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Contexto: CIA e outra agência dos EUA sofreram ataque cibernético, diz NYT",
     "body": "Reportado — 24/11/2026. Não confirmado oficialmente; ocorre na mesma semana da demissão do diretor de cibersegurança da Casa Branca. Nenhuma fonte liga os episódios. G1/NYT .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Contexto: WhatsApp começa a liberar figurinhas com som",
     "body": "Fato — 24/11/2026. O recurso chega primeiro a usuários de alguns países. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#tecnologia"
   },
   {
     "title": "Anvisa aprova medicamento para câncer de pulmão e duas canetas GLP-1",
     "body": "Fato — 30/11/2026. Anvisa aprovou medicamento para câncer de pulmão e duas canetas da classe dos GLP-1. Contexto adicional: Brasil registrou queda histórica de HIV, aids e mortalidade, mas infecções aumentam entre mulheres. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa aprova novo medicamento para o tratamento de câncer de pulmão",
     "body": "Fato — 30/11/2026, DOU. Registro do Hyrnuo , da Bayer, com princípio ativo sevabertinibe . Fora do Brasil, é indicado para tumores pulmonares de crescimento mais lento, em células glandulares — o câncer de pulmão \"não pequenas células não escamoso\" —, localmente avançados ou metastáticos, com mutações específicas no gene HER2 . A publicação no Diário Oficial ainda não detalha a indicação terapêutica aprovada no país. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa aprova duas novas canetas à base de semaglutida e liraglutida; classe chega a 27 registros em 2026",
     "body": "Fato — 30/11/2026, DOU. São o Moduclick , da Althaia, e o Conlira , da Farma Vision — medicamentos injetáveis da classe dos agonistas do receptor de GLP-1 , que imitam hormônio intestinal e ajudam a controlar glicose e apetite, usados no tratamento de obesidade e diabetes tipo 2. Com os novos registros, 27 canetas da classe foram aprovadas pela agência em 2026. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Pausas curtas para se movimentar ajudam a controlar a glicose? O que o estudo mostra — e o que falta saber",
     "body": "Explicador — 30/11/2026, G1. Matéria de serviço avalia a evidência sobre interrupções breves de movimento no controle glicêmico, sinalizando o que o novo estudo mostra e o que ainda falta. É conteúdo de ciência aplicada, não resultado primário lido nesta captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Banho de gelo não é para todo mundo e pode prejudicar o ganho de massa muscular",
     "body": "Explicador — 30/11/2026, G1. Estratégia usada por atletas pode ter contraindicações para quem busca hipertrofia, segundo a matéria de serviço; os limites do benefício são explicados. Não é estudo primário lido nesta captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Câmeras flagram técnica de enfermagem agredindo idoso com Alzheimer no RS",
     "body": "Fato — 29/11/2026, Fantástico. As imagens circularam entre as mais lidas do g1 nesta manhã. Vem na semana em que a ABRAz cobrou dignidade no tratamento da demência após a fala de Lula sobre FHC — o presidente pediu desculpas no sábado (28). Detalhes da apuração e providências não constam da captura. G1/Fantástico · G1, ABRAz .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Associação Brasileira de Alzheimer reage à fala de Lula sobre FHC: \"pessoa com demência vive e merece viver com dignidade\"",
     "body": "Fato — 29/11/2026. Em carta aberta, a ABRAz diz que a declaração reforça estigmas, fere famílias e pode afastar pessoas do diagnóstico; Lula pediu desculpas no sábado (28) . O teor exato da fala original não foi lido nesta captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Mortes por sarampo no mundo atingem mínima histórica em 2025, diz OMS",
     "body": "Reportado — 29/11/2026 (Valor, manchete). Sem corpo acessível: o número absoluto, a série histórica e o relatório da OMS não foram conferidos — trate como preliminar. Valor .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Surto de sarna em MS: mais de 1 mil casos em mais da metade das cidades",
     "body": "Fato — 28/11/2026. O avanço atinge mais da metade dos municípios sul-mato-grossenses; a secretaria estadual não teve o balanço completo lido nesta captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Covid avança em 23 estados e no DF, e o Brasil aplicou só um terço das 25,7 milhões de doses distribuídas",
     "body": "Fato — 27/11/2026 (boletim SE46, encerrada em 21/11). Seis semanas seguidas de crescimento; positividade RT-PCR na rede pública subiu para 2,51% (1,5% na semana anterior); casos graves crescem em BA, DF, ES, MG, PR, RJ, RS, SC e SP; RJ e Pará em nível de alerta. O Ministério da Saúde passou a mandar mensagens por WhatsApp/GOV.BR e liberou 2,1 milhões de doses extras. Antecedente: em 2025, 21,9 milhões de doses distribuídas e só 8 milhões aplicadas (projeção: 15 milhões). Apesar da alta recente, os números anuais seguem bem abaixo de 2025 (−66,5% em síndrome gripal até a 1ª semana de novembro). G1 · Ministério da Saúde · DW, 20/11 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa aperta regras para farmácias que manipulam injetáveis, como a tirzepatida",
     "body": "Fato — 27/11/2026. A medida atinge a manipulação de injetáveis de emagrecimento; o texto da norma não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Planos de saúde custam R$ 528 por mês às famílias paulistas, 66% acima da média nacional (IBGE)",
     "body": "Fato — 27/11/2026. Dado regional da pesquisa de despesa; a metodologia completa não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa aperta regras para farmácias que manipulam injetáveis, como a tirzepatida",
     "body": "Fato — 27/11/2026. A medida atinge a manipulação de injetáveis de emagrecimento; o texto da norma não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Planos de saúde custam R$ 528 por mês às famílias paulistas, 66% acima da média nacional (IBGE)",
     "body": "Fato — 27/11/2026. Dado regional da pesquisa de despesa; a metodologia completa não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa manda recolher sete suplementos da Muwiz por ingredientes não autorizados",
     "body": "Fato — 27/11/2026. A lista completa de lotes está na reportagem; proibições de suplementos sem procedência já vinham sendo publicadas pela agência desde o início da semana. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa manda recolher sete suplementos da Muwiz por ingredientes não autorizados",
     "body": "Fato — 27/11/2026. A lista completa de lotes está na reportagem; proibições de suplementos sem procedência já vinham sendo publicadas pela agência desde o início da semana. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "INCA lança atlas genético inédito de tumores em brasileiros para orientar tratamentos",
     "body": "Fato — 26/11/2026. A base investiga por que o câncer é diferente entre brasileiros; a dimensão da amostra não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "INCA lança atlas genético inédito de tumores em brasileiros para orientar tratamentos",
     "body": "Fato — 26/11/2026. A base investiga por que o câncer é diferente entre brasileiros; a dimensão da amostra não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Injetável contra HIV aplicado duas vezes ao ano e quase 100% eficaz chega à África por preço menor",
     "body": "Fato — 26/11/2026. É o lenacapavir , preventivo de longa duração; a expansão na África mira as populações de maior risco. Lacuna: a aprovação prévia nos EUA (2025) não pôde ser confirmada por busca na captura anterior — o dado sustenta-se na reportagem da BBC. BBC .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Injetável contra HIV aplicado duas vezes ao ano e quase 100% eficaz chega à África por preço menor",
     "body": "Fato — 26/11/2026. É o lenacapavir , preventivo de longa duração; a expansão na África mira as populações de maior risco. Lacuna: a aprovação prévia nos EUA (2025) não pôde ser confirmada por busca na captura anterior — o dado sustenta-se na reportagem da BBC. BBC .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Um terço dos jovens britânicos nunca teve sexo — mas muitos praticam sexting e veem pornografia",
     "body": "Reportado — 26/11/2026. Dados autorreferidos da pesquisa destacada pela BBC Health; os números exatos não constam na captura (página de features). BBC Health .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Um terço dos jovens britânicos nunca teve sexo — mas muitos praticam sexting e veem pornografia",
     "body": "Reportado — 26/11/2026. Dados autorreferidos da pesquisa destacada pela BBC Health; os números exatos não constam na captura (página de features). BBC Health .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Câncer de próstata tem mais de 90% de chance de cura quando descoberto cedo",
     "body": "Fato — 25/11/2026. A reportagem foi publicada depois da morte do guitarrista Andy Taylor, que tinha diagnóstico metastático desde 2018, e explica rastreamento, sintomas e quando procurar avaliação. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Câncer de próstata tem mais de 90% de chance de cura quando descoberto cedo",
     "body": "Fato — 25/11/2026. A reportagem foi publicada depois da morte do guitarrista Andy Taylor, que tinha diagnóstico metastático desde 2018, e explica rastreamento, sintomas e quando procurar avaliação. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Estudo mostra diferenças na ação de fluoxetina, escitalopram e duloxetina",
     "body": "Reportado — 25/11/2026. Manchete registrada sem leitura do corpo: o resultado específico do estudo não é afirmado aqui. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Estudo mostra diferenças na ação de fluoxetina, escitalopram e duloxetina",
     "body": "Reportado — 25/11/2026. Manchete registrada sem leitura do corpo: o resultado específico do estudo não é afirmado aqui. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Por que as ondas de calor afetam mais as mulheres",
     "body": "Reportado — 25/11/2026. Mesma ressalva: registrada como manchete, sem leitura do corpo. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Por que as ondas de calor afetam mais as mulheres",
     "body": "Reportado — 25/11/2026. Mesma ressalva: registrada como manchete, sem leitura do corpo. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Anvisa aprova Hertuzo, biossimilar do Perjeta para câncer de mama HER-2 positivo",
     "body": "Fato — 23 e 25/11/2026. O princípio ativo é o pertuzumabe e o fabricante é a Bionovis. Por ser biossimilar, a expectativa é de redução de preço com o aumento da oferta. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Anvisa aprova Hertuzo, biossimilar do Perjeta para câncer de mama HER-2 positivo",
     "body": "Fato — 23 e 25/11/2026. O princípio ativo é o pertuzumabe e o fabricante é a Bionovis. Por ser biossimilar, a expectativa é de redução de preço com o aumento da oferta. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Covid salta de ~1.000 para ~17.000 casos por semana em três meses",
     "body": "Fato — 25/11/2026. A positividade passou de 1% para 17%, com a variante PJ.2.1 , mais transmissível e sem evidência de maior gravidade. O Assunto/g1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Covid salta de ~1.000 para ~17.000 casos por semana em três meses",
     "body": "Fato — 25/11/2026. A positividade passou de 1% para 17%, com a variante PJ.2.1 , mais transmissível e sem evidência de maior gravidade. O Assunto/g1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Anvisa proíbe anabolizantes sem registro, medicamentos falsificados e suplementos",
     "body": "Fato — 25/11/2026, 06h40. Duas resoluções determinam apreensão e proíbem a venda de lotes do Dysport 500U, do Darzalex e do Imbruvica, além de suplementos de três marcas. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Anvisa proíbe anabolizantes sem registro, medicamentos falsificados e suplementos",
     "body": "Fato — 25/11/2026, 06h40. Duas resoluções determinam apreensão e proíbem a venda de lotes do Dysport 500U, do Darzalex e do Imbruvica, além de suplementos de três marcas. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa aprova duas novas canetas à base de semaglutida e liraglutida; classe chega a 27 registros em 2026",
     "body": "Fato — 30/11/2026, DOU. São o Moduclick , da Althaia, e o Conlira , da Farma Vision — medicamentos injetáveis da classe dos agonistas do receptor de GLP-1 , que imitam hormônio intestinal e ajudam a controlar glicose e apetite, usados no tratamento de obesidade e diabetes tipo 2. Com os novos registros, 27 canetas da classe foram aprovadas pela agência em 2026. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Pausas curtas para se movimentar ajudam a controlar a glicose? O que o estudo mostra — e o que falta saber",
     "body": "Explicador — 30/11/2026, G1. Matéria de serviço avalia a evidência sobre interrupções breves de movimento no controle glicêmico, sinalizando o que o novo estudo mostra e o que ainda falta. É conteúdo de ciência aplicada, não resultado primário lido nesta captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Banho de gelo não é para todo mundo e pode prejudicar o ganho de massa muscular",
     "body": "Explicador — 30/11/2026, G1. Estratégia usada por atletas pode ter contraindicações para quem busca hipertrofia, segundo a matéria de serviço; os limites do benefício são explicados. Não é estudo primário lido nesta captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Câmeras flagram técnica de enfermagem agredindo idoso com Alzheimer no RS",
     "body": "Fato — 29/11/2026, Fantástico. As imagens circularam entre as mais lidas do g1 nesta manhã. Vem na semana em que a ABRAz cobrou dignidade no tratamento da demência após a fala de Lula sobre FHC — o presidente pediu desculpas no sábado (28). Detalhes da apuração e providências não constam da captura. G1/Fantástico · G1, ABRAz .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Associação Brasileira de Alzheimer reage à fala de Lula sobre FHC: \"pessoa com demência vive e merece viver com dignidade\"",
     "body": "Fato — 29/11/2026. Em carta aberta, a ABRAz diz que a declaração reforça estigmas, fere famílias e pode afastar pessoas do diagnóstico; Lula pediu desculpas no sábado (28) . O teor exato da fala original não foi lido nesta captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Mortes por sarampo no mundo atingem mínima histórica em 2025, diz OMS",
     "body": "Reportado — 29/11/2026 (Valor, manchete). Sem corpo acessível: o número absoluto, a série histórica e o relatório da OMS não foram conferidos — trate como preliminar. Valor .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Surto de sarna em MS: mais de 1 mil casos em mais da metade das cidades",
     "body": "Fato — 28/11/2026. O avanço atinge mais da metade dos municípios sul-mato-grossenses; a secretaria estadual não teve o balanço completo lido nesta captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Covid avança em 23 estados e no DF, e o Brasil aplicou só um terço das 25,7 milhões de doses distribuídas",
     "body": "Fato — 27/11/2026 (boletim SE46, encerrada em 21/11). Seis semanas seguidas de crescimento; positividade RT-PCR na rede pública subiu para 2,51% (1,5% na semana anterior); casos graves crescem em BA, DF, ES, MG, PR, RJ, RS, SC e SP; RJ e Pará em nível de alerta. O Ministério da Saúde passou a mandar mensagens por WhatsApp/GOV.BR e liberou 2,1 milhões de doses extras. Antecedente: em 2025, 21,9 milhões de doses distribuídas e só 8 milhões aplicadas (projeção: 15 milhões). Apesar da alta recente, os números anuais seguem bem abaixo de 2025 (−66,5% em síndrome gripal até a 1ª semana de novembro). G1 · Ministério da Saúde · DW, 20/11 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa aperta regras para farmácias que manipulam injetáveis, como a tirzepatida",
     "body": "Fato — 27/11/2026. A medida atinge a manipulação de injetáveis de emagrecimento; o texto da norma não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Planos de saúde custam R$ 528 por mês às famílias paulistas, 66% acima da média nacional (IBGE)",
     "body": "Fato — 27/11/2026. Dado regional da pesquisa de despesa; a metodologia completa não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "FDA aprova primeiro remédio novo em 20 anos para câncer de mama em fase inicial",
     "body": "Fato — 27/11/2026 (aprovação em 23/11). O remédio é o giredestrant (Wilserdly, Roche) , comprimido diário que reduziu em 30% o risco de recorrência invasiva ou morte no estudo lidERA (4.170 pacientes; 92,4% x 89,6% vivas e sem câncer invasivo em 3 anos); dados de sobrevida global ainda imaturos. Preço de tabela nos EUA: ~US$ 22,5 mil/mês (~R$ 120 mil) — acesso pelo SUS e planos em dúvida. FDA · Roche · G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Anvisa manda recolher sete suplementos da Muwiz por ingredientes não autorizados",
     "body": "Fato — 27/11/2026. A lista completa de lotes está na reportagem; proibições de suplementos sem procedência já vinham sendo publicadas pela agência desde o início da semana. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "INCA lança atlas genético inédito de tumores em brasileiros para orientar tratamentos",
     "body": "Fato — 26/11/2026. A base investiga por que o câncer é diferente entre brasileiros; a dimensão da amostra não consta na captura. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Injetável contra HIV aplicado duas vezes ao ano e quase 100% eficaz chega à África por preço menor",
     "body": "Fato — 26/11/2026. É o lenacapavir , preventivo de longa duração; a expansão na África mira as populações de maior risco. Lacuna: a aprovação prévia nos EUA (2025) não pôde ser confirmada por busca na captura anterior — o dado sustenta-se na reportagem da BBC. BBC .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Um terço dos jovens britânicos nunca teve sexo — mas muitos praticam sexting e veem pornografia",
     "body": "Reportado — 26/11/2026. Dados autorreferidos da pesquisa destacada pela BBC Health; os números exatos não constam na captura (página de features). BBC Health .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Câncer de próstata tem mais de 90% de chance de cura quando descoberto cedo",
     "body": "Fato — 25/11/2026. A reportagem foi publicada depois da morte do guitarrista Andy Taylor, que tinha diagnóstico metastático desde 2018, e explica rastreamento, sintomas e quando procurar avaliação. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Estudo mostra diferenças na ação de fluoxetina, escitalopram e duloxetina",
     "body": "Reportado — 25/11/2026. Manchete registrada sem leitura do corpo: o resultado específico do estudo não é afirmado aqui. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Por que as ondas de calor afetam mais as mulheres",
     "body": "Reportado — 25/11/2026. Mesma ressalva: registrada como manchete, sem leitura do corpo. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Anvisa aprova Hertuzo, biossimilar do Perjeta para câncer de mama HER-2 positivo",
     "body": "Fato — 23 e 25/11/2026. O princípio ativo é o pertuzumabe e o fabricante é a Bionovis. Por ser biossimilar, a expectativa é de redução de preço com o aumento da oferta. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Covid salta de ~1.000 para ~17.000 casos por semana em três meses",
     "body": "Fato — 25/11/2026. A positividade passou de 1% para 17%, com a variante PJ.2.1 , mais transmissível e sem evidência de maior gravidade. O Assunto/g1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "Contexto: Anvisa proíbe anabolizantes sem registro, medicamentos falsificados e suplementos",
     "body": "Fato — 25/11/2026, 06h40. Duas resoluções determinam apreensão e proíbem a venda de lotes do Dysport 500U, do Darzalex e do Imbruvica, além de suplementos de três marcas. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#saude"
   },
   {
     "title": "'Espécies estão sendo dizimadas': fogo avança sobre a Amazônia no sul do Amapá",
     "body": "Fato — 30/11/2026. Incêndios em Laranjal do Jari e Vitória do Jari avançam sobre ecossistemas da Amazônia e ameaçam o entorno da Reserva de Desenvolvimento Sustentável do Rio Iratapuru . Animais de mobilidade lenta — répteis e bichos-preguiça — estão entre as principais vítimas; a estiagem prolongada intensifica as chamas. Um comitê de emergência climática foi criado em Laranjal do Jari. O balanço de área queimada não consta da captura. G1/AP .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Pós-COP31: 'os países ricos estão olhando para si mesmos', diz André Corrêa do Lago",
     "body": "Manchete — 30/11/2026 (Valor). Uma semana depois de a conferência de Antália terminar sem acordo — após mais de 44 horas de prorrogação, com divisão aberta sobre combustíveis fósseis —, o ministro brasileiro critica os países ricos, e a capa do Valor registra a agenda empresarial seguindo 'em ritmo próprio' , driblando o impasse diplomático. Corpos sob assinatura; o teor completo das declarações não foi capturado. Valor, Lago · Valor, empresas · G1, 23/11 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "'Espécies estão sendo dizimadas': fogo avança sobre a Amazônia no sul do Amapá",
     "body": "Fato — 30/11/2026. Incêndios em Laranjal do Jari e Vitória do Jari avançam sobre ecossistemas da Amazônia e ameaçam o entorno da Reserva de Desenvolvimento Sustentável do Rio Iratapuru . Animais de mobilidade lenta — répteis e bichos-preguiça — estão entre as principais vítimas; a estiagem prolongada intensifica as chamas. Um comitê de emergência climática foi criado em Laranjal do Jari. O balanço de área queimada não consta da captura. G1/AP .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Pós-COP31: 'os países ricos estão olhando para si mesmos', diz André Corrêa do Lago",
     "body": "Manchete — 30/11/2026 (Valor). Uma semana depois de a conferência de Antália terminar sem acordo — após mais de 44 horas de prorrogação, com divisão aberta sobre combustíveis fósseis —, o ministro brasileiro critica os países ricos, e a capa do Valor registra a agenda empresarial seguindo 'em ritmo próprio' , driblando o impasse diplomático. Corpos sob assinatura; o teor completo das declarações não foi capturado. Valor, Lago · Valor, empresas · G1, 23/11 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "O que está por trás das \"árvores\" de Marte?",
     "body": "Explicador — 29/11/2026. O texto trata de formações que parecem vegetação em imagens marcianas; não é anúncio de descoberta de vida , e o corpo da matéria não foi lido nesta captura. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "O que está por trás das \"árvores\" de Marte?",
     "body": "Explicador — 29/11/2026. O texto trata de formações que parecem vegetação em imagens marcianas; não é anúncio de descoberta de vida , e o corpo da matéria não foi lido nesta captura. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "O Brasil mais velho é só uma bomba fiscal ou pode indicar um caminho de desenvolvimento?",
     "body": "Análise — 29/11/2026 (blog Longevidade Modo de Usar). O texto é coluna de opinião sobre envelhecimento e contas públicas; não traz projeção nova verificada nesta captura. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "O Brasil mais velho é só uma bomba fiscal ou pode indicar um caminho de desenvolvimento?",
     "body": "Análise — 29/11/2026 (blog Longevidade Modo de Usar). O texto é coluna de opinião sobre envelhecimento e contas públicas; não traz projeção nova verificada nesta captura. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Hera revela: cratera do tamanho de um estádio, giro caótico e centenas de rochas ao redor de Dimorphos",
     "body": "Fato — 25-26/11/2026. As primeiras imagens da sonda europeia mostram o asteroide atingido pela DART em 26/09/2022 (primeiro teste de defesa planetária, impacto a ~22,5 mil km/h; órbita encurtada em ~33 min): a face atingida virou cratera que atravessa o corpo inteiro, e o asteroide passou a girar de forma caótica — antes, mostrava sempre a mesma face. A Hera, lançada em 10/2024 , aproxima-se a menos de 13 km em dezembro; CubeSats seguem em 01/2027. G1 · BBC Brasil · ESA .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Hera revela: cratera do tamanho de um estádio, giro caótico e centenas de rochas ao redor de Dimorphos",
     "body": "Fato — 25-26/11/2026. As primeiras imagens da sonda europeia mostram o asteroide atingido pela DART em 26/09/2022 (primeiro teste de defesa planetária, impacto a ~22,5 mil km/h; órbita encurtada em ~33 min): a face atingida virou cratera que atravessa o corpo inteiro, e o asteroide passou a girar de forma caótica — antes, mostrava sempre a mesma face. A Hera, lançada em 10/2024 , aproxima-se a menos de 13 km em dezembro; CubeSats seguem em 01/2027. G1 · BBC Brasil · ESA .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "NHS lança o maior teste mundial de IA para detectar câncer de mama mais cedo",
     "body": "Fato — 26/11/2026. A tecnologia será testada no rastreamento por mamografia, com o objetivo declarado de antecipar diagnósticos e aliviar a pressão sobre o sistema britânico; prazo e dimensão do teste não constam na captura. BBC .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "NHS lança o maior teste mundial de IA para detectar câncer de mama mais cedo",
     "body": "Fato — 26/11/2026. A tecnologia será testada no rastreamento por mamografia, com o objetivo declarado de antecipar diagnósticos e aliviar a pressão sobre o sistema britânico; prazo e dimensão do teste não constam na captura. BBC .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "\"Minicérebros\" enviados à Estação Espacial revelam novas pistas sobre o Alzheimer",
     "body": "Fato — 25/11/2026, 16h. Organoides cerebrais humanos ficaram 40 dias na ISS. Na comparação com amostras mantidas na Terra, os pesquisadores viram alterações em proteínas e na atividade de milhares de genes, e que mutações diferentes ligadas à doença disparam processos distintos nas células. Estudo publicado na Science Advances , coordenado pelo neurocientista brasileiro Alysson Muotri (UC San Diego). G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "\"Minicérebros\" enviados à Estação Espacial revelam novas pistas sobre o Alzheimer",
     "body": "Fato — 25/11/2026, 16h. Organoides cerebrais humanos ficaram 40 dias na ISS. Na comparação com amostras mantidas na Terra, os pesquisadores viram alterações em proteínas e na atividade de milhares de genes, e que mutações diferentes ligadas à doença disparam processos distintos nas células. Estudo publicado na Science Advances , coordenado pelo neurocientista brasileiro Alysson Muotri (UC San Diego). G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: quasar de 630 milhões de anos após o Big Bang é o objeto mais antigo já observado",
     "body": "Fato — 24/11/2026. Está a 13,1 bilhões de anos-luz; o buraco negro central tem massa equivalente a 360 milhões de sóis. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: quasar de 630 milhões de anos após o Big Bang é o objeto mais antigo já observado",
     "body": "Fato — 24/11/2026. Está a 13,1 bilhões de anos-luz; o buraco negro central tem massa equivalente a 360 milhões de sóis. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: imagens em close do asteroide desviado por uma nave mostram cratera do tamanho de um estádio",
     "body": "Fato — 25/11/2026. A missão europeia estudou o asteroide atingido de propósito em 2022 para testar a defesa planetária; as imagens mostram a cratera e a deformação do corpo. BBC .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: imagens em close do asteroide desviado por uma nave mostram cratera do tamanho de um estádio",
     "body": "Fato — 25/11/2026. A missão europeia estudou o asteroide atingido de propósito em 2022 para testar a defesa planetária; as imagens mostram a cratera e a deformação do corpo. BBC .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: superlua de novembro — fotos do fenômeno pelo mundo",
     "body": "Fato — 24/11/2026. A lua cheia ocorreu às 11h53 de Brasília, no ponto de maior aproximação do ano. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: superlua de novembro — fotos do fenômeno pelo mundo",
     "body": "Fato — 24/11/2026. A lua cheia ocorreu às 11h53 de Brasília, no ponto de maior aproximação do ano. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: arqueólogos reconstroem a disposição original das esculturas do Partenon",
     "body": "Fato — 24/11/2026. O trabalho usou iPhone, scanners e impressoras 3D para testar hipóteses abertas há mais de 40 anos. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: arqueólogos reconstroem a disposição original das esculturas do Partenon",
     "body": "Fato — 24/11/2026. O trabalho usou iPhone, scanners e impressoras 3D para testar hipóteses abertas há mais de 40 anos. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: planta \"unicórnio\" é devolvida à Mata Atlântica cinco anos após apreensão",
     "body": "Fato — 24/11/2026. A espécie é cobiçada e avaliada em milhares de dólares no mercado ilegal; o retorno foi acompanhado por pesquisadores. Fantástico/g1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: planta \"unicórnio\" é devolvida à Mata Atlântica cinco anos após apreensão",
     "body": "Fato — 24/11/2026. A espécie é cobiçada e avaliada em milhares de dólares no mercado ilegal; o retorno foi acompanhado por pesquisadores. Fantástico/g1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Pós-COP31: 'os países ricos estão olhando para si mesmos', diz André Corrêa do Lago",
     "body": "Manchete — 30/11/2026 (Valor). Uma semana depois de a conferência de Antália terminar sem acordo — após mais de 44 horas de prorrogação, com divisão aberta sobre combustíveis fósseis —, o ministro brasileiro critica os países ricos, e a capa do Valor registra a agenda empresarial seguindo 'em ritmo próprio' , driblando o impasse diplomático. Corpos sob assinatura; o teor completo das declarações não foi capturado. Valor, Lago · Valor, empresas · G1, 23/11 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "O que está por trás das \"árvores\" de Marte?",
     "body": "Explicador — 29/11/2026. O texto trata de formações que parecem vegetação em imagens marcianas; não é anúncio de descoberta de vida , e o corpo da matéria não foi lido nesta captura. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "O Brasil mais velho é só uma bomba fiscal ou pode indicar um caminho de desenvolvimento?",
     "body": "Análise — 29/11/2026 (blog Longevidade Modo de Usar). O texto é coluna de opinião sobre envelhecimento e contas públicas; não traz projeção nova verificada nesta captura. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Hera revela: cratera do tamanho de um estádio, giro caótico e centenas de rochas ao redor de Dimorphos",
     "body": "Fato — 25-26/11/2026. As primeiras imagens da sonda europeia mostram o asteroide atingido pela DART em 26/09/2022 (primeiro teste de defesa planetária, impacto a ~22,5 mil km/h; órbita encurtada em ~33 min): a face atingida virou cratera que atravessa o corpo inteiro, e o asteroide passou a girar de forma caótica — antes, mostrava sempre a mesma face. A Hera, lançada em 10/2024 , aproxima-se a menos de 13 km em dezembro; CubeSats seguem em 01/2027. G1 · BBC Brasil · ESA .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Estação espacial chinesa recebe o primeiro astronauta estrangeiro — um paquistanês",
     "body": "Fato — 26/11/2026. A Shenzhou-24 subiu no foguete Longa Marcha-2F com dois astronautas chineses e um paquistanês (por France Presse, no g1) — pendência da edição das 8h resolvida. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "NHS lança o maior teste mundial de IA para detectar câncer de mama mais cedo",
     "body": "Fato — 26/11/2026. A tecnologia será testada no rastreamento por mamografia, com o objetivo declarado de antecipar diagnósticos e aliviar a pressão sobre o sistema britânico; prazo e dimensão do teste não constam na captura. BBC .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "\"Minicérebros\" enviados à Estação Espacial revelam novas pistas sobre o Alzheimer",
     "body": "Fato — 25/11/2026, 16h. Organoides cerebrais humanos ficaram 40 dias na ISS. Na comparação com amostras mantidas na Terra, os pesquisadores viram alterações em proteínas e na atividade de milhares de genes, e que mutações diferentes ligadas à doença disparam processos distintos nas células. Estudo publicado na Science Advances , coordenado pelo neurocientista brasileiro Alysson Muotri (UC San Diego). G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: quasar de 630 milhões de anos após o Big Bang é o objeto mais antigo já observado",
     "body": "Fato — 24/11/2026. Está a 13,1 bilhões de anos-luz; o buraco negro central tem massa equivalente a 360 milhões de sóis. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: imagens em close do asteroide desviado por uma nave mostram cratera do tamanho de um estádio",
     "body": "Fato — 25/11/2026. A missão europeia estudou o asteroide atingido de propósito em 2022 para testar a defesa planetária; as imagens mostram a cratera e a deformação do corpo. BBC .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: superlua de novembro — fotos do fenômeno pelo mundo",
     "body": "Fato — 24/11/2026. A lua cheia ocorreu às 11h53 de Brasília, no ponto de maior aproximação do ano. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: arqueólogos reconstroem a disposição original das esculturas do Partenon",
     "body": "Fato — 24/11/2026. O trabalho usou iPhone, scanners e impressoras 3D para testar hipóteses abertas há mais de 40 anos. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Contexto: planta \"unicórnio\" é devolvida à Mata Atlântica cinco anos após apreensão",
     "body": "Fato — 24/11/2026. A espécie é cobiçada e avaliada em milhares de dólares no mercado ilegal; o retorno foi acompanhado por pesquisadores. Fantástico/g1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#ciencia"
   },
   {
     "title": "Cobertura esportiva BBC: futebol, F1, tênis e mais",
     "body": "Fato — 01/12/2026. Cobertura ao vivo de partidas de Premier League, resultados de Fórmula 1, ATP Tour e eventos internacionais. Devido a acesso 404 em ge.globo.com/esporte, cobertura baseada em BBC Sport. BBC Sport .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Corinthians tem início avassalador, evolui com Seedorf e encaminha a salvação no Brasileirão",
     "body": "Fato/análise — 30/11/2026, ge. Um dia após o 3 a 1 sobre o Grêmio pela 37ª rodada — com Memphis lesionado no primeiro tempo —, a análise do ge vê o time encaminhando a permanência na Série A. Memphis Depay disse-se \"envergonhado\" e cobrou a diretoria: \"precisam pedir desculpa\"; Yuri desabafou: \"a gente não merecia ter passado por isso\". Rebaixamento matemático ainda não estava definido na captura. ge, análise · ge, Memphis · ge, Yuri .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Brasileirão: veja as chances de permanência atualizadas após a 37ª rodada",
     "body": "Fato — 29-30/11/2026. Com a penúltima rodada encerrada, o ge atualiza as probabilidades no simulador e na tabela; a rodada final fica para a sequência da semana. Valor .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Brasileirão: veja as chances de permanência atualizadas após a 37ª rodada",
     "body": "Fato — 29-30/11/2026, ge. Com a penúltima rodada encerrada, o ge atualiza as probabilidades no simulador e na tabela; a rodada final fica para a sequência da semana. O percentual exato por clube não foi capturado. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Acesso a ge.globo.com/esporte frustrado",
     "body": "Lacuna — 01/12/2026. Página https://ge.globo.com/esporte/ retornou 404 (not found). Seção de esportes da Globo não disponível nesta edição. Cobertura limitada a BBC Sport.",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Flamengo vive clima de despedida com Jardim e já mapeia opções no mercado",
     "body": "Reportado — 30/11/2026, ge. O clube trata a saída do técnico como iminente e estuda nomes para 2027; em amistoso de luxo, os testes de Jardim deram \"mostras\" do time da próxima temporada. Sem anúncio oficial na captura. ge · ge, análise .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Flamengo vive clima de despedida com Jardim e já mapeia opções no mercado",
     "body": "Reportado — 30/11/2026, ge. O clube trata a saída do técnico como iminente e estuda nomes para 2027; em amistoso de luxo, os testes de Jardim deram \"mostras\" do time da próxima temporada. Sem anúncio oficial na captura. ge · ge, análise .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Bastidores do título do Palmeiras têm funk, charutos e recado para a taça: 'Esperamos tanto por ti'",
     "body": "Fato — 30/11/2026, ge. Desdobramento do tetra da Libertadores conquistado sábado no Centenário: a festa do elenco e o recado deixado para a taça. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Bastidores do título do Palmeiras têm funk, charutos e recado para a taça: 'Esperamos tanto por ti'",
     "body": "Fato — 30/11/2026, ge. Desdobramento do tetra da Libertadores conquistado sábado no Centenário: a festa do elenco e o recado deixado para a taça. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Mundial Sub-17: Brasil x Moçambia abre o mata-mata nesta segunda",
     "body": "Agenda — 30/11/2026, ge. A partida estava marcada para as 10h (horário listado no ge) e ainda não havia começado na captura ; resultado e escalação não constam desta edição. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Mundial Sub-17: Brasil x Moçambia abre o mata-mata nesta segunda",
     "body": "Agenda — 30/11/2026, ge. A partida estava marcada para as 10h (horário listado no ge) e ainda não havia começado na captura ; resultado e escalação não constam desta edição. Contexto: na edição de 27/11, o Brasil fechou a fase de grupos com 100% (3x0 Costa Rica, em Doha) e busca o penta; a final está marcada para 13/12 no Ahmad bin Ali. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "'For my nation and my friends': Musetti lidera Itália ao quarto Davis Cup seguido",
     "body": "Fato — 30/11/2026, BBC Sport. Lorenzo Musetti conduziu a Itália ao tetracampeonato consecutivo da Copa Davis. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "F1: azar de Russell continua e Ferrari encerra a temporada com 'dor'",
     "body": "Reportado — 30/11/2026, BBC Sport. Resumo do fim de semana aponta a difícil conclusão da temporada para a Ferrari e George Russell; a etapa final não está nomeada na manchete . BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "NFL semana 12: vitória 'statement' dos 49ers coloca Seahawks em apuros",
     "body": "Fato — 30/11/2026, BBC Sport. Resumo da rodada da NFL. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Palmeiras 1x0 Estudiantes: tetra da Libertadores, com gol de Sosa no Centenário",
     "body": "Fato — 28/11/2026, Montevidéu. Ramón Sosa marcou aos 6 minutos do segundo tempo , após cruzamento de Arthur (que entrou no intervalo) e cabeceio de Arias; ele entrara na vaga de Vitor Roque. É a terceira Libertadores de Abel Ferreira em quatro finais e a terceira das quatro taças do clube na competição — o time vinha de três anos sem título principal desde o Brasileirão de 2023. O ge fala em recorde igualado ao do Flamengo entre brasileiros; a lista de anos não foi conferida . ge · ge/Alliatti .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Neymar chega a 500 gols, e Santos vence o Vitória por 3 a 2 no Barradão",
     "body": "Fato — 29/11/2026, 37ª rodada. O 500º gol saiu de falta aos 17 min do 2º tempo , no canto de Lucas Arcanjo; aos 37, Neymar converteu pênalti sofrido por Coutinho e deu assistência para Willian Arão. A contagem é do próprio jogador e inclui jogos não oficiais : 161 gols pelo Santos. Baralhas e Renê descontaram. O Peixe entra na briga pelo G7 e chega à última rodada com chance de Libertadores. ge · ge, jogo .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Rodada 37: Corinthians 3x1 Grêmio no duelo contra o Z-4; Memphis sai lesionado",
     "body": "Preliminar — 29/11/2026, 2º tempo. Amuzu descontou para o Grêmio; Memphis sentiu a coxa e foi substituído no fim do primeiro tempo. Também em andamento: Inter 1x0 Bragantino, Mirassol 3x0 Athletico, Atlético-MG 0x1 Vasco. Encerrado: Coritiba 2x2 Flamengo , com gol de pênalti de Pedro. Nenhum placar estava fechado na captura. ge · ge, Memphis .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Brasil 3x0 Costa Rica e fecha a fase de grupos do Mundial Sub-17 com 100%; penta à vista",
     "body": "Fato — 27/11/2026, em Doha. Gols de Rodrigo Jr., Kauê Furquim (pênalti) e Lucas Emanuel; Grupo I com 9 pontos, vitórias sobre Irlanda (2x1), Tanzânia (1x0) e Costa Rica. O Brasil busca o pentacampeonato (1997, 1999, 2003 e 2019; quartas em 2025). O mata-mata começa em 30/11; a final é em 13/12 no Ahmad bin Ali. CBF · FIFA · ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Abel Ferreira: \"não treinarei outra equipe da América do Sul depois do Palmeiras\"",
     "body": "Fato — 27/11/2026. Na véspera da final da Libertadores (sábado, 17h, contra o Estudiantes em Montevidéu), o treinador também falou em blindar o elenco da pressão após o \"sufoco inédito\" da semi. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "GP do Catar: Antonelli lidera o 1º treino livre; Bortoleto 11º e Câmara 15º",
     "body": "Fato — 27/11/2026. O 2º treino livre estava em andamento na captura; a corrida sabática define o cenário do campeonato. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Etiene Medeiros deixa o Brasileiro de Natação após problemas com estrutura e água: \"trata-se de dignidade\"",
     "body": "Fato — 27/11/2026. A atleta abandona a competição em que a CBDA usou 100 toneladas de gelo para manter o Delamare em condições; a entidade não respondeu na captura. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Boxe: Fury liberado para lutar contra Joshua após esposa retirar alegação de esquizofrenia",
     "body": "Fato — 27/11/2026. A decisão judicial destrava a luta que o boxe britânico espera; o estado do confronto (data, local) não consta na captura. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Márquez anuncia aposentadoria no auge: 8 títulos, recorde de Agostini igualado",
     "body": "Fato — 27/11/2026. O anúncio veio no FP1 do GP de Valência, cinco dias após o título em Portimão; ele tinha contrato com a Ducati até 2028 , renovado em junho. A despedida é neste domingo (29). Antecedente: a fratura do úmero em 2020 quase encerrou a carreira; ele voltou a vencer em 2024 na Gresini, depois de 1.000+ dias sem vitórias, e ganhou o 7º título na Ducati em 2025. O Globo · MotoGP.com · UOL .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Dorival Júnior e Rafinha deixam o São Paulo no fim do Brasileirão",
     "body": "Fato — 26-27/11/2026. A saída vem na mesma noite da vitória por cima do Remo, em jogo marcado por protestos no Morumbis; a análise do ge aponta crise herdada. ge · ge, análise .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Justiça nega intervenção no Corinthians, mas impõe restrições à diretoria",
     "body": "Fato — 26-27/11/2026. No dia seguinte, Janikian (candidato) descarta a SAF, promete aporte financeiro e avalia a arena em R$ 1 bilhão. ge · ge, eleições .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Rodada 37 define de tudo: da Libertadores ao rebaixamento; Fluminense x Cruzeiro hoje, 20h",
     "body": "Fato — 27/11/2026. A rodada fecha o G-4, o resto das vagas na Libertadores e a zona de rebaixamento; na Série B, os playoffs definem os últimos acessos à elite. ge · ge, Série B .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Véspera da final: Palmeiras cria lema inspirado em Gómez; Leila promete \"dançar até o chão\"",
     "body": "Fato — 26/11/2026. A decisão é sábado, 17h de Brasília , em Montevidéu; o Estudiantes reapresenta o palco do primeiro título do Palmeiras (1968) e reivindica a própria tradição de três títulos. ge · ge, Estudiantes .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Atacante David, do Vasco, é preso no CT suspeito de tentativa de homicídio e tráfico; Hayner também é preso",
     "body": "Fato — 26/11/2026. David Corrêa (o DVD) começou a ser investigado em 2024 , por ligação com traficantes do ES; a decisão é da Justiça do Espírito Santo. O lateral Hayner , do Vila Nova, foi preso na mesma operação, com prisão preventiva decretada . O Vasco avalia rescindir o contrato por justa causa. G1 · ge, decisão .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Rodada 37: Fla 80 e Palmeiras 74; Inter já pode ser rebaixado na próxima rodada",
     "body": "Fato — 26/11/2026. Hoje, 20h: São Paulo x Remo. O Gato Mestre calcula 95% de chance de queda de um clube gaúcho ; o Inter pode ser matematicamente rebaixado na próxima rodada. ge · ge/Gato Mestre .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Cirurgia no joelho tira Sinner do Australian Open",
     "body": "Fato — 26/11/2026. O tenista está fora do primeiro Grand Slam de 2027; detalhes da recuperação não constam na captura. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Goleiro do United vive a maior pressão da carreira após falhas contra o Sporting",
     "body": "Reportado — 26/11/2026. Senne Lammens falhou duas vezes no 2 a 2 de ontem; a BBC avalia se Pochettino o retiraria do time. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Palmeiras chega a Montevidéu com elenco completo; Paulinho mancando acende alerta",
     "body": "Fato — 25/11/2026, 19h55. O voo decolou às 16h45 e pousou por volta das 19h; Abel Ferreira cumprimentou torcedores no hotel. A final contra o Estudiantes é sábado, 28/11, às 17h de Brasília, no Centenário . Um vídeo mostra Paulinho mancando ao deixar a Academia; o clube não informou lesão e ele aparece na lista de relacionados. ge · ge, vídeo .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Documentário \"Alucinação Belchior\" estreia nos cinemas nos 50 anos do disco clássico",
     "body": "Fato — 25/11/2026. O filme revisita a carreira do compositor de \"Apenas um rapaz latino-americano\". G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "\"As Novas Desventuras de Cliff Booth\", com Brad Pitt, diverte do início ao fim, avalia o g1",
     "body": "Crítica — 27/11/2026. O personagem volta ao centro em filme derivado de \"Era uma Vez em… Hollywood\". g1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Série com voz de Péricles, Gaby Amarantos e Zeca Veloso homenageia Chico Buarque; estreia em dezembro",
     "body": "Fato — 26/11/2026. A lista de intérpretes inclui Don L, Zé Ibarra, Zé Manoel, Catto, Jaloo e Flor. G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "'Avenida Brasil 2': tudo sobre a volta de Carminha, Nina e Tufão",
     "body": "Fato — 30/11/2026, G1. O guia reúne fotos, história e elenco da sequência da novela de 2012, com o retorno dos personagens centrais. Datas de estreia e horários não foram capturados. G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Como um recibo do Exército ajudou a revelar a mentira da ditadura sobre Rubens Paiva",
     "body": "Fato — 29/11/2026, G1. O jornalista Jamil Chade lança em 1º de dezembro , no Rio, o livro \"O Escudo da Lei: Nélio Machado e a construção do Estado de Direito no Brasil\" . Entre as histórias está a do recibo emitido pelo Primeiro Exército em 04/02/1971 , quando a irmã de Rubens Paiva retirou o carro do irmão de um quartel: o comprovante identificava o DOI como responsável — contrariando a versão de que o ex-deputado, levado de casa em 20/01/1971 , nunca estivera preso. Militares simularam uma fuga, fuzilando o carro; testemunhas relataram gritos de tortura. Em 2025, a certidão de óbito foi retificada para morte causada pelo Estado; os restos mortais nunca foram localizados. G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "'Casa, ninguém tira de você': áudios revelam supostas manobras de MC Ryan para esconder bens, aponta PF",
     "body": "Reportado — 30/11/2026, G1/Fantástico. Áudios obtidos na operação da Polícia Federal indicariam manobras do funkeiro e de um empresário para ocultar bens. É apuração policial em curso; não há condenação, e a defesa não consta da captura. G1/Fantástico .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Tarcísio do Acordeon grava álbum na 'Disneylândia da vaquejada', no Sergipe",
     "body": "Fato — 30/11/2026, G1/Mauro Ferreira. O cantor registra álbum com músicas inéditas e convidados como Henry Freitas e Vitor Fernandes, em casa de shows sergipana apelidada de 'Disneylândia da vaquejada'. G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Fã se fere ao cair de varanda em show de Harry Styles em Melbourne",
     "body": "Fato — 30/11/2026, BBC. A mulher perdeu o equilíbrio enquanto posava para uma foto após o show; o público assistiu. O estado de saúde não consta da captura. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Mike Love, cofundador dos Beach Boys e voz de \"California Girls\", morre aos 85 anos",
     "body": "Fato — morte no sábado (28/11/2026), informada neste domingo. A causa não foi divulgada; ele havia cancelado shows da banda neste ano. Fundou os Beach Boys no início dos anos 1960 com os primos Brian, Carl e Dennis Wilson e Al Jardine; o grupo teve mais de uma dúzia de hits entre os 20 mais ouvidos de 1963 a 1966 (\"I Get Around\", \"Help Me, Rhonda\", \"Good Vibrations\") e vendeu mais de 100 milhões de discos. G1 · BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Sob chuva e tensões, Maria Bethânia se impõe em festival no Rio com canções de Roberto Carlos",
     "body": "Crítica — 29/11/2026 (Mauro Ferreira). O show teve duetos com Vanessa da Mata e problemas de organização relatados pelo público; a avaliação é do crítico, não um fato verificável. G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Huw Edwards dá primeira entrevista desde a condenação por imagens de abuso infantil",
     "body": "Fato — 27/11/2026. O ex-âncora da BBC News fala publicamente pela primeira vez após a condenação; o techo integral e as reações internas da emissora não constam na captura. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Conselheiro de antissemitismo do governo britânico abre investigação sobre a BBC",
     "body": "Fato — 27/11/2026. O escopo da investigação não consta na captura; vem no rastro de crises internas da emissora. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "As 10 palavras mais populares da Geração Z e Alpha em 2026 — e o que significam",
     "body": "Contexto — 26-27/11/2026. Leitura leve da BBC Culture sobre o vocabulário que atravessa redes e escolas. BBC Culture .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Nova Miss Universo tem dois mestrados e é a primeira mãe a vencer o concurso",
     "body": "Fato — 26/11/2026. O país da vencedora não consta na captura do g1. G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Documentário \"Alucinação Belchior\" estreia nos cinemas nos 50 anos do disco clássico",
     "body": "Fato — 25/11/2026. O filme revisita a carreira do compositor de \"Apenas um rapaz latino-americano\". G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "\"As Novas Desventuras de Cliff Booth\", com Brad Pitt, diverte do início ao fim, avalia o g1",
     "body": "Crítica — 27/11/2026. O personagem volta ao centro em filme derivado de \"Era uma Vez em… Hollywood\". g1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Série com voz de Péricles, Gaby Amarantos e Zeca Veloso homenageia Chico Buarque; estreia em dezembro",
     "body": "Fato — 26/11/2026. A lista de intérpretes inclui Don L, Zé Ibarra, Zé Manoel, Catto, Jaloo e Flor. G1 .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Brasileirão: veja as chances de permanência atualizadas após a 37ª rodada",
     "body": "Fato — 29-30/11/2026, ge. Com a penúltima rodada encerrada, o ge atualiza as probabilidades no simulador e na tabela; a rodada final fica para a sequência da semana. O percentual exato por clube não foi capturado. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Flamengo vive clima de despedida com Jardim e já mapeia opções no mercado",
     "body": "Reportado — 30/11/2026, ge. O clube trata a saída do técnico como iminente e estuda nomes para 2027; em amistoso de luxo, os testes de Jardim deram \"mostras\" do time da próxima temporada. Sem anúncio oficial na captura. ge · ge, análise .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Bastidores do título do Palmeiras têm funk, charutos e recado para a taça: 'Esperamos tanto por ti'",
     "body": "Fato — 30/11/2026, ge. Desdobramento do tetra da Libertadores conquistado sábado no Centenário: a festa do elenco e o recado deixado para a taça. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Mundial Sub-17: Brasil x Moçambia abre o mata-mata nesta segunda",
     "body": "Agenda — 30/11/2026, ge. A partida estava marcada para as 10h (horário listado no ge) e ainda não havia começado na captura ; resultado e escalação não constam desta edição. Contexto: na edição de 27/11, o Brasil fechou a fase de grupos com 100% (3x0 Costa Rica, em Doha) e busca o penta; a final está marcada para 13/12 no Ahmad bin Ali. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "'For my nation and my friends': Musetti lidera Itália ao quarto Davis Cup seguido",
     "body": "Fato — 30/11/2026, BBC Sport. Lorenzo Musetti conduziu a Itália ao tetracampeonato consecutivo da Copa Davis. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "F1: azar de Russell continua e Ferrari encerra a temporada com 'dor'",
     "body": "Reportado — 30/11/2026, BBC Sport. Resumo do fim de semana aponta a difícil conclusão da temporada para a Ferrari e George Russell; a etapa final não está nomeada na manchete . BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "NFL semana 12: vitória 'statement' dos 49ers coloca Seahawks em apuros",
     "body": "Fato — 30/11/2026, BBC Sport. Resumo da rodada da NFL. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Palmeiras 1x0 Estudiantes: tetra da Libertadores, com gol de Sosa no Centenário",
     "body": "Fato — 28/11/2026, Montevidéu. Ramón Sosa marcou aos 6 minutos do segundo tempo , após cruzamento de Arthur (que entrou no intervalo) e cabeceio de Arias; ele entrara na vaga de Vitor Roque. É a terceira Libertadores de Abel Ferreira em quatro finais e a terceira das quatro taças do clube na competição — o time vinha de três anos sem título principal desde o Brasileirão de 2023. O ge fala em recorde igualado ao do Flamengo entre brasileiros; a lista de anos não foi conferida . ge · ge/Alliatti .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Neymar chega a 500 gols, e Santos vence o Vitória por 3 a 2 no Barradão",
     "body": "Fato — 29/11/2026, 37ª rodada. O 500º gol saiu de falta aos 17 min do 2º tempo , no canto de Lucas Arcanjo; aos 37, Neymar converteu pênalti sofrido por Coutinho e deu assistência para Willian Arão. A contagem é do próprio jogador e inclui jogos não oficiais : 161 gols pelo Santos. Baralhas e Renê descontaram. O Peixe entra na briga pelo G7 e chega à última rodada com chance de Libertadores. ge · ge, jogo .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Rodada 37: Corinthians 3x1 Grêmio no duelo contra o Z-4; Memphis sai lesionado",
     "body": "Preliminar — 29/11/2026, 2º tempo. Amuzu descontou para o Grêmio; Memphis sentiu a coxa e foi substituído no fim do primeiro tempo. Também em andamento: Inter 1x0 Bragantino, Mirassol 3x0 Athletico, Atlético-MG 0x1 Vasco. Encerrado: Coritiba 2x2 Flamengo , com gol de pênalti de Pedro. Nenhum placar estava fechado na captura. ge · ge, Memphis .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Brasil 3x0 Costa Rica e fecha a fase de grupos do Mundial Sub-17 com 100%; penta à vista",
     "body": "Fato — 27/11/2026, em Doha. Gols de Rodrigo Jr., Kauê Furquim (pênalti) e Lucas Emanuel; Grupo I com 9 pontos, vitórias sobre Irlanda (2x1), Tanzânia (1x0) e Costa Rica. O Brasil busca o pentacampeonato (1997, 1999, 2003 e 2019; quartas em 2023, 4º em 2025). O mata-mata começa em 30/11; a final é em 13/12 no Ahmad bin Ali. CBF · FIFA · ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Abel Ferreira: \"não treinarei outra equipe da América do Sul depois do Palmeiras\"",
     "body": "Fato — 27/11/2026. Na véspera da final da Libertadores (sábado, 17h, contra o Estudiantes em Montevidéu), o treinador também falou em blindar o elenco da pressão após o \"sufoco inédito\" da semi. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "GP do Catar: Antonelli lidera o 1º treino livre; Bortoleto 11º e Câmara 15º",
     "body": "Fato — 27/11/2026. O 2º treino livre estava em andamento na captura; a corrida sabática define o cenário do campeonato. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Etiene Medeiros deixa o Brasileiro de Natação após problemas com estrutura e água: \"trata-se de dignidade\"",
     "body": "Fato — 27/11/2026. A atleta abandona a competição em que a CBDA usou 100 toneladas de gelo para manter o Delamare em condições; a entidade não respondeu na captura. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Boxe: Fury liberado para lutar contra Joshua após esposa retirar alegação de esquizofrenia",
     "body": "Fato — 27/11/2026. A decisão judicial destrava a luta que o boxe britânico espera; o estado do confronto (data, local) não consta na captura. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Márquez anuncia aposentadoria no auge: 8 títulos, recorde de Agostini igualado",
     "body": "Fato — 27/11/2026. O anúncio veio no FP1 do GP de Valência, cinco dias após o título em Portimão; ele tinha contrato com a Ducati até 2028 , renovado em junho. A despedida é neste domingo (29). Antecedente: a fratura do úmero em 2020 quase encerrou a carreira; ele voltou a vencer em 2024 na Gresini, depois de 1.000+ dias sem vitórias, e ganhou o 7º título na Ducati em 2025. O Globo · MotoGP.com · UOL .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Dorival Júnior e Rafinha deixam o São Paulo no fim do Brasileirão",
     "body": "Fato — 26-27/11/2026. A saída vem na mesma noite da vitória por cima do Remo, em jogo marcado por protestos no Morumbis; a análise do ge aponta crise herdada. ge · ge, análise .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Justiça nega intervenção no Corinthians, mas impõe restrições à diretoria",
     "body": "Fato — 26-27/11/2026. No dia seguinte, Janikian (candidato) descarta a SAF, promete aporte financeiro e avalia a arena em R$ 1 bilhão. ge · ge, eleições .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Rodada 37 define de tudo: da Libertadores ao rebaixamento; Fluminense x Cruzeiro hoje, 20h",
     "body": "Fato — 27/11/2026. A rodada fecha o G-4, o resto das vagas na Libertadores e a zona de rebaixamento; na Série B, os playoffs definem os últimos acessos à elite. ge · ge, Série B .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Véspera da final: Palmeiras cria lema inspirado em Gómez; Leila promete \"dançar até o chão\"",
     "body": "Fato — 26/11/2026. A decisão é sábado, 17h de Brasília , em Montevidéu; o Estudiantes reapresenta o palco do primeiro título do Palmeiras (1968) e reivindica a própria tradição de três títulos. ge · ge, Estudiantes .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Atacante David, do Vasco, é preso no CT suspeito de tentativa de homicídio e tráfico; Hayner também é preso",
     "body": "Fato — 26/11/2026. David Corrêa (o DVD) começou a ser investigado em 2024 , por ligação com traficantes do ES; a decisão é da Justiça do Espírito Santo. O lateral Hayner , do Vila Nova, foi preso na mesma operação, com prisão preventiva decretada . O Vasco avalia rescindir o contrato por justa causa. G1 · ge, decisão .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Rodada 37: Fla 80 e Palmeiras 74; Inter já pode ser rebaixado na próxima rodada",
     "body": "Fato — 26/11/2026. Hoje, 20h: São Paulo x Remo. O Gato Mestre calcula 95% de chance de queda de um clube gaúcho ; o Inter pode ser matematicamente rebaixado na próxima rodada. ge · ge/Gato Mestre .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Cirurgia no joelho tira Sinner do Australian Open",
     "body": "Fato — 26/11/2026. O tenista está fora do primeiro Grand Slam de 2027; detalhes da recuperação não constam na captura. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Goleiro do United vive a maior pressão da carreira após falhas contra o Sporting",
     "body": "Reportado — 26/11/2026. Senne Lammens falhou duas vezes no 2 a 2 de ontem; a BBC avalia se Pochettino o retiraria do time. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Palmeiras chega a Montevidéu com elenco completo; Paulinho mancando acende alerta",
     "body": "Fato — 25/11/2026, 19h55. O voo decolou às 16h45 e pousou por volta das 19h; Abel Ferreira cumprimentou torcedores no hotel. A final contra o Estudiantes é sábado, 28/11, às 17h de Brasília, no Centenário . Um vídeo mostra Paulinho mancando ao deixar a Academia; o clube não informou lesão e ele aparece na lista de relacionados. ge · ge, vídeo .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Torcida do Estudiantes faz festa no embarque do time para a final",
     "body": "Fato — 25/11/2026, 19h22. Milhares de torcedores esperaram a delegação do lado de fora do CT e cantaram durante a saída para o aeroporto; os jogadores retribuíram de dentro do ônibus. O time argentino eliminou o Flamengo nos pênaltis. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Lille vira sobre o Bayern com gol contra e vence por 2 a 1 na Champions",
     "body": "Fato — 25/11/2026, encerrado. O Bayern abriu o placar, mas cedeu a virada com um gol contra. ge · BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "United vira em dois minutos, mas goleiro falha e Sporting arranca o empate em 2 a 2",
     "body": "Fato — 25/11/2026, encerrado. Lammens falhou no lance do empate em Lisboa, numa noite de virada e reviravolta. ge · BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Marc Márquez conquista o oitavo título da MotoGP",
     "body": "Fato — 25/11/2026. O espanhol confirmou o título e chega ao oitavo campeonato na categoria rainha. BBC, vídeo .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Williams estourou o teto de custos da F1 em 627 mil libras",
     "body": "Fato — 25/11/2026. A equipe excedeu o limite permitido; o caso entra na fiscalização financeira da categoria. BBC .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Contexto: rodada 36 começa com Atlético-MG x Corinthians, às 20h, na Arena MRV",
     "body": "Fato — 25/11/2026. O jogo define o tamanho do risco do Corinthians e pode salvar o Vitória. Estava em andamento na captura e o placar não pôde ser confirmado — a página do jogo estourou por tempo limite duas vezes. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Contexto: Inter tem 91% de risco de rebaixamento e não alcança mais o Vitória",
     "body": "Fato — 24/11/2026. Com 38 pontos e 18º lugar, o Colorado só empataria em pontos com o Vitória, que leva vantagem no número de vitórias. Pelo menos um entre Inter, Corinthians, Grêmio e Botafogo cai. ge/Gato Mestre .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Contexto: provocações de Neymar e Gabigol motivaram o Coritiba na vitória decisiva",
     "body": "Fato — 25/11/2026. O time usou as provocações como combustível e segue vivo na luta pela permanência. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#esporte"
   },
   {
     "title": "Sir Michael Caine — tributos após morte aos 93 anos",
     "body": "Fato — 30/11/2026. Ator lendário britânico faleceu; carreira quase 70 anos, filmes como The Italian Job, Alfie, The Muppet Christmas Carol. Tributes pagos worldwide. BBC Culture .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Fashion Awards 2026 em Londres",
     "body": "Fato — 30/11/2026. Paloma Faith, Louis Partridge, Winnie Harlow e outros em Londres's Royal Albert Hall. BBC Culture .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Príncipe William diz a Graham Norton que queria ser DJ ou policial quando era mais novo",
     "body": "Fato — 30/11/2026. Prince William told Graham Norton he wanted to be a DJ or police officer when he was younger. BBC Culture .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "'Avenida Brasil 2': tudo sobre a volta de Carminha, Nina e Tufão",
     "body": "Fato — 30/11/2026, G1. O guia reúne fotos, história e elenco da sequência da novela de 2012, com o retorno dos personagens centrais. Datas de estreia e horários não foram capturados. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Como um recibo do Exército ajudou a revelar a mentira da ditadura sobre Rubens Paiva",
     "body": "Fato — 29/11/2026, G1. O jornalista Jamil Chade lança em 1º de dezembro , no Rio, o livro \"O Escudo da Lei: Nélio Machado e a construção do Estado de Direito no Brasil\" . Entre as histórias está a do recibo emitido pelo Primeiro Exército em 04/02/1971 , quando a irmã de Rubens Paiva retirou o carro do irmão de um quartel: o comprovante identificava o DOI como responsável — contrariando a versão de que o ex-deputado, levado de casa em 20/01/1971 , nunca estivera preso. Militares simularam uma fuga, fuzilando o carro; testemunhas relataram gritos de tortura. Em 2025, a certidão de óbito foi retificada para morte causada pelo Estado; os restos mortais nunca foram localizados. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "'Casa, ninguém tira de você': áudios revelam supostas manobras de MC Ryan para esconder bens, aponta PF",
     "body": "Reportado — 30/11/2026, G1/Fantástico. Áudios obtidos na operação da Polícia Federal indicariam manobras do funkeiro e de um empresário para ocultar bens. É apuração policial em curso; não há condenação, e a defesa não consta da captura. G1/Fantástico .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Tarcísio do Acordeon grava álbum na 'Disneylândia da vaquejada', no Sergipe",
     "body": "Fato — 30/11/2026, G1/Mauro Ferreira. O cantor registra álbum com músicas inéditas e convidados como Henry Freitas e Vitor Fernandes, em casa de shows sergipana apelidada de 'Disneylândia da vaquejada'. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Fã se fere ao cair de varanda em show de Harry Styles em Melbourne",
     "body": "Fato — 30/11/2026, BBC. A mulher perdeu o equilíbrio enquanto posava para uma foto após o show; o público assistiu. O estado de saúde não consta da captura. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Mike Love, cofundador dos Beach Boys e voz de \"California Girls\", morre aos 85 anos",
     "body": "Fato — morte no sábado (28/11/2026), informada neste domingo. A causa não foi divulgada; ele havia cancelado shows da banda neste ano. Fundou os Beach Boys no início dos anos 1960 com os primos Brian, Carl e Dennis Wilson e Al Jardine; o grupo teve mais de uma dúzia de hits entre os 20 mais ouvidos de 1963 a 1966 (\"I Get Around\", \"Help Me, Rhonda\", \"Good Vibrations\") e vendeu mais de 100 milhões de discos. G1 · BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Sob chuva e tensões, Maria Bethânia se impõe em festival no Rio com canções de Roberto Carlos",
     "body": "Crítica — 29/11/2026 (Mauro Ferreira). O show teve duetos com Vanessa da Mata e problemas de organização relatados pelo público; a avaliação é do crítico, não um fato verificável. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Huw Edwards dá primeira entrevista desde a condenação por imagens de abuso infantil",
     "body": "Fato — 27/11/2026. O ex-âncora da BBC News fala publicamente pela primeira vez após a condenação; o techo integral e as reações internas da emissora não constam na captura. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Conselheiro de antissemitismo do governo britânico abre investigação sobre a BBC",
     "body": "Fato — 27/11/2026. O escopo da investigação não consta na captura; vem no rastro de crises internas da emissora. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "As 10 palavras mais populares da Geração Z e Alpha em 2026 — e o que significam",
     "body": "Contexto — 26-27/11/2026. Leitura leve da BBC Culture sobre o vocabulário que atravessa redes e escolas. BBC Culture .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Nova Miss Universo tem dois mestrados e é a primeira mãe a vencer o concurso",
     "body": "Fato — 26/11/2026. O país da vencedora não consta na captura do g1. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Documentário \"Alucinação Belchior\" estreia nos cinemas nos 50 anos do disco clássico",
     "body": "Fato — 26/11/2026. O filme revisita a carreira do compositor de \"Apenas um rapaz latino-americano\". G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "\"As Novas Desventuras de Cliff Booth\", com Brad Pitt, diverte do início ao fim, avalia o g1",
     "body": "Crítica — 27/11/2026. O personagem volta ao centro em filme derivado de \"Era uma Vez em… Hollywood\". G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Série com voz de Péricles, Gaby Amarantos e Zeca Veloso homenageia Chico Buarque; estreia em dezembro",
     "body": "Fato — 26/11/2026. A lista de intérpretes inclui Don L, Zé Ibarra, Zé Manoel, Catto, Jaloo e Flor. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Gérard Depardieu irá a julgamento por estupro de atriz em 2018, decide tribunal",
     "body": "Fato — 26/11/2026. A decisão judicial mantém a acusação; data do júri não consta na captura. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "BBC publica homenagem em imagens a Veruschka, morta aos 87 anos",
     "body": "Fato — 26/11/2026. A morte da primeira supermodelo da Alemanha já havia sido noticiada pelo g1 na véspera; a BBC reúne retratos da carreira. BBC · G1 (25/11) .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Homenagens a Andy Taylor: \"um fogo e uma desenvoltura indeléveis\"",
     "body": "Fato — 26/11/2026. Simon Le Bon e os companheiros do Duran Duran prestam tributo ao guitarrista morto na segunda (23), aos 65 anos, após câncer de próstata diagnosticado em 2018. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "\"Guerra das guitarras\": Fender disputa com empresa alemã versões genéricas da Stratocaster",
     "body": "Reportado — 26/11/2026. A disputa transatlântica envolve o modelo mais copiado da história da guitarra elétrica; andamento processual não consta na captura. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Morre Andy Taylor, guitarrista do Duran Duran, aos 65 anos",
     "body": "Fato — 25/11/2026, 18h48. Ele morreu em casa na segunda-feira (23) , com a família, e lutava contra um câncer de próstata metastático diagnosticado em 2018 . Entrou na banda em 1980 e teve idas e vindas; o último trabalho com o grupo foi \"Danse Macabre\" (2023). Não compareceu à entrada do Duran Duran no Rock and Roll Hall of Fame, em 2022, por causa da saúde. G1 · BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Angelina Jolie e Brad Pitt fazem acordo sobre a vinícola Château Miraval",
     "body": "Fato — 25/11/2026, 18h46. O comunicado conjunto diz que o acordo atende \"aos melhores interesses da família\". Pitt processou Jolie em 2022 por causa da venda da parte dela na propriedade; o processo incluía acusações de \"comportamento abusivo\" em um voo de 2016. G1 · BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Morre Veruschka, a primeira supermodelo da Alemanha, aos 87 anos",
     "body": "Fato — 25/11/2026. Ela foi ícone das capas e dos desfiles nos anos 1960 e virou personagem de cinema. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Gordon Ramsay vai apresentar o Top Gear, que volta após o acidente de Freddie Flintoff",
     "body": "Fato — 25/11/2026. A BBC anunciou Ramsay no comando, com coapresentadores ainda não divulgados; as gravações começam em 2027. O programa foi suspenso em 2022, depois do acidente que feriu Flintoff. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Extratos do diário do papa Francisco afirmam que ele viu o diabo três vezes",
     "body": "Reportado — 25/11/2026. É o que dizem trechos publicados do diário, segundo a BBC. Não há verificação independente além do material divulgado; o conteúdo é relato em primeira pessoa. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Mannequin Pussy cancela shows no Primavera Sound São Paulo",
     "body": "Fato — 25/11/2026. A banda não se apresenta no festival; a organização não detalhou a substituição. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Contexto: Black Eyed Peas fará show gratuito em São Paulo em 2027; Roberto Carlos adia Porto Alegre",
     "body": "Fato — 25/11/2026. O grupo anunciou apresentação gratuita no próximo ano; Roberto Carlos transferiu o show na capital gaúcha para junho por causa das chuvas no RS. G1 · G1/RS .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Como um recibo do Exército ajudou a revelar a mentira da ditadura sobre Rubens Paiva",
     "body": "Fato — 29/11/2026, G1. O jornalista Jamil Chade lança em 1º de dezembro , no Rio, o livro \"O Escudo da Lei: Nélio Machado e a construção do Estado de Direito no Brasil\" . Entre as histórias está a do recibo emitido pelo Primeiro Exército em 04/02/1971 , quando a irmã de Rubens Paiva retirou o carro do irmão de um quartel: o comprovante identificava o DOI como responsável — contrariando a versão de que o ex-deputado, levado de casa em 20/01/1971 , nunca estivera preso. Militares simularam uma fuga, fuzilando o carro; testemunhas relataram gritos de tortura. Em 2025, a certidão de óbito foi retificada para morte causada pelo Estado; os restos mortais nunca foram localizados. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "'Casa, ninguém tira de você': áudios revelam supostas manobras de MC Ryan para esconder bens, aponta PF",
     "body": "Reportado — 30/11/2026, G1/Fantástico. Áudios obtidos na operação da Polícia Federal indicariam manobras do funkeiro e de um empresário para ocultar bens. É apuração policial em curso; não há condenação, e a defesa não consta da captura. G1/Fantástico .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Tarcísio do Acordeon grava álbum na 'Disneylândia da vaquejada', no Sergipe",
     "body": "Fato — 30/11/2026, G1/Mauro Ferreira. O cantor registra álbum com músicas inéditas e convidados como Henry Freitas e Vitor Fernandes, em casa de shows sergipana apelidada de 'Disneylândia da vaquejada'. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Fã se fere ao cair de varanda em show de Harry Styles em Melbourne",
     "body": "Fato — 30/11/2026, BBC. A mulher perdeu o equilíbrio enquanto posava para uma foto após o show; o público assistiu. O estado de saúde não consta da captura. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Mike Love, cofundador dos Beach Boys e voz de \"California Girls\", morre aos 85 anos",
     "body": "Fato — morte no sábado (28/11/2026), informada neste domingo. A causa não foi divulgada; ele havia cancelado shows da banda neste ano. Fundou os Beach Boys no início dos anos 1960 com os primos Brian, Carl e Dennis Wilson e Al Jardine; o grupo teve mais de uma dúzia de hits entre os 20 mais ouvidos de 1963 a 1966 (\"I Get Around\", \"Help Me, Rhonda\", \"Good Vibrations\") e vendeu mais de 100 milhões de discos. G1 · BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Sob chuva e tensões, Maria Bethânia se impõe em festival no Rio com canções de Roberto Carlos",
     "body": "Crítica — 29/11/2026 (Mauro Ferreira). O show teve duetos com Vanessa da Mata e problemas de organização relatados pelo público; a avaliação é do crítico, não um fato verificável. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Huw Edwards dá primeira entrevista desde a condenação por imagens de abuso infantil",
     "body": "Fato — 27/11/2026. O ex-âncora da BBC News fala publicamente pela primeira vez após a condenação; o techo integral e as reações internas da emissora não constam na captura. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Conselheiro de antissemitismo do governo britânico abre investigação sobre a BBC",
     "body": "Fato — 27/11/2026. O escopo da investigação não consta na captura; vem no rastro de crises internas da emissora. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "As 10 palavras mais populares da Geração Z e Alpha em 2026 — e o que significam",
     "body": "Contexto — 26-27/11/2026. Leitura leve da BBC Culture sobre o vocabulário que atravessa redes e escolas. BBC Culture .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Nova Miss Universo tem dois mestrados e é a primeira mãe a vencer o concurso",
     "body": "Fato — 26/11/2026. O país da vencedora não consta na captura do g1. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Documentário \"Alucinação Belchior\" estreia nos cinemas nos 50 anos do disco clássico",
     "body": "Fato — 26/11/2026. O filme revisita a carreira do compositor de \"Apenas um rapaz latino-americano\". G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "\"As Novas Desventuras de Cliff Booth\", com Brad Pitt, diverte do início ao fim, avalia o g1",
     "body": "Crítica — 27/11/2026. O personagem volta ao centro em filme derivado de \"Era uma Vez em… Hollywood\". G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Série com voz de Péricles, Gaby Amarantos e Zeca Veloso homenageia Chico Buarque; estreia em dezembro",
     "body": "Fato — 26/11/2026. A lista de intérpretes inclui Don L, Zé Ibarra, Zé Manoel, Catto, Jaloo e Flor. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Gérard Depardieu irá a julgamento por estupro de atriz em 2018, decide tribunal",
     "body": "Fato — 26/11/2026. A decisão judicial mantém a acusação; data do júri não consta na captura. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "BBC publica homenagem em imagens a Veruschka, morta aos 87 anos",
     "body": "Fato — 26/11/2026. A morte da primeira supermodelo da Alemanha já havia sido noticiada pelo g1 na véspera; a BBC reúne retratos da carreira. BBC · G1 (25/11) .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Homenagens a Andy Taylor: \"um fogo e uma desenvoltura indeléveis\"",
     "body": "Fato — 26/11/2026. Simon Le Bon e os companheiros do Duran Duran prestam tributo ao guitarrista morto na segunda (23), aos 65 anos, após câncer de próstata diagnosticado em 2018. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "\"Guerra das guitarras\": Fender disputa com empresa alemã versões genéricas da Stratocaster",
     "body": "Reportado — 26/11/2026. A disputa transatlântica envolve o modelo mais copiado da história da guitarra elétrica; andamento processual não consta na captura. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Morre Andy Taylor, guitarrista do Duran Duran, aos 65 anos",
     "body": "Fato — 25/11/2026, 18h48. Ele morreu em casa na segunda-feira (23) , com a família, e lutava contra um câncer de próstata metastático diagnosticado em 2018 . Entrou na banda em 1980 e teve idas e vindas; o último trabalho com o grupo foi \"Danse Macabre\" (2023). Não compareceu à entrada do Duran Duran no Rock and Roll Hall of Fame, em 2022, por causa da saúde. G1 · BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Angelina Jolie e Brad Pitt fazem acordo sobre a vinícola Château Miraval",
     "body": "Fato — 25/11/2026, 18h46. O comunicado conjunto diz que o acordo atende \"aos melhores interesses da família\". Pitt processou Jolie em 2022 por causa da venda da parte dela na propriedade; o processo incluía acusações de \"comportamento abusivo\" em um voo de 2016. G1 · BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Morre Veruschka, a primeira supermodelo da Alemanha, aos 87 anos",
     "body": "Fato — 25/11/2026. Ela foi ícone das capas e dos desfiles nos anos 1960 e virou personagem de cinema. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Gordon Ramsay vai apresentar o Top Gear, que volta após o acidente de Freddie Flintoff",
     "body": "Fato — 25/11/2026. A BBC anunciou Ramsay no comando, com coapresentadores ainda não divulgados; as gravações começam em 2027. O programa foi suspenso em 2022, depois do acidente que feriu Flintoff. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Extratos do diário do papa Francisco afirmam que ele viu o diabo três vezes",
     "body": "Reportado — 25/11/2026. É o que dizem trechos publicados do diário, segundo a BBC. Não há verificação independente além do material divulgado; o conteúdo é relato em primeira pessoa. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Mannequin Pussy cancela shows no Primavera Sound São Paulo",
     "body": "Fato — 25/11/2026. A banda não se apresenta no festival; a organização não detalhou a substituição. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Contexto: Black Eyed Peas fará show gratuito em São Paulo em 2027; Roberto Carlos adia Porto Alegre",
     "body": "Fato — 25/11/2026. O grupo anunciou apresentação gratuita no próximo ano; Roberto Carlos transferiu o show na capital gaúcha para junho por causa das chuvas no RS. G1 · G1/RS .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "02/12/2026 às 08:00",
+    "url": "edicoes/2026-12-02-0800.html#cultura"
   },
   {
     "title": "Sánchez renuncia à liderança do PSOE e como deputado após a derrota na Espanha",

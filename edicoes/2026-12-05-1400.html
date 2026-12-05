@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 5/12/2026, 14h: Santarém passa de 400 intoxicados por fumaça, ataque a mina no Paquistão deixa reféns, MI6 acusa a Rússia e o pacote fiscal segue em negociação.">
+<title>Jornal Digital — Edição de 5 de dezembro de 2026, 14h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1"></script>
+<style>
+:root{--bg:#e9eef0;--panel:#f8faf9;--line:#c7d2d5;--txt:#132d36;--mut:#49616a;--acc:#075d64;--night:#10262e;--paper:#fff;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #b25409;outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:#fff;color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:#c7e0df;font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:#b25409}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid #b25409}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:#b25409;color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:#dceaea;color:#16444a;font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:#c7e0df;font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--card,#fff);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="../assets/lavanda.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 5/12/2026, 14h05 (Brasília) · captura entre 13h55 e 14h35 · edição das 20h de 4/12 no arquivo</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 14h de 5/12 — captura das 13h55 às 14h35, publicada em 5/12, 14h05</p>
+    <h1 id="manchete">Santarém passa de 400 intoxicados e completa 40 dias sob a fumaça das queimadas</h1>
+    <p>A fumaça que encobre Santarém, no oeste do Pará, já provocou <strong>mais de 400 atendimentos por intoxicação</strong>; só na sexta-feira (4) foram <strong>42 em 24 horas</strong>, e monitores apontaram ar "ruim" ou "muito ruim" em pelo menos dez municípios da região. O Pará soma <strong>39.498 focos de incêndio em 2026</strong>, segundo o Inpe, sendo 741 nos primeiros dias de dezembro. O Amazonas respondeu no STF à acusação de omissão e apontou os incêndios do Pará como parte do problema. No mesmo dia, um <strong>ataque a mina no Baluchistão</strong> deixou cinco mortos e 46 reféns, a chefe do <strong>MI6 acusou a Rússia</strong> de sabotagem na Europa e a <strong>Fazenda seguiu negociando</strong> a segunda etapa do pacote fiscal.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#saude" data-open-story="santarem-fumaca">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-04-2000.html">Edição das 20h de 4/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Saúde</span><a href="#saúde" data-open-story="santarem-fumaca">Santarém passa de 400 intoxicados e 40 dias de fumaça</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="paquistao-mina-refens">Ataque a mina no Paquistão deixa cinco mortos e 46 reféns</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="mi6-russia-doha">Chefe do MI6 acusa a Rússia de sabotagem e assassinatos</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="pacote-fiscal-negociacao">Fazenda ainda negocia medidas estruturais do pacote fiscal</a></li>
+      <li><span>Política</span><a href="#política" data-open-story="lula4-esplanada">Lula 4 tem só dois nomes confirmados na Esplanada</a></li>
+      <li><span>Política</span><a href="#política" data-open-story="pcc-36-paises">PCC é mapeado em 36 países, oito a mais que antes</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="hadjar-pole">Hadjar faz a primeira pole da carreira em Abu Dhabi</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="primavera-sound-sp">Primavera Sound começa neste sábado em São Paulo</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-paquistao-mina-refens"><span class="new-tag">novo · captura das 14h</span><h3>Cinco mortos e 46 reféns em ataque a mina de cobre e ouro no Baluchistão</h3><p>A Frente de Libertação do Baluchistão (BLF) reivindicou a ação no projeto de Reko Diq, um dos maiores depósitos de cobre e ouro ainda não explorados, segundo a empresa que opera o local. O grupo diz que dois dos 46 reféns são sul-africanos e dois, australianos; 14 pessoas ficaram feridas. Os números são do grupo e da empresa, sem confirmação independente. <a href="https://www.bbc.com/news/articles/cm782xw1dw56o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-mi6-russia-doha"><span class="new-tag">novo · captura das 14h</span><h3>Chefe do MI6 acusa a Rússia de sabotagem, assassinatos e ataques cibernéticos na Europa</h3><p>Blaise Metreweli falou sem anúncio prévio no Fórum de Doha e disse que o risco é de "mal-entendido, erro de cálculo e escalada". Ao mesmo tempo, afirmou que o Reino Unido não busca nem planeja "a derrota estratégica da Rússia" e defendeu mais gasto em testes de segurança antes do lançamento de modelos de IA. <a href="https://www.bbc.com/news/articles/c63rgz4d957qo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-machado-comboio-ataque"><span class="new-tag">novo · captura das 14h</span><h3>Comboio de María Corina Machado é alvo de pedradas e garrafadas no oeste da Venezuela</h3><p>Pedras, garrafas e outros objetos foram arremessados contra a comitiva da líder da oposição neste sábado (5), enquanto ela percorria o oeste do país. O G1 não informa feridos na manchete nem identifica os autores. <a href="https://g1.globo.com/mundo/noticia/2026/12/05/comboio-da-lider-da-oposicao-venezuelana-maria-corina-machado-e-alvo-de-pedradas-e-garrafadas.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-fuzilamento-hasan"><span class="new-tag">novo · captura das 14h</span><h3>EUA executam Nidal Hasan por fuzilamento, a primeira execução militar do tipo desde 1945</h3><p>O ex-major matou 13 pessoas a tiros na base de Fort Hood em 2009 e será fuzilado neste sábado, na mesma base, depois de a Suprema Corte negar dois pedidos de suspensão. A BBC fala em 13 mortos; o G1 detalha o pelotão e as cerca de 70 testemunhas. <a href="https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-china-arma-satelite"><span class="new-tag">4/12 · leitura desta captura</span><h3>China dispara arma a partir de satélite em teste inédito; EUA dizem analisar o caso</h3><p>Segundo a Reuters, o teste alarmou Washington. Questionado, Trump disse que os EUA "testam armas no espaço" e que "neste momento, lideram no espaço". O Valor mantém o corpo sob assinatura; só a manchete e a linha fina foram lidas. <a href="https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-bolsonaro-alta-hospital"><span class="new-tag">novo · captura das 14h</span><h3>Michelle diz que Bolsonaro deixará o hospital neste sábado</h3><p>A informação é da ex-primeira-dama, citada pelo Valor, que mantém o corpo sob assinatura. O boletim médico não foi lido nesta captura. <a href="https://valor.globo.com/politica/noticia/2026/12/05/michelle-diz-que-bolsonaro-est-bem-e-deixar-o-hospital-neste-sbado.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-lula4-esplanada"><span class="new-tag">novo · captura das 14h</span><h3>Lula 4 tem dois nomes confirmados na Esplanada; o restante fica para a semana que vem</h3><p>Até agora estão confirmados Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na Segurança Pública, pasta recriada pela PEC promulgada nesta semana. Lula disse que começaria a montar a equipe depois da cúpula do Mercosul, no Uruguai. <a href="https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pcc-36-paises"><span class="new-tag">novo · captura das 14h</span><h3>PCC é mapeado em 36 países, oito a mais que no levantamento anterior</h3><p>O novo levantamento do Ministério Público de São Paulo, obtido pelo g1 e pela GloboNews, acrescentou África do Sul, Angola, Bulgária, Etiópia, Islândia, Itália, Rússia e Suécia à lista, que tinha 28 países havia pouco mais de um ano. Três das novas presenças são africanas e quatro, europeias. <a href="https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/veja-quais-sao-os-oito-novos-paises-onde-o-pcc-foi-identificado-e-a-lista-dos-36-com-presenca-da-faccao.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-ministerio-justica-policias"><span class="new-tag">novo · captura das 14h</span><h3>Qual será o papel do Ministério da Justiça sem as polícias?</h3><p>Com a criação do Ministério da Segurança Pública, PF, PRF e Polícia Penal saem da Justiça. Ex-ministros e especialistas discutem o que sobra para a pasta e onde ficam a coordenação e o controle. <a href="https://g1.globo.com/politica/noticia/2026/12/05/ministerio-justica-seguranca-publica-ministros.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pec-seguranca-promulgada"><span class="new-tag">4/12 · leitura desta captura</span><h3>Congresso promulga a PEC e Lula oficializa o Ministério da Segurança Pública</h3><p>A medida provisória que estrutura o órgão prevê que a pasta comande PF, PRF e Polícia Penal, além da Abin, segundo a linha fina do Valor. O corpo está sob assinatura. <a href="https://valor.globo.com/politica/noticia/2026/12/04/congresso-promulga-pec-e-lula-oficializa-criacao-do-ministerio-da-seguranca-publica.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-nunes-fiscais-natal"><span class="new-tag">novo · captura das 14h</span><h3>Após ação do MP, Nunes afasta fiscais dos contratos de decoração de Natal em São Paulo</h3><p>O Ministério Público abriu inquérito sobre os contratos, e o prefeito determinou o afastamento dos fiscais. O MP também quer ouvir o vice-prefeito. A prefeitura já havia trocado a decoração da Avenida Paulista após críticas. <a href="https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/apos-inquerito-do-mp-criticas-e-memes-nunes-determina-afastamento-de-fiscais-de-contratos-de-decoracao-de-natal-em-sp.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-pacote-fiscal-negociacao"><span class="new-tag">novo · captura das 14h</span><h3>Fazenda ainda tenta emplacar medidas estruturais em meio às negociações do pacote fiscal</h3><p>A equipe econômica negocia a segunda etapa do ajuste e tenta manter no texto medidas de caráter estrutural. O Valor mantém o corpo sob assinatura; a manchete não detalha quais medidas seguem na mesa nem o prazo de votação. <a href="https://valor.globo.com/brasil/noticia/2026/12/05/fazenda-ainda-tenta-emplacar-medidas-estruturais-em-meio-s-negociacoes-do-pacote-fiscal.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-pec-fiscal-trabuco"><span class="new-tag">novo · captura das 14h · análise</span><h3>Análise: a PEC fiscal vira teste de força para Trabuco no governo Lula 4</h3><p>O texto é análise, não decisão: lê a negociação da PEC fiscal como medida da força do futuro ministro da Fazenda junto ao Congresso antes mesmo da posse. <a href="https://valor.globo.com/brasil/noticia/2026/12/04/analise-pec-fiscal-vira-teste-de-forca-para-trabuco-no-governo-lula-4.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-ldo-orcamento"><span class="new-tag">novo · captura das 14h</span><h3>Planejamento propõe mudanças na LDO para adequar o Orçamento ao pacote fiscal</h3><p>A proposta ajusta a Lei de Diretrizes Orçamentárias ao espaço fiscal que o pacote deve abrir ou fechar. O corpo está sob assinatura. <a href="https://valor.globo.com/brasil/noticia/2026/12/04/planejamento-propoe-mudancas-na-ldo-para-adequar-orcamento-ao-pacote-fiscal.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-ifi-juro-neutro"><span class="new-tag">4/12 · leitura desta captura</span><h3>IFI eleva a estimativa de juro neutro da economia brasileira para 6,1% ao ano</h3><p>A Instituição Fiscal Independente, ligada ao Senado, revisou para cima a taxa que não acelera nem segura a inflação. Isso desloca a leitura sobre o tamanho do esforço necessário para baixar a Selic sem pressionar preços. <a href="https://valor.globo.com/financas/noticia/2026/12/04/ifi-aumenta-estimativa-de-juro-neutro-da-economia-brasileira-para-61-pontos-percentuais-ao-ano.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-canetas-apreendidas"><span class="new-tag">novo · captura das 14h</span><h3>Mais de 500 mil canetas emagrecedoras foram apreendidas em 2026, alta de 1.541%</h3><p>O volume apreendido cresce sobre 2025 em ritmo muito acima do de qualquer outro item fiscalizado. O dado é de apreensão, não de consumo: mede o que foi retirado de circulação, não o que chegou ao paciente. <a href="https://g1.globo.com/economia/noticia/2026/12/05/canetas-emagrecedoras-mais-de-500-mil-unidades-foram-apreendidas-em-2026-alta-de-1541percent-em-relacao-a-2025.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-binance-cripto-ia"><span class="new-tag">novo · captura das 14h</span><h3>Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA</h3><p>A exchange destina o valor a ferramentas de defesa contra ataques que usam inteligência artificial. O anúncio é da empresa; não há, na captura, auditoria independente do programa. <a href="https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-ia-seguranca-internet"><span class="new-tag">novo · captura das 14h</span><h3>Como o avanço da IA ameaça a segurança da internet — e até que ponto isso deve preocupar</h3><p>O texto do G1 percorre riscos concretos e exageros do debate: modelos que ajudam a encontrar falhas também ajudam a explorá-las. É explicativo, sem anúncio de ataque novo. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-nvidia-controles"><span class="new-tag">novo · captura das 14h</span><h3>Nvidia identifica "deficiências relevantes" nos controles sobre divulgação financeira</h3><p>A informação é do Financial Times, reproduzida pelo Valor, cujo corpo está sob assinatura. Deficiência de controle interno é declaração contábil, não indício de fraude por si. <a href="https://valor.globo.com/empresas/noticia/2026/12/05/ft-nvidia-identifica-deficincias-relevantes-nos-controles-sobre-a-divulgao-de-informaes-financeiras.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-big-techs-pl"><span class="new-tag">4/12 · leitura desta captura</span><h3>Câmara aprova PL que regula a concorrência de big techs; texto vai ao Senado</h3><p>O projeto cria obrigações especiais para grandes grupos, a serem determinadas pelo Cade. Como é projeto de lei, ainda depende do Senado para valer. <a href="https://valor.globo.com/politica/noticia/2026/12/04/camara-aprova-pl-para-regular-concorrencia-de-big-techs.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-trump-huang"><span class="new-tag">4/12 · leitura desta captura</span><h3>Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Congresso</h3><p>Em depoimento de quase 12 horas, Huang disse "não me lembro" 138 vezes e "não sei" 122 vezes, segundo a BBC. O apoio presidencial contrasta com parte do próprio partido, na leitura do correspondente Anthony Zurcher. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/04/trump-defende-jensen-huang-um-dia-apos-ceo-da-nvidia-ser-interrogado-no-congresso-americano.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-jato-guinness"><span class="new-tag">novo · captura das 14h</span><h3>Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo</h3><p>O G1 descreve o avião e o recorde registrado. Velocidade homologada e condições do voo estão no texto, não na manchete. <a href="https://g1.globo.com/inovacao/noticia/2026/12/05/como-e-o-jato-executivo-que-entrou-para-o-guinness-como-o-mais-rapido-do-mundo.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-santarem-fumaca"><span class="new-tag">novo · captura das 14h</span><h3>Santarém passa de 400 intoxicados e completa 40 dias sob fumaça de queimadas</h3><p>Só na sexta-feira (4) o município registrou 42 atendimentos médicos por intoxicação em 24 horas, e monitores apontaram qualidade do ar "ruim" ou "muito ruim" em pelo menos dez municípios da região. O Pará acumula 39.498 focos de incêndio de janeiro a dezembro, segundo o Inpe, sendo 741 nos primeiros dias deste mês. <a href="https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/05/santarem-ja-tem-mais-de-400-pessoas-intoxicadas-por-fumaca-de-queimadas-que-encobre-a-cidade-ha-40-dias.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-semaglutida-sus"><span class="new-tag">novo · captura das 14h</span><h3>Pacientes de projeto que testa semaglutida no SUS perdem, em média, 4 kg em um mês</h3><p>O dado é de um projeto piloto do Ministério da Saúde, com acompanhamento clínico. Perda de peso média em um mês não se traduz automaticamente em benefício cardiovascular: isso exige seguimento mais longo, que a captura não traz. <a href="https://g1.globo.com/saude/noticia/2026/12/05/pacientes-de-projeto-do-ministerio-da-saude-que-testa-semaglutida-no-sus-perdem-em-media-4-kg-em-um-mes.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-antidepressivos-classe"><span class="new-tag">novo · captura das 14h</span><h3>Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe</h3><p>O texto compara três inibidores seletivos da recaptação de serotonina, com indicações e efeitos diferentes entre si. É material explicativo, não recomendação de troca de medicação. <a href="https://g1.globo.com/saude/noticia/2026/12/05/sertralina-fluoxetina-e-escitalopram-o-que-diferencia-tres-antidepressivos-da-mesma-classe.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-mpox-criancas"><span class="new-tag">4/12 · leitura desta captura</span><h3>Casos de mpox em crianças: como diferenciar dos sintomas de catapora, herpes e mão-pé-boca</h3><p>O G1 explica as diferenças entre quadros que se parecem. A orientação é procurar avaliação médica, não fechar diagnóstico por comparação de sintomas. <a href="https://g1.globo.com/saude/noticia/2026/12/04/casos-de-mpox-em-criancas-como-diferenciar-sintomas-dos-de-catapora-herpes-e-doenca-mao-pe-boca.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-el-nino-recorde"><span class="new-tag">novo · captura das 14h</span><h3>El Niño de 2026 é o mais intenso já registrado e eleva a temperatura global a nível sem precedentes</h3><p>A agência de meteorologia da ONU informa que as temperaturas do mar no Pacífico tropical bateram recordes nas últimas semanas. O fenômeno altera chuvas — inundações no Peru, seca na América Central — e, somado ao aquecimento de longo prazo, leva o ar a novos máximos. <a href="https://g1.globo.com/meio-ambiente/noticia/2026/12/05/el-nino-bate-recordes-e-eleva-temperatura-global-a-nivel-sem-precedentes-saiba-o-que-esperar-para-os-proximos-meses-no-brasil.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-astronauta-maratona"><span class="new-tag">novo · captura das 14h</span><h3>Astronauta da Nasa vai correr uma maratona de 42 km a bordo da Estação Espacial Internacional</h3><p>A corrida acontece em uma esteira adaptada, com cintos que prendem o corredor para compensar a ausência de gravidade. O tempo não é comparável ao de uma prova em solo. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/astronauta-da-nasa-vai-correr-maratona-de-42-km-a-bordo-da-estacao-espacial-internacional.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-redefinir-segundo"><span class="new-tag">4/12 · leitura desta captura</span><h3>Por que cientistas querem redefinir o segundo</h3><p>Relógios ópticos já medem o tempo com precisão que os padrões atuais não acompanham. A mudança discutida é de definição, não de duração do dia. <a href="https://g1.globo.com/ciencia/noticia/2026/12/04/por-que-cientistas-estao-mudando-a-forma-como-medimos-o-tempo-e-querem-redefinir-o-segundo.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-nasa-roda-lunar"><span class="new-tag">4/12 · leitura desta captura</span><h3>Ex-funcionário da Nasa rouba roda de robô lunar e tenta vendê-la no Facebook</h3><p>A peça é avaliada em mais de US$ 40 mil, segundo o G1. O caso é criminal e não afeta o programa lunar. <a href="https://g1.globo.com/ciencia/noticia/2026/12/04/ex-funcionario-da-nasa-rouba-roda-de-robo-lunar-avaliada-em-mais-de-us-40-mil-e-tenta-vender-no-facebook.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-hadjar-pole"><span class="new-tag">novo · captura das 14h</span><h3>Hadjar faz a primeira pole da carreira em Abu Dhabi; Bortoleto larga em 16º</h3><p>O francês da Red Bull marcou 1min26s956 e ficou à frente de Antonelli e Russell, da Mercedes, na última etapa da temporada. Rafael Câmara larga em 18º. <a href="https://ge.globo.com/motor/formula-1/noticia/2026/12/05/gp-de-abu-dhabi-hadjar-leva-pole-inedita-bortoleto-e-16o-e-camara-18o-veja-grid.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-palmeiras-final"><span class="new-tag">novo · captura das 14h</span><h3>Palmeiras faz último treino antes da final da Copa do Brasil, com Piquerez fora</h3><p>A decisão contra o Grêmio é domingo, às 16h, no Mané Garrincha, em jogo único. O lateral segue em tratamento de lesão na coxa direita e não treinou com o grupo. <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/05/escalacao-do-palmeiras-piquerez-desfalca-e-time-tera-mudanca-para-enfrentar-gremio-na-copa-do-brasil.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-corinthians-napoli"><span class="new-tag">novo · captura das 14h</span><h3>Corinthians recebe proposta do Napoli por André, de 15 milhões de euros</h3><p>O clube avalia a oferta pelo volante. Proposta recebida não significa transferência fechada: falta o acordo entre os clubes e com o jogador. <a href="https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/05/corinthians-recebe-proposta-do-napoli-por-andre-de-15-milhoes-de-euros.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-chelsea-liverpool"><span class="new-tag">novo · captura das 14h</span><h3>Chelsea vence o Liverpool por 3 a 0; Estêvão entra no fim e participa da vitória</h3><p>O resultado amplia a crise do Liverpool na temporada. Na mesma rodada, o Manchester United jogou com quase uma hora e meia de atraso por causa de protesto de torcedores. <a href="https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/05-12-2026/Chelsea-Liverpool.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-boxeador-morre"><span class="new-tag">novo · captura das 14h</span><h3>Boxeador de luta sem luvas morre após passar mal durante luta na Polônia</h3><p>Janusz Magdon passou mal durante o combate contra Jordy Famboum e morreu depois. A BBC não informa, na manchete, a causa médica nem se houve atendimento imediato. <a href="https://www.bbc.com/sport/articles/cmzx94w3wr1lo">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-primavera-sound-sp"><span class="new-tag">novo · captura das 14h</span><h3>Primavera Sound São Paulo começa neste sábado, com Strokes, Gorillaz e Lily Allen</h3><p>O festival abre a edição de 2026 na capital paulista. Line-up completo, horários e portões de acesso estão na reportagem do G1, não na manchete. <a href="https://g1.globo.com/pop-arte/musica/noticia/2026/12/05/primavera-sound-sao-paulo-comeca-neste-sabado-festival-tera-strokes-gorillaz-e-lily-allen.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-stallone-globo-ouro"><span class="new-tag">novo · captura das 14h</span><h3>Stallone receberá Globo de Ouro especial em homenagem à carreira</h3><p>A homenagem é da Associação de Correspondentes Estrangeiros de Hollywood, não uma indicação competitiva. A data da cerimônia não está na manchete. <a href="https://g1.globo.com/pop-arte/noticia/2026/12/05/sylvester-stallone-recebera-globo-de-ouro-especial-em-homenagem-a-sua-carreira.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-guilherme-arantes"><span class="new-tag">novo · captura das 14h</span><h3>Guilherme Arantes revisita memórias e canções em show em arena no Rio</h3><p>A crítica de Mauro Ferreira acompanha o show e o repertório. É resenha, não anúncio de turnê nova. <a href="https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/05/entre-cafes-guilherme-arantes-revolve-memorias-e-cancoes-da-luminosa-obra-em-show-em-arena-do-rio-de-janeiro.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-perdoados-trump"><span class="new-tag">novo · captura das 14h</span><h3>De Billie Holiday a condenados por tráfico e sonegação: a lista de perdoados por Trump</h3><p>O blog de Sandra Cohen reúne os perdões concedidos, incluindo o póstumo à cantora. O perdão presidencial não anula o processo nem apaga o registro histórico. <a href="https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/05/de-billie-holiday-a-condenados-por-trafico-sonegacao-fiscal-e-crimes-ambientais-a-extensa-lista-de-perdoados-por-trump.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Duas ligações entre as pautas de hoje e decisões anteriores. Datas absolutas, mecanismo e evidência contrária em cada item; relação sem fonte não entra.</p>
+  <article class="correlation"><h3>A fumaça de Santarém: da temporada de fogo de 2019 ao El Niño recorde e à ação no STF</h3><ol class="timeline">
+<li><time datetime="11/08/2019">11/08/2019</time>O Amazonas declara emergência por causa dos incêndios; no Pará, fazendeiros anunciam o "Dia do Fogo" e os focos disparam nos dias seguintes. <a href="https://pt.wikipedia.org/wiki/Dia_do_Fogo">referência</a>.</li>
+<li><time datetime="2019">Jan–out/2019</time>O Brasil registra 161.236 focos de incêndio, 45% mais que no mesmo período de 2018, segundo o Inpe. <a href="https://pt.wikipedia.org/wiki/Dia_do_Fogo">referência</a>.</li>
+<li><time datetime="30/11/2026">30/11/2026</time>O ministro Flávio Dino determina, na ADPF 743, que estados da Amazônia e do Pantanal prestem contas das medidas de prevenção e combate ao fogo. <a href="https://g1.globo.com/am/amazonas/noticia/2026/12/05/amazonas-contesta-acusacoes-de-omissao-ao-combate-a-fumaca-no-stf-e-volta-a-apontar-incendios-no-para.ghtml">G1, 5/12</a>.</li>
+<li><time datetime="03/12/2026">03/12/2026</time>A agência de meteorologia da ONU informa que o El Niño de 2026 é o mais intenso desde o início dos registros e deve durar até março de 2027. <a href="https://g1.globo.com/meio-ambiente/noticia/2026/12/03/el-nino-mais-forte-marco-2027-onu.ghtml">G1, 3/12</a>.</li>
+<li><time datetime="04/12/2026">04/12/2026</time>O governo do Amazonas responde ao STF, lista ações e atribui parte da fumaça de Manaus aos incêndios do Pará; Defensorias pedem providências à PGR. <a href="https://g1.globo.com/am/amazonas/noticia/2026/12/05/amazonas-contesta-acusacoes-de-omissao-ao-combate-a-fumaca-no-stf-e-volta-a-apontar-incendios-no-para.ghtml">G1, 5/12</a>.</li>
+<li><time datetime="05/12/2026">05/12/2026</time>Santarém passa de 400 intoxicados, com 42 atendimentos em 24 horas; o Pará soma 39.498 focos em 2026 e 741 nos primeiros dias de dezembro. <a href="https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/05/santarem-ja-tem-mais-de-400-pessoas-intoxicadas-por-fumaca-de-queimadas-que-encobre-a-cidade-ha-40-dias.ghtml">G1, 5/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> O El Niño reduz a chuva na Amazônia e seca a vegetação. Com material seco, uma queimada para limpar pasto ou roça se espalha e produz fumaça por semanas; em dias de pouca ventilação, ela fica presa perto do chão e vira material particulado que irrita as vias aéreas e provoca atendimentos por intoxicação — o que Santarém mede agora. A ADPF 743 é o elo institucional: transforma a prevenção de incêndios em obrigação cobrável no STF, e é por isso que o Amazonas responde por escrito e tenta dividir a responsabilidade com o Pará.</p>
+<p><strong>Evidência contrária e lacunas.</strong> Fogo na Amazônia é majoritariamente causado por ação humana — desmatamento e manejo agrícola —, e o El Niño amplifica o efeito, não o cria sozinho. O número de 400 intoxicados é contagem municipal de atendimentos, não de pessoas únicas, e não há auditoria independente dele. A atribuição da fumaça de Manaus aos incêndios do Pará é a defesa do Amazonas num processo, não conclusão de laudo. Não há, na captura, dado oficial de internações nem de mortalidade, e o inteiro teor da decisão de 30/11 não foi lido.</p></article>
+  <article class="correlation"><h3>Ministério da Segurança Pública: criado em 2018, fundido em 2019, recriado por emenda em 2026</h3><ol class="timeline">
+<li><time datetime="26/02/2018">26/02/2018</time>A medida provisória 821 cria o Ministério da Segurança Pública, com Raul Jungmann, separando-o da Justiça. <a href="https://pt.wikipedia.org/wiki/Minist%C3%A9rio_da_Seguran%C3%A7a_P%C3%BAblica_(Brasil)">referência</a>.</li>
+<li><time datetime="2019">2019</time>A pasta é fundida de volta ao Ministério da Justiça e Segurança Pública no início do governo Bolsonaro. <a href="https://pt.wikipedia.org/wiki/Minist%C3%A9rio_da_Seguran%C3%A7a_P%C3%BAblica_(Brasil)">referência</a>.</li>
+<li><time datetime="11/2026">Nov/2026</time>O Senado aprova a PEC da Segurança Pública, que cria o Susp e amplia o papel da União. <a href="https://g1.globo.com/politica/noticia/2026/11/25/lula-reune-ex-ministros-da-justica-para-discutir-nova-pasta-da-seguranca-publica.ghtml">G1, 25/11</a>.</li>
+<li><time datetime="04/12/2026">04/12/2026</time>O Congresso promulga a PEC e Lula oficializa o ministério; Alckmin é confirmado no cargo. <a href="https://valor.globo.com/politica/noticia/2026/12/04/congresso-promulga-pec-e-lula-oficializa-criacao-do-ministerio-da-seguranca-publica.ghtml">Valor, 4/12</a>.</li>
+<li><time datetime="10/12/2026">10/12/2026</time>Diplomação de Lula e Alckmin, já marcada pelo TSE. <a href="https://valor.globo.com/politica/noticia/2026/12/04/tse-fara-diplomacao-de-lula-e-alckmin-no-dia-10.ghtml">Valor, 4/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> A pasta já existiu em 2018 e foi desfeita no ano seguinte. O que muda agora é a base: ela nasce de emenda constitucional, não de medida provisória, e recebe PF, PRF e Polícia Penal. Isso desloca o centro de comando da segurança federal da Justiça para uma estrutura nova.</p>
+<p><strong>Evidência contrária e lacunas.</strong> Segurança pública é competência concorrente: a União coordena e define diretrizes, mas quem opera nas ruas são os estados. Um ministério pode ficar com orçamento e estrutura sem mudar indicador de violência no curto prazo, e o texto da MP que o estrutura não foi lido na íntegra.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Este globo reúne as localidades verificadas desta captura das 14h de 5/12. As edições anteriores, com os globos delas, estão no arquivo.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+<li><strong>Vida cotidiana:</strong> em Santarém, quem tem asma, bronquite ou criança pequena convive com ar "ruim" a "muito ruim" há 40 dias. Em São Paulo, o afastamento de fiscais dos contratos de decoração de Natal pode atrasar a montagem prevista para dezembro. Trabalhadores de telemarketing e motoristas têm novas regras de jornada a partir de 16/12.</li>
+<li><strong>Macroeconomia:</strong> o pacote fiscal ainda em negociação e a estimativa de juro neutro em 6,1% ao ano (IFI) definem o custo do crédito em 2027. As apreensões de canetas emagrecedoras, que cresceram 1.541% em um ano, indicam pressão sobre o gasto em saúde.</li>
+<li><strong>Finanças:</strong> bitcoin perto de uma "cruz da morte" e o alerta da Nvidia sobre controles financeiros pesam sobre ações de tecnologia. A Binance reserva US$ 10 milhões para proteger cripto de ameaças de IA.</li>
+<li><strong>Cenário global:</strong> o ataque com reféns no Baluchistão atinge um projeto de cobre e ouro com sócios estrangeiros; o discurso do MI6 sobre a Rússia e o teste chinês de arma a partir de satélite mostram que a disputa estratégica chegou à infraestrutura espacial.</li></ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 5 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">14h — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" style="width:min(42rem,90vw);border:1px solid #8895a8;border-radius:1rem;padding:1.5rem">
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 4/12/2026, 20h08 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência da edição: ver relatório.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": -2.44, "lng": -54.7, "name": "Santarém, Pará, Brasil", "title": "Mais de 400 intoxicados por fumaça de queimadas em 40 dias", "story": "santarem-fumaca", "color": "#ff6b6b", "size": 0.90},
+{"lat": -3.1, "lng": -60.02, "name": "Manaus, Amazonas, Brasil", "title": "Governo do Amazonas responde ao STF na ADPF 743 sobre a fumaça", "story": "santarem-fumaca", "color": "#ff6b6b", "size": 0.90},
+{"lat": -15.79, "lng": -47.88, "name": "Brasília, Brasil", "title": "Lula 4 com dois nomes confirmados; Ministério da Segurança Pública oficializado", "story": "lula4-esplanada", "color": "#ff6b6b", "size": 0.90},
+{"lat": -23.55, "lng": -46.63, "name": "São Paulo, Brasil", "title": "MP mapeia o PCC em 36 países; Nunes afasta fiscais do Natal", "story": "pcc-36-paises", "color": "#ff6b6b", "size": 0.90},
+{"lat": -22.91, "lng": -43.17, "name": "Rio de Janeiro, Brasil", "title": "Guilherme Arantes em show no Rio", "story": "guilherme-arantes", "color": "#ff6b6b", "size": 0.90},
+{"lat": 29.0, "lng": 62.4, "name": "Reko Diq, Baluchistão, Paquistão", "title": "Ataque a mina de cobre e ouro deixa cinco mortos e 46 reféns", "story": "paquistao-mina-refens", "color": "#ff6b6b", "size": 0.90},
+{"lat": 25.29, "lng": 51.53, "name": "Doha, Catar", "title": "Chefe do MI6 acusa a Rússia de sabotagem e assassinatos", "story": "mi6-russia-doha", "color": "#ff6b6b", "size": 0.90},
+{"lat": 24.45, "lng": 54.38, "name": "Abu Dhabi, Emirados Árabes", "title": "Hadjar faz a primeira pole da carreira no GP de Abu Dhabi", "story": "hadjar-pole", "color": "#ff6b6b", "size": 0.90}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div style="background:rgba(0,0,0,.8);padding:6px 10px;border-radius:6px;color:#fff;font-size:12px"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "paquistao-mina-refens", "name": "novo · captura das 14h — Cinco mortos e 46 reféns em ataque a mina de cobre e ouro no Baluchistão", "type": "news", "desc": "A Frente de Libertação do Baluchistão (BLF) reivindicou a ação no projeto de Reko Diq, um dos maiores depósitos de cobre e ouro ainda não ex", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"},
+{"id": "mi6-russia-doha", "name": "novo · captura das 14h — Chefe do MI6 acusa a Rússia de sabotagem, assassinatos e ataques cibernéticos na Europa", "type": "news", "desc": "Blaise Metreweli falou sem anúncio prévio no Fórum de Doha e disse que o risco é de \"mal-entendido, erro de cálculo e escalada\". Ao mesmo te", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/c63rgz4d957qo"},
+{"id": "machado-comboio-ataque", "name": "novo · captura das 14h — Comboio de María Corina Machado é alvo de pedradas e garrafadas no oeste da Venezuela", "type": "news", "desc": "Pedras, garrafas e outros objetos foram arremessados contra a comitiva da líder da oposição neste sábado (5), enquanto ela percorria o oeste", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/05/comboio-da-lider-da-oposicao-venezuelana-maria-corina-machado-e-alvo-de-pedradas-e-garrafadas.ghtml"},
+{"id": "fuzilamento-hasan", "name": "novo · captura das 14h — EUA executam Nidal Hasan por fuzilamento, a primeira execução militar do tipo desde 1945", "type": "news", "desc": "O ex-major matou 13 pessoas a tiros na base de Fort Hood em 2009 e será fuzilado neste sábado, na mesma base, depois de a Suprema Corte nega", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/05/pelotao-testemunhas-mesma-base-militar-como-sera-o-1o-fuzilamento-nos-eua-desde-a-2a-guerra-mundial.ghtml"},
+{"id": "china-arma-satelite", "name": "4/12 · leitura desta captura — China dispara arma a partir de satélite em teste inédito; EUA dizem analisar o caso", "type": "news", "desc": "Segundo a Reuters, o teste alarmou Washington. Questionado, Trump disse que os EUA \"testam armas no espaço\" e que \"neste momento, lideram no", "color": "#ff6b6b", "size": 6, "url": "https://valor.globo.com/mundo/noticia/2026/12/04/china-disparou-arma-a-partir-de-satelite-em-teste-espacial-inedito.ghtml"},
+{"id": "bolsonaro-alta-hospital", "name": "novo · captura das 14h — Michelle diz que Bolsonaro deixará o hospital neste sábado", "type": "news", "desc": "A informação é da ex-primeira-dama, citada pelo Valor, que mantém o corpo sob assinatura. O boletim médico não foi lido nesta captura.", "color": "#ff6b6b", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/05/michelle-diz-que-bolsonaro-est-bem-e-deixar-o-hospital-neste-sbado.ghtml"},
+{"id": "lula4-esplanada", "name": "novo · captura das 14h — Lula 4 tem dois nomes confirmados na Esplanada; o restante fica para a semana que vem", "type": "news", "desc": "Até agora estão confirmados Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na Segurança Pública, pasta recriada pela PEC promulgada nesta ", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml"},
+{"id": "pcc-36-paises", "name": "novo · captura das 14h — PCC é mapeado em 36 países, oito a mais que no levantamento anterior", "type": "news", "desc": "O novo levantamento do Ministério Público de São Paulo, obtido pelo g1 e pela GloboNews, acrescentou África do Sul, Angola, Bulgária, Etiópi", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/veja-quais-sao-os-oito-novos-paises-onde-o-pcc-foi-identificado-e-a-lista-dos-36-com-presenca-da-faccao.ghtml"},
+{"id": "ministerio-justica-policias", "name": "novo · captura das 14h — Qual será o papel do Ministério da Justiça sem as polícias?", "type": "news", "desc": "Com a criação do Ministério da Segurança Pública, PF, PRF e Polícia Penal saem da Justiça. Ex-ministros e especialistas discutem o que sobra", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/05/ministerio-justica-seguranca-publica-ministros.ghtml"},
+{"id": "pec-seguranca-promulgada", "name": "4/12 · leitura desta captura — Congresso promulga a PEC e Lula oficializa o Ministério da Segurança Pública", "type": "news", "desc": "A medida provisória que estrutura o órgão prevê que a pasta comande PF, PRF e Polícia Penal, além da Abin, segundo a linha fina do Valor. O ", "color": "#ffcf99", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/04/congresso-promulga-pec-e-lula-oficializa-criacao-do-ministerio-da-seguranca-publica.ghtml"},
+{"id": "nunes-fiscais-natal", "name": "novo · captura das 14h — Após ação do MP, Nunes afasta fiscais dos contratos de decoração de Natal em São Paulo", "type": "news", "desc": "O Ministério Público abriu inquérito sobre os contratos, e o prefeito determinou o afastamento dos fiscais. O MP também quer ouvir o vice-pr", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/apos-inquerito-do-mp-criticas-e-memes-nunes-determina-afastamento-de-fiscais-de-contratos-de-decoracao-de-natal-em-sp.ghtml"},
+{"id": "pacote-fiscal-negociacao", "name": "novo · captura das 14h — Fazenda ainda tenta emplacar medidas estruturais em meio às negociações do pacote fiscal", "type": "news", "desc": "A equipe econômica negocia a segunda etapa do ajuste e tenta manter no texto medidas de caráter estrutural. O Valor mantém o corpo sob assin", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/05/fazenda-ainda-tenta-emplacar-medidas-estruturais-em-meio-s-negociacoes-do-pacote-fiscal.ghtml"},
+{"id": "pec-fiscal-trabuco", "name": "novo · captura das 14h · análise — Análise: a PEC fiscal vira teste de força para Trabuco no governo Lula 4", "type": "news", "desc": "O texto é análise, não decisão: lê a negociação da PEC fiscal como medida da força do futuro ministro da Fazenda junto ao Congresso antes me", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/04/analise-pec-fiscal-vira-teste-de-forca-para-trabuco-no-governo-lula-4.ghtml"},
+{"id": "ldo-orcamento", "name": "novo · captura das 14h — Planejamento propõe mudanças na LDO para adequar o Orçamento ao pacote fiscal", "type": "news", "desc": "A proposta ajusta a Lei de Diretrizes Orçamentárias ao espaço fiscal que o pacote deve abrir ou fechar. O corpo está sob assinatura.", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/04/planejamento-propoe-mudancas-na-ldo-para-adequar-orcamento-ao-pacote-fiscal.ghtml"},
+{"id": "ifi-juro-neutro", "name": "4/12 · leitura desta captura — IFI eleva a estimativa de juro neutro da economia brasileira para 6,1% ao ano", "type": "news", "desc": "A Instituição Fiscal Independente, ligada ao Senado, revisou para cima a taxa que não acelera nem segura a inflação. Isso desloca a leitura ", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/financas/noticia/2026/12/04/ifi-aumenta-estimativa-de-juro-neutro-da-economia-brasileira-para-61-pontos-percentuais-ao-ano.ghtml"},
+{"id": "canetas-apreendidas", "name": "novo · captura das 14h — Mais de 500 mil canetas emagrecedoras foram apreendidas em 2026, alta de 1.541%", "type": "news", "desc": "O volume apreendido cresce sobre 2025 em ritmo muito acima do de qualquer outro item fiscalizado. O dado é de apreensão, não de consumo: med", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/05/canetas-emagrecedoras-mais-de-500-mil-unidades-foram-apreendidas-em-2026-alta-de-1541percent-em-relacao-a-2025.ghtml"},
+{"id": "binance-cripto-ia", "name": "novo · captura das 14h — Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA", "type": "news", "desc": "A exchange destina o valor a ferramentas de defesa contra ataques que usam inteligência artificial. O anúncio é da empresa; não há, na captu", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml"},
+{"id": "ia-seguranca-internet", "name": "novo · captura das 14h — Como o avanço da IA ameaça a segurança da internet — e até que ponto isso deve preocupar", "type": "news", "desc": "O texto do G1 percorre riscos concretos e exageros do debate: modelos que ajudam a encontrar falhas também ajudam a explorá-las. É explicati", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml"},
+{"id": "nvidia-controles", "name": "novo · captura das 14h — Nvidia identifica \"deficiências relevantes\" nos controles sobre divulgação financeira", "type": "news", "desc": "A informação é do Financial Times, reproduzida pelo Valor, cujo corpo está sob assinatura. Deficiência de controle interno é declaração cont", "color": "#a3e635", "size": 6, "url": "https://valor.globo.com/empresas/noticia/2026/12/05/ft-nvidia-identifica-deficincias-relevantes-nos-controles-sobre-a-divulgao-de-informaes-financeiras.ghtml"},
+{"id": "big-techs-pl", "name": "4/12 · leitura desta captura — Câmara aprova PL que regula a concorrência de big techs; texto vai ao Senado", "type": "news", "desc": "O projeto cria obrigações especiais para grandes grupos, a serem determinadas pelo Cade. Como é projeto de lei, ainda depende do Senado para", "color": "#a3e635", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/04/camara-aprova-pl-para-regular-concorrencia-de-big-techs.ghtml"},
+{"id": "trump-huang", "name": "4/12 · leitura desta captura — Trump defende Jensen Huang um dia após o CEO da Nvidia ser interrogado no Congresso", "type": "news", "desc": "Em depoimento de quase 12 horas, Huang disse \"não me lembro\" 138 vezes e \"não sei\" 122 vezes, segundo a BBC. O apoio presidencial contrasta ", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/trump-defende-jensen-huang-um-dia-apos-ceo-da-nvidia-ser-interrogado-no-congresso-americano.ghtml"},
+{"id": "jato-guinness", "name": "novo · captura das 14h — Como é o jato executivo que entrou para o Guinness como o mais rápido do mundo", "type": "news", "desc": "O G1 descreve o avião e o recorde registrado. Velocidade homologada e condições do voo estão no texto, não na manchete.", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/inovacao/noticia/2026/12/05/como-e-o-jato-executivo-que-entrou-para-o-guinness-como-o-mais-rapido-do-mundo.ghtml"},
+{"id": "santarem-fumaca", "name": "novo · captura das 14h — Santarém passa de 400 intoxicados e completa 40 dias sob fumaça de queimadas", "type": "news", "desc": "Só na sexta-feira (4) o município registrou 42 atendimentos médicos por intoxicação em 24 horas, e monitores apontaram qualidade do ar \"ruim", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/05/santarem-ja-tem-mais-de-400-pessoas-intoxicadas-por-fumaca-de-queimadas-que-encobre-a-cidade-ha-40-dias.ghtml"},
+{"id": "semaglutida-sus", "name": "novo · captura das 14h — Pacientes de projeto que testa semaglutida no SUS perdem, em média, 4 kg em um mês", "type": "news", "desc": "O dado é de um projeto piloto do Ministério da Saúde, com acompanhamento clínico. Perda de peso média em um mês não se traduz automaticament", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/pacientes-de-projeto-do-ministerio-da-saude-que-testa-semaglutida-no-sus-perdem-em-media-4-kg-em-um-mes.ghtml"},
+{"id": "antidepressivos-classe", "name": "novo · captura das 14h — Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe", "type": "news", "desc": "O texto compara três inibidores seletivos da recaptação de serotonina, com indicações e efeitos diferentes entre si. É material explicativo,", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/sertralina-fluoxetina-e-escitalopram-o-que-diferencia-tres-antidepressivos-da-mesma-classe.ghtml"},
+{"id": "mpox-criancas", "name": "4/12 · leitura desta captura — Casos de mpox em crianças: como diferenciar dos sintomas de catapora, herpes e mão-pé-boca", "type": "news", "desc": "O G1 explica as diferenças entre quadros que se parecem. A orientação é procurar avaliação médica, não fechar diagnóstico por comparação de ", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/04/casos-de-mpox-em-criancas-como-diferenciar-sintomas-dos-de-catapora-herpes-e-doenca-mao-pe-boca.ghtml"},
+{"id": "el-nino-recorde", "name": "novo · captura das 14h — El Niño de 2026 é o mais intenso já registrado e eleva a temperatura global a nível sem precedentes", "type": "news", "desc": "A agência de meteorologia da ONU informa que as temperaturas do mar no Pacífico tropical bateram recordes nas últimas semanas. O fenômeno al", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/05/el-nino-bate-recordes-e-eleva-temperatura-global-a-nivel-sem-precedentes-saiba-o-que-esperar-para-os-proximos-meses-no-brasil.ghtml"},
+{"id": "astronauta-maratona", "name": "novo · captura das 14h — Astronauta da Nasa vai correr uma maratona de 42 km a bordo da Estação Espacial Internacional", "type": "news", "desc": "A corrida acontece em uma esteira adaptada, com cintos que prendem o corredor para compensar a ausência de gravidade. O tempo não é comparáv", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/astronauta-da-nasa-vai-correr-maratona-de-42-km-a-bordo-da-estacao-espacial-internacional.ghtml"},
+{"id": "redefinir-segundo", "name": "4/12 · leitura desta captura — Por que cientistas querem redefinir o segundo", "type": "news", "desc": "Relógios ópticos já medem o tempo com precisão que os padrões atuais não acompanham. A mudança discutida é de definição, não de duração do d", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/04/por-que-cientistas-estao-mudando-a-forma-como-medimos-o-tempo-e-querem-redefinir-o-segundo.ghtml"},
+{"id": "nasa-roda-lunar", "name": "4/12 · leitura desta captura — Ex-funcionário da Nasa rouba roda de robô lunar e tenta vendê-la no Facebook", "type": "news", "desc": "A peça é avaliada em mais de US$ 40 mil, segundo o G1. O caso é criminal e não afeta o programa lunar.", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/04/ex-funcionario-da-nasa-rouba-roda-de-robo-lunar-avaliada-em-mais-de-us-40-mil-e-tenta-vender-no-facebook.ghtml"},
+{"id": "hadjar-pole", "name": "novo · captura das 14h — Hadjar faz a primeira pole da carreira em Abu Dhabi; Bortoleto larga em 16º", "type": "news", "desc": "O francês da Red Bull marcou 1min26s956 e ficou à frente de Antonelli e Russell, da Mercedes, na última etapa da temporada. Rafael Câmara la", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/motor/formula-1/noticia/2026/12/05/gp-de-abu-dhabi-hadjar-leva-pole-inedita-bortoleto-e-16o-e-camara-18o-veja-grid.ghtml"},
+{"id": "palmeiras-final", "name": "novo · captura das 14h — Palmeiras faz último treino antes da final da Copa do Brasil, com Piquerez fora", "type": "news", "desc": "A decisão contra o Grêmio é domingo, às 16h, no Mané Garrincha, em jogo único. O lateral segue em tratamento de lesão na coxa direita e não ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/05/escalacao-do-palmeiras-piquerez-desfalca-e-time-tera-mudanca-para-enfrentar-gremio-na-copa-do-brasil.ghtml"},
+{"id": "corinthians-napoli", "name": "novo · captura das 14h — Corinthians recebe proposta do Napoli por André, de 15 milhões de euros", "type": "news", "desc": "O clube avalia a oferta pelo volante. Proposta recebida não significa transferência fechada: falta o acordo entre os clubes e com o jogador.", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/05/corinthians-recebe-proposta-do-napoli-por-andre-de-15-milhoes-de-euros.ghtml"},
+{"id": "chelsea-liverpool", "name": "novo · captura das 14h — Chelsea vence o Liverpool por 3 a 0; Estêvão entra no fim e participa da vitória", "type": "news", "desc": "O resultado amplia a crise do Liverpool na temporada. Na mesma rodada, o Manchester United jogou com quase uma hora e meia de atraso por cau", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/jogo/05-12-2026/Chelsea-Liverpool.ghtml"},
+{"id": "boxeador-morre", "name": "novo · captura das 14h — Boxeador de luta sem luvas morre após passar mal durante luta na Polônia", "type": "news", "desc": "Janusz Magdon passou mal durante o combate contra Jordy Famboum e morreu depois. A BBC não informa, na manchete, a causa médica nem se houve", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport/articles/cmzx94w3wr1lo"},
+{"id": "primavera-sound-sp", "name": "novo · captura das 14h — Primavera Sound São Paulo começa neste sábado, com Strokes, Gorillaz e Lily Allen", "type": "news", "desc": "O festival abre a edição de 2026 na capital paulista. Line-up completo, horários e portões de acesso estão na reportagem do G1, não na manch", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/05/primavera-sound-sao-paulo-comeca-neste-sabado-festival-tera-strokes-gorillaz-e-lily-allen.ghtml"},
+{"id": "stallone-globo-ouro", "name": "novo · captura das 14h — Stallone receberá Globo de Ouro especial em homenagem à carreira", "type": "news", "desc": "A homenagem é da Associação de Correspondentes Estrangeiros de Hollywood, não uma indicação competitiva. A data da cerimônia não está na man", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/noticia/2026/12/05/sylvester-stallone-recebera-globo-de-ouro-especial-em-homenagem-a-sua-carreira.ghtml"},
+{"id": "guilherme-arantes", "name": "novo · captura das 14h — Guilherme Arantes revisita memórias e canções em show em arena no Rio", "type": "news", "desc": "A crítica de Mauro Ferreira acompanha o show e o repertório. É resenha, não anúncio de turnê nova.", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/05/entre-cafes-guilherme-arantes-revolve-memorias-e-cancoes-da-luminosa-obra-em-show-em-arena-do-rio-de-janeiro.ghtml"},
+{"id": "perdoados-trump", "name": "novo · captura das 14h — De Billie Holiday a condenados por tráfico e sonegação: a lista de perdoados por Trump", "type": "news", "desc": "O blog de Sandra Cohen reúne os perdões concedidos, incluindo o póstumo à cantora. O perdão presidencial não anula o processo nem apaga o re", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/05/de-billie-holiday-a-condenados-por-trafico-sonegacao-fiscal-e-crimes-ambientais-a-extensa-lista-de-perdoados-por-trump.ghtml"},
+{"id": "dia-do-fogo-2019", "name": "11/08/2019 — Amazonas declara emergência e o Pará tem o \"Dia do Fogo\"", "type": "antecedent", "desc": "Antecedente: temporada de fogo que virou crise nacional e referência de comparação até hoje.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Dia_do_Fogo"},
+{"id": "inpe-focos-2019", "name": "2019 — Brasil soma 161.236 focos de incêndio de janeiro a outubro", "type": "antecedent", "desc": "Antecedente: a série do Inpe que permite comparar a temporada de 2026.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Dia_do_Fogo"},
+{"id": "adpf-743-2026", "name": "30/11/2026 — Dino manda estados da Amazônia prestarem contas no STF", "type": "antecedent", "desc": "Antecedente: decisão na ADPF 743 que obriga resposta sobre prevenção e combate ao fogo.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/05/amazonas-contesta-acusacoes-de-omissao-ao-combate-a-fumaca-no-stf-e-volta-a-apontar-incendios-no-para.ghtml"},
+{"id": "el-nino-2026", "name": "03/12/2026 — ONU diz que o El Niño de 2026 é o mais intenso já registrado", "type": "antecedent", "desc": "Antecedente: seca que seca a vegetação e amplia o alcance das queimadas.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/03/el-nino-mais-forte-marco-2027-onu.ghtml"},
+{"id": "ministerio-seguranca-2018", "name": "26/02/2018 — MP 821 cria o Ministério da Segurança Pública", "type": "antecedent", "desc": "Antecedente: pasta criada por medida provisória e fundida à Justiça em 2019.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Minist%C3%A9rio_da_Seguran%C3%A7a_P%C3%BAblica_(Brasil)"},
+{"id": "pec-seguranca-2026", "name": "Nov/2026 — Senado aprova a PEC da Segurança Pública", "type": "antecedent", "desc": "Antecedente: cria o Susp e amplia o papel da União antes da promulgação.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/politica/noticia/2026/11/25/lula-reune-ex-ministros-da-justica-para-discutir-nova-pasta-da-seguranca-publica.ghtml"},
+{"id": "trabuco-fazenda-2026", "name": "26/11/2026 — Trabuco é anunciado para a Fazenda", "type": "antecedent", "desc": "Antecedente: escolha que o mercado leu como sinal de controle de gastos.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/politica/noticia/2026/11/26/governo-lula-anuncia-luiz-trabuco-para-ministerio-da-fazenda.ghtml"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "paquistao-mina-refens", "label": "Editoria"},
+{"source": "mundo", "target": "mi6-russia-doha", "label": "Editoria"},
+{"source": "mundo", "target": "machado-comboio-ataque", "label": "Editoria"},
+{"source": "mundo", "target": "fuzilamento-hasan", "label": "Editoria"},
+{"source": "mundo", "target": "china-arma-satelite", "label": "Editoria"},
+{"source": "mundo", "target": "bolsonaro-alta-hospital", "label": "Editoria"},
+{"source": "politica", "target": "lula4-esplanada", "label": "Editoria"},
+{"source": "politica", "target": "pcc-36-paises", "label": "Editoria"},
+{"source": "politica", "target": "ministerio-justica-policias", "label": "Editoria"},
+{"source": "politica", "target": "pec-seguranca-promulgada", "label": "Editoria"},
+{"source": "politica", "target": "nunes-fiscais-natal", "label": "Editoria"},
+{"source": "economia", "target": "pacote-fiscal-negociacao", "label": "Editoria"},
+{"source": "economia", "target": "pec-fiscal-trabuco", "label": "Editoria"},
+{"source": "economia", "target": "ldo-orcamento", "label": "Editoria"},
+{"source": "economia", "target": "ifi-juro-neutro", "label": "Editoria"},
+{"source": "economia", "target": "canetas-apreendidas", "label": "Editoria"},
+{"source": "economia", "target": "binance-cripto-ia", "label": "Editoria"},
+{"source": "tecnologia", "target": "ia-seguranca-internet", "label": "Editoria"},
+{"source": "tecnologia", "target": "nvidia-controles", "label": "Editoria"},
+{"source": "tecnologia", "target": "big-techs-pl", "label": "Editoria"},
+{"source": "tecnologia", "target": "trump-huang", "label": "Editoria"},
+{"source": "tecnologia", "target": "jato-guinness", "label": "Editoria"},
+{"source": "saude", "target": "santarem-fumaca", "label": "Editoria"},
+{"source": "saude", "target": "semaglutida-sus", "label": "Editoria"},
+{"source": "saude", "target": "antidepressivos-classe", "label": "Editoria"},
+{"source": "saude", "target": "mpox-criancas", "label": "Editoria"},
+{"source": "ciencia", "target": "el-nino-recorde", "label": "Editoria"},
+{"source": "ciencia", "target": "astronauta-maratona", "label": "Editoria"},
+{"source": "ciencia", "target": "redefinir-segundo", "label": "Editoria"},
+{"source": "ciencia", "target": "nasa-roda-lunar", "label": "Editoria"},
+{"source": "esporte", "target": "hadjar-pole", "label": "Editoria"},
+{"source": "esporte", "target": "palmeiras-final", "label": "Editoria"},
+{"source": "esporte", "target": "corinthians-napoli", "label": "Editoria"},
+{"source": "esporte", "target": "chelsea-liverpool", "label": "Editoria"},
+{"source": "esporte", "target": "boxeador-morre", "label": "Editoria"},
+{"source": "cultura", "target": "primavera-sound-sp", "label": "Editoria"},
+{"source": "cultura", "target": "stallone-globo-ouro", "label": "Editoria"},
+{"source": "cultura", "target": "guilherme-arantes", "label": "Editoria"},
+{"source": "cultura", "target": "perdoados-trump", "label": "Editoria"},
+{"source": "santarem-fumaca", "target": "adpf-743-2026", "label": "resposta exigida pela decisão"},
+{"source": "santarem-fumaca", "target": "el-nino-2026", "label": "seca que amplia o fogo"},
+{"source": "santarem-fumaca", "target": "inpe-focos-2019", "label": "mesma série do Inpe"},
+{"source": "inpe-focos-2019", "target": "dia-do-fogo-2019", "label": "temporada de 2019"},
+{"source": "lula4-esplanada", "target": "pec-seguranca-2026", "label": "pasta criada pela PEC"},
+{"source": "pec-seguranca-promulgada", "target": "pec-seguranca-2026", "label": "promulgação"},
+{"source": "ministerio-justica-policias", "target": "ministerio-seguranca-2018", "label": "mesma pasta, outra base"},
+{"source": "pacote-fiscal-negociacao", "target": "trabuco-fazenda-2026", "label": "equipe de Trabuco"},
+{"source": "pec-fiscal-trabuco", "target": "trabuco-fazenda-2026", "label": "teste de força do ministro"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

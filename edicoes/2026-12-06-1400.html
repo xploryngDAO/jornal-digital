@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 6/12/2026, 14h: STF forma maioria de 6 a 0 para validar a Lei da Dosimetria, que pode reduzir penas do 8 de janeiro; drone dos Houthis atinge torre em Riade e a Premier League publica o documento de 958 páginas do caso Manchester City.">
+<title>Jornal Digital — Edição de 6 de dezembro de 2026, 14h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+:root{--bg:#e9eef0;--panel:#f8faf9;--line:#c7d2d5;--txt:#132d36;--mut:#49616a;--acc:#075d64;--night:#10262e;--paper:#fff;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #b25409;outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:#fff;color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:#c7e0df;font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:#b25409}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid #b25409}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:#b25409;color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:#dceaea;color:#16444a;font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:#c7e0df;font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--card,#fff);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="../assets/lavanda.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/lavanda-bridge.css">
+<script src="../assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 6/12/2026, 14h07 (Brasília) · captura entre 14h00 e 14h40 · edição das 8h de 6/12 no arquivo</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 14h de 6/12 — captura das 14h00 às 14h40, publicada em 6/12, 14h07</p>
+    <h1 id="manchete">STF fecha maioria de 6 a 0 pela Lei da Dosimetria, que pode encurtar penas do 8 de Janeiro</h1>
+    <p>O <strong>Supremo Tribunal Federal</strong> formou maioria de <strong>6 votos a 0</strong> para declarar constitucional a <strong>Lei da Dosimetria</strong> (Lei 15.402/2026), que abre caminho para reduzir as penas de <strong>Jair Bolsonaro</strong> e de outros <strong>454 condenados</strong> pelos atos de 8 de janeiro de 2023. O ministro <strong>Flávio Dino</strong> votou neste domingo (6) com o relator, Alexandre de Moraes, embora tenha apontado "grandes defeitos técnicos" na norma e ressaltado que ela "não veicula anistia". Carmen Lúcia, Luiz Fux, Edson Fachin e André Mendonça ainda podem votar até <strong>15 de dezembro</strong>, e o placar pode mudar. No mesmo domingo, um <strong>drone dos Houthis atingiu a torre Al Faisaliah</strong>, no centro de Riade, e a Premier League publicou o <strong>documento de 958 páginas</strong> que detalha a condenação do Manchester City por fraude contábil.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#politica" data-open-story="stf-dosimetria-maioria">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="2026-12-06-0800.html">Edição das 8h de 6/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Política</span><a href="#política" data-open-story="stf-dosimetria-maioria">STF fecha 6 a 0 pela Lei da Dosimetria; faltam quatro votos</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="riad-torre-drone">Drone dos Houthis atinge torre no centro de Riade</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="mancity-documento-958">Premier League publica o documento de 958 páginas do caso City</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="f1-abu-dhabi-verstappen">Verstappen vence em Abu Dhabi; Antonelli fecha o título</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="payroll-eua-novembro">Payroll: EUA fecham 6 mil vagas em novembro</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="meta-australia-menores">Meta remove 1,5 milhão de contas de menores na Austrália</a></li>
+      <li><span>Política</span><a href="#política" data-open-story="jango-50-anos">Cinquenta anos depois, o livro que acusa a ditadura pela morte de Jango</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="copa-brasil-final-16h">Grêmio e Palmeiras decidem a Copa do Brasil às 16h</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-riad-torre-drone"><span class="new-tag">novo · captura das 14h</span><h3>Torre Al Faisaliah, em Riade, é atingida por drone; Houthis reivindicam o ataque</h3><p>Repórteres da Reuters, da AFP e da AP ouviram uma forte explosão no centro de Riade e viram fumaça saindo do arranha-céu. A Reuters relata que um drone voou baixo sobre a cidade antes de colidir contra a torre, numa área comercial movimentada, e que a explosão veio acompanhada de uma bola de fogo. Segundo relatos iniciais, não há feridos. Os Houthis reivindicaram a autoria e a coalizão liderada pela Arábia Saudita confirmou o ataque; o governo saudita não comentou. O centro de Riade já havia sido atacado na quinta-feira (3), e a Arábia Saudita está em guerra com o grupo iemenita desde outubro. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/torre-faisaliah-riad-explosao.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-estonia-exercicio"><span class="new-tag">novo · captura das 14h</span><h3>Estônia faz exercício militar surpresa com reservistas em meio a tensões com a Rússia</h3><p>O governo estoniano convocou reservistas sem aviso prévio, e o ge publica vídeo da movimentação. Número de convocados, duração e local do exercício não constam na manchete lida nesta captura; o texto não foi conferido além do título e do vídeo. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/estonia-exercicio-militar-surpresa-reservistas-tensoes-russia-video.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-ira-mulheres-moto"><span class="new-tag">novo · captura das 14h</span><h3>Irã diz que mulheres podem pilotar motos — desde que usem hijab</h3><p>Teerã lançou um programa que permite a mulheres obter carteira de moto, com condições impostas pela polícia, segundo a BBC. A reportagem não detalha prazo de implementação nem fiscalização; o anúncio ocorre num país onde a obrigatoriedade do véu é tema de protestos desde 2022. <a href="https://www.bbc.com/news/articles/cm9d74128nzpo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-coreia-norte-churrascarias"><span class="new-tag">novo · captura das 14h</span><h3>O que está por trás da ascensão de churrascarias na Coreia do Norte</h3><p>Material explicativo do g1 sobre a abertura de restaurantes de churrasco no país. Não há, nesta captura, dado oficial norte-coreano, número de estabelecimentos nem confirmação independente das informações — o texto é tratado aqui como reportagem de contexto, não como estatística verificada. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-stf-dosimetria-maioria"><span class="new-tag">novo · captura das 14h</span><h3>STF forma maioria de 6 a 0 para validar a Lei da Dosimetria, que pode reduzir penas do 8 de janeiro</h3><p>O ministro Flávio Dino votou neste domingo (6) com o relator, Alexandre de Moraes, e o placar ficou em 6 a 0 pela constitucionalidade da lei. A norma reduz de um terço a dois terços as penas de crimes contra o Estado Democrático de Direito cometidos em contexto de multidão — o benefício não alcança quem exerceu liderança ou financiou os atos —, impede a soma das penas de golpe de Estado e de abolição violenta do Estado e permite progressão de regime após um sexto da pena. Pode alcançar Bolsonaro, que cumpre 27 anos e 3 meses, e outros 454 condenados. Carmen Lúcia, Fux, Fachin e Mendonça ainda podem votar até 15 de dezembro. <a href="https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pt-dosimetria-retrocesso"><span class="new-tag">novo · captura das 14h</span><h3>PT chama de "retrocesso" a validação da Lei da Dosimetria</h3><p>Em nota, o partido afirmou que "a gravidade dos ataques à democracia brasileira exige que as penas sejam proporcionais aos crimes cometidos". A legenda é uma das autoras das quatro ações que questionam a lei no STF, ao lado de ABI, PDT e da federação PSOL-Rede. <a href="https://valor.globo.com/politica/noticia/2026/12/06/presidente-do-pt-diz-que-validao-da-lei-da-dosimetria-retrocesso.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-lula-live-mercosul"><span class="new-tag">novo · captura das 14h</span><h3>Lula critica "lambe-botas" no Mercosul e chama de "asneira" fala de Macron sobre carne</h3><p>Em live ao lado do deputado André Janones, o presidente disse que países da região acham que "quem for o mais puxa-saco dos EUA vai vencer na vida" e criticou a coalizão "Escudo das Américas". Também acusou Trump de "prepotência" ao sugerir às Filipinas que comprem comida dos EUA, e disse que vai conversar com partidos aliados nesta semana para formar governo e anunciar mais nomes. Lula apareceu de chapéu e óculos escuros após cirurgias no sábado (5) — blefaroplastia e retirada de lesão de pele no braço — e afirmou estar livre de câncer de pele. <a href="https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-jango-50-anos"><span class="new-tag">novo · captura das 14h</span><h3>Cinquenta anos depois, filho de Jango defende a tese de que o ex-presidente foi envenenado</h3><p>João Goulart morreu em 6 de dezembro de 1976, em Mercedes, na Argentina, oficialmente de infarto agudo do miocárdio. O livro "As Duas Mortes de Jango", do filho João Vicente Goulart e do jornalista Alex Solnik, sustenta que ele foi assassinado por agentes do regime militar. A exumação autorizada pela Comissão Nacional da Verdade, feita em novembro de 2013, teve laudo divulgado em dezembro de 2014 e foi inconclusivo sobre envenenamento, por causa da deterioração dos restos mortais. <a href="https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-gilmar-regimento-master"><span class="new-tag">novo · captura das 14h</span><h3>Gilmar propõe mudança no regimento que pode levar o Caso Master ao plenário do STF</h3><p>A proposta altera a regra de sorteio e de prevenção de processos, o que pode deslocar para o plenário casos hoje distribuídos a um único ministro. O caso Master envolve a liquidação do banco e a prisão de Daniel Vorcaro; o efeito prático da mudança sobre esse processo não está definido na manchete lida. <a href="https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pcc-cv-lavagem"><span class="new-tag">novo · captura das 14h</span><h3>PCC e CV usam a mesma rede de lavagem de dinheiro no interior de SP e em Mato Grosso do Sul</h3><p>Investigações em cinco Estados apontam conexões financeiras entre as duas facções, e 25 suspeitos foram presos, segundo o Valor. A reportagem trata de investigação e prisão preventiva, não de condenação. <a href="https://valor.globo.com/brasil/noticia/2026/12/06/cv-e-pcc-usam-mesma-rede-de-lavagem-de-dinheiro-no-interior-de-sp-e-em-mato-grosso-do-sul.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card" id="pauta-payroll-eua-novembro"><span class="new-tag">4/12 · leitura desta captura</span><h3>EUA fecham 6 mil vagas de trabalho em novembro</h3><p>O relatório de emprego, o "payroll", mostra fechamento de postos em lazer e hospitalidade, transporte e armazenagem e governo. É o dado que explica a queda do petróleo na sexta-feira e a leitura de desaceleração americana; taxa de desemprego e salário médio não constam na manchete e no resumo lidos. <a href="https://valor.globo.com/financas/noticia/2026/12/04/eua-fecham-6-mil-vagas-de-trabalho-em-novembro.ghtml">Valor</a>.</p></article>
+    <article class="card" id="pauta-ifi-juro-neutro"><span class="new-tag">4/12 · leitura desta captura</span><h3>IFI eleva a estimativa de juro neutro da economia brasileira para 6,1% ao ano</h3><p>A Instituição Fiscal Independente, órgão do Senado, revisou para cima a taxa que não acelera nem segura a inflação. Juro neutro mais alto reduz o espaço para cortar a Selic sem pressionar preços — e encarece a dívida pública, que é justamente o gatilho da PEC em tramitação. <a href="https://valor.globo.com/financas/noticia/2026/12/04/ifi-aumenta-estimativa-de-juro-neutro-da-economia-brasileira-para-61-pontos-percentuais-ao-ano.ghtml">Valor</a>.</p></article>
+    <article class="card" id="pauta-mercado-fechamento-4"><span class="new-tag">4/12 · fechamento, leitura desta captura</span><h3>Dólar fecha a R$ 5,7078 e Ibovespa recua 0,25%, aos 170.284 pontos</h3><p>São os últimos fechamentos disponíveis: as cotações do Valor Data são de sexta-feira (4), com atraso de 15 minutos, e não há pregão neste domingo. O dólar comercial subiu 0,40% e o euro ficou em R$ 6,1819. Os números servem de referência para a abertura de segunda-feira, não como cotação de hoje. <a href="https://valor.globo.com/">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-lula-sem-corte-saude"><span class="new-tag">novo · captura das 14h</span><h3>Lula diz que não haverá corte na saúde, na educação ou em benefícios</h3><p>A declaração foi dada na mesma live, às vésperas do anúncio de novas medidas de ajuste fiscal pelo Planalto. O presidente também afirmou que um "ajuste" nas contas é necessário. Não há, na captura, lista das medidas nem valor do corte por área. <a href="https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-meta-australia-menores"><span class="new-tag">novo · captura das 14h</span><h3>Meta remove 1,5 milhão de contas de menores na Austrália após a idade mínima de 16 anos</h3><p>A Austrália foi o primeiro país a estabelecer idade mínima de 16 anos para redes sociais, em vigor desde 10 de dezembro de 2025, e pune as plataformas que não adotarem medidas razoáveis — adolescentes e pais não são multados. A Meta diz ter reforçado a identificação de menores com inteligência artificial depois que o regulador constatou que a maioria dos jovens com menos de 16 anos ainda acessava as redes. Na França, a proibição para menores de 15 anos foi parcialmente barrada em agosto de 2026 por violar a liberdade de expressão, e a União Europeia propõe banimento para menores de 13. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/06/meta-remove-mais-de-15-milhao-de-contas-de-menores-na-australia-apos-proibicao-de-redes-sociais.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-cia-caso-nvidia"><span class="new-tag">novo · captura das 14h</span><h3>Chefe da CIA fala pela primeira vez sobre o caso Nvidia e cita a lei de inteligência chinesa</h3><p>Ao comentar a situação de Alice Huang, a autoridade americana afirmou que empresas e cidadãos chineses são obrigados a compartilhar informações com Pequim. É a primeira manifestação pública do comando da CIA sobre o episódio, segundo o g1; o teor completo da fala e eventuais consequências jurídicas não estão na manchete lida. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-nvidia-controles-ft"><span class="new-tag">5/12 · leitura desta captura</span><h3>Nvidia admite deficiências relevantes nos controles sobre a divulgação financeira</h3><p>A informação é do Financial Times, reproduzida pelo Valor: a empresa identificou falhas em controles internos ligados à informação que presta ao mercado. Não há, na captura, valor a corrigir nem restatement de balanços; trata-se de deficiência de controle, não de fraude comprovada. <a href="https://valor.globo.com/empresas/noticia/2026/12/05/ft-nvidia-identifica-deficincias-relevantes-nos-controles-sobre-a-divulgacao-de-informacoes-financeiras.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-china-robos-amor"><span class="new-tag">novo · captura das 14h</span><h3>China tenta proibir que pessoas se apaixonem por robôs</h3><p>Somente a manchete foi lida nesta captura: não há confirmação do instrumento legal, do alcance nem de vigência. O texto é registrado como pauta em aberto, sem fato consumado. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card" id="pauta-hiv-america-latina"><span class="new-tag">5/12 · leitura desta captura</span><h3>A nova onda de infecções por HIV na América Latina: "baixamos a guarda"</h3><p>A reportagem trata do aumento de infecções numa região que tratava a epidemia como assunto do passado. Números por país, faixa etária e via de transmissão não foram conferidos nesta captura; o texto cita especialistas, não dados oficiais lidos aqui. <a href="https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passo-e-baixamos-a-guarda.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-semaglutida-mash-nice"><span class="new-tag">6/12 · captura das 8h</span><h3>Semaglutida é recomendada na Inglaterra para gordura grave no fígado; no SUS, decisão fica para 2027</h3><p>O Nice, órgão de avaliação tecnológica do NHS, recomendou a semaglutida para adultos com esteato-hepatite metabólica (MASH) e fibrose moderada ou avançada, sem cirrose — primeira recomendação específica para a doença, em documento preliminar. No Brasil, a Conitec adiou a análise e a incorporação no SUS ficou para 2027. A recomendação não fixa preço nem data de disponibilidade. <a href="https://g1.globo.com/saude/noticia/2026/12/06/semaglutida-ganha-nova-indicacao-como-remedio-contra-gordura-grave-no-figado-veja-cenario-no-sus-e-no-nhs.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-mieloma-aline-fanju"><span class="new-tag">5/12 · leitura desta captura</span><h3>Mieloma múltiplo: entenda o câncer diagnosticado na atriz Aline Fanju</h3><p>A atriz revelou o diagnóstico e falou do tratamento. O material explica a doença — câncer de células plasmáticas na medula óssea — e não traz prognóstico individual; a reportagem não foi lida além do título e da linha fina. <a href="https://g1.globo.com/saude/noticia/2026/12/05/mieloma-multiplo.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-bbc-health-semana"><span class="new-tag">novo · captura das 14h</span><h3>BBC Health: semana sem notícia factual nova, só bem-estar e explicação</h3><p>As matérias de saúde da BBC na captura tratam de mudanças no cérebro de mães na gravidez, cirurgia cerebral em pacientes multilíngues, ressaca, coceira de inverno e carga mental. Nenhuma delas é notícia factual nova com dado primário; a seção é registrada como lacuna de pauta dura, não preenchida com outro assunto. <a href="https://www.bbc.com/news/health">BBC Health</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card" id="pauta-tumbas-maias-guatemala"><span class="new-tag">5/12 · leitura desta captura</span><h3>Arqueólogos descobrem tumbas reais maias intactas na Guatemala</h3><p>O achado é descrito como tumbas reais não saqueadas, o que é raro na arqueologia maia. A datação, os nomes dos governantes e a instituição responsável não constam na manchete lida; não há, nesta captura, artigo científico associado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-batatas-solo-lunar"><span class="new-tag">6/12 · captura das 8h</span><h3>Batatas crescem em solo que imita o da Lua, desde que recebam matéria orgânica</h3><p>Pesquisadores da Universidade Estadual do Oregon cultivaram batatas em cinco tipos de material criados para imitar o regolito lunar e publicaram o resultado na "npj Microgravity". Sem matéria orgânica, as raízes ficaram pouco desenvolvidas e a produção caiu. O experimento é em solo simulado, não na Lua. <a href="https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-supercao-experimento"><span class="new-tag">5/12 · leitura desta captura</span><h3>O experimento que tentou criar um "supercão" — e por que fracassou</h3><p>A reportagem reconstrói uma tentativa de reproduzir características extremas em cães e o motivo do insucesso. Não há, na captura, dados de publicação científica nem instituição responsável. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/o-experimento-que-tentou-criar-um-supercao-e-por-que-fracassou.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-nobre-amazonia"><span class="new-tag">5/12 · leitura desta captura</span><h3>Carlos Nobre leva propostas para conter o ponto de não retorno da Amazônia</h3><p>Manchete do Valor sobre soluções apresentadas pelo cientista para evitar a savanização da floresta. O corpo está sob assinatura: não foram lidos números, metas nem financiamento das propostas. <a href="https://valor.globo.com/brasil/noticia/2026/12/05/cientista-carlos-nobre-traz-solues-para-conter-ponto-de-no-retorno-da-amaznia.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-mancity-documento-958"><span class="new-tag">novo · captura das 14h</span><h3>Liga publica documento de 958 páginas e diz que presidente do Manchester City sabia do financiamento disfarçado</h3><p>O documento detalha como o clube foi considerado culpado de todas as acusações de violação das regras financeiras da Premier League entre as temporadas 2009-10 e 2017-18. A comissão independente apontou "contratos falsos" com parceiros comerciais para esconder mais de £ 830 milhões em financiamento dos donos: nas três temporadas em que o City foi campeão (2011-12, 2013-14 e 2017-18), registrou £ 360 milhões em patrocínio, dos quais só £ 43 milhões eram legítimos. O clube nega irregularidades e tinha até 2 de outubro para recorrer. Sanções e desfecho do recurso não estão definidos nesta captura. <a href="https://www.bbc.co.uk/sport/football/articles/c63reg93xwzro">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-f1-abu-dhabi-verstappen"><span class="new-tag">novo · captura das 14h</span><h3>Verstappen vence em Abu Dhabi com ultrapassagem na penúltima volta; Antonelli é campeão</h3><p>Max Verstappen passou Oscar Piastri na penúltima volta e fechou a temporada com a 76ª vitória da carreira; Kimi Antonelli completou o pódio. O título já estava decidido: Antonelli, da Mercedes, confirmou o campeonato no GP da Cidade do México, com quatro corridas de antecedência, e a Mercedes levou o nono título de construtores. Gabriel Bortoleto abandonou com falha hidráulica e terminou o ano em 14º, com 15 pontos; Rafael Câmara foi 15º na corrida e 25º no campeonato. <a href="https://ge.globo.com/motor/formula-1/noticia/2026/12/06/gp-de-abu-dhabi-verstappen-passa-na-penultima-volta-e-vence-bortoleto-abandona.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-copa-brasil-final-16h"><span class="new-tag">novo · captura das 14h</span><h3>Grêmio e Palmeiras decidem a Copa do Brasil às 16h, sem Paulinho e Piquerez no Verdão</h3><p>A final em jogo único será no Mané Garrincha, em Brasília. O Palmeiras, campeão da Libertadores de 2026, terá baixas: Paulinho trata trauma na panturrilha e Piquerez tem lesão na coxa. O Grêmio escapou do rebaixamento na última rodada do Brasileirão. Renato Gaúcho tenta igualar Abel Ferreira em número de títulos da competição. <a href="https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/06/final-da-copa-do-brasil-gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-paulinho-massariol-morte"><span class="new-tag">novo · captura das 14h</span><h3>Morre Paulinho Massariol, ex-Vasco e Palmeiras, artilheiro do Brasileirão de 1978</h3><p>O ex-atacante tinha 68 anos e estava internado em hospital de Piracicaba, no interior de São Paulo. A causa da morte não consta na manchete lida. <a href="https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/06/morre-paulinho-massariol-ex-vasco-e-palmeiras-e-artilheiro-do-brasileirao-de-1978.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-premier-tottenham-arsenal"><span class="new-tag">novo · captura das 14h</span><h3>Tottenham e Arsenal fazem o clássico londrino; Sunderland bate o Newcastle com um a mais</h3><p>O Arsenal, líder da Premier League, visita o Tottenham neste domingo. Mais cedo, o Sunderland venceu o clássico contra o Newcastle, que teve um jogador expulso. Resultados e classificação não foram conferidos ao fim desta captura, com jogos em andamento. <a href="https://www.bbc.com/sport/football">BBC Sport</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-celine-dion-uk"><span class="new-tag">novo · captura das 14h</span><h3>Celine Dion anuncia os primeiros shows no Reino Unido em oito anos</h3><p>A informação é da editoria de entretenimento da BBC; datas, casas de show e preços não constam na manchete lida. A cantora havia reduzido a agenda por causa da síndrome da pessoa rígida, diagnosticada em 2022. <a href="https://www.bbc.com/news/articles/cm702lg869j1o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-primavera-sound-dia2"><span class="new-tag">novo · captura das 14h</span><h3>Primavera Sound tem segundo dia neste domingo, com Gorillaz, Yung Lean e Arca</h3><p>O primeiro dia, no sábado (5), no Autódromo de Interlagos, teve chuva e frio, com Strokes, Lily Allen e FKA Twigs. O festival não acontecia em São Paulo há dois anos. A programação de hoje vai até a madrugada, e não há, nesta captura, informação sobre atrasos ou cancelamentos. <a href="https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-david-jason-negativa"><span class="new-tag">novo · captura das 14h</span><h3>David Jason diz que alegações on-line de que seria predador sexual são "nasty and false"</h3><p>O ator de "Only Fools and Horses" se pronunciou após rumores circularem nas redes, segundo a BBC. Não há, na captura, acusação formal, inquérito ou processo; trata-se de declaração pública do ator. <a href="https://www.bbc.com/news/articles/c6x28yxye5eno">BBC</a>.</p></article>
+    <article class="card" id="pauta-trump-floresta-john-wayne"><span class="new-tag">5/12 · leitura desta captura</span><h3>Trump renomeia floresta nacional na Califórnia em homenagem a John Wayne</h3><p>A Floresta Nacional de San Bernardino passa a levar o nome do ator, e uma montanha também foi rebatizada. O nome de John Wayne havia sido retirado de um aeroporto vizinho. A medida é decisão do governo federal americano; não há, na captura, estimativa de custo nem reação oficial do estado da Califórnia. <a href="https://g1.globo.com/mundo/noticia/2026/12/05/trump-renomeia-floresta-e-manda-rebatizar-montanha-na-california-em-homenagem-a-john-wayne.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-momentos-pop-2026"><span class="new-tag">novo · captura das 14h</span><h3>Os 15 momentos de cultura pop que definiram 2026</h3><p>A lista da BBC vai de Bad Bunny a Brooklyn Beckham, passando por Taylor Swift, Wayne Rooney e Count Binface. É retrospectiva editorial, não ranking com critério métrico. <a href="https://www.bbc.com/news/articles/c6gr8814lzxeo">BBC</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Três ligações entre as pautas de hoje e decisões anteriores. Datas absolutas, mecanismo e evidência contrária em cada item; relação sem fonte não entra.</p>
+  <article class="correlation"><h3>Da Lei da Anistia de 1979 ao placar de 6 a 0: como o Brasil sempre renegociou a pena dos seus golpes</h3><ol class="timeline">
+<li><time datetime="28/08/1979">28/08/1979</time>A Lei 6.683, a Lei da Anistia, anistia crimes políticos cometidos entre 1961 e 1978 e é o marco de como a transição brasileira tratou a repressão da ditadura. <a href="https://pt.wikipedia.org/wiki/Lei_da_Anistia">Wikipedia, Lei da Anistia</a>.</li>
+<li><time datetime="29/04/2010">29/04/2010</time>O STF julga a ADPF 153 e mantém a Lei da Anistia por 7 votos a 2, recusando reinterpretação que punisse agentes da ditadura. <a href="https://pt.wikipedia.org/wiki/Lei_da_Anistia">Wikipedia, Lei da Anistia</a>.</li>
+<li><time datetime="08/01/2023">08/01/2023</time>Ataques às sedes dos três Poderes em Brasília, ponto de partida das ações penais do 8 de janeiro. <a href="https://pt.wikipedia.org/wiki/Ataques_de_8_de_janeiro">Wikipedia</a>.</li>
+<li><time datetime="2023">2023</time>O PL 2.162/2023 começa a tramitar no Congresso para alterar a dosimetria dos crimes contra o Estado Democrático de Direito. <a href="https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml">G1, 4/12/2026</a>.</li>
+<li><time datetime="2025">2025</time>Bolsonaro é condenado e passa a cumprir 27 anos e 3 meses de prisão, em novembro de 2025. <a href="https://valor.globo.com/politica/noticia/2026/12/06/veja-qual-pode-ser-o-efeito-da-lei-da-dosimetria-nas-penas-de-bolsonaro-e-condenados-no-801.ghtml">Valor, 6/12/2026</a>.</li>
+<li><time datetime="10/12/2025">10/12/2025</time>A Câmara aprova o texto que reduz penas de crimes cometidos em contexto de multidão. <a href="https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml">G1, 4/12/2026</a>.</li>
+<li><time datetime="08/01/2026">08/01/2026</time>O projeto é vetado pelo presidente Lula, e o veto é derrubado pelo Congresso. <a href="https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml">G1, 4/12/2026</a>.</li>
+<li><time datetime="08/05/2026">08/05/2026</time>A Lei 15.402/2026, a Lei da Dosimetria, é promulgada. <a href="https://www12.senado.leg.br/noticias/materias/2026/11/17/davi-e-motta-pedem-julgamento-das-acoes-da-lei-da-dosimetria">Senado</a>.</li>
+<li><time datetime="09/05/2026">09/05/2026</time>O ministro Alexandre de Moraes suspende a aplicação da lei às execuções penais de condenados do 8 de janeiro, até o julgamento de mérito. <a href="https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/">STF, 9/5/2026</a>.</li>
+<li><time datetime="04/12/2026">04/12/2026</time>Começa o julgamento no plenário virtual: Moraes, Toffoli, Gilmar Mendes e Zanin votam pela validade da lei. <a href="https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml">G1, 4/12</a> · <a href="https://valor.globo.com/politica/noticia/2026/12/04/moraes-vota-para-validar-lei-que-pode-reduzir-pena-de-bolsonaro.ghtml">Valor, 4/12</a>.</li>
+<li><time datetime="06/12/2026">06/12/2026</time>Dino vota com o relator, com ressalvas, e o placar chega a 6 a 0; faltam quatro ministros, com prazo em 15/12. <a href="https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml">G1, 6/12</a> · <a href="https://valor.globo.com/politica/noticia/2026/12/06/stf-tem-maioria-para-validar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro.ghtml">Valor, 6/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> O Supremo não está anistiando ninguém: está dizendo se uma lei que o Congresso aprovou pode ser aplicada a quem já foi condenado. O mecanismo é aritmético e tem três engrenagens — redução de um terço a dois terços para crimes praticados em multidão, fim da soma entre golpe de Estado e abolição violenta do Estado, e progressão de regime após um sexto da pena. Cada uma dessas engrenagens depende de o condenado não ser líder nem financiador, e o recálculo é feito caso a caso, pelo juízo da execução, não pela decisão do STF. Daí o número divulgado: 455 condenados podem ser alcançados, mas nenhum tem redução automática.</p>
+<p><strong>Evidência contrária e lacunas.</strong> O paralelo com 1979 tem limite claro, e o próprio relator o apontou: a lei "abranda, mas não exclui punições", ao contrário da anistia, que apaga o crime. O PT, autor de uma das ações, chama o resultado de retrocesso, e o placar ainda não é final — quatro ministros podem votar até 15/12, inclusive abrindo divergência. Também não está decidido se Bolsonaro se enquadra na exceção de liderança, o que pode esvaziar o benefício no caso dele. E a lei não trata de indulto, de soltura imediata nem de extinção de pena: quem espera ver o ex-presidente na rua nesta semana está lendo o julgamento errado.</p></article>
+  <article class="correlation"><h3>De 115 acusações a 958 páginas: por que o caso Manchester City levou sete anos para virar documento público</h3><ol class="timeline">
+<li><time datetime="2008">2008</time>O Abu Dhabi United Group compra o Manchester City, início do ciclo de investimento que a comissão examinou. <a href="https://www.bbc.co.uk/sport/football/articles/c63reg93xwzro">BBC, 29/09/2026</a>.</li>
+<li><time datetime="2009">2009</time>A Uefa cria o Fair Play Financeiro, que limita o prejuízo dos clubes e exige que receita de patrocínio seja de partes não relacionadas. <a href="https://en.wikipedia.org/wiki/UEFA_Financial_Fair_Play_Regulations">Wikipedia</a>.</li>
+<li><time datetime="14/02/2020">14/02/2020</time>A Uefa suspende o City de competições europeias por dois anos por violação das regras financeiras. <a href="https://en.wikipedia.org/wiki/Premier_League_v_Manchester_City">BBC, 14/02/2020</a>.</li>
+<li><time datetime="13/07/2020">13/07/2020</time>O Tribunal Arbitral do Esporte (CAS) anula a suspensão, por questões de prazo e de admissibilidade de provas — decisão que não absolveu o clube no mérito. <a href="https://en.wikipedia.org/wiki/Premier_League_v_Manchester_City">BBC, 13/07/2020</a>.</li>
+<li><time datetime="06/02/2023">06/02/2023</time>A Premier League apresenta 115 acusações contra o City por violações entre 2009-10 e 2017-18. <a href="https://en.wikipedia.org/wiki/Premier_League_v_Manchester_City">BBC, 06/02/2023</a>.</li>
+<li><time datetime="25/09/2026">25/09/2026</time>A comissão independente considera o clube culpado da maioria das 115 acusações. <a href="https://www.bbc.com/sport/football/articles/c63reg93xwzro">BBC, 29/09/2026</a>.</li>
+<li><time datetime="29/09/2026">29/09/2026</time>A Premier League publica a versão editada do relatório: "contratos falsos", £ 830,69 milhões em financiamento disfarçado e £ 360 milhões em patrocínio, dos quais £ 43 milhões legítimos. <a href="https://www.bbc.com/sport/football/articles/c63reg93xwzro">BBC</a>.</li>
+<li><time datetime="06/12/2026">06/12/2026</time>Vem a público o documento de 958 páginas com os detalhes, incluindo a conclusão de que o presidente do clube sabia do esquema. <a href="https://www.bbc.co.uk/sport/live/c6r7gj8z1188t">BBC Sport, cobertura ao vivo</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> A infração não é jogar melhor: é contabilizar dinheiro do dono como se fosse patrocínio de mercado. Ao inflar receita, o clube caberia no limite de prejuízo do Fair Play Financeiro e poderia gastar mais em salários do que a receita real permitia. O efeito é desigualdade esportiva financiada por balanço — e o motivo de o caso importar a quem não torce para o City: o preço do ingresso, o equilíbrio do campeonato e a credibilidade de toda regra que o futebol europeu diz aplicar.</p>
+<p><strong>Evidência contrária e lacunas.</strong> O clube nega irregularidades e o prazo de recurso terminou em 2 de outubro; o desfecho do recurso, se houve, não foi verificado nesta captura. Não há sanção definida nos textos lidos — pontos, multa, exclusão ou transfer ban seguem em aberto. E o precedente de 2020 mostra o outro lado: um caso pode morrer por questão processual, sem que o mérito seja reconhecido, o que enfraquece qualquer leitura de que a punição agora é certa.</p></article>
+  <article class="correlation"><h3>De Ascari a Antonelli: 73 anos até a Itália voltar a ter um campeão de Fórmula 1</h3><ol class="timeline">
+<li><time datetime="1950">1950</time>Giuseppe Farina vence o primeiro campeonato mundial de Fórmula 1, com a Alfa Romeo. <a href="https://en.wikipedia.org/wiki/1950_Formula_One_season">Wikipedia</a>.</li>
+<li><time datetime="1953">1953</time>Alberto Ascari conquista o bicampeonato; é o último italiano campeão mundial até 2026. <a href="https://en.wikipedia.org/wiki/Alberto_Ascari">Wikipedia, Ascari</a>.</li>
+<li><time datetime="25/08/2006">25/08/2006</time>Nasce Andrea Kimi Antonelli, em Bolonha. <a href="https://en.wikipedia.org/wiki/Kimi_Antonelli">Wikipedia</a>.</li>
+<li><time datetime="31/08/2024">31/08/2024</time>A Mercedes anuncia Antonelli para 2025, na vaga deixada por Lewis Hamilton. <a href="https://en.wikipedia.org/wiki/Kimi_Antonelli">Wikipedia</a>.</li>
+<li><time datetime="2026">2026</time>A temporada estreia o novo regulamento — unidade de potência revista, aerodinâmica ativa —, com Audi e Cadillac e 23 etapas. <a href="https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship">Wikipedia, temporada 2026</a>.</li>
+<li><time datetime="2026">2026</time>No GP da Cidade do México, Antonelli confirma o título com quatro corridas de antecedência e se torna o mais jovem campeão da história. <a href="https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship">Wikipedia</a>.</li>
+<li><time datetime="06/12/2026">06/12/2026</time>Verstappen vence a etapa final em Abu Dhabi e a Mercedes fecha o nono título de construtores. <a href="https://ge.globo.com/motor/formula-1/noticia/2026/12/06/gp-de-abu-dhabi-verstappen-passa-na-penultima-volta-e-vence-bortoleto-abandona.ghtml">ge, 6/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> Um regulamento novo zera vantagem técnica acumulada: quem acerta a unidade de potência e a aerodinâmica ativa ganha de uma vez o que levaria anos para construir. Foi assim em 2009, em 2014 e agora. Antonelli é o produto de outra mudança de época: a formação de pilotos virou pipeline industrial, com simulador, categorias de acesso e contrato de fábrica antes dos 18 anos. O resultado é o campeão mais jovem da história — e o primeiro italiano em 73 anos, num país que teve Fangio, Ascari e Farina antes de passar sete décadas sem repetir o feito.</p>
+<p><strong>Evidência contrária e lacunas.</strong> Comparar eras é tentador e enganoso: carros, pneus, calendário e sistema de pontos mudaram, e Ascari correu em outra Fórmula 1. O título foi decidido no México, não em Abu Dhabi — a vitória de Verstappen na despedida mostra que a Red Bull ainda ganha corridas e que o domínio da Mercedes é de temporada, não de passeio. E o próprio número "mais jovem da história" depende da regra de idade mínima da FIA, alterada em 2024, o que também faz parte da explicação.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Este globo reúne as localidades verificadas desta captura das 14h de 6/12. As edições anteriores, com os globos delas, estão no arquivo.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+<li><strong>Vida cotidiana:</strong> 455 condenados do 8 de janeiro podem ter pena recalculada nos próximos meses, e cada recálculo passa por audiência no juízo da execução, não por soltura automática. Neste domingo, o entorno do Mané Garrincha fecha desde a manhã para a final das 16h, e o segundo dia do Primavera Sound repete chuva e fila em Interlagos.</li>
+<li><strong>Macroeconomia:</strong> o payroll americano fechou 6 mil vagas em novembro e a IFI elevou o juro neutro brasileiro a 6,1% — dois dados que apontam para menos espaço de corte da Selic. Com a PEC fiscal mirando economia de R$ 80 bilhões em 2027, o governo precisa entregar ajuste num ano de PIB fraco: a OCDE projeta 1,8% em 2026 e 1,6% em 2027.</li>
+<li><strong>Finanças:</strong> dólar a R$ 5,7078 e Ibovespa a 170.284 pontos, fechamento de sexta-feira (4), são o ponto de partida para a abertura de segunda. Juro neutro mais alto encarece a dívida e pressiona a curva longa; no exterior, a dúvida sobre a punição ao Manchester City mexe com receita de patrocínio e avaliação de clubes.</li>
+<li><strong>Cenário global:</strong> um drone no centro de Riade, capital de um país em guerra com os Houthis desde outubro, e uma torre atingida a 700 km do estreito de Ormuz ampliam o risco de prêmio no petróleo — que já caiu 1,4% na sexta com o emprego fraco nos EUA. Na Europa, a Estônia convoca reservistas sem aviso e a Austrália se torna o laboratório mundial da idade mínima em redes sociais, com a França recuando na Justiça.</li></ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 6 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">14h — Edição (nesta capa)</a> · <a href="noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="2026-12-06-0800.html">8h — Edição</a> · <a href="noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="2026-12-05-2000.html">20h — Edição</a> · <a href="noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="2026-12-05-1400.html">14h — Edição</a> · <a href="noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="2026-12-04-2000.html">20h — Edição</a> · <a href="noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="2026-12-04-1716.html">17h — Edição</a> · <a href="noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="2026-12-03-2000.html">20h — Edição</a> · <a href="noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="2026-12-03-0800.html">8h — Edição</a> · <a href="noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="2026-12-02-1400.html">14h — Captura parcial</a> · <a href="noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="2026-12-02-0800.html">8h — Edição</a> · <a href="noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-29-2000.html">20h — Edição</a> · <a href="noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-28-0800.html">8h — Edição</a> · <a href="noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="2026-11-27-1400.html">14h — Edição</a> · <a href="noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="2026-11-27-0800.html">8h — Edição</a> · <a href="noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-26-1400.html">14h — Edição</a> · <a href="noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-25-2000.html">20h — Edição</a> · <a href="noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="2026-11-25-1400.html">14h — Edição</a> · <a href="noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="2026-11-25-0800.html">08h — Edição</a> · <a href="noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-24-2000.html">20h — Edição</a> · <a href="noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="2026-11-24-1400.html">14h — Edição</a> · <a href="noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-23-2000.html">20h — Edição</a> · <a href="noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="2026-11-23-1600.html">16h — Edição</a> · <a href="noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="2026-11-23-1400.html">14h — Edição</a> · <a href="noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="2026-11-23-0800.html">08h — Edição</a> · <a href="noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-22-2000.html">20h — Edição</a> · <a href="noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="2026-11-22-1400.html">14h — Edição</a> · <a href="noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" style="width:min(42rem,90vw);border:1px solid #8895a8;border-radius:1rem;padding:1.5rem">
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 4/12/2026, 20h08 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência da edição: ver relatório.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": 24.71, "lng": 46.68, "name": "Riade, Arábia Saudita", "title": "Drone dos Houthis atinge a torre Al Faisaliah, no centro da capital", "story": "riad-torre-drone", "color": "#ff6b6b", "size": 0.90},
+{"lat": 35.69, "lng": 51.39, "name": "Teerã, Irã", "title": "Irã permite carteira de moto para mulheres, com uso obrigatório do hijab", "story": "ira-mulheres-moto", "color": "#ff6b6b", "size": 0.90},
+{"lat": 59.44, "lng": 24.75, "name": "Tallinn, Estônia", "title": "Estônia convoca reservistas em exercício surpresa perto da Rússia", "story": "estonia-exercicio", "color": "#ff6b6b", "size": 0.90},
+{"lat": -15.79, "lng": -47.88, "name": "Brasília, Brasil", "title": "STF forma 6 a 0 pela Lei da Dosimetria, que pode reduzir penas do 8 de janeiro", "story": "stf-dosimetria-maioria", "color": "#ff6b6b", "size": 0.90},
+{"lat": -28.66, "lng": -56.0, "name": "São Borja, Brasil", "title": "Cinquenta anos da morte de João Goulart, tema de livro que sustenta envenenamento", "story": "jango-50-anos", "color": "#ff6b6b", "size": 0.90},
+{"lat": 53.48, "lng": -2.24, "name": "Manchester, Reino Unido", "title": "Premier League publica documento de 958 páginas sobre a condenação do City", "story": "mancity-documento-958", "color": "#ff6b6b", "size": 0.90},
+{"lat": 24.47, "lng": 54.6, "name": "Yas Marina, Abu Dhabi", "title": "Verstappen vence a etapa final da F1; Antonelli fecha o título", "story": "f1-abu-dhabi-verstappen", "color": "#ff6b6b", "size": 0.90},
+{"lat": 19.4, "lng": -99.09, "name": "Cidade do México, México", "title": "Antonelli confirma o título com quatro corridas de antecedência", "story": "f1-abu-dhabi-verstappen", "color": "#ff6b6b", "size": 0.90},
+{"lat": -23.7, "lng": -46.7, "name": "Interlagos, São Paulo, Brasil", "title": "Segundo dia do Primavera Sound, com Gorillaz, Yung Lean e Arca", "story": "primavera-sound-dia2", "color": "#ff6b6b", "size": 0.90},
+{"lat": -35.28, "lng": 149.13, "name": "Camberra, Austrália", "title": "Meta remove 1,5 milhão de contas de menores após a idade mínima de 16 anos", "story": "meta-australia-menores", "color": "#ff6b6b", "size": 0.90},
+{"lat": 14.63, "lng": -90.51, "name": "Cidade da Guatemala, Guatemala", "title": "Arqueólogos encontram tumbas reais maias intactas", "story": "tumbas-maias-guatemala", "color": "#ff6b6b", "size": 0.90}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div style="background:rgba(0,0,0,.8);padding:6px 10px;border-radius:6px;color:#fff;font-size:12px"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "riad-torre-drone", "name": "novo · captura das 14h — Torre Al Faisaliah, em Riade, é atingida por drone; Houthis reivindicam o ataque", "type": "news", "desc": "Repórteres da Reuters, da AFP e da AP ouviram uma forte explosão no centro de Riade e viram fumaça saindo do arranha-céu. A Reuters relata q", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/torre-faisaliah-riad-explosao.ghtml"},
+{"id": "estonia-exercicio", "name": "novo · captura das 14h — Estônia faz exercício militar surpresa com reservistas em meio a tensões com a Rússia", "type": "news", "desc": "O governo estoniano convocou reservistas sem aviso prévio, e o ge publica vídeo da movimentação. Número de convocados, duração e local do ex", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/estonia-exercicio-militar-surpresa-reservistas-tensoes-russia-video.ghtml"},
+{"id": "ira-mulheres-moto", "name": "novo · captura das 14h — Irã diz que mulheres podem pilotar motos — desde que usem hijab", "type": "news", "desc": "Teerã lançou um programa que permite a mulheres obter carteira de moto, com condições impostas pela polícia, segundo a BBC. A reportagem não", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cm9d74128nzpo"},
+{"id": "coreia-norte-churrascarias", "name": "novo · captura das 14h — O que está por trás da ascensão de churrascarias na Coreia do Norte", "type": "news", "desc": "Material explicativo do g1 sobre a abertura de restaurantes de churrasco no país. Não há, nesta captura, dado oficial norte-coreano, número ", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/o-que-esta-por-tras-da-ascensao-de-churrascarias-na-coreia-do-norte.ghtml"},
+{"id": "stf-dosimetria-maioria", "name": "novo · captura das 14h — STF forma maioria de 6 a 0 para validar a Lei da Dosimetria, que pode reduzir penas do 8 de janeiro", "type": "news", "desc": "O ministro Flávio Dino votou neste domingo (6) com o relator, Alexandre de Moraes, e o placar ficou em 6 a 0 pela constitucionalidade da lei", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml"},
+{"id": "pt-dosimetria-retrocesso", "name": "novo · captura das 14h — PT chama de \"retrocesso\" a validação da Lei da Dosimetria", "type": "news", "desc": "Em nota, o partido afirmou que \"a gravidade dos ataques à democracia brasileira exige que as penas sejam proporcionais aos crimes cometidos\"", "color": "#ffcf99", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/06/presidente-do-pt-diz-que-validao-da-lei-da-dosimetria-retrocesso.ghtml"},
+{"id": "lula-live-mercosul", "name": "novo · captura das 14h — Lula critica \"lambe-botas\" no Mercosul e chama de \"asneira\" fala de Macron sobre carne", "type": "news", "desc": "Em live ao lado do deputado André Janones, o presidente disse que países da região acham que \"quem for o mais puxa-saco dos EUA vai vencer n", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml"},
+{"id": "jango-50-anos", "name": "novo · captura das 14h — Cinquenta anos depois, filho de Jango defende a tese de que o ex-presidente foi envenenado", "type": "news", "desc": "João Goulart morreu em 6 de dezembro de 1976, em Mercedes, na Argentina, oficialmente de infarto agudo do miocárdio. O livro \"As Duas Mortes", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml"},
+{"id": "gilmar-regimento-master", "name": "novo · captura das 14h — Gilmar propõe mudança no regimento que pode levar o Caso Master ao plenário do STF", "type": "news", "desc": "A proposta altera a regra de sorteio e de prevenção de processos, o que pode deslocar para o plenário casos hoje distribuídos a um único min", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml"},
+{"id": "pcc-cv-lavagem", "name": "novo · captura das 14h — PCC e CV usam a mesma rede de lavagem de dinheiro no interior de SP e em Mato Grosso do Sul", "type": "news", "desc": "Investigações em cinco Estados apontam conexões financeiras entre as duas facções, e 25 suspeitos foram presos, segundo o Valor. A reportage", "color": "#ffcf99", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/06/cv-e-pcc-usam-mesma-rede-de-lavagem-de-dinheiro-no-interior-de-sp-e-em-mato-grosso-do-sul.ghtml"},
+{"id": "payroll-eua-novembro", "name": "4/12 · leitura desta captura — EUA fecham 6 mil vagas de trabalho em novembro", "type": "news", "desc": "O relatório de emprego, o \"payroll\", mostra fechamento de postos em lazer e hospitalidade, transporte e armazenagem e governo. É o dado que ", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/financas/noticia/2026/12/04/eua-fecham-6-mil-vagas-de-trabalho-em-novembro.ghtml"},
+{"id": "ifi-juro-neutro", "name": "4/12 · leitura desta captura — IFI eleva a estimativa de juro neutro da economia brasileira para 6,1% ao ano", "type": "news", "desc": "A Instituição Fiscal Independente, órgão do Senado, revisou para cima a taxa que não acelera nem segura a inflação. Juro neutro mais alto re", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/financas/noticia/2026/12/04/ifi-aumenta-estimativa-de-juro-neutro-da-economia-brasileira-para-61-pontos-percentuais-ao-ano.ghtml"},
+{"id": "mercado-fechamento-4", "name": "4/12 · fechamento, leitura desta captura — Dólar fecha a R$ 5,7078 e Ibovespa recua 0,25%, aos 170.284 pontos", "type": "news", "desc": "São os últimos fechamentos disponíveis: as cotações do Valor Data são de sexta-feira (4), com atraso de 15 minutos, e não há pregão neste do", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/"},
+{"id": "lula-sem-corte-saude", "name": "novo · captura das 14h — Lula diz que não haverá corte na saúde, na educação ou em benefícios", "type": "news", "desc": "A declaração foi dada na mesma live, às vésperas do anúncio de novas medidas de ajuste fiscal pelo Planalto. O presidente também afirmou que", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-nao-havera-corte-na-saude-ou-na-educacao-ou-em-beneficios.ghtml"},
+{"id": "meta-australia-menores", "name": "novo · captura das 14h — Meta remove 1,5 milhão de contas de menores na Austrália após a idade mínima de 16 anos", "type": "news", "desc": "A Austrália foi o primeiro país a estabelecer idade mínima de 16 anos para redes sociais, em vigor desde 10 de dezembro de 2025, e pune as p", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/meta-remove-mais-de-15-milhao-de-contas-de-menores-na-australia-apos-proibicao-de-redes-sociais.ghtml"},
+{"id": "cia-caso-nvidia", "name": "novo · captura das 14h — Chefe da CIA fala pela primeira vez sobre o caso Nvidia e cita a lei de inteligência chinesa", "type": "news", "desc": "Ao comentar a situação de Alice Huang, a autoridade americana afirmou que empresas e cidadãos chineses são obrigados a compartilhar informaç", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml"},
+{"id": "nvidia-controles-ft", "name": "5/12 · leitura desta captura — Nvidia admite deficiências relevantes nos controles sobre a divulgação financeira", "type": "news", "desc": "A informação é do Financial Times, reproduzida pelo Valor: a empresa identificou falhas em controles internos ligados à informação que prest", "color": "#a3e635", "size": 6, "url": "https://valor.globo.com/empresas/noticia/2026/12/05/ft-nvidia-identifica-deficincias-relevantes-nos-controles-sobre-a-divulgacao-de-informacoes-financeiras.ghtml"},
+{"id": "china-robos-amor", "name": "novo · captura das 14h — China tenta proibir que pessoas se apaixonem por robôs", "type": "news", "desc": "Somente a manchete foi lida nesta captura: não há confirmação do instrumento legal, do alcance nem de vigência. O texto é registrado como pa", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml"},
+{"id": "hiv-america-latina", "name": "5/12 · leitura desta captura — A nova onda de infecções por HIV na América Latina: \"baixamos a guarda\"", "type": "news", "desc": "A reportagem trata do aumento de infecções numa região que tratava a epidemia como assunto do passado. Números por país, faixa etária e via ", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passo-e-baixamos-a-guarda.ghtml"},
+{"id": "semaglutida-mash-nice", "name": "6/12 · captura das 8h — Semaglutida é recomendada na Inglaterra para gordura grave no fígado; no SUS, decisão fica para 2027", "type": "news", "desc": "O Nice, órgão de avaliação tecnológica do NHS, recomendou a semaglutida para adultos com esteato-hepatite metabólica (MASH) e fibrose modera", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/06/semaglutida-ganha-nova-indicacao-como-remedio-contra-gordura-grave-no-figado-veja-cenario-no-sus-e-no-nhs.ghtml"},
+{"id": "mieloma-aline-fanju", "name": "5/12 · leitura desta captura — Mieloma múltiplo: entenda o câncer diagnosticado na atriz Aline Fanju", "type": "news", "desc": "A atriz revelou o diagnóstico e falou do tratamento. O material explica a doença — câncer de células plasmáticas na medula óssea — e não tra", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/mieloma-multiplo.ghtml"},
+{"id": "bbc-health-semana", "name": "novo · captura das 14h — BBC Health: semana sem notícia factual nova, só bem-estar e explicação", "type": "news", "desc": "As matérias de saúde da BBC na captura tratam de mudanças no cérebro de mães na gravidez, cirurgia cerebral em pacientes multilíngues, ressa", "color": "#7ee2a8", "size": 6, "url": "https://www.bbc.com/news/health"},
+{"id": "tumbas-maias-guatemala", "name": "5/12 · leitura desta captura — Arqueólogos descobrem tumbas reais maias intactas na Guatemala", "type": "news", "desc": "O achado é descrito como tumbas reais não saqueadas, o que é raro na arqueologia maia. A datação, os nomes dos governantes e a instituição r", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml"},
+{"id": "batatas-solo-lunar", "name": "6/12 · captura das 8h — Batatas crescem em solo que imita o da Lua, desde que recebam matéria orgânica", "type": "news", "desc": "Pesquisadores da Universidade Estadual do Oregon cultivaram batatas em cinco tipos de material criados para imitar o regolito lunar e public", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml"},
+{"id": "supercao-experimento", "name": "5/12 · leitura desta captura — O experimento que tentou criar um \"supercão\" — e por que fracassou", "type": "news", "desc": "A reportagem reconstrói uma tentativa de reproduzir características extremas em cães e o motivo do insucesso. Não há, na captura, dados de p", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/o-experimento-que-tentou-criar-um-supercao-e-por-que-fracassou.ghtml"},
+{"id": "nobre-amazonia", "name": "5/12 · leitura desta captura — Carlos Nobre leva propostas para conter o ponto de não retorno da Amazônia", "type": "news", "desc": "Manchete do Valor sobre soluções apresentadas pelo cientista para evitar a savanização da floresta. O corpo está sob assinatura: não foram l", "color": "#61dfd3", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/05/cientista-carlos-nobre-traz-solues-para-conter-ponto-de-no-retorno-da-amaznia.ghtml"},
+{"id": "mancity-documento-958", "name": "novo · captura das 14h — Liga publica documento de 958 páginas e diz que presidente do Manchester City sabia do financiamento disfarçado", "type": "news", "desc": "O documento detalha como o clube foi considerado culpado de todas as acusações de violação das regras financeiras da Premier League entre as", "color": "#818cf8", "size": 6, "url": "https://www.bbc.co.uk/sport/football/articles/c63reg93xwzro"},
+{"id": "f1-abu-dhabi-verstappen", "name": "novo · captura das 14h — Verstappen vence em Abu Dhabi com ultrapassagem na penúltima volta; Antonelli é campeão", "type": "news", "desc": "Max Verstappen passou Oscar Piastri na penúltima volta e fechou a temporada com a 76ª vitória da carreira; Kimi Antonelli completou o pódio.", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/motor/formula-1/noticia/2026/12/06/gp-de-abu-dhabi-verstappen-passa-na-penultima-volta-e-vence-bortoleto-abandona.ghtml"},
+{"id": "copa-brasil-final-16h", "name": "novo · captura das 14h — Grêmio e Palmeiras decidem a Copa do Brasil às 16h, sem Paulinho e Piquerez no Verdão", "type": "news", "desc": "A final em jogo único será no Mané Garrincha, em Brasília. O Palmeiras, campeão da Libertadores de 2026, terá baixas: Paulinho trata trauma ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/06/final-da-copa-do-brasil-gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"},
+{"id": "paulinho-massariol-morte", "name": "novo · captura das 14h — Morre Paulinho Massariol, ex-Vasco e Palmeiras, artilheiro do Brasileirão de 1978", "type": "news", "desc": "O ex-atacante tinha 68 anos e estava internado em hospital de Piracicaba, no interior de São Paulo. A causa da morte não consta na manchete ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/sp/campinas-e-regiao/futebol/noticia/2026/12/06/morre-paulinho-massariol-ex-vasco-e-palmeiras-e-artilheiro-do-brasileirao-de-1978.ghtml"},
+{"id": "premier-tottenham-arsenal", "name": "novo · captura das 14h — Tottenham e Arsenal fazem o clássico londrino; Sunderland bate o Newcastle com um a mais", "type": "news", "desc": "O Arsenal, líder da Premier League, visita o Tottenham neste domingo. Mais cedo, o Sunderland venceu o clássico contra o Newcastle, que teve", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport/football"},
+{"id": "celine-dion-uk", "name": "novo · captura das 14h — Celine Dion anuncia os primeiros shows no Reino Unido em oito anos", "type": "news", "desc": "A informação é da editoria de entretenimento da BBC; datas, casas de show e preços não constam na manchete lida. A cantora havia reduzido a ", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/cm702lg869j1o"},
+{"id": "primavera-sound-dia2", "name": "novo · captura das 14h — Primavera Sound tem segundo dia neste domingo, com Gorillaz, Yung Lean e Arca", "type": "news", "desc": "O primeiro dia, no sábado (5), no Autódromo de Interlagos, teve chuva e frio, com Strokes, Lily Allen e FKA Twigs. O festival não acontecia ", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml"},
+{"id": "david-jason-negativa", "name": "novo · captura das 14h — David Jason diz que alegações on-line de que seria predador sexual são \"nasty and false\"", "type": "news", "desc": "O ator de \"Only Fools and Horses\" se pronunciou após rumores circularem nas redes, segundo a BBC. Não há, na captura, acusação formal, inqué", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c6x28yxye5eno"},
+{"id": "trump-floresta-john-wayne", "name": "5/12 · leitura desta captura — Trump renomeia floresta nacional na Califórnia em homenagem a John Wayne", "type": "news", "desc": "A Floresta Nacional de San Bernardino passa a levar o nome do ator, e uma montanha também foi rebatizada. O nome de John Wayne havia sido re", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/05/trump-renomeia-floresta-e-manda-rebatizar-montanha-na-california-em-homenagem-a-john-wayne.ghtml"},
+{"id": "momentos-pop-2026", "name": "novo · captura das 14h — Os 15 momentos de cultura pop que definiram 2026", "type": "news", "desc": "A lista da BBC vai de Bad Bunny a Brooklyn Beckham, passando por Taylor Swift, Wayne Rooney e Count Binface. É retrospectiva editorial, não ", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c6gr8814lzxeo"},
+{"id": "anistia-1979", "name": "28/08/1979 — Lei da Anistia anistia crimes políticos de 1961 a 1978", "type": "antecedent", "desc": "Antecedente: marco de como a transição brasileira tratou a repressão da ditadura.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Lei_da_Anistia"},
+{"id": "adpf-153-2010", "name": "29/04/2010 — STF mantém a Lei da Anistia por 7 votos a 2", "type": "antecedent", "desc": "Antecedente: decisão que recusou reinterpretar a anistia para punir agentes da ditadura.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Lei_da_Anistia"},
+{"id": "atos-8-janeiro", "name": "08/01/2023 — Ataques às sedes dos três Poderes", "type": "antecedent", "desc": "Antecedente: origem das ações penais alcançadas pela Lei da Dosimetria.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Ataques_de_8_de_janeiro"},
+{"id": "lei-15402", "name": "08/05/2026 — Promulgada a Lei 15.402/2026, a Lei da Dosimetria", "type": "antecedent", "desc": "Antecedente: norma que reduz penas em contexto de multidão e impede soma de crimes.", "color": "#61dfd3", "size": 5, "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/davi-e-motta-pedem-julgamento-das-acoes-da-lei-da-dosimetria"},
+{"id": "moraes-suspensao-2026", "name": "09/05/2026 — Moraes suspende a aplicação da lei às execuções penais", "type": "antecedent", "desc": "Antecedente: suspensão que durou seis meses e levou o caso ao plenário.", "color": "#61dfd3", "size": 5, "url": "https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/"},
+{"id": "adug-2008", "name": "2008 — Abu Dhabi United Group compra o Manchester City", "type": "antecedent", "desc": "Antecedente: início do ciclo de investimento examinado pela comissão.", "color": "#61dfd3", "size": 5, "url": "https://www.bbc.co.uk/sport/football/articles/c63reg93xwzro"},
+{"id": "ffp-2009", "name": "2009 — Uefa cria o Fair Play Financeiro", "type": "antecedent", "desc": "Antecedente: regra que limita prejuízo e exige patrocínio de partes não relacionadas.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/UEFA_Financial_Fair_Play_Regulations"},
+{"id": "cas-2020", "name": "13/07/2020 — CAS anula a suspensão europeia do City", "type": "antecedent", "desc": "Antecedente: caso que morreu por prazo e prova, sem absolvição no mérito.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Premier_League_v_Manchester_City"},
+{"id": "city-115-2023", "name": "06/02/2023 — Premier League apresenta 115 acusações contra o City", "type": "antecedent", "desc": "Antecedente: acusações sobre 2009-10 a 2017-18, julgadas em 2026.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Premier_League_v_Manchester_City"},
+{"id": "ascari-1953", "name": "1953 — Alberto Ascari é bicampeão; último italiano campeão até 2026", "type": "antecedent", "desc": "Antecedente: 73 anos sem título italiano na Fórmula 1.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Alberto_Ascari"},
+{"id": "regulamento-2026-f1", "name": "2026 — Novo regulamento da F1, com Audi e Cadillac", "type": "antecedent", "desc": "Antecedente: mudança técnica que redistribuiu a vantagem entre as equipes.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"},
+{"id": "exumacao-jango-2013", "name": "13/11/2013 — Exumação dos restos de João Goulart", "type": "antecedent", "desc": "Antecedente: laudo de dezembro de 2014 foi inconclusivo sobre envenenamento.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Goulart"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "riad-torre-drone", "label": "Editoria"},
+{"source": "mundo", "target": "estonia-exercicio", "label": "Editoria"},
+{"source": "mundo", "target": "ira-mulheres-moto", "label": "Editoria"},
+{"source": "mundo", "target": "coreia-norte-churrascarias", "label": "Editoria"},
+{"source": "politica", "target": "stf-dosimetria-maioria", "label": "Editoria"},
+{"source": "politica", "target": "pt-dosimetria-retrocesso", "label": "Editoria"},
+{"source": "politica", "target": "lula-live-mercosul", "label": "Editoria"},
+{"source": "politica", "target": "jango-50-anos", "label": "Editoria"},
+{"source": "politica", "target": "gilmar-regimento-master", "label": "Editoria"},
+{"source": "politica", "target": "pcc-cv-lavagem", "label": "Editoria"},
+{"source": "economia", "target": "payroll-eua-novembro", "label": "Editoria"},
+{"source": "economia", "target": "ifi-juro-neutro", "label": "Editoria"},
+{"source": "economia", "target": "mercado-fechamento-4", "label": "Editoria"},
+{"source": "economia", "target": "lula-sem-corte-saude", "label": "Editoria"},
+{"source": "tecnologia", "target": "meta-australia-menores", "label": "Editoria"},
+{"source": "tecnologia", "target": "cia-caso-nvidia", "label": "Editoria"},
+{"source": "tecnologia", "target": "nvidia-controles-ft", "label": "Editoria"},
+{"source": "tecnologia", "target": "china-robos-amor", "label": "Editoria"},
+{"source": "saude", "target": "hiv-america-latina", "label": "Editoria"},
+{"source": "saude", "target": "semaglutida-mash-nice", "label": "Editoria"},
+{"source": "saude", "target": "mieloma-aline-fanju", "label": "Editoria"},
+{"source": "saude", "target": "bbc-health-semana", "label": "Editoria"},
+{"source": "ciencia", "target": "tumbas-maias-guatemala", "label": "Editoria"},
+{"source": "ciencia", "target": "batatas-solo-lunar", "label": "Editoria"},
+{"source": "ciencia", "target": "supercao-experimento", "label": "Editoria"},
+{"source": "ciencia", "target": "nobre-amazonia", "label": "Editoria"},
+{"source": "esporte", "target": "mancity-documento-958", "label": "Editoria"},
+{"source": "esporte", "target": "f1-abu-dhabi-verstappen", "label": "Editoria"},
+{"source": "esporte", "target": "copa-brasil-final-16h", "label": "Editoria"},
+{"source": "esporte", "target": "paulinho-massariol-morte", "label": "Editoria"},
+{"source": "esporte", "target": "premier-tottenham-arsenal", "label": "Editoria"},
+{"source": "cultura", "target": "celine-dion-uk", "label": "Editoria"},
+{"source": "cultura", "target": "primavera-sound-dia2", "label": "Editoria"},
+{"source": "cultura", "target": "david-jason-negativa", "label": "Editoria"},
+{"source": "cultura", "target": "trump-floresta-john-wayne", "label": "Editoria"},
+{"source": "cultura", "target": "momentos-pop-2026", "label": "Editoria"},
+{"source": "stf-dosimetria-maioria", "target": "lei-15402", "label": "lei julgada pelo STF"},
+{"source": "stf-dosimetria-maioria", "target": "moraes-suspensao-2026", "label": "suspensão de maio"},
+{"source": "stf-dosimetria-maioria", "target": "atos-8-janeiro", "label": "fatos que a lei alcança"},
+{"source": "stf-dosimetria-maioria", "target": "anistia-1979", "label": "precedente de abrandamento penal"},
+{"source": "pt-dosimetria-retrocesso", "target": "adpf-153-2010", "label": "disputa sobre anistia"},
+{"source": "jango-50-anos", "target": "exumacao-jango-2013", "label": "perícia inconclusiva"},
+{"source": "mancity-documento-958", "target": "city-115-2023", "label": "acusações de 2023"},
+{"source": "mancity-documento-958", "target": "ffp-2009", "label": "regra que o esquema contornou"},
+{"source": "mancity-documento-958", "target": "cas-2020", "label": "precedente processual"},
+{"source": "mancity-documento-958", "target": "adug-2008", "label": "origem do financiamento"},
+{"source": "f1-abu-dhabi-verstappen", "target": "ascari-1953", "label": "título italiano 73 anos depois"},
+{"source": "f1-abu-dhabi-verstappen", "target": "regulamento-2026-f1", "label": "mudança técnica da temporada"},
+{"source": "payroll-eua-novembro", "target": "mercado-fechamento-4", "label": "mesma sexta de mercado"},
+{"source": "ifi-juro-neutro", "target": "lula-sem-corte-saude", "label": "restrição fiscal"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="../arquivo-dados.js" defer></script>
+<script src="../arquivo.js" defer></script>
+</body>
+</html>

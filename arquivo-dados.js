@@ -1,248 +1,472 @@
 window.pautasArquivadas = [
   {
-    "title": "EUA executam Nidal Hasan por fuzilamento, a primeira execução militar do país desde 1961",
-    "body": "O ex-major matou 13 pessoas a tiros na base de Fort Hood em 2009 e foi executado neste sábado (5) na mesma base, às 16h de Brasília, depois de a Suprema Corte negar pedidos de suspensão. O pelotão tinha 14 militares: quatro com munição real, nove com festim e um oficial no comando, segundo o Exército. Trump classificou a morte como \"ato de justiça\"; o secretário de Defesa, Pete Hegseth, queria transmissão ao vivo, vetada pelo presidente. G1 .",
+    "title": "Petroleiro pega fogo após atingir mina a leste de Ormuz, diz o Exército do Irã",
+    "body": "O comunicado, divulgado pela agência estatal ISNA, não traz o nome do navio, a bandeira, o número de tripulantes nem a extensão do incêndio, e não há informação sobre vítimas. É o quarto navio atingido em cinco dias: na terça-feira (1º), três petroleiros teriam batido em minas ao tentar deixar o estreito. O Estreito de Ormuz está fechado para a navegação normal desde 28 de fevereiro, quando EUA e Israel atacaram o Irã; o país condiciona a reabertura ao fim do bloqueio naval aos seus portos e ao fim da guerra. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
+  },
+  {
+    "title": "Drone russo atinge pessoas perto de árvore de Natal em Zaporizhzhia; cinco ficam feridos",
+    "body": "O ataque ocorreu no sábado (5), na Praça dos Artistas, ponto cultural da cidade no sudeste da Ucrânia. Entre os feridos estão uma menina de dois anos e o irmão, de menos de um ano, ambos hospitalizados. Zelensky chamou o ataque de \"vil, brutal e cínico\" e fez uma crítica velada a Trump, que chamou Putin de \"amigo\" em encontro na China em novembro. A Rússia não havia se pronunciado até o fechamento desta captura. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Israel diz ter matado o chefe da ala militar do Hamas em Gaza",
+    "body": "Segundo as Forças de Defesa de Israel, Nafiz Sabih foi alvo de uma operação conjunta do Exército e do Shin Bet na Cidade de Gaza, na madrugada deste domingo, em anúncio de Netanyahu e do ministro da Defesa, Israel Katz. É o quinto comandante da ala militar do grupo desde o início da guerra, em outubro de 2023. O Hamas ainda não confirmou a morte. BBC .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Por que países estão posicionando armas em órbita — e o risco que isso representa",
+    "body": "Material explicativo do g1 sobre a militarização do espaço: não há, nesta captura, evento novo, tratado assinado ou teste anunciado. O texto descreve o debate sobre armas antissatélite e a ausência de regras vinculantes para o órbita baixa. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Ficar ou voltar: como a crise no Paraguai afeta os planos de brasileiros que vivem no país",
+    "body": "A reportagem trata da decisão de brasileiros residentes no Paraguai diante da crise política local. O texto não fixa, na manchete, número de brasileiros no país nem mudança de regra migratória; o dado populacional não foi conferido nesta captura. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Em 2023, Trabuco disse que a dívida externa \"não é um problema\" e criticou a Selic",
+    "body": "A fala foi feita no Conselhão, no primeiro ano do terceiro mandato de Lula, quando o juro básico estava em 13,75% ao ano. Na mesma intervenção, o futuro ministro da Fazenda pediu \"paciência\" aos críticos da política fiscal e elogiou o arcabouço de Fernando Haddad. Trabuco é membro do conselho desde 2016 e voltou ao colegiado quando ele foi reativado, em 2023. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Deputado federal José Rocha é encontrado após desaparecer em trilha na Bahia",
+    "body": "O parlamentar havia desaparecido durante uma caminhada no oeste baiano, segundo a assessoria. O g1 informa o encontro; estado de saúde e circunstâncias do desaparecimento não estão na manchete lida. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Bolsonaro recebe alta após 16 dias internado em Brasília",
+    "body": "O g1 informa 16 dias de internação; o Valor, no mesmo dia, fala em 15. A divergência de contagem não foi resolvida nesta captura. Michelle Bolsonaro já havia dito, no sábado, que ele deixaria o hospital. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Camilo Santana será o relator da PEC de ajuste fiscal no Senado",
+    "body": "A informação é da manchete do Valor; o corpo da matéria está sob assinatura e não foi lido. A PEC, fechada por Lula na sexta-feira, deve começar a tramitar pelo Senado e prevê gatilhos ligados ao crescimento da dívida, com economia estimada em R$ 80 bilhões em 2027. Valor .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Seis candidatos suspeitos de ligação com o crime organizado conseguiram se eleger",
+    "body": "Das 42 candidaturas questionadas na Justiça Eleitoral, 23 foram indeferidas. As suspeitas envolvem facções como o PCC e milícias. O caso trata de suspeita e de decisão judicial eleitoral, não de condenação criminal. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "OCDE corta projeção do Brasil para 1,8% em 2026 e 1,6% em 2027",
+    "body": "Em setembro, a estimativa era de 2% e 1,9%. O relatório divulgado na sexta-feira (4) cita juros elevados, alta da inflação e os efeitos do conflito no Oriente Médio. Na quarta-feira (2), o IBGE havia informado queda de 0,4% do PIB no terceiro trimestre, na comparação com o anterior. Para 2028, a OCDE projeta 2%. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Brent fechou a US$ 90,86 o barril, quase 50% acima da mínima de 52 semanas",
+    "body": "O preço de referência do petróleo no Mar do Norte ficou entre US$ 90,14 e US$ 93,12 na sexta-feira (4) e caiu 1,4% no dia, com dados fracos de emprego nos Estados Unidos e alta dos estoques. A faixa de 52 semanas vai de US$ 58,80 a US$ 126,39 — o pico da crise de Ormuz, em março. Com o estreito fechado, o barril segue muito acima do nível anterior à guerra. OilPriceAPI .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
+    "body": "O dado mede renda do trabalho e pobreza, com base em pesquisa divulgada nesta semana. A queda é resultado de emprego e transferência de renda; a série não indica melhora de produtividade nem de qualidade do trabalho. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "Brasil passa de 47 para 61 bilionários em um ano; patrimônio supera R$ 1 trilhão",
+    "body": "O levantamento soma fortunas declaradas e valor de mercado de participações. Crescimento de patrimônio em um ano é marcado por preço de ativo e câmbio, não só por lucro novo. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "OpenAI e Anthropic dizem que suas descobertas motivaram o alerta da NSA sobre criptografia",
+    "body": "As duas empresas afirmaram, em nota conjunta, que identificaram separadamente falhas em sistemas que protegem dados sensíveis, enquanto testavam modelos de IA ainda não lançados. Não revelaram como a criptografia atual poderia ser quebrada. A NSA disse na quarta-feira que o risco \"pode ser significativo\", mas não há \"ameaça imediata e generalizada\"; oito grandes empresas pediram atualização \"o quanto antes\". BBC .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Como a Nvidia virou uma máquina de dinheiro avaliada em trilhões — e o escândalo que quase derrubou o CEO",
+    "body": "Jensen Huang deixou o comando após a revelação de casos extraconjugais, um deles com uma executiva ligada a uma empresa acusada por autoridades americanas de ligação com a inteligência chinesa, e foi reconduzido 11 dias depois, após intervenção de Trump. Em depoimento ao Senado em 3/12, disse acreditar que chips da Nvidia foram contrabandeados para a China, mas atribuiu a prática a clientes da empresa. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "China tenta proibir que pessoas se apaixonem por robôs",
+    "body": "Apenas a manchete foi lida nesta captura: não há confirmação do instrumento legal, do órgão que propôs a regra nem de vigência. O tema entra como sinal de regulação de companheiros artificiais, não como norma em vigor. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Semaglutida é recomendada na Inglaterra para gordura grave no fígado; no SUS, decisão fica para 2027",
+    "body": "O Nice, órgão que decide o que o NHS oferece, indicou a semaglutida (Wegovy, injeção semanal) para adultos com esteato-hepatite metabólica (MASH) e fibrose moderada ou avançada, sem cirrose. É a primeira recomendação do órgão especificamente para MASH, e o documento ainda é preliminar. No Brasil, a Conitec adiou a análise e a incorporação no SUS ficou para 2027. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "O gás lacrimogêneo pode ser mais perigoso para as mulheres?",
+    "body": "Material explicativo sobre diferenças de dose e resposta por peso corporal e mucosa. O estudo citado não foi conferido em fonte primária nesta captura; o texto é explicação, não recomendação médica. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Como você pode desenvolver alergias depois de adulto",
+    "body": "Explicação sobre alergias que aparecem na vida adulta, com fatores ambientais e mudanças de exposição. Material de orientação geral, sem dado novo de estudo publicado nesta captura. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "BBC Health: bem-estar no lugar de notícia factual nova",
+    "body": "As quatro matérias da editoria na captura tratam de ressaca e alimentação, coceira de inverno, o primeiro Natal sem alguém e a carga mental doméstica. Nenhuma traz dado novo de política de saúde; por isso a editoria desta edição fica sem fato inédito da BBC. BBC Health .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Batatas crescem em solo que imita o da Lua, desde que recebam matéria orgânica",
+    "body": "Pesquisadores da Universidade Estadual do Oregon cultivaram batatas em cinco tipos de material criados para imitar o regolito lunar e publicaram o resultado na \"npj Microgravity\". Sem matéria orgânica, as plantas tiveram raízes pouco desenvolvidas e produção menor. O experimento é em solo simulado, não na Lua. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Carlos Nobre leva propostas para conter o ponto de não retorno da Amazônia",
+    "body": "Manchete do Valor sobre soluções apresentadas pelo cientista para evitar a savanização da floresta. O corpo está sob assinatura: não foram lidos números, metas nem financiamento das propostas. Valor .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Ex-funcionário da Nasa é acusado de roubar roda de robô lunar de US$ 40 mil e tentar vendê-la no Facebook",
+    "body": "A peça integrava um robô de teste lunar. A acusação é da Justiça americana; não há, na captura, sentença nem defesa do acusado. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Grêmio e Palmeiras decidem a Copa do Brasil às 16h, na primeira final em jogo único",
+    "body": "A partida será no Mané Garrincha, em Brasília, com transmissão da TV Globo. O Palmeiras chega como campeão da Libertadores de 2026, com vitória por 1 a 0 sobre o Estudiantes; o Grêmio venceu o Mirassol na última rodada do Brasileirão, se beneficiou das derrotas de Inter e Botafogo e garantiu vaga na fase de grupos da Libertadores de 2027. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Hadjar faz a primeira pole da carreira em Abu Dhabi; Verstappen sai em quarto",
+    "body": "O francês marcou 1min23s956 em Yas Marina, com Antonelli e Russell nas duas Mercedes logo atrás e Verstappen apenas em quarto. A corrida que fecha a temporada de 2026 é neste domingo. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Sete seleções europeias se classificam para a Copa do Mundo feminina de 2027",
+    "body": "A lista das classificadas está no texto do ge; o sorteio e as sedes não foram conferidos nesta captura. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Popó enfrenta dois irmãos gêmeos ao mesmo tempo e nocauteia os dois no FMS 9",
+    "body": "O evento é de exibição, sem valor de ranking. A noite teve ainda duelo de sósias de Neymar e luta de mascotes. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Primavera Sound volta a São Paulo com Strokes, Lily Allen e FKA Twigs no primeiro dia",
+    "body": "O festival não acontecia há dois anos. O primeiro dia, no sábado (5), no Autódromo de Interlagos, teve chuva e frio, e passou por pop confessional, rock alternativo, country e pop experimental. A programação continua neste domingo, com Gorillaz, Yung Lean e Arca entre as principais atrações. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Marlyne Barrett, estrela de \"Chicago Med\", morre aos 48 anos",
+    "body": "A atriz interpretava a enfermeira Maggie Lockwood na série. A causa da morte não consta na manchete lida nesta captura. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Novelas paquistanesas ganham público na Índia apesar da ruptura entre os países",
+    "body": "O texto trata do consumo de ficção paquistanesa por espectadores indianos em plataformas de streaming, num contexto de relações diplomáticas rompidas. Não há dado de audiência verificado nesta captura. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Como os dicionários escolhem a palavra do ano — e por que \"slopaganda\" entrou na disputa",
+    "body": "A reportagem explica o critério das editoras: uma palavra que capture o clima do ano, não a mais usada. A lista completa das escolhas de 2026 não foi conferida nesta captura. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "EUA executam Nidal Hasan por fuzilamento, a primeira execução militar do país desde 1961",
+    "body": "O ex-major matou 13 pessoas a tiros na base de Fort Hood em 2009 e foi executado neste sábado (5) na mesma base, às 16h de Brasília, depois de a Suprema Corte negar pedidos de suspensão. O pelotão tinha 14 militares: quatro com munição real, nove com festim e um oficial no comando, segundo o Exército. Trump classificou a morte como \"ato de justiça\"; o secretário de Defesa, Pete Hegseth, queria transmissão ao vivo, vetada pelo presidente. G1 .",
+    "topic": "mundo",
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#mundo"
   },
   {
     "title": "Ataque a mina no Baluchistão mata oito pessoas, entre elas três estrangeiros",
     "body": "O governo paquistanês informou que morreram cinco paquistaneses, um australiano e dois sul-africanos no ataque ao projeto de cobre e ouro de Reko Diq; 14 ficaram feridos e sete atacantes foram mortos no resgate, com mais de mil funcionários retirados. A Frente de Libertação do Baluchistão reivindicou a ação e fala em 46 reféns. O Paquistão acusou a Índia de patrocinar a rede; Delhi nega. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#mundo"
   },
   {
     "title": "Incêndio em túnel rodoviário na China deixa 26 mortos",
     "body": "Um caminhão pegou fogo dentro do túnel de Jikeng, na província de Fujian, e o motorista desengatou a carreta em chamas e seguiu viagem, segundo a TV estatal. A fumaça prendeu veículos e pessoas; 22 morreram no local e quatro depois, no hospital. A maioria das vítimas estava em um ônibus atrás da carreta. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#mundo"
   },
   {
     "title": "Piloto é resgatado após caça americano ser derrubado no Estreito de Ormuz",
     "body": "A BBC informa o resgate do piloto; a nacionalidade, a causa da queda e as circunstâncias não estão na manchete lida nesta captura. O Estreito de Ormuz é a principal rota de escoamento de petróleo do Golfo. BBC .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#mundo"
   },
   {
     "title": "Trump renomeia floresta e manda rebatizar montanha na Califórnia em homenagem a John Wayne",
     "body": "A medida atinge áreas federais na Califórnia. O G1 não detalha, na manchete, o custo da troca de nomes nem a base legal usada pelo governo. G1 .",
     "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#mundo"
   },
   {
     "title": "Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em São Paulo",
     "body": "O Hospital Sírio-Libanês informou que os procedimentos ocorreram sem intercorrências e que o presidente volta às atividades na segunda-feira (7). A lesão é um carcinoma basocelular, o tipo mais comum de câncer de pele não melanoma — cerca de 80% dos casos no país. Lula já havia tratado lesões do tipo no couro cabeludo em maio deste ano. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#politica"
   },
   {
     "title": "Lula bate o martelo: PEC fiscal terá gatilhos ligados à dívida e corte de 30% em emendas",
     "body": "O texto deve atrelar a contenção de despesas ao crescimento da dívida pública e prever corte de 30% em emendas parlamentares e gastos administrativos, com economia estimada em R$ 80 bilhões em 2027. O anúncio está previsto para segunda-feira (7) e a tramitação deve começar pelo Senado. O Valor mantém o corpo sob assinatura; os detalhes foram lidos em manchete, linha fina e resumos independentes. Valor .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#politica"
   },
   {
     "title": "Um banqueiro na Fazenda: como Trabuco pode ajudar a reduzir o endividamento",
     "body": "A escolha de Luiz Carlos Trabuco foi recebida como sinal de atenção ao controle de gastos, mas o desafio imediato é o endividamento das famílias. O governo lançou o Desenrola 2.0 em maio e uma nova rodada perto das eleições, com expectativa de alcançar R$ 150 bilhões em dívidas. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#politica"
   },
   {
     "title": "Qual será o papel do Ministério da Justiça sem as polícias?",
     "body": "Com a criação do Ministério da Segurança Pública, PF, PRF e Polícia Penal saem da Justiça. Ex-ministros e especialistas discutem o que sobra para a pasta e onde ficam coordenação e controle. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#politica"
   },
   {
     "title": "Lula 4 tem dois nomes confirmados na Esplanada; o restante fica para a semana que vem",
     "body": "Estão confirmados Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na Segurança Pública, pasta recriada pela PEC promulgada nesta semana. G1 .",
     "topic": "politica",
-    "date": "capa vigente",
-    "url": "#politica"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#politica"
   },
   {
     "title": "Criptomoedas perdem US$ 242 bilhões em um dia após alerta dos EUA sobre criptografia",
     "body": "O bitcoin caiu 14,4% em 24 horas, a US$ 43.296, e o valor somado do mercado recuou de US$ 1,917 trilhão para US$ 1,675 trilhão. A NSA alertou que a criptografia atual pode ficar vulnerável a computadores quânticos e recomendou migrar para padrões pós-quânticos; autoridades dizem que não há ameaça imediata generalizada. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#economia"
   },
   {
     "title": "Turbulência nas ações de IA \"chegou para ficar\", diz J.P. Morgan Asset",
     "body": "A avaliação é de gestora, não um dado de mercado: lê a correção das ações de tecnologia como mudança de regime, não como ruído passageiro. O corpo do Valor está sob assinatura. Valor .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#economia"
   },
   {
     "title": "Quatro em cada dez brasileiros de 60 a 69 anos não recebiam aposentadoria ou pensão",
     "body": "O dado é de pesquisa divulgada nesta semana e mede renda previdenciária, não pobreza: parte dessas pessoas segue trabalhando. O recorte etário importa porque é a faixa que entra na regra de transição. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#economia"
   },
   {
     "title": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
     "body": "A projeção é de produção, não de preço realizado: menos animais disponíveis tende a sustentar o preço, mas câmbio e demanda externa também pesam. O g1 não fixa, na manchete, a alta esperada para o consumidor. G1 .",
     "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#economia"
   },
   {
     "title": "Alerta dos EUA e do Reino Unido manda migrar para criptografia pós-quântica até 2031",
     "body": "A NSA e o NCSC britânico orientam organizações a acelerar a troca dos padrões atuais, que computadores quânticos poderão quebrar. Oito grandes empresas de tecnologia apoiaram o alerta, segundo o g1. O risco concreto hoje é o \"colher agora, decifrar depois\": dados capturados hoje podem ser abertos no futuro. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#tecnologia"
   },
   {
     "title": "Supermercado australiano diz que dados de até 14 milhões de clientes podem ter vazado",
     "body": "A Woolworths informou que criminosos acessaram nomes, endereços, datas de nascimento e contatos. A empresa ainda investiga quantos registros foram efetivamente afetados: o número é o teto da base exposta, não a contagem confirmada de vítimas. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#tecnologia"
   },
   {
     "title": "IA da Meta pode mostrar quem não te segue de volta no Instagram",
     "body": "O recurso Muse foi liberado no Brasil na quinta-feira (3) e também acessa e-mails, eventos de agenda e informações em aplicativos parceiros, segundo o g1. É funcionalidade de produto, não mudança de privacidade anunciada pela empresa nesta captura. G1 .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#tecnologia"
   },
   {
     "title": "Câmara aprova PL que regula a concorrência de big techs; texto vai ao Senado",
     "body": "O projeto cria obrigações especiais para grandes grupos, a serem determinadas pelo Cade. Como é projeto de lei, ainda depende do Senado para valer. Valor .",
     "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#tecnologia"
   },
   {
     "title": "Pacientes de projeto que testa semaglutida no SUS perdem, em média, 4 kg em um mês",
     "body": "A primeira análise reuniu 30 pacientes de Porto Alegre que completaram 30 dias de uso; 24 perderam 3 kg ou mais e 14 perderam pelo menos 5 kg. São dados preliminares, sem grupo-controle ainda, e o estudo vai acompanhar 250 pessoas por 24 meses. A Conitec deixou o tema fora da reunião de dezembro, e a incorporação ficou para 2027. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#saude"
   },
   {
     "title": "A nova onda de infecções por HIV na América Latina: \"baixamos a guarda\"",
     "body": "A reportagem trata do recuo da prevenção como explicação para o aumento de casos. O g1 não apresenta, na manchete, a série de casos por país nesta captura; o número citado no texto não foi conferido em fonte primária aqui. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#saude"
   },
   {
     "title": "Mieloma múltiplo: entenda o câncer diagnosticado na atriz Aline Fanju",
     "body": "O texto explica a doença a partir do caso da atriz, que falou em \"prognóstico muito bom\". Explicação sobre um tipo de câncer não é indicação de tratamento para outros pacientes. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#saude"
   },
   {
     "title": "Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe",
     "body": "O texto compara três inibidores seletivos da recaptação de serotonina, com indicações e efeitos diferentes entre si. É material explicativo, não recomendação de troca de medicação. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#saude"
   },
   {
     "title": "Arqueólogos acham duas tumbas reais maias intactas na Guatemala",
     "body": "As câmaras ficam sob um palácio em La Honradez, em Petén, e foram datadas entre 300 e 400 d.C. Dentro havia um pingente de jade com o deus da chuva Chaak, colar de conchas e 13 vasos; perto, uma fossa ritual com restos de pelo menos 90 pessoas. As inscrições identificam o governante K'inich Chan K'awiil e laços com Tikal. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#ciencia"
   },
   {
     "title": "O experimento que tentou criar um \"supercão\" — e por que fracassou",
     "body": "O texto reconstrói uma tentativa de melhoramento genético canino e o que deu errado. É história de ciência, sem resultado novo publicado nesta captura. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#ciencia"
   },
   {
     "title": "Astronauta da Nasa vai correr uma maratona de 42 km a bordo da Estação Espacial Internacional",
     "body": "A corrida acontece em esteira adaptada, com cintos que prendem o corredor para compensar a ausência de gravidade. O tempo não é comparável ao de uma prova em solo. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#ciencia"
   },
   {
     "title": "Por que cientistas querem redefinir o segundo",
     "body": "Relógios ópticos já medem o tempo com precisão que os padrões atuais não acompanham. A mudança discutida é de definição, não de duração do dia. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#ciencia"
   },
   {
     "title": "Palmeiras chega a Brasília com elenco completo para a final contra o Grêmio",
     "body": "A decisão da Copa do Brasil é domingo (6), às 16h, no Mané Garrincha, em jogo único. Piquerez segue fora, em tratamento de lesão na coxa direita. Cerca de cem torcedores esperaram o time no hotel. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#esporte"
   },
   {
     "title": "Palmeiras anuncia empresa de inteligência artificial como nova patrocinadora máster",
     "body": "O anúncio é do clube. Valor do contrato, prazo e o que a empresa passa a explorar comercialmente não estão na manchete lida. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#esporte"
   },
   {
     "title": "Procuradoria do STJD opina por não denunciar o caso Grêmio x Mirassol",
     "body": "A manifestação responde a pedido do Botafogo. Parecer da Procuradoria não encerra o caso: quem decide é o tribunal, e o pedido de inquérito pode seguir por outro caminho. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#esporte"
   },
   {
     "title": "Róger Guedes se revolta ao ser impedido de bater pênalti e pede substituição",
     "body": "O episódio ocorreu em partida deste sábado e virou vídeo. O ge relata a reação do jogador; a versão do técnico e do clube não está na captura. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#esporte"
   },
   {
     "title": "Monaco de Filipe Luís vence a terceira seguida e espanta a instabilidade",
     "body": "O time brasileiro treinado por Filipe Luís emendou três vitórias. O ge publica os gols; a posição na tabela não está na manchete. ge .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#esporte"
   },
   {
     "title": "Trump concede perdão póstumo a Billie Holiday, 67 anos após a morte da cantora",
     "body": "O perdão é para a condenação por posse de entorpecentes de 1947, que rendeu pena de um ano e um dia. É simbólico: o Departamento de Justiça normalmente não processa pedidos póstumos. Holiday morreu em 1959, aos 44 anos, e ganhou quatro Grammys depois da morte. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#cultura"
   },
   {
     "title": "Celine Dion anuncia os primeiros shows no Reino Unido em oito anos",
     "body": "A cantora volta a se apresentar no país depois de oito anos. Datas, locais e preços não estão na manchete lida; a BBC não informa se há novas músicas no repertório. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#cultura"
   },
   {
     "title": "Chefe da BBC alerta para \"risco real\" à mídia britânica com a decisão sobre a licença de TV",
     "body": "A declaração ocorre às vésperas da definição sobre estender a taxa de TV aos serviços de streaming. É declaração de dirigente em disputa regulatória, não decisão do governo. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#cultura"
   },
   {
     "title": "David Jason diz que acusações online de ser predador sexual são \"nojentas e falsas\"",
     "body": "O ator nega as alegações que circulam na internet. A BBC relata a declaração; não há, na captura, processo judicial ou apuração independente concluída. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "05/12/2026 às 20:00",
+    "url": "edicoes/2026-12-05-2000.html#cultura"
   },
   {
     "title": "Cinco mortos e 46 reféns em ataque a mina de cobre e ouro no Baluchistão",

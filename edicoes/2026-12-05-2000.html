@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 5/12/2026, 20h: EUA executam Nidal Hasan por fuzilamento, a primeira execução militar desde 1961; criptomoedas perdem US$ 242 bilhões, Lula opera a pele e a PEC fiscal fica para segunda.">
+<title>Jornal Digital — Edição de 5 de dezembro de 2026, 20h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1"></script>
+<style>
+:root{--bg:#e9eef0;--panel:#f8faf9;--line:#c7d2d5;--txt:#132d36;--mut:#49616a;--acc:#075d64;--night:#10262e;--paper:#fff;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #b25409;outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:#fff;color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:#c7e0df;font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:#b25409}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid #b25409}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:#b25409;color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:#dceaea;color:#16444a;font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:#c7e0df;font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--card,#fff);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="../assets/lavanda.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 5/12/2026, 20h06 (Brasília) · captura entre 19h55 e 20h45 · edição das 14h no arquivo</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 20h de 5/12 — captura das 19h55 às 20h45, publicada em 5/12, 20h06</p>
+    <h1 id="manchete">EUA fuzilam Nidal Hasan, a primeira execução militar do país desde 1961</h1>
+    <p>O Exército dos Estados Unidos executou neste sábado (5) o ex-major <strong>Nidal Hasan</strong>, condenado por matar 13 pessoas em Fort Hood em 2009. O pelotão tinha 14 militares — quatro com munição real, nove com festim —, e a execução ocorreu na mesma base do atentado, às 16h de Brasília. É a primeira execução militar americana desde <strong>13 de abril de 1961</strong>, quando John Arthur Bennett foi enforcado na Áustria. No mesmo dia, as <strong>criptomoedas perderam US$ 242 bilhões</strong> após alerta dos EUA sobre criptografia, Lula operou pele e pálpebras em São Paulo e o governo fechou a <strong>PEC fiscal com gatilhos ligados à dívida</strong>, a ser anunciada na segunda.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#mundo" data-open-story="fuzilamento-hasan">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-05-1400.html">Edição das 14h de 5/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="fuzilamento-hasan">Nidal Hasan é fuzilado; primeira execução militar dos EUA desde 1961</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="cripto-queda">Criptomoedas perdem US$ 242 bi após alerta sobre criptografia</a></li>
+      <li><span>Política</span><a href="#política" data-open-story="pec-fiscal-gatilhos">PEC fiscal terá gatilhos ligados à dívida e corte de 30% em emendas</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="paquistao-mina-morte">Ataque a mina no Paquistão mata oito, com três estrangeiros</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="tunel-fujian">Incêndio em túnel na China deixa 26 mortos</a></li>
+      <li><span>Política</span><a href="#política" data-open-story="lula-cirurgia">Lula opera pele e pálpebras e volta ao trabalho na segunda</a></li>
+      <li><span>Saúde</span><a href="#saúde" data-open-story="semaglutida-sus">Semaglutida no SUS: 4 kg de perda média em um mês</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="final-copa-brasil">Grêmio e Palmeiras decidem a Copa do Brasil no domingo</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-fuzilamento-hasan"><span class="new-tag">novo · captura das 20h</span><h3>EUA executam Nidal Hasan por fuzilamento, a primeira execução militar do país desde 1961</h3><p>O ex-major matou 13 pessoas a tiros na base de Fort Hood em 2009 e foi executado neste sábado (5) na mesma base, às 16h de Brasília, depois de a Suprema Corte negar pedidos de suspensão. O pelotão tinha 14 militares: quatro com munição real, nove com festim e um oficial no comando, segundo o Exército. Trump classificou a morte como "ato de justiça"; o secretário de Defesa, Pete Hegseth, queria transmissão ao vivo, vetada pelo presidente. <a href="https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-paquistao-mina-morte"><span class="new-tag">novo · captura das 20h</span><h3>Ataque a mina no Baluchistão mata oito pessoas, entre elas três estrangeiros</h3><p>O governo paquistanês informou que morreram cinco paquistaneses, um australiano e dois sul-africanos no ataque ao projeto de cobre e ouro de Reko Diq; 14 ficaram feridos e sete atacantes foram mortos no resgate, com mais de mil funcionários retirados. A Frente de Libertação do Baluchistão reivindicou a ação e fala em 46 reféns. O Paquistão acusou a Índia de patrocinar a rede; Delhi nega. <a href="https://www.bbc.com/news/articles/cm782xw1dw56o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-tunel-fujian"><span class="new-tag">novo · captura das 20h</span><h3>Incêndio em túnel rodoviário na China deixa 26 mortos</h3><p>Um caminhão pegou fogo dentro do túnel de Jikeng, na província de Fujian, e o motorista desengatou a carreta em chamas e seguiu viagem, segundo a TV estatal. A fumaça prendeu veículos e pessoas; 22 morreram no local e quatro depois, no hospital. A maioria das vítimas estava em um ônibus atrás da carreta. <a href="https://www.bbc.com/news/articles/cmg46g5657e6o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-hormuz-aviao"><span class="new-tag">novo · captura das 20h</span><h3>Piloto é resgatado após caça americano ser derrubado no Estreito de Ormuz</h3><p>A BBC informa o resgate do piloto; a nacionalidade, a causa da queda e as circunstâncias não estão na manchete lida nesta captura. O Estreito de Ormuz é a principal rota de escoamento de petróleo do Golfo. <a href="https://www.bbc.com/news/articles/ck868y92xjy6o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-trump-john-wayne"><span class="new-tag">novo · captura das 20h</span><h3>Trump renomeia floresta e manda rebatizar montanha na Califórnia em homenagem a John Wayne</h3><p>A medida atinge áreas federais na Califórnia. O G1 não detalha, na manchete, o custo da troca de nomes nem a base legal usada pelo governo. <a href="https://g1.globo.com/mundo/noticia/2026/12/05/trump-renomeia-floresta-e-manda-rebatizar-montanha-na-california-em-homenagem-a-john-wayne.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-lula-cirurgia"><span class="new-tag">novo · captura das 20h</span><h3>Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em São Paulo</h3><p>O Hospital Sírio-Libanês informou que os procedimentos ocorreram sem intercorrências e que o presidente volta às atividades na segunda-feira (7). A lesão é um carcinoma basocelular, o tipo mais comum de câncer de pele não melanoma — cerca de 80% dos casos no país. Lula já havia tratado lesões do tipo no couro cabeludo em maio deste ano. <a href="https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pec-fiscal-gatilhos"><span class="new-tag">novo · captura das 20h</span><h3>Lula bate o martelo: PEC fiscal terá gatilhos ligados à dívida e corte de 30% em emendas</h3><p>O texto deve atrelar a contenção de despesas ao crescimento da dívida pública e prever corte de 30% em emendas parlamentares e gastos administrativos, com economia estimada em R$ 80 bilhões em 2027. O anúncio está previsto para segunda-feira (7) e a tramitação deve começar pelo Senado. O Valor mantém o corpo sob assinatura; os detalhes foram lidos em manchete, linha fina e resumos independentes. <a href="https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-trabuco-fazenda-endividamento"><span class="new-tag">novo · captura das 20h</span><h3>Um banqueiro na Fazenda: como Trabuco pode ajudar a reduzir o endividamento</h3><p>A escolha de Luiz Carlos Trabuco foi recebida como sinal de atenção ao controle de gastos, mas o desafio imediato é o endividamento das famílias. O governo lançou o Desenrola 2.0 em maio e uma nova rodada perto das eleições, com expectativa de alcançar R$ 150 bilhões em dívidas. <a href="https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-ministerio-justica-policias"><span class="new-tag">14h · leitura desta captura</span><h3>Qual será o papel do Ministério da Justiça sem as polícias?</h3><p>Com a criação do Ministério da Segurança Pública, PF, PRF e Polícia Penal saem da Justiça. Ex-ministros e especialistas discutem o que sobra para a pasta e onde ficam coordenação e controle. <a href="https://g1.globo.com/politica/noticia/2026/12/05/ministerio-justica-seguranca-publica-ministros.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-lula4-esplanada"><span class="new-tag">14h · leitura desta captura</span><h3>Lula 4 tem dois nomes confirmados na Esplanada; o restante fica para a semana que vem</h3><p>Estão confirmados Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na Segurança Pública, pasta recriada pela PEC promulgada nesta semana. <a href="https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-cripto-queda"><span class="new-tag">novo · captura das 20h</span><h3>Criptomoedas perdem US$ 242 bilhões em um dia após alerta dos EUA sobre criptografia</h3><p>O bitcoin caiu 14,4% em 24 horas, a US$ 43.296, e o valor somado do mercado recuou de US$ 1,917 trilhão para US$ 1,675 trilhão. A NSA alertou que a criptografia atual pode ficar vulnerável a computadores quânticos e recomendou migrar para padrões pós-quânticos; autoridades dizem que não há ameaça imediata generalizada. <a href="https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-jp-morgan-ia"><span class="new-tag">novo · captura das 20h</span><h3>Turbulência nas ações de IA "chegou para ficar", diz J.P. Morgan Asset</h3><p>A avaliação é de gestora, não um dado de mercado: lê a correção das ações de tecnologia como mudança de regime, não como ruído passageiro. O corpo do Valor está sob assinatura. <a href="https://valor.globo.com/financas/intraday/post/2026/12/turbulencia-nas-acoes-de-ia-chegou-para-ficar-afirma-jp-morgan-asset.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-idosos-aposentadoria"><span class="new-tag">novo · captura das 20h</span><h3>Quatro em cada dez brasileiros de 60 a 69 anos não recebiam aposentadoria ou pensão</h3><p>O dado é de pesquisa divulgada nesta semana e mede renda previdenciária, não pobreza: parte dessas pessoas segue trabalhando. O recorte etário importa porque é a faixa que entra na regra de transição. <a href="https://g1.globo.com/economia/noticia/2026/12/04/quase-metade-dos-brasileiros-de-60-a-69-anos-nao-recebe-aposentadoria-ou-pensao.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-carne-boi"><span class="new-tag">novo · captura das 20h</span><h3>Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027</h3><p>A projeção é de produção, não de preço realizado: menos animais disponíveis tende a sustentar o preço, mas câmbio e demanda externa também pesam. O g1 não fixa, na manchete, a alta esperada para o consumidor. <a href="https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-ia-criptografia-nsa"><span class="new-tag">novo · captura das 20h</span><h3>Alerta dos EUA e do Reino Unido manda migrar para criptografia pós-quântica até 2031</h3><p>A NSA e o NCSC britânico orientam organizações a acelerar a troca dos padrões atuais, que computadores quânticos poderão quebrar. Oito grandes empresas de tecnologia apoiaram o alerta, segundo o g1. O risco concreto hoje é o "colher agora, decifrar depois": dados capturados hoje podem ser abertos no futuro. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-woolworths-vazamento"><span class="new-tag">novo · captura das 20h</span><h3>Supermercado australiano diz que dados de até 14 milhões de clientes podem ter vazado</h3><p>A Woolworths informou que criminosos acessaram nomes, endereços, datas de nascimento e contatos. A empresa ainda investiga quantos registros foram efetivamente afetados: o número é o teto da base exposta, não a contagem confirmada de vítimas. <a href="https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/04/australia-supermercado-ataque-hacker.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-meta-instagram-nao-segue"><span class="new-tag">novo · captura das 20h</span><h3>IA da Meta pode mostrar quem não te segue de volta no Instagram</h3><p>O recurso Muse foi liberado no Brasil na quinta-feira (3) e também acessa e-mails, eventos de agenda e informações em aplicativos parceiros, segundo o g1. É funcionalidade de produto, não mudança de privacidade anunciada pela empresa nesta captura. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-big-techs-pl"><span class="new-tag">4/12 · leitura desta captura</span><h3>Câmara aprova PL que regula a concorrência de big techs; texto vai ao Senado</h3><p>O projeto cria obrigações especiais para grandes grupos, a serem determinadas pelo Cade. Como é projeto de lei, ainda depende do Senado para valer. <a href="https://valor.globo.com/politica/noticia/2026/12/04/camara-aprova-pl-para-regular-concorrencia-de-big-techs.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-semaglutida-sus"><span class="new-tag">novo · captura das 20h</span><h3>Pacientes de projeto que testa semaglutida no SUS perdem, em média, 4 kg em um mês</h3><p>A primeira análise reuniu 30 pacientes de Porto Alegre que completaram 30 dias de uso; 24 perderam 3 kg ou mais e 14 perderam pelo menos 5 kg. São dados preliminares, sem grupo-controle ainda, e o estudo vai acompanhar 250 pessoas por 24 meses. A Conitec deixou o tema fora da reunião de dezembro, e a incorporação ficou para 2027. <a href="https://g1.globo.com/saude/noticia/2026/12/05/pacientes-de-projeto-do-ministerio-da-saude-que-testa-semaglutida-no-sus-perdem-em-media-4-kg-em-um-mes.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-hiv-america-latina"><span class="new-tag">novo · captura das 20h</span><h3>A nova onda de infecções por HIV na América Latina: "baixamos a guarda"</h3><p>A reportagem trata do recuo da prevenção como explicação para o aumento de casos. O g1 não apresenta, na manchete, a série de casos por país nesta captura; o número citado no texto não foi conferido em fonte primária aqui. <a href="https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passado-e-baixamos-a-guarda.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-mieloma-fanju"><span class="new-tag">novo · captura das 20h</span><h3>Mieloma múltiplo: entenda o câncer diagnosticado na atriz Aline Fanju</h3><p>O texto explica a doença a partir do caso da atriz, que falou em "prognóstico muito bom". Explicação sobre um tipo de câncer não é indicação de tratamento para outros pacientes. <a href="https://g1.globo.com/saude/noticia/2026/12/05/mieloma-multiplo.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-antidepressivos-classe"><span class="new-tag">14h · leitura desta captura</span><h3>Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe</h3><p>O texto compara três inibidores seletivos da recaptação de serotonina, com indicações e efeitos diferentes entre si. É material explicativo, não recomendação de troca de medicação. <a href="https://g1.globo.com/saude/noticia/2026/12/05/sertralina-fluoxetina-e-escitalopram-o-que-diferencia-tres-antidepressivos-da-mesma-classe.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-tumbas-maias"><span class="new-tag">novo · captura das 20h</span><h3>Arqueólogos acham duas tumbas reais maias intactas na Guatemala</h3><p>As câmaras ficam sob um palácio em La Honradez, em Petén, e foram datadas entre 300 e 400 d.C. Dentro havia um pingente de jade com o deus da chuva Chaak, colar de conchas e 13 vasos; perto, uma fossa ritual com restos de pelo menos 90 pessoas. As inscrições identificam o governante K'inich Chan K'awiil e laços com Tikal. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-supercao-experimento"><span class="new-tag">novo · captura das 20h</span><h3>O experimento que tentou criar um "supercão" — e por que fracassou</h3><p>O texto reconstrói uma tentativa de melhoramento genético canino e o que deu errado. É história de ciência, sem resultado novo publicado nesta captura. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/o-experimento-que-tentou-criar-um-supercao-e-por-que-fracassou.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-astronauta-maratona"><span class="new-tag">14h · leitura desta captura</span><h3>Astronauta da Nasa vai correr uma maratona de 42 km a bordo da Estação Espacial Internacional</h3><p>A corrida acontece em esteira adaptada, com cintos que prendem o corredor para compensar a ausência de gravidade. O tempo não é comparável ao de uma prova em solo. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/astronauta-da-nasa-vai-correr-maratona-de-42-km-a-bordo-da-estacao-espacial-internacional.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-redefinir-segundo"><span class="new-tag">4/12 · leitura desta captura</span><h3>Por que cientistas querem redefinir o segundo</h3><p>Relógios ópticos já medem o tempo com precisão que os padrões atuais não acompanham. A mudança discutida é de definição, não de duração do dia. <a href="https://g1.globo.com/ciencia/noticia/2026/12/04/por-que-cientistas-estao-mudando-a-forma-como-medimos-o-tempo-e-querem-redefinir-o-segundo.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-final-copa-brasil"><span class="new-tag">novo · captura das 20h</span><h3>Palmeiras chega a Brasília com elenco completo para a final contra o Grêmio</h3><p>A decisão da Copa do Brasil é domingo (6), às 16h, no Mané Garrincha, em jogo único. Piquerez segue fora, em tratamento de lesão na coxa direita. Cerca de cem torcedores esperaram o time no hotel. <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/05/palmeiras-chega-a-brasilia-com-elenco-completo-para-final-da-copa-do-brasil-veja-relacionados.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-palmeiras-patrocinio-ia"><span class="new-tag">novo · captura das 20h</span><h3>Palmeiras anuncia empresa de inteligência artificial como nova patrocinadora máster</h3><p>O anúncio é do clube. Valor do contrato, prazo e o que a empresa passa a explorar comercialmente não estão na manchete lida. <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/05/palmeiras-anuncia-empresa-de-inteligencia-artificial-como-nova-patrocinadora-master.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-botafogo-stjd"><span class="new-tag">novo · captura das 20h</span><h3>Procuradoria do STJD opina por não denunciar o caso Grêmio x Mirassol</h3><p>A manifestação responde a pedido do Botafogo. Parecer da Procuradoria não encerra o caso: quem decide é o tribunal, e o pedido de inquérito pode seguir por outro caminho. <a href="https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/05/apos-pedido-do-botafogo-procuradoria-do-stjd-opina-por-nao-oferecer-denuncia-sobre-gremio-x-mirassol.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-roger-guedes-penalti"><span class="new-tag">novo · captura das 20h</span><h3>Róger Guedes se revolta ao ser impedido de bater pênalti e pede substituição</h3><p>O episódio ocorreu em partida deste sábado e virou vídeo. O ge relata a reação do jogador; a versão do técnico e do clube não está na captura. <a href="https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/05/roger-guedes-ex-corinthians-se-revolta-por-ser-impedido-de-bater-penalti-e-pede-substituicao-veja.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-monaco-filipe-luis"><span class="new-tag">novo · captura das 20h</span><h3>Monaco de Filipe Luís vence a terceira seguida e espanta a instabilidade</h3><p>O time brasileiro treinado por Filipe Luís emendou três vitórias. O ge publica os gols; a posição na tabela não está na manchete. <a href="https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/05/monaco-de-filipe-luis-vence-a-terceira-seguida-e-espanta-a-instabilidade-veja-os-gols.ghtml">ge</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-billie-holiday-perdao"><span class="new-tag">novo · captura das 20h</span><h3>Trump concede perdão póstumo a Billie Holiday, 67 anos após a morte da cantora</h3><p>O perdão é para a condenação por posse de entorpecentes de 1947, que rendeu pena de um ano e um dia. É simbólico: o Departamento de Justiça normalmente não processa pedidos póstumos. Holiday morreu em 1959, aos 44 anos, e ganhou quatro Grammys depois da morte. <a href="https://www.bbc.com/news/articles/cje39g12rprwo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-celine-dion-uk"><span class="new-tag">novo · captura das 20h</span><h3>Celine Dion anuncia os primeiros shows no Reino Unido em oito anos</h3><p>A cantora volta a se apresentar no país depois de oito anos. Datas, locais e preços não estão na manchete lida; a BBC não informa se há novas músicas no repertório. <a href="https://www.bbc.com/news/articles/cm702lg869j1o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-bbc-licenca"><span class="new-tag">novo · captura das 20h</span><h3>Chefe da BBC alerta para "risco real" à mídia britânica com a decisão sobre a licença de TV</h3><p>A declaração ocorre às vésperas da definição sobre estender a taxa de TV aos serviços de streaming. É declaração de dirigente em disputa regulatória, não decisão do governo. <a href="https://www.bbc.com/news/articles/cm5y1526nr29o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-david-jason"><span class="new-tag">novo · captura das 20h</span><h3>David Jason diz que acusações online de ser predador sexual são "nojentas e falsas"</h3><p>O ator nega as alegações que circulam na internet. A BBC relata a declaração; não há, na captura, processo judicial ou apuração independente concluída. <a href="https://www.bbc.com/news/articles/c6x28yxye5eno">BBC</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Três ligações entre as pautas de hoje e decisões anteriores. Datas absolutas, mecanismo e evidência contrária em cada item; relação sem fonte não entra.</p>
+  <article class="correlation"><h3>De Fort Hood, em 2009, ao fuzilamento de 2026: 17 anos, 11 execuções e uma regra de 1961</h3><ol class="timeline">
+<li><time datetime="05/11/2009">05/11/2009</time>Nidal Hasan, major e psiquiatra do Exército, mata 13 pessoas e fere 32 no centro de processamento de soldados de Fort Hood, no Texas. <a href="https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting">referência</a>.</li>
+<li><time datetime="13/04/1961">13/04/1961</time>John Arthur Bennett é enforcado em Siezenheim, na Áustria, por estupro — a última execução militar dos EUA antes de Hasan, aprovada por John F. Kennedy. <a href="https://en.wikipedia.org/wiki/List_of_people_executed_by_the_United_States_military">lista do Exército</a>.</li>
+<li><time datetime="2011">2011</time>Hasan é denunciado por corte marcial por 13 homicídios dolosos e 32 tentativas, sob o Código Uniforme de Justiça Militar. <a href="https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting">referência</a>.</li>
+<li><time datetime="2013">2013</time>O tribunal militar o considera culpado em todas as acusações e o condena à morte. <a href="https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting">referência</a>.</li>
+<li><time datetime="10/2026">Out/2026</time>Trump aprova a execução por fuzilamento, método proposto pelo secretário de Defesa, Pete Hegseth. <a href="https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting">referência</a>.</li>
+<li><time datetime="05/12/2026">05/12/2026</time>A execução ocorre em Fort Hood às 16h de Brasília, com 14 militares no pelotão e testemunhas de Fox News e Reuters. <a href="https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml">G1, 5/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> A distância de 17 anos entre o atentado e a execução não é lentidão acidental: sob o Código Uniforme de Justiça Militar, a pena de morte exige aprovação do presidente e passa por revisão automática, e o Exército só realizou 11 execuções desde 1950. Entre 1961 e 2026, nenhuma. O que mudou agora foi a decisão política de executar — não a lei. O método também explica a confusão nas manchetes: o último fuzilamento militar dos EUA foi em 1945, na Segunda Guerra; a última execução militar de qualquer tipo foi a de 1961. As duas frases estão certas e falam de coisas diferentes.</p>
+<p><strong>Evidência contrária e lacunas.</strong> A raridade não significa que a pena capital militar estivesse extinta: havia condenados em presídio militar, e a lista de 11 casos é do Exército, não de todas as Forças. Não foi possível ler os autos do processo nem a ordem presidencial; a cronologia vem de cobertura jornalística e de registros públicos compilados. O número de testemunhas e a composição do pelotão são do Exército, sem verificação independente.</p></article>
+  <article class="correlation"><h3>A queda das criptomoedas: do alerta quântico à "cruz da morte", o que o mercado passou a precificar</h3><ol class="timeline">
+<li><time datetime="04/12/2026">04/12/2026</time>O bitcoin atinge a mínima em dois anos em meio a temores sobre criptografia ameaçada por IA. <a href="https://g1.globo.com/economia/noticia/2026/12/04/bitcoin-atinge-minima-em-dois-anos-em-meio-a-temores-sobre-criptografia-por-ia.ghtml">G1, 4/12</a>.</li>
+<li><time datetime="04/12/2026">04/12/2026</time>O Valor descreve o preço perto de uma "cruz da morte", sinal técnico de média curta abaixo da longa. <a href="https://valor.globo.com/empresas/noticia/2026/12/04/bitcoin-empurrado-para-perto-de-uma-cruz-da-morte-em-meio-a-temores-de-segurana-da-ia.ghtml">Valor, 4/12</a>.</li>
+<li><time datetime="05/12/2026">05/12/2026</time>A NSA alerta que a criptografia atual pode ficar vulnerável a computadores quânticos e recomenda migrar para padrões pós-quânticos até 2031. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml">G1, 5/12</a>.</li>
+<li><time datetime="05/12/2026">05/12/2026</time>O mercado cripto perde US$ 242 bilhões em menos de 24 horas; o bitcoin cai 14,4%, a US$ 43.296. <a href="https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml">G1, 5/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> Uma carteira de bitcoin é controlada por uma chave privada: quem tem a chave move a moeda, e a segurança da chave depende de criptografia. Se um computador quântico conseguir derivar a chave a partir da parte pública, o "bem escasso" deixa de ser escasso para quem tem a máquina. O alerta não quebrou nada hoje — ele antecipa a data em que isso pode acontecer, e o mercado passou a cobrar esse risco no preço de um ativo que não gera fluxo de caixa para se reprecificar por fundamento.</p>
+<p><strong>Evidência contrária e lacunas.</strong> Autoridades americanas dizem que as descobertas não representam ameaça imediata e generalizada. Nenhuma quebra criptográfica foi demonstrada. A queda também coincide com a "cruz da morte" e com realização de lucros em ações de tecnologia: atribuir os US$ 242 bilhões exclusivamente ao alerta é leitura de mercado, não fato estabelecido. A migração para padrões pós-quânticos no bitcoin exige coordenação global e não tem prazo.</p></article>
+  <article class="correlation"><h3>Billie Holiday: condenada em 1947, perdoada em 2026 — o que um perdão póstumo muda</h3><ol class="timeline">
+<li><time datetime="1947">1947</time>A cantora é condenada por posse de entorpecentes e cumpre pena de um ano e um dia. <a href="https://www.bbc.com/news/articles/cje39g12rprwo">BBC, 5/12</a>.</li>
+<li><time datetime="17/07/1959">17/07/1959</time>Billie Holiday morre aos 44 anos; ganharia quatro Grammys depois da morte e entraria no Rock &amp; Roll Hall of Fame. <a href="https://www.bbc.com/news/articles/cje39g12rprwo">BBC, 5/12</a>.</li>
+<li><time datetime="02/12/2026">02/12/2026</time>Trump assina o perdão póstumo, anunciado na sexta-feira (4); na mesma semana concede mais de 60 perdões, incluindo a Pete Rose e Joe Louis. <a href="https://www.bbc.com/news/articles/cje39g12rprwo">BBC, 5/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> O perdão presidencial é poder amplo sobre condenações federais, mas póstumo é gesto político e simbólico: não reabre o processo, não apaga o registro histórico e não gera indenização. O que ele faz é reescrever a classificação oficial de um caso que ficou ligado à perseguição à cantora por causa de "Strange Fruit".</p>
+<p><strong>Evidência contrária e lacunas.</strong> O Departamento de Justiça normalmente não processa pedidos póstumos, e a própria BBC trata o perdão como "majoritariamente simbólico". Não há, na captura, lista completa dos 60 perdões nem critério público de escolha.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Este globo reúne as localidades verificadas desta captura das 20h de 5/12. As edições anteriores, com os globos delas, estão no arquivo.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+<li><strong>Vida cotidiana:</strong> quem guarda dólares digitais viu o valor cair 14% em um dia; quem espera a definição da PEC fiscal só terá o texto na segunda-feira (7). Em Brasília, a final da Copa do Brasil às 16h de domingo muda o trânsito no entorno do Mané Garrincha.</li>
+<li><strong>Macroeconomia:</strong> a PEC com gatilhos ligados à dívida e corte de 30% em emendas mira R$ 80 bilhões em 2027; o mercado lê o desenho como teste da autoridade de Trabuco antes da posse. O encarecimento da carne, se confirmado, pressiona a inflação de alimentos justamente no fim do ano.</li>
+<li><strong>Finanças:</strong> a queda das criptomoedas arrasta ações de tecnologia e reduz o apetite por risco; a migração para criptografia pós-quântica vira custo de infraestrutura para bancos até 2031. Ataques como o da Woolworths elevam o gasto com segurança e seguro cibernético.</li>
+<li><strong>Cenário global:</strong> o fuzilamento nos EUA reacende o debate sobre pena capital e sobre o papel político das Forças Armadas; o ataque no Baluchistão atinge um projeto com sócios australianos e sul-africanos e reaquece a disputa Índia-Paquistão; o incêndio no túnel de Fujian coloca de novo a segurança de infraestrutura na China.</li></ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 5 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">20h — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" style="width:min(42rem,90vw);border:1px solid #8895a8;border-radius:1rem;padding:1.5rem">
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 4/12/2026, 20h08 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência da edição: ver relatório.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": 31.13, "lng": -97.73, "name": "Fort Hood (Killeen), Texas, EUA", "title": "Execução de Nidal Hasan por fuzilamento, a primeira militar desde 1961", "story": "fuzilamento-hasan", "color": "#ff6b6b", "size": 0.90},
+{"lat": 29.0, "lng": 62.4, "name": "Reko Diq, Baluchistão, Paquistão", "title": "Ataque a mina de cobre e ouro mata oito, com três estrangeiros", "story": "paquistao-mina-morte", "color": "#ff6b6b", "size": 0.90},
+{"lat": 27.3, "lng": 120.2, "name": "Fuding, Fujian, China", "title": "Incêndio no túnel de Jikeng deixa 26 mortos", "story": "tunel-fujian", "color": "#ff6b6b", "size": 0.90},
+{"lat": 26.6, "lng": 56.25, "name": "Estreito de Ormuz", "title": "Caça americano é derrubado e o piloto é resgatado", "story": "hormuz-aviao", "color": "#ff6b6b", "size": 0.90},
+{"lat": -15.79, "lng": -47.88, "name": "Brasília, Brasil", "title": "PEC fiscal fechada com gatilhos ligados à dívida; anúncio na segunda", "story": "pec-fiscal-gatilhos", "color": "#ff6b6b", "size": 0.90},
+{"lat": -23.55, "lng": -46.63, "name": "São Paulo, Brasil", "title": "Lula opera pele e pálpebras no Sírio-Libanês", "story": "lula-cirurgia", "color": "#ff6b6b", "size": 0.90},
+{"lat": 17.2, "lng": -89.6, "name": "Petén, Guatemala", "title": "Duas tumbas reais maias intactas são encontradas em La Honradez", "story": "tumbas-maias", "color": "#ff6b6b", "size": 0.90}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div style="background:rgba(0,0,0,.8);padding:6px 10px;border-radius:6px;color:#fff;font-size:12px"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "fuzilamento-hasan", "name": "novo · captura das 20h — EUA executam Nidal Hasan por fuzilamento, a primeira execução militar do país desde 1961", "type": "news", "desc": "O ex-major matou 13 pessoas a tiros na base de Fort Hood em 2009 e foi executado neste sábado (5) na mesma base, às 16h de Brasília, depois ", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml"},
+{"id": "paquistao-mina-morte", "name": "novo · captura das 20h — Ataque a mina no Baluchistão mata oito pessoas, entre elas três estrangeiros", "type": "news", "desc": "O governo paquistanês informou que morreram cinco paquistaneses, um australiano e dois sul-africanos no ataque ao projeto de cobre e ouro de", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"},
+{"id": "tunel-fujian", "name": "novo · captura das 20h — Incêndio em túnel rodoviário na China deixa 26 mortos", "type": "news", "desc": "Um caminhão pegou fogo dentro do túnel de Jikeng, na província de Fujian, e o motorista desengatou a carreta em chamas e seguiu viagem, segu", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cmg46g5657e6o"},
+{"id": "hormuz-aviao", "name": "novo · captura das 20h — Piloto é resgatado após caça americano ser derrubado no Estreito de Ormuz", "type": "news", "desc": "A BBC informa o resgate do piloto; a nacionalidade, a causa da queda e as circunstâncias não estão na manchete lida nesta captura. O Estreit", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"},
+{"id": "trump-john-wayne", "name": "novo · captura das 20h — Trump renomeia floresta e manda rebatizar montanha na Califórnia em homenagem a John Wayne", "type": "news", "desc": "A medida atinge áreas federais na Califórnia. O G1 não detalha, na manchete, o custo da troca de nomes nem a base legal usada pelo governo.", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/05/trump-renomeia-floresta-e-manda-rebatizar-montanha-na-california-em-homenagem-a-john-wayne.ghtml"},
+{"id": "lula-cirurgia", "name": "novo · captura das 20h — Lula retira lesão de pele no braço e faz cirurgia nas pálpebras em São Paulo", "type": "news", "desc": "O Hospital Sírio-Libanês informou que os procedimentos ocorreram sem intercorrências e que o presidente volta às atividades na segunda-feira", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml"},
+{"id": "pec-fiscal-gatilhos", "name": "novo · captura das 20h — Lula bate o martelo: PEC fiscal terá gatilhos ligados à dívida e corte de 30% em emendas", "type": "news", "desc": "O texto deve atrelar a contenção de despesas ao crescimento da dívida pública e prever corte de 30% em emendas parlamentares e gastos admini", "color": "#ffcf99", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml"},
+{"id": "trabuco-fazenda-endividamento", "name": "novo · captura das 20h — Um banqueiro na Fazenda: como Trabuco pode ajudar a reduzir o endividamento", "type": "news", "desc": "A escolha de Luiz Carlos Trabuco foi recebida como sinal de atenção ao controle de gastos, mas o desafio imediato é o endividamento das famí", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml"},
+{"id": "ministerio-justica-policias", "name": "14h · leitura desta captura — Qual será o papel do Ministério da Justiça sem as polícias?", "type": "news", "desc": "Com a criação do Ministério da Segurança Pública, PF, PRF e Polícia Penal saem da Justiça. Ex-ministros e especialistas discutem o que sobra", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/05/ministerio-justica-seguranca-publica-ministros.ghtml"},
+{"id": "lula4-esplanada", "name": "14h · leitura desta captura — Lula 4 tem dois nomes confirmados na Esplanada; o restante fica para a semana que vem", "type": "news", "desc": "Estão confirmados Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na Segurança Pública, pasta recriada pela PEC promulgada nesta semana.", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/05/lula-4-nomes-confirmados-cotados.ghtml"},
+{"id": "cripto-queda", "name": "novo · captura das 20h — Criptomoedas perdem US$ 242 bilhões em um dia após alerta dos EUA sobre criptografia", "type": "news", "desc": "O bitcoin caiu 14,4% em 24 horas, a US$ 43.296, e o valor somado do mercado recuou de US$ 1,917 trilhão para US$ 1,675 trilhão. A NSA alerto", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml"},
+{"id": "jp-morgan-ia", "name": "novo · captura das 20h — Turbulência nas ações de IA \"chegou para ficar\", diz J.P. Morgan Asset", "type": "news", "desc": "A avaliação é de gestora, não um dado de mercado: lê a correção das ações de tecnologia como mudança de regime, não como ruído passageiro. O", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/financas/intraday/post/2026/12/turbulencia-nas-acoes-de-ia-chegou-para-ficar-afirma-jp-morgan-asset.ghtml"},
+{"id": "idosos-aposentadoria", "name": "novo · captura das 20h — Quatro em cada dez brasileiros de 60 a 69 anos não recebiam aposentadoria ou pensão", "type": "news", "desc": "O dado é de pesquisa divulgada nesta semana e mede renda previdenciária, não pobreza: parte dessas pessoas segue trabalhando. O recorte etár", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/04/quase-metade-dos-brasileiros-de-60-a-69-anos-nao-recebe-aposentadoria-ou-pensao.ghtml"},
+{"id": "carne-boi", "name": "novo · captura das 20h — Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027", "type": "news", "desc": "A projeção é de produção, não de preço realizado: menos animais disponíveis tende a sustentar o preço, mas câmbio e demanda externa também p", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml"},
+{"id": "ia-criptografia-nsa", "name": "novo · captura das 20h — Alerta dos EUA e do Reino Unido manda migrar para criptografia pós-quântica até 2031", "type": "news", "desc": "A NSA e o NCSC britânico orientam organizações a acelerar a troca dos padrões atuais, que computadores quânticos poderão quebrar. Oito grand", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml"},
+{"id": "woolworths-vazamento", "name": "novo · captura das 20h — Supermercado australiano diz que dados de até 14 milhões de clientes podem ter vazado", "type": "news", "desc": "A Woolworths informou que criminosos acessaram nomes, endereços, datas de nascimento e contatos. A empresa ainda investiga quantos registros", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/04/australia-supermercado-ataque-hacker.ghtml"},
+{"id": "meta-instagram-nao-segue", "name": "novo · captura das 20h — IA da Meta pode mostrar quem não te segue de volta no Instagram", "type": "news", "desc": "O recurso Muse foi liberado no Brasil na quinta-feira (3) e também acessa e-mails, eventos de agenda e informações em aplicativos parceiros,", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml"},
+{"id": "big-techs-pl", "name": "4/12 · leitura desta captura — Câmara aprova PL que regula a concorrência de big techs; texto vai ao Senado", "type": "news", "desc": "O projeto cria obrigações especiais para grandes grupos, a serem determinadas pelo Cade. Como é projeto de lei, ainda depende do Senado para", "color": "#a3e635", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/04/camara-aprova-pl-para-regular-concorrencia-de-big-techs.ghtml"},
+{"id": "semaglutida-sus", "name": "novo · captura das 20h — Pacientes de projeto que testa semaglutida no SUS perdem, em média, 4 kg em um mês", "type": "news", "desc": "A primeira análise reuniu 30 pacientes de Porto Alegre que completaram 30 dias de uso; 24 perderam 3 kg ou mais e 14 perderam pelo menos 5 k", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/pacientes-de-projeto-do-ministerio-da-saude-que-testa-semaglutida-no-sus-perdem-em-media-4-kg-em-um-mes.ghtml"},
+{"id": "hiv-america-latina", "name": "novo · captura das 20h — A nova onda de infecções por HIV na América Latina: \"baixamos a guarda\"", "type": "news", "desc": "A reportagem trata do recuo da prevenção como explicação para o aumento de casos. O g1 não apresenta, na manchete, a série de casos por país", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passado-e-baixamos-a-guarda.ghtml"},
+{"id": "mieloma-fanju", "name": "novo · captura das 20h — Mieloma múltiplo: entenda o câncer diagnosticado na atriz Aline Fanju", "type": "news", "desc": "O texto explica a doença a partir do caso da atriz, que falou em \"prognóstico muito bom\". Explicação sobre um tipo de câncer não é indicação", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/mieloma-multiplo.ghtml"},
+{"id": "antidepressivos-classe", "name": "14h · leitura desta captura — Sertralina, fluoxetina e escitalopram: o que diferencia três antidepressivos da mesma classe", "type": "news", "desc": "O texto compara três inibidores seletivos da recaptação de serotonina, com indicações e efeitos diferentes entre si. É material explicativo,", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/sertralina-fluoxetina-e-escitalopram-o-que-diferencia-tres-antidepressivos-da-mesma-classe.ghtml"},
+{"id": "tumbas-maias", "name": "novo · captura das 20h — Arqueólogos acham duas tumbas reais maias intactas na Guatemala", "type": "news", "desc": "As câmaras ficam sob um palácio em La Honradez, em Petén, e foram datadas entre 300 e 400 d.C. Dentro havia um pingente de jade com o deus d", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml"},
+{"id": "supercao-experimento", "name": "novo · captura das 20h — O experimento que tentou criar um \"supercão\" — e por que fracassou", "type": "news", "desc": "O texto reconstrói uma tentativa de melhoramento genético canino e o que deu errado. É história de ciência, sem resultado novo publicado nes", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/o-experimento-que-tentou-criar-um-supercao-e-por-que-fracassou.ghtml"},
+{"id": "astronauta-maratona", "name": "14h · leitura desta captura — Astronauta da Nasa vai correr uma maratona de 42 km a bordo da Estação Espacial Internacional", "type": "news", "desc": "A corrida acontece em esteira adaptada, com cintos que prendem o corredor para compensar a ausência de gravidade. O tempo não é comparável a", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/astronauta-da-nasa-vai-correr-maratona-de-42-km-a-bordo-da-estacao-espacial-internacional.ghtml"},
+{"id": "redefinir-segundo", "name": "4/12 · leitura desta captura — Por que cientistas querem redefinir o segundo", "type": "news", "desc": "Relógios ópticos já medem o tempo com precisão que os padrões atuais não acompanham. A mudança discutida é de definição, não de duração do d", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/04/por-que-cientistas-estao-mudando-a-forma-como-medimos-o-tempo-e-querem-redefinir-o-segundo.ghtml"},
+{"id": "final-copa-brasil", "name": "novo · captura das 20h — Palmeiras chega a Brasília com elenco completo para a final contra o Grêmio", "type": "news", "desc": "A decisão da Copa do Brasil é domingo (6), às 16h, no Mané Garrincha, em jogo único. Piquerez segue fora, em tratamento de lesão na coxa dir", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/05/palmeiras-chega-a-brasilia-com-elenco-completo-para-final-da-copa-do-brasil-veja-relacionados.ghtml"},
+{"id": "palmeiras-patrocinio-ia", "name": "novo · captura das 20h — Palmeiras anuncia empresa de inteligência artificial como nova patrocinadora máster", "type": "news", "desc": "O anúncio é do clube. Valor do contrato, prazo e o que a empresa passa a explorar comercialmente não estão na manchete lida.", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/05/palmeiras-anuncia-empresa-de-inteligencia-artificial-como-nova-patrocinadora-master.ghtml"},
+{"id": "botafogo-stjd", "name": "novo · captura das 20h — Procuradoria do STJD opina por não denunciar o caso Grêmio x Mirassol", "type": "news", "desc": "A manifestação responde a pedido do Botafogo. Parecer da Procuradoria não encerra o caso: quem decide é o tribunal, e o pedido de inquérito ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/05/apos-pedido-do-botafogo-procuradoria-do-stjd-opina-por-nao-oferecer-denuncia-sobre-gremio-x-mirassol.ghtml"},
+{"id": "roger-guedes-penalti", "name": "novo · captura das 20h — Róger Guedes se revolta ao ser impedido de bater pênalti e pede substituição", "type": "news", "desc": "O episódio ocorreu em partida deste sábado e virou vídeo. O ge relata a reação do jogador; a versão do técnico e do clube não está na captur", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/05/roger-guedes-ex-corinthians-se-revolta-por-ser-impedido-de-bater-penalti-e-pede-substituicao-veja.ghtml"},
+{"id": "monaco-filipe-luis", "name": "novo · captura das 20h — Monaco de Filipe Luís vence a terceira seguida e espanta a instabilidade", "type": "news", "desc": "O time brasileiro treinado por Filipe Luís emendou três vitórias. O ge publica os gols; a posição na tabela não está na manchete.", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/05/monaco-de-filipe-luis-vence-a-terceira-seguida-e-espanta-a-instabilidade-veja-os-gols.ghtml"},
+{"id": "billie-holiday-perdao", "name": "novo · captura das 20h — Trump concede perdão póstumo a Billie Holiday, 67 anos após a morte da cantora", "type": "news", "desc": "O perdão é para a condenação por posse de entorpecentes de 1947, que rendeu pena de um ano e um dia. É simbólico: o Departamento de Justiça ", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/cje39g12rprwo"},
+{"id": "celine-dion-uk", "name": "novo · captura das 20h — Celine Dion anuncia os primeiros shows no Reino Unido em oito anos", "type": "news", "desc": "A cantora volta a se apresentar no país depois de oito anos. Datas, locais e preços não estão na manchete lida; a BBC não informa se há nova", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/cm702lg869j1o"},
+{"id": "bbc-licenca", "name": "novo · captura das 20h — Chefe da BBC alerta para \"risco real\" à mídia britânica com a decisão sobre a licença de TV", "type": "news", "desc": "A declaração ocorre às vésperas da definição sobre estender a taxa de TV aos serviços de streaming. É declaração de dirigente em disputa reg", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/cm5y1526nr29o"},
+{"id": "david-jason", "name": "novo · captura das 20h — David Jason diz que acusações online de ser predador sexual são \"nojentas e falsas\"", "type": "news", "desc": "O ator nega as alegações que circulam na internet. A BBC relata a declaração; não há, na captura, processo judicial ou apuração independente", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c6x28yxye5eno"},
+{"id": "fort-hood-2009", "name": "05/11/2009 — Atentado em Fort Hood mata 13 pessoas", "type": "antecedent", "desc": "Antecedente: ataque de Nidal Hasan, base da condenação executada em 2026.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"},
+{"id": "bennett-1961", "name": "13/04/1961 — John Arthur Bennett é a última execução militar dos EUA", "type": "antecedent", "desc": "Antecedente: enforcamento na Áustria aprovado por Kennedy; 65 anos sem execução.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/List_of_people_executed_by_the_United_States_military"},
+{"id": "ucmj-1950", "name": "05/05/1950 — Código Uniforme de Justiça Militar", "type": "antecedent", "desc": "Antecedente: exige aprovação presidencial e revisão automática da pena de morte.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Uniform_Code_of_Military_Justice"},
+{"id": "bitcoin-minima-2026", "name": "04/12/2026 — Bitcoin atinge a mínima em dois anos", "type": "antecedent", "desc": "Antecedente: primeira perna da queda, antes do alerta sobre criptografia.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/economia/noticia/2026/12/04/bitcoin-atinge-minima-em-dois-anos-em-meio-a-temores-sobre-criptografia-por-ia.ghtml"},
+{"id": "nsa-2031", "name": "05/12/2026 — NSA recomenda migração pós-quântica até 2031", "type": "antecedent", "desc": "Antecedente: alerta que liga IA, computação quântica e o valor da criptografia.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml"},
+{"id": "holiday-1947", "name": "1947 — Billie Holiday é condenada por posse de entorpecentes", "type": "antecedent", "desc": "Antecedente: condenação perdoada postumamente em 2026.", "color": "#61dfd3", "size": 5, "url": "https://www.bbc.com/news/articles/cje39g12rprwo"},
+{"id": "pec-2016", "name": "15/12/2016 — Emenda 95 cria o teto de gastos", "type": "antecedent", "desc": "Antecedente: regra fiscal anterior, substituída pelo arcabouço de 2023.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Emenda_Constitucional_95"},
+{"id": "arcabouco-2023", "name": "30/08/2023 — Lei Complementar 200 institui o novo arcabouço fiscal", "type": "antecedent", "desc": "Antecedente: regra vigente que a PEC de 2026 quer reforçar com gatilhos.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Arcabou%C3%A7o_fiscal"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "fuzilamento-hasan", "label": "Editoria"},
+{"source": "mundo", "target": "paquistao-mina-morte", "label": "Editoria"},
+{"source": "mundo", "target": "tunel-fujian", "label": "Editoria"},
+{"source": "mundo", "target": "hormuz-aviao", "label": "Editoria"},
+{"source": "mundo", "target": "trump-john-wayne", "label": "Editoria"},
+{"source": "politica", "target": "lula-cirurgia", "label": "Editoria"},
+{"source": "politica", "target": "pec-fiscal-gatilhos", "label": "Editoria"},
+{"source": "politica", "target": "trabuco-fazenda-endividamento", "label": "Editoria"},
+{"source": "politica", "target": "ministerio-justica-policias", "label": "Editoria"},
+{"source": "politica", "target": "lula4-esplanada", "label": "Editoria"},
+{"source": "economia", "target": "cripto-queda", "label": "Editoria"},
+{"source": "economia", "target": "jp-morgan-ia", "label": "Editoria"},
+{"source": "economia", "target": "idosos-aposentadoria", "label": "Editoria"},
+{"source": "economia", "target": "carne-boi", "label": "Editoria"},
+{"source": "tecnologia", "target": "ia-criptografia-nsa", "label": "Editoria"},
+{"source": "tecnologia", "target": "woolworths-vazamento", "label": "Editoria"},
+{"source": "tecnologia", "target": "meta-instagram-nao-segue", "label": "Editoria"},
+{"source": "tecnologia", "target": "big-techs-pl", "label": "Editoria"},
+{"source": "saude", "target": "semaglutida-sus", "label": "Editoria"},
+{"source": "saude", "target": "hiv-america-latina", "label": "Editoria"},
+{"source": "saude", "target": "mieloma-fanju", "label": "Editoria"},
+{"source": "saude", "target": "antidepressivos-classe", "label": "Editoria"},
+{"source": "ciencia", "target": "tumbas-maias", "label": "Editoria"},
+{"source": "ciencia", "target": "supercao-experimento", "label": "Editoria"},
+{"source": "ciencia", "target": "astronauta-maratona", "label": "Editoria"},
+{"source": "ciencia", "target": "redefinir-segundo", "label": "Editoria"},
+{"source": "esporte", "target": "final-copa-brasil", "label": "Editoria"},
+{"source": "esporte", "target": "palmeiras-patrocinio-ia", "label": "Editoria"},
+{"source": "esporte", "target": "botafogo-stjd", "label": "Editoria"},
+{"source": "esporte", "target": "roger-guedes-penalti", "label": "Editoria"},
+{"source": "esporte", "target": "monaco-filipe-luis", "label": "Editoria"},
+{"source": "cultura", "target": "billie-holiday-perdao", "label": "Editoria"},
+{"source": "cultura", "target": "celine-dion-uk", "label": "Editoria"},
+{"source": "cultura", "target": "bbc-licenca", "label": "Editoria"},
+{"source": "cultura", "target": "david-jason", "label": "Editoria"},
+{"source": "fuzilamento-hasan", "target": "fort-hood-2009", "label": "atentado que gerou a pena"},
+{"source": "fuzilamento-hasan", "target": "bennett-1961", "label": "execução anterior"},
+{"source": "fuzilamento-hasan", "target": "ucmj-1950", "label": "revisão que explica 17 anos"},
+{"source": "cripto-queda", "target": "nsa-2031", "label": "alerta que disparou a queda"},
+{"source": "cripto-queda", "target": "bitcoin-minima-2026", "label": "segunda perna da queda"},
+{"source": "ia-criptografia-nsa", "target": "nsa-2031", "label": "mesma orientação"},
+{"source": "billie-holiday-perdao", "target": "holiday-1947", "label": "condenação perdoada"},
+{"source": "pec-fiscal-gatilhos", "target": "arcabouco-2023", "label": "regra que a PEC reforça"},
+{"source": "pec-fiscal-gatilhos", "target": "pec-2016", "label": "teto substituído em 2023"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 6/12/2026, 8h: quarto petroleiro é atingido por mina em Ormuz, estreito fechado desde fevereiro; drone russo fere crianças em Zaporizhzhia, OCDE corta projeção do Brasil e Grêmio e Palmeiras decidem a Copa do Brasil.">
+<title>Jornal Digital — Edição de 6 de dezembro de 2026, 8h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+:root{--bg:#e9eef0;--panel:#f8faf9;--line:#c7d2d5;--txt:#132d36;--mut:#49616a;--acc:#075d64;--night:#10262e;--paper:#fff;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #b25409;outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:#fff;color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:#c7e0df;font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:#b25409}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid #b25409}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:#b25409;color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:#dceaea;color:#16444a;font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:#c7e0df;font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--card,#fff);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="../assets/lavanda.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/lavanda-bridge.css">
+<script src="../assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 6/12/2026, 8h05 (Brasília) · captura entre 8h00 e 8h45 · edição das 20h de 5/12 no arquivo</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 8h de 6/12 — captura das 8h00 às 8h45, publicada em 6/12, 8h05</p>
+    <h1 id="manchete">Um quarto petroleiro é atingido por mina em Ormuz, num estreito fechado desde fevereiro</h1>
+    <p>Um navio-petroleiro pegou fogo depois de atingir uma mina naval a leste do <strong>Estreito de Ormuz</strong>, informou o Exército do Irã neste domingo (6), segundo a agência estatal ISNA. O comunicado não traz o nome do navio, a bandeira, a tripulação nem a extensão do incêndio, e não há informação sobre vítimas. É o <strong>quarto navio atingido em cinco dias</strong>: na terça-feira (1º), outros três petroleiros teriam batido em minas. O estreito está fechado para a navegação normal desde <strong>28 de fevereiro</strong>, quando EUA e Israel atacaram o Irã; antes da crise, passavam por ali cerca de 20 milhões de barris por dia. No mesmo domingo, <strong>Israel anunciou a morte do chefe militar do Hamas</strong> em Gaza, um <strong>drone russo feriu cinco pessoas</strong> perto de uma árvore de Natal em Zaporizhzhia e a <strong>OCDE cortou a projeção do PIB brasileiro</strong> para 1,8% em 2026.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#mundo" data-open-story="ormuz-petroleiro-mina">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="2026-12-05-2000.html">Edição das 20h de 5/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="ormuz-petroleiro-mina">Quarto petroleiro é atingido por mina em Ormuz em cinco dias</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="ucrania-drone-zaporizhzhia">Drone russo fere cinco pessoas perto de árvore de Natal na Ucrânia</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="ocde-corte-pib">OCDE corta projeção do Brasil para 1,8% em 2026</a></li>
+      <li><span>Política</span><a href="#política" data-open-story="trabuco-conselhao-2023">O que Trabuco dizia em 2023 sobre dívida, Selic e ajuste</a></li>
+      <li><span>Saúde</span><a href="#saúde" data-open-story="semaglutida-mash-nice">Semaglutida recomendada na Inglaterra para gordura no fígado</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="final-copa-brasil">Grêmio e Palmeiras decidem a Copa do Brasil às 16h</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="hamas-sabih-morto">Israel diz ter matado o chefe militar do Hamas em Gaza</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="primavera-sound-dia1">Primavera Sound volta a São Paulo, com chuva e Strokes</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-ormuz-petroleiro-mina"><span class="new-tag">novo · captura das 8h</span><h3>Petroleiro pega fogo após atingir mina a leste de Ormuz, diz o Exército do Irã</h3><p>O comunicado, divulgado pela agência estatal ISNA, não traz o nome do navio, a bandeira, o número de tripulantes nem a extensão do incêndio, e não há informação sobre vítimas. É o quarto navio atingido em cinco dias: na terça-feira (1º), três petroleiros teriam batido em minas ao tentar deixar o estreito. O Estreito de Ormuz está fechado para a navegação normal desde 28 de fevereiro, quando EUA e Israel atacaram o Irã; o país condiciona a reabertura ao fim do bloqueio naval aos seus portos e ao fim da guerra. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/navio-petroleiro-pega-fogo-apos-atingir-mina-perto-do-estreito-de-ormuz-diz-ira.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-ucrania-drone-zaporizhzhia"><span class="new-tag">novo · captura das 8h</span><h3>Drone russo atinge pessoas perto de árvore de Natal em Zaporizhzhia; cinco ficam feridos</h3><p>O ataque ocorreu no sábado (5), na Praça dos Artistas, ponto cultural da cidade no sudeste da Ucrânia. Entre os feridos estão uma menina de dois anos e o irmão, de menos de um ano, ambos hospitalizados. Zelensky chamou o ataque de "vil, brutal e cínico" e fez uma crítica velada a Trump, que chamou Putin de "amigo" em encontro na China em novembro. A Rússia não havia se pronunciado até o fechamento desta captura. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/video-drone-russo-atinge-pessoas-perto-arvore-de-natal-gigante-ucrania.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-hamas-sabih-morto"><span class="new-tag">novo · captura das 8h</span><h3>Israel diz ter matado o chefe da ala militar do Hamas em Gaza</h3><p>Segundo as Forças de Defesa de Israel, Nafiz Sabih foi alvo de uma operação conjunta do Exército e do Shin Bet na Cidade de Gaza, na madrugada deste domingo, em anúncio de Netanyahu e do ministro da Defesa, Israel Katz. É o quinto comandante da ala militar do grupo desde o início da guerra, em outubro de 2023. O Hamas ainda não confirmou a morte. <a href="https://www.bbc.com/news/articles/cmkgk17zkgqeo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-armas-orbita"><span class="new-tag">novo · captura das 8h</span><h3>Por que países estão posicionando armas em órbita — e o risco que isso representa</h3><p>Material explicativo do g1 sobre a militarização do espaço: não há, nesta captura, evento novo, tratado assinado ou teste anunciado. O texto descreve o debate sobre armas antissatélite e a ausência de regras vinculantes para o órbita baixa. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/nova-corrida-espacial-por-que-paises-estao-posicionando-armas-em-orbita-e-como-isso-representa-um-risco-para-o-mundo.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-paraguai-brasileiros"><span class="new-tag">novo · captura das 8h</span><h3>Ficar ou voltar: como a crise no Paraguai afeta os planos de brasileiros que vivem no país</h3><p>A reportagem trata da decisão de brasileiros residentes no Paraguai diante da crise política local. O texto não fixa, na manchete, número de brasileiros no país nem mudança de regra migratória; o dado populacional não foi conferido nesta captura. <a href="https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-trabuco-conselhao-2023"><span class="new-tag">novo · captura das 8h</span><h3>Em 2023, Trabuco disse que a dívida externa "não é um problema" e criticou a Selic</h3><p>A fala foi feita no Conselhão, no primeiro ano do terceiro mandato de Lula, quando o juro básico estava em 13,75% ao ano. Na mesma intervenção, o futuro ministro da Fazenda pediu "paciência" aos críticos da política fiscal e elogiou o arcabouço de Fernando Haddad. Trabuco é membro do conselho desde 2016 e voltou ao colegiado quando ele foi reativado, em 2023. <a href="https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-jose-rocha-trilha"><span class="new-tag">novo · captura das 8h</span><h3>Deputado federal José Rocha é encontrado após desaparecer em trilha na Bahia</h3><p>O parlamentar havia desaparecido durante uma caminhada no oeste baiano, segundo a assessoria. O g1 informa o encontro; estado de saúde e circunstâncias do desaparecimento não estão na manchete lida. <a href="https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-e-encontrado-apos-desaparecer-em-trilha.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-bolsonaro-alta"><span class="new-tag">novo · captura das 8h</span><h3>Bolsonaro recebe alta após 16 dias internado em Brasília</h3><p>O g1 informa 16 dias de internação; o Valor, no mesmo dia, fala em 15. A divergência de contagem não foi resolvida nesta captura. Michelle Bolsonaro já havia dito, no sábado, que ele deixaria o hospital. <a href="https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-camilo-santana-relator-pec"><span class="new-tag">novo · captura das 8h</span><h3>Camilo Santana será o relator da PEC de ajuste fiscal no Senado</h3><p>A informação é da manchete do Valor; o corpo da matéria está sob assinatura e não foi lido. A PEC, fechada por Lula na sexta-feira, deve começar a tramitar pelo Senado e prevê gatilhos ligados ao crescimento da dívida, com economia estimada em R$ 80 bilhões em 2027. <a href="https://valor.globo.com/politica/noticia/2026/12/05/camilo-santana-sera-relator-no-senado-da-pec-de-ajuste-fiscal.ghtml">Valor</a>.</p></article>
+    <article class="card" id="pauta-eleitos-crime-organizado"><span class="new-tag">4/12 · leitura desta captura</span><h3>Seis candidatos suspeitos de ligação com o crime organizado conseguiram se eleger</h3><p>Das 42 candidaturas questionadas na Justiça Eleitoral, 23 foram indeferidas. As suspeitas envolvem facções como o PCC e milícias. O caso trata de suspeita e de decisão judicial eleitoral, não de condenação criminal. <a href="https://g1.globo.com/politica/noticia/2026/12/04/justica-eleitoral-suspeita-crime-organizado.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-ocde-corte-pib"><span class="new-tag">novo · captura das 8h</span><h3>OCDE corta projeção do Brasil para 1,8% em 2026 e 1,6% em 2027</h3><p>Em setembro, a estimativa era de 2% e 1,9%. O relatório divulgado na sexta-feira (4) cita juros elevados, alta da inflação e os efeitos do conflito no Oriente Médio. Na quarta-feira (2), o IBGE havia informado queda de 0,4% do PIB no terceiro trimestre, na comparação com o anterior. Para 2028, a OCDE projeta 2%. <a href="https://g1.globo.com/economia/noticia/2026/12/04/ocde-reduz-previsao-de-crescimento-do-brasil-e-ve-desaceleracao-da-economia-em-2027.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-brent-fechamento"><span class="new-tag">novo · captura das 8h</span><h3>Brent fechou a US$ 90,86 o barril, quase 50% acima da mínima de 52 semanas</h3><p>O preço de referência do petróleo no Mar do Norte ficou entre US$ 90,14 e US$ 93,12 na sexta-feira (4) e caiu 1,4% no dia, com dados fracos de emprego nos Estados Unidos e alta dos estoques. A faixa de 52 semanas vai de US$ 58,80 a US$ 126,39 — o pico da crise de Ormuz, em março. Com o estreito fechado, o barril segue muito acima do nível anterior à guerra. <a href="https://www.oilpriceapi.com/live/brent-crude-oil-price">OilPriceAPI</a>.</p></article>
+    <article class="card" id="pauta-pobreza-minimo-2012"><span class="new-tag">4/12 · leitura desta captura</span><h3>Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores</h3><p>O dado mede renda do trabalho e pobreza, com base em pesquisa divulgada nesta semana. A queda é resultado de emprego e transferência de renda; a série não indica melhora de produtividade nem de qualidade do trabalho. <a href="https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-bilionarios-61"><span class="new-tag">4/12 · leitura desta captura</span><h3>Brasil passa de 47 para 61 bilionários em um ano; patrimônio supera R$ 1 trilhão</h3><p>O levantamento soma fortunas declaradas e valor de mercado de participações. Crescimento de patrimônio em um ano é marcado por preço de ativo e câmbio, não só por lucro novo. <a href="https://g1.globo.com/economia/noticia/2026/12/04/brasil-passa-de-47-para-61-bilionarios-em-um-ano-e-patrimonio-do-grupo-supera-r-1-trilhao.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-openai-anthropic-criptografia"><span class="new-tag">novo · captura das 8h</span><h3>OpenAI e Anthropic dizem que suas descobertas motivaram o alerta da NSA sobre criptografia</h3><p>As duas empresas afirmaram, em nota conjunta, que identificaram separadamente falhas em sistemas que protegem dados sensíveis, enquanto testavam modelos de IA ainda não lançados. Não revelaram como a criptografia atual poderia ser quebrada. A NSA disse na quarta-feira que o risco "pode ser significativo", mas não há "ameaça imediata e generalizada"; oito grandes empresas pediram atualização "o quanto antes". <a href="https://www.bbc.com/news/articles/ckreg03197ygo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-nvidia-escandalo"><span class="new-tag">novo · captura das 8h</span><h3>Como a Nvidia virou uma máquina de dinheiro avaliada em trilhões — e o escândalo que quase derrubou o CEO</h3><p>Jensen Huang deixou o comando após a revelação de casos extraconjugais, um deles com uma executiva ligada a uma empresa acusada por autoridades americanas de ligação com a inteligência chinesa, e foi reconduzido 11 dias depois, após intervenção de Trump. Em depoimento ao Senado em 3/12, disse acreditar que chips da Nvidia foram contrabandeados para a China, mas atribuiu a prática a clientes da empresa. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-china-robos-amor"><span class="new-tag">novo · captura das 8h</span><h3>China tenta proibir que pessoas se apaixonem por robôs</h3><p>Apenas a manchete foi lida nesta captura: não há confirmação do instrumento legal, do órgão que propôs a regra nem de vigência. O tema entra como sinal de regulação de companheiros artificiais, não como norma em vigor. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-semaglutida-mash-nice"><span class="new-tag">novo · captura das 8h</span><h3>Semaglutida é recomendada na Inglaterra para gordura grave no fígado; no SUS, decisão fica para 2027</h3><p>O Nice, órgão que decide o que o NHS oferece, indicou a semaglutida (Wegovy, injeção semanal) para adultos com esteato-hepatite metabólica (MASH) e fibrose moderada ou avançada, sem cirrose. É a primeira recomendação do órgão especificamente para MASH, e o documento ainda é preliminar. No Brasil, a Conitec adiou a análise e a incorporação no SUS ficou para 2027. <a href="https://g1.globo.com/saude/noticia/2026/12/06/semaglutida-ganha-nova-indicacao-como-remedio-contra-gordura-grave-no-figado-veja-cenario-no-sus-e-no-nhs.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-gas-lacrimogeneo-mulheres"><span class="new-tag">novo · captura das 8h</span><h3>O gás lacrimogêneo pode ser mais perigoso para as mulheres?</h3><p>Material explicativo sobre diferenças de dose e resposta por peso corporal e mucosa. O estudo citado não foi conferido em fonte primária nesta captura; o texto é explicação, não recomendação médica. <a href="https://g1.globo.com/saude/noticia/2026/12/06/o-gas-lacrimogeneo-pode-ser-mais-perigoso-para-as-mulheres.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-alergias-adulto"><span class="new-tag">novo · captura das 8h</span><h3>Como você pode desenvolver alergias depois de adulto</h3><p>Explicação sobre alergias que aparecem na vida adulta, com fatores ambientais e mudanças de exposição. Material de orientação geral, sem dado novo de estudo publicado nesta captura. <a href="https://g1.globo.com/saude/noticia/2026/12/06/como-voce-pode-desenvolver-alergias-depois-de-adulto.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-bbc-health-semana"><span class="new-tag">5/12 · leitura desta captura</span><h3>BBC Health: bem-estar no lugar de notícia factual nova</h3><p>As quatro matérias da editoria na captura tratam de ressaca e alimentação, coceira de inverno, o primeiro Natal sem alguém e a carga mental doméstica. Nenhuma traz dado novo de política de saúde; por isso a editoria desta edição fica sem fato inédito da BBC. <a href="https://www.bbc.com/news/health">BBC Health</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-batatas-solo-lunar"><span class="new-tag">novo · captura das 8h</span><h3>Batatas crescem em solo que imita o da Lua, desde que recebam matéria orgânica</h3><p>Pesquisadores da Universidade Estadual do Oregon cultivaram batatas em cinco tipos de material criados para imitar o regolito lunar e publicaram o resultado na "npj Microgravity". Sem matéria orgânica, as plantas tiveram raízes pouco desenvolvidas e produção menor. O experimento é em solo simulado, não na Lua. <a href="https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-nobre-amazonia"><span class="new-tag">5/12 · leitura desta captura</span><h3>Carlos Nobre leva propostas para conter o ponto de não retorno da Amazônia</h3><p>Manchete do Valor sobre soluções apresentadas pelo cientista para evitar a savanização da floresta. O corpo está sob assinatura: não foram lidos números, metas nem financiamento das propostas. <a href="https://valor.globo.com/brasil/noticia/2026/12/05/cientista-carlos-nobre-traz-solues-para-conter-ponto-de-no-retorno-da-amaznia.ghtml">Valor</a>.</p></article>
+    <article class="card" id="pauta-nasa-roda-lunar"><span class="new-tag">4/12 · leitura desta captura</span><h3>Ex-funcionário da Nasa é acusado de roubar roda de robô lunar de US$ 40 mil e tentar vendê-la no Facebook</h3><p>A peça integrava um robô de teste lunar. A acusação é da Justiça americana; não há, na captura, sentença nem defesa do acusado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/04/ex-funcionario-da-nasa-rouba-roda-de-robo-lunar-avaliada-em-mais-de-us-40-mil-e-tenta-vender-no-facebook.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-final-copa-brasil"><span class="new-tag">novo · captura das 8h</span><h3>Grêmio e Palmeiras decidem a Copa do Brasil às 16h, na primeira final em jogo único</h3><p>A partida será no Mané Garrincha, em Brasília, com transmissão da TV Globo. O Palmeiras chega como campeão da Libertadores de 2026, com vitória por 1 a 0 sobre o Estudiantes; o Grêmio venceu o Mirassol na última rodada do Brasileirão, se beneficiou das derrotas de Inter e Botafogo e garantiu vaga na fase de grupos da Libertadores de 2027. <a href="https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/06/final-da-copa-do-brasil-gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-f1-hadjar-pole"><span class="new-tag">novo · captura das 8h</span><h3>Hadjar faz a primeira pole da carreira em Abu Dhabi; Verstappen sai em quarto</h3><p>O francês marcou 1min23s956 em Yas Marina, com Antonelli e Russell nas duas Mercedes logo atrás e Verstappen apenas em quarto. A corrida que fecha a temporada de 2026 é neste domingo. <a href="https://ge.globo.com/motor/formula-1/noticia/2026/12/06/analise-pole-inedita-de-isack-hadjar-indica-final-eletrizante-da-f1-em-abu-dhabi.ghtml">ge</a>.</p></article>
+    <article class="card" id="pauta-copa-feminina-2027"><span class="new-tag">5/12 · leitura desta captura</span><h3>Sete seleções europeias se classificam para a Copa do Mundo feminina de 2027</h3><p>A lista das classificadas está no texto do ge; o sorteio e as sedes não foram conferidos nesta captura. <a href="https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/05/sete-selecoes-europeias-se-classificam-para-a-copa-do-mundo-feminina-2027-veja-quais.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-popo-fms9"><span class="new-tag">novo · captura das 8h</span><h3>Popó enfrenta dois irmãos gêmeos ao mesmo tempo e nocauteia os dois no FMS 9</h3><p>O evento é de exibição, sem valor de ranking. A noite teve ainda duelo de sósias de Neymar e luta de mascotes. <a href="https://ge.globo.com/combate/noticia/2026/12/06/popo-encara-dupla-de-gemeos-ao-mesmo-tempo-no-ringue-e-nocauteia-ambos-no-fms-9.ghtml">ge</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-primavera-sound-dia1"><span class="new-tag">novo · captura das 8h</span><h3>Primavera Sound volta a São Paulo com Strokes, Lily Allen e FKA Twigs no primeiro dia</h3><p>O festival não acontecia há dois anos. O primeiro dia, no sábado (5), no Autódromo de Interlagos, teve chuva e frio, e passou por pop confessional, rock alternativo, country e pop experimental. A programação continua neste domingo, com Gorillaz, Yung Lean e Arca entre as principais atrações. <a href="https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-marlyne-barrett"><span class="new-tag">novo · captura das 8h</span><h3>Marlyne Barrett, estrela de "Chicago Med", morre aos 48 anos</h3><p>A atriz interpretava a enfermeira Maggie Lockwood na série. A causa da morte não consta na manchete lida nesta captura. <a href="https://g1.globo.com/pop-arte/noticia/2026/12/05/marlyne-barrett-estrela-de-chicago-med-morre-aos-48-anos.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-novelas-paquistanesas"><span class="new-tag">novo · captura das 8h</span><h3>Novelas paquistanesas ganham público na Índia apesar da ruptura entre os países</h3><p>O texto trata do consumo de ficção paquistanesa por espectadores indianos em plataformas de streaming, num contexto de relações diplomáticas rompidas. Não há dado de audiência verificado nesta captura. <a href="https://www.bbc.com/news/articles/cq0l3x4228y7o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-palavra-do-ano-2026"><span class="new-tag">novo · captura das 8h</span><h3>Como os dicionários escolhem a palavra do ano — e por que "slopaganda" entrou na disputa</h3><p>A reportagem explica o critério das editoras: uma palavra que capture o clima do ano, não a mais usada. A lista completa das escolhas de 2026 não foi conferida nesta captura. <a href="https://www.bbc.com/news/articles/c3ewv8e1q2evo">BBC</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Três ligações entre as pautas de hoje e decisões anteriores. Datas absolutas, mecanismo e evidência contrária em cada item; relação sem fonte não entra.</p>
+  <article class="correlation"><h3>O estreito que já foi fechado: da Guerra dos Petroleiros ao quarto navio em cinco dias</h3><ol class="timeline">
+<li><time datetime="1981">1981–1988</time>Guerra dos Petroleiros, dentro da guerra Irã-Iraque: 283 ataques do Iraque a navios mercantes e 168 do Irã, no Golfo e em Ormuz. <a href="https://en.wikipedia.org/wiki/Tanker_war">Wikipedia, Guerra dos Petroleiros</a> · <a href="https://www.britannica.com/event/Tanker-War">Britannica</a>.</li>
+<li><time datetime="1987">1987</time>Os EUA rebandeiam petroleiros kuwaitianos e escoltam comboios no Golfo (Operação Earnest Will), transformando um conflito regional em compromisso naval permanente. <a href="https://en.wikipedia.org/wiki/Operation_Earnest_Will">Wikipedia</a>.</li>
+<li><time datetime="13/06/2019">13/06/2019</time>Dois petroleiros, Front Altair e Kokuka Courageous, são atacados no Golfo de Omã, um mês depois de quatro navios serem sabotados em Fujairah. EUA e Irã trocam acusações; ninguém assume. <a href="https://en.wikipedia.org/wiki/June_2019_Gulf_of_Oman_incident">Wikipedia</a>.</li>
+<li><time datetime="28/02/2026">28/02/2026</time>EUA e Israel lançam campanha aérea contra o Irã; o Irã passa a bloquear a navegação, mina o estreito e aborda navios mercantes. <a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">cronologia da crise</a>.</li>
+<li><time datetime="08/03/2026">08/03/2026</time>O Brent passa de US$ 100 o barril pela primeira vez em quatro anos e chega a US$ 126 no pico; março tem a maior alta mensal da história do preço do petróleo. <a href="https://www.oilpriceapi.com/live/brent-crude-oil-price">série de preços</a>.</li>
+<li><time datetime="21/04/2026">21/04/2026</time>A Organização Marítima Internacional informa cerca de 20 mil marítimos e 2 mil navios retidos no Golfo. <a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">cronologia da crise</a>.</li>
+<li><time datetime="17/06/2026">17/06/2026</time>Trump e o iraniano Masoud Pezeshkian assinam memorando para encerrar a guerra e os bloqueios; em 20/06 o Irã volta a fechar o estreito, citando ações israelenses no Líbano. <a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">cronologia da crise</a>.</li>
+<li><time datetime="29/11/2026">29/11/2026</time>O Joint Maritime Information Center contabiliza 17 navios atacados em Ormuz desde 1º de novembro e mantém a ameaça como "severa". <a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">relatório citado</a>.</li>
+<li><time datetime="01/12/2026">01/12/2026</time>Três petroleiros atingem minas ao tentar deixar o estreito, segundo o Exército iraniano. <a href="https://www.reuters.com/world/middle-east/iran-says-three-tankers-hit-naval-mines-near-strait-hormuz-2026-12-01/">Reuters, 1/12</a>.</li>
+<li><time datetime="05/12/2026">05/12/2026</time>Um caça americano é derrubado perto de Ormuz e o piloto é resgatado; causa e circunstâncias não confirmadas. <a href="https://www.bbc.com/news/articles/ck868y92xjy6o">BBC, 5/12</a>.</li>
+<li><time datetime="06/12/2026">06/12/2026</time>Quarto petroleiro pega fogo após atingir mina a leste do estreito, segundo o Exército iraniano. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/navio-petroleiro-pega-fogo-apos-atingir-mina-perto-do-estreito-de-ormuz-diz-ira.ghtml">G1, 6/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> Ormuz não é um canal qualquer: por ali passavam cerca de 20 milhões de barris por dia, um quarto do petróleo marítimo do mundo e 20% do gás natural liquefeito. Fechar um gargalo assim não tira apenas barril do mercado — encarece o seguro de guerra de cada navio que ainda tenta passar, alonga a rota e faz o preço subir antes de faltar produto. O padrão de 1981–88 e de 2019 é o mesmo: não é preciso afundar a economia mundial, basta tornar a passagem cara e imprevisível. A diferença de 2026 é a escala e a duração: nove meses de bloqueio, com o Brent saindo de cerca de US$ 60 para US$ 126 e voltando a US$ 90,86 na sexta-feira (4/12).</p>
+<p><strong>Evidência contrária e lacunas.</strong> O incidente deste domingo tem uma única fonte: o Exército do Irã, via ISNA. Não há nome de navio, bandeira, tripulação ou vítimas, e nenhuma autoridade marítima independente confirmou o caso até o fechamento desta captura. O petróleo, aliás, caiu 1,4% na sexta-feira, com dados fracos de emprego nos EUA e alta de estoques: a demanda também move o preço, e o mercado já embute alguma probabilidade de reabertura. A reabertura, porém, é decisão política — o Irã condiciona a volta da navegação ao fim do bloqueio naval aos seus portos e ao fim da guerra. O número de 24 marítimos mortos vem de compilação pública, sem verificação independente nesta captura.</p></article>
+  <article class="correlation"><h3>Do crítico da Selic ao dono do ajuste: o que Trabuco disse em 2023 e o que terá de entregar em 2027</h3><ol class="timeline">
+<li><time datetime="15/12/2016">15/12/2016</time>A Emenda Constitucional 95 cria o teto de gastos, limitando despesas primárias por 20 anos. <a href="https://pt.wikipedia.org/wiki/Emenda_Constitucional_95">Wikipedia</a>.</li>
+<li><time datetime="30/08/2023">30/08/2023</time>A Lei Complementar 200 institui o novo arcabouço fiscal, que substitui o teto por uma regra de crescimento da despesa atrelada à receita. <a href="https://pt.wikipedia.org/wiki/Arcabou%C3%A7o_fiscal">Wikipedia</a>.</li>
+<li><time datetime="2023">2023</time>No Conselhão, Trabuco diz que a dívida externa "não é um problema", critica a Selic a 13,75% e pede "paciência" aos críticos da política fiscal; elogia o arcabouço de Haddad. <a href="https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml">G1, 6/12</a>.</li>
+<li><time datetime="02/12/2026">02/12/2026</time>O IBGE informa queda de 0,4% do PIB no terceiro trimestre, na comparação com o anterior. <a href="https://g1.globo.com/economia/noticia/2026/12/04/ocde-reduz-previsao-de-crescimento-do-brasil-e-ve-desaceleracao-da-economia-em-2027.ghtml">G1, 4/12</a>.</li>
+<li><time datetime="04/12/2026">04/12/2026</time>A OCDE corta a projeção do Brasil para 1,8% em 2026 e 1,6% em 2027, citando juros altos, inflação e o conflito no Oriente Médio. <a href="https://g1.globo.com/economia/noticia/2026/12/04/ocde-reduz-previsao-de-crescimento-do-brasil-e-ve-desaceleracao-da-economia-em-2027.ghtml">G1, 4/12</a>.</li>
+<li><time datetime="05/12/2026">05/12/2026</time>Lula fecha a PEC fiscal com gatilhos ligados ao crescimento da dívida, corte de 30% em emendas e economia estimada em R$ 80 bilhões em 2027; Camilo Santana será o relator no Senado. <a href="https://valor.globo.com/brasil/noticia/2026/12/05/lula-bate-o-martelo-sobre-pec-de-ajuste-fiscal-com-foco-na-reduo-de-despesas.ghtml">Valor, 5/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> A mesma pessoa que, em 2023, dizia que a dívida externa não era problema e que o juro de 13,75% era caro assume a Fazenda com a tarefa de provar o contrário do que criticava: entregar R$ 80 bilhões de contenção em 2027, num ano de PIB fraco. Gasto público e juro se conectam pelo prêmio de risco: se o mercado duvidar do ajuste, a curva longa abre, o câmbio pressiona e a inflação corrói justamente a renda que o discurso de "transformar pobres em consumidores" quer proteger.</p>
+<p><strong>Evidência contrária e lacunas.</strong> A fala de 2023 é anterior ao cargo e foi feita em contexto de defesa do arcabouço — não é programa de governo. O corpo da PEC não foi lido (Valor sob assinatura) e os R$ 80 bilhões são estimativa do governo, não projeção independente. Ajuste anunciado não é ajuste aprovado: a tramitação começa pelo Senado, com relator definido, e o calendário eleitoral de 2026 encurta a janela.</p></article>
+  <article class="correlation"><h3>Da primeira droga para MASH à recomendação no NHS: por que a semaglutida mudou de endereço</h3><ol class="timeline">
+<li><time datetime="14/03/2024">14/03/2024</time>O FDA aprova o resmetirom (Rezdiffra), primeiro medicamento para fibrose hepática causada por gordura no fígado (MASH). <a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease">FDA</a>.</li>
+<li><time datetime="2025">2025</time>O FDA aprova a semaglutida (Wegovy) para MASH: a mesma molécula usada contra obesidade e diabetes passa a tratar doença de órgão. <a href="https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-serious-liver-disease-known-mash">FDA</a>.</li>
+<li><time datetime="03/12/2026">03/12/2026</time>O Nice, da Inglaterra, recomenda a semaglutida para adultos com MASH e fibrose moderada ou avançada, sem cirrose; o documento é preliminar. <a href="https://g1.globo.com/saude/noticia/2026/12/06/semaglutida-ganha-nova-indicacao-como-remedio-contra-gordura-grave-no-figado-veja-cenario-no-sus-e-no-nhs.ghtml">G1, 6/12</a>.</li>
+<li><time datetime="12/2026">12/2026</time>No Brasil, a Conitec deixa o tema fora da reunião do mês e a incorporação da semaglutida no SUS fica para 2027. <a href="https://g1.globo.com/saude/noticia/2026/12/05/pacientes-de-projeto-do-ministerio-da-saude-que-testa-semaglutida-no-sus-perdem-em-media-4-kg-em-um-mes.ghtml">G1, 5/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> MASH é uma doença silenciosa: a gordura inflama o fígado, cria cicatriz e só dá sintoma quando já há cirrose. Durante anos o tratamento foi perder peso — conselho sem ferramenta. A chegada de drogas específicas transforma a doença em fila de acesso: quem paga decide quem trata. O Nice recomenda e o NHS compra; no Brasil, o SUS depende da Conitec, que adiou. O mesmo remédio entra por duas portas muito diferentes.</p>
+<p><strong>Evidência contrária e lacunas.</strong> A recomendação do Nice é preliminar e não define preço nem prazo final de disponibilidade. O estudo brasileiro citado na edição de ontem é preliminar, sem grupo-controle. Não há, nesta captura, dado de custo-efetividade para o SUS nem número de pacientes elegíveis no Brasil.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Este globo reúne as localidades verificadas desta captura das 8h de 6/12. As edições anteriores, com os globos delas, estão no arquivo.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+<li><strong>Vida cotidiana:</strong> com o Brent a US$ 90,86, quase 50% acima da mínima de 52 semanas, diesel e gasolina seguem pressionados. Em Brasília, o entorno do Mané Garrincha fecha desde a manhã por causa da final das 16h; em São Paulo, o segundo dia do Primavera Sound em Interlagos repete chuva e fila.</li>
+<li><strong>Macroeconomia:</strong> a OCDE vê 1,8% em 2026 e 1,6% em 2027, com o PIB já em queda de 0,4% no terceiro trimestre. Petróleo caro encarece frete e insumo industrial, pressiona o IPCA e reduz o espaço para cortar juro — o oposto do que a PEC promete destravar.</li>
+<li><strong>Finanças:</strong> a faixa de 52 semanas do Brent (US$ 58,80 a US$ 126,39) mostra o prêmio geopolítico embutido no barril; cada mina em Ormuz mexe com seguro marítimo, frete e ações de petroleiras. No Brasil, câmbio e curva de juro reagem antes de qualquer decisão do Copom.</li>
+<li><strong>Cenário global:</strong> um estreito fechado há nove meses e 17 navios atacados só em novembro configuram a maior disrupção de energia desde os anos 1970. A morte do quinto chefe militar do Hamas e o drone em Zaporizhzhia mostram duas guerras sem trégua à vista — e ambas chegam ao preço do combustível.</li></ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 6 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">8h — Edição (nesta capa)</a> · <a href="noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="2026-12-05-2000.html">20h — Edição</a> · <a href="noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="2026-12-05-1400.html">14h — Edição</a> · <a href="noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="2026-12-04-2000.html">20h — Edição</a> · <a href="noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="2026-12-04-1716.html">17h — Edição</a> · <a href="noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="2026-12-03-2000.html">20h — Edição</a> · <a href="noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="2026-12-03-0800.html">8h — Edição</a> · <a href="noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="2026-12-02-1400.html">14h — Captura parcial</a> · <a href="noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="2026-12-02-0800.html">8h — Edição</a> · <a href="noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-29-2000.html">20h — Edição</a> · <a href="noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-28-0800.html">8h — Edição</a> · <a href="noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="2026-11-27-1400.html">14h — Edição</a> · <a href="noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="2026-11-27-0800.html">8h — Edição</a> · <a href="noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-26-1400.html">14h — Edição</a> · <a href="noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-25-2000.html">20h — Edição</a> · <a href="noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="2026-11-25-1400.html">14h — Edição</a> · <a href="noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="2026-11-25-0800.html">08h — Edição</a> · <a href="noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-24-2000.html">20h — Edição</a> · <a href="noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="2026-11-24-1400.html">14h — Edição</a> · <a href="noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-23-2000.html">20h — Edição</a> · <a href="noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="2026-11-23-1600.html">16h — Edição</a> · <a href="noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="2026-11-23-1400.html">14h — Edição</a> · <a href="noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="2026-11-23-0800.html">08h — Edição</a> · <a href="noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="2026-11-22-2000.html">20h — Edição</a> · <a href="noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="2026-11-22-1400.html">14h — Edição</a> · <a href="noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" style="width:min(42rem,90vw);border:1px solid #8895a8;border-radius:1rem;padding:1.5rem">
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 4/12/2026, 20h08 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência da edição: ver relatório.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": 26.57, "lng": 56.25, "name": "Estreito de Ormuz, Irã/Oma", "title": "Quarto petroleiro é atingido por mina em cinco dias num estreito fechado desde fevereiro", "story": "ormuz-petroleiro-mina", "color": "#ff6b6b", "size": 0.90},
+{"lat": 47.84, "lng": 35.14, "name": "Zaporizhzhia, Ucrânia", "title": "Drone russo fere cinco pessoas perto de árvore de Natal na Praça dos Artistas", "story": "ucrania-drone-zaporizhzhia", "color": "#ff6b6b", "size": 0.90},
+{"lat": 31.5, "lng": 34.47, "name": "Cidade de Gaza, Gaza", "title": "Israel diz ter matado Nafiz Sabih, chefe da ala militar do Hamas", "story": "hamas-sabih-morto", "color": "#ff6b6b", "size": 0.90},
+{"lat": -15.79, "lng": -47.88, "name": "Brasília, Brasil", "title": "Grêmio e Palmeiras decidem a Copa do Brasil no Mané Garrincha", "story": "final-copa-brasil", "color": "#ff6b6b", "size": 0.90},
+{"lat": 24.47, "lng": 54.6, "name": "Yas Marina, Abu Dhabi, Emirados Árabes", "title": "Hadjar faz a primeira pole da carreira na última etapa da F1", "story": "f1-hadjar-pole", "color": "#ff6b6b", "size": 0.90},
+{"lat": -23.7, "lng": -46.7, "name": "Interlagos, São Paulo, Brasil", "title": "Primavera Sound volta depois de dois anos, com Strokes e FKA Twigs", "story": "primavera-sound-dia1", "color": "#ff6b6b", "size": 0.90},
+{"lat": 44.56, "lng": -123.28, "name": "Corvallis, Oregon, EUA", "title": "Universidade Estadual do Oregon cultiva batatas em solo que imita o lunar", "story": "batatas-solo-lunar", "color": "#ff6b6b", "size": 0.90},
+{"lat": 51.51, "lng": -0.13, "name": "Londres, Reino Unido", "title": "Nice recomenda semaglutida para gordura grave no fígado no NHS", "story": "semaglutida-mash-nice", "color": "#ff6b6b", "size": 0.90}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div style="background:rgba(0,0,0,.8);padding:6px 10px;border-radius:6px;color:#fff;font-size:12px"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ormuz-petroleiro-mina", "name": "novo · captura das 8h — Petroleiro pega fogo após atingir mina a leste de Ormuz, diz o Exército do Irã", "type": "news", "desc": "O comunicado, divulgado pela agência estatal ISNA, não traz o nome do navio, a bandeira, o número de tripulantes nem a extensão do incêndio,", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/navio-petroleiro-pega-fogo-apos-atingir-mina-perto-do-estreito-de-ormuz-diz-ira.ghtml"},
+{"id": "ucrania-drone-zaporizhzhia", "name": "novo · captura das 8h — Drone russo atinge pessoas perto de árvore de Natal em Zaporizhzhia; cinco ficam feridos", "type": "news", "desc": "O ataque ocorreu no sábado (5), na Praça dos Artistas, ponto cultural da cidade no sudeste da Ucrânia. Entre os feridos estão uma menina de ", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/video-drone-russo-atinge-pessoas-perto-arvore-de-natal-gigante-ucrania.ghtml"},
+{"id": "hamas-sabih-morto", "name": "novo · captura das 8h — Israel diz ter matado o chefe da ala militar do Hamas em Gaza", "type": "news", "desc": "Segundo as Forças de Defesa de Israel, Nafiz Sabih foi alvo de uma operação conjunta do Exército e do Shin Bet na Cidade de Gaza, na madruga", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo"},
+{"id": "armas-orbita", "name": "novo · captura das 8h — Por que países estão posicionando armas em órbita — e o risco que isso representa", "type": "news", "desc": "Material explicativo do g1 sobre a militarização do espaço: não há, nesta captura, evento novo, tratado assinado ou teste anunciado. O texto", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nova-corrida-espacial-por-que-paises-estao-posicionando-armas-em-orbita-e-como-isso-representa-um-risco-para-o-mundo.ghtml"},
+{"id": "paraguai-brasileiros", "name": "novo · captura das 8h — Ficar ou voltar: como a crise no Paraguai afeta os planos de brasileiros que vivem no país", "type": "news", "desc": "A reportagem trata da decisão de brasileiros residentes no Paraguai diante da crise política local. O texto não fixa, na manchete, número de", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml"},
+{"id": "trabuco-conselhao-2023", "name": "novo · captura das 8h — Em 2023, Trabuco disse que a dívida externa \"não é um problema\" e criticou a Selic", "type": "news", "desc": "A fala foi feita no Conselhão, no primeiro ano do terceiro mandato de Lula, quando o juro básico estava em 13,75% ao ano. Na mesma intervenç", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml"},
+{"id": "jose-rocha-trilha", "name": "novo · captura das 8h — Deputado federal José Rocha é encontrado após desaparecer em trilha na Bahia", "type": "news", "desc": "O parlamentar havia desaparecido durante uma caminhada no oeste baiano, segundo a assessoria. O g1 informa o encontro; estado de saúde e cir", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-e-encontrado-apos-desaparecer-em-trilha.ghtml"},
+{"id": "bolsonaro-alta", "name": "novo · captura das 8h — Bolsonaro recebe alta após 16 dias internado em Brasília", "type": "news", "desc": "O g1 informa 16 dias de internação; o Valor, no mesmo dia, fala em 15. A divergência de contagem não foi resolvida nesta captura. Michelle B", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml"},
+{"id": "camilo-santana-relator-pec", "name": "novo · captura das 8h — Camilo Santana será o relator da PEC de ajuste fiscal no Senado", "type": "news", "desc": "A informação é da manchete do Valor; o corpo da matéria está sob assinatura e não foi lido. A PEC, fechada por Lula na sexta-feira, deve com", "color": "#ffcf99", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/05/camilo-santana-sera-relator-no-senado-da-pec-de-ajuste-fiscal.ghtml"},
+{"id": "eleitos-crime-organizado", "name": "4/12 · leitura desta captura — Seis candidatos suspeitos de ligação com o crime organizado conseguiram se eleger", "type": "news", "desc": "Das 42 candidaturas questionadas na Justiça Eleitoral, 23 foram indeferidas. As suspeitas envolvem facções como o PCC e milícias. O caso tra", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/04/justica-eleitoral-suspeita-crime-organizado.ghtml"},
+{"id": "ocde-corte-pib", "name": "novo · captura das 8h — OCDE corta projeção do Brasil para 1,8% em 2026 e 1,6% em 2027", "type": "news", "desc": "Em setembro, a estimativa era de 2% e 1,9%. O relatório divulgado na sexta-feira (4) cita juros elevados, alta da inflação e os efeitos do c", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/04/ocde-reduz-previsao-de-crescimento-do-brasil-e-ve-desaceleracao-da-economia-em-2027.ghtml"},
+{"id": "brent-fechamento", "name": "novo · captura das 8h — Brent fechou a US$ 90,86 o barril, quase 50% acima da mínima de 52 semanas", "type": "news", "desc": "O preço de referência do petróleo no Mar do Norte ficou entre US$ 90,14 e US$ 93,12 na sexta-feira (4) e caiu 1,4% no dia, com dados fracos ", "color": "#ffd166", "size": 6, "url": "https://www.oilpriceapi.com/live/brent-crude-oil-price"},
+{"id": "pobreza-minimo-2012", "name": "4/12 · leitura desta captura — Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores", "type": "news", "desc": "O dado mede renda do trabalho e pobreza, com base em pesquisa divulgada nesta semana. A queda é resultado de emprego e transferência de rend", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml"},
+{"id": "bilionarios-61", "name": "4/12 · leitura desta captura — Brasil passa de 47 para 61 bilionários em um ano; patrimônio supera R$ 1 trilhão", "type": "news", "desc": "O levantamento soma fortunas declaradas e valor de mercado de participações. Crescimento de patrimônio em um ano é marcado por preço de ativ", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/04/brasil-passa-de-47-para-61-bilionarios-em-um-ano-e-patrimonio-do-grupo-supera-r-1-trilhao.ghtml"},
+{"id": "openai-anthropic-criptografia", "name": "novo · captura das 8h — OpenAI e Anthropic dizem que suas descobertas motivaram o alerta da NSA sobre criptografia", "type": "news", "desc": "As duas empresas afirmaram, em nota conjunta, que identificaram separadamente falhas em sistemas que protegem dados sensíveis, enquanto test", "color": "#a3e635", "size": 6, "url": "https://www.bbc.com/news/articles/ckreg03197ygo"},
+{"id": "nvidia-escandalo", "name": "novo · captura das 8h — Como a Nvidia virou uma máquina de dinheiro avaliada em trilhões — e o escândalo que quase derrubou o CEO", "type": "news", "desc": "Jensen Huang deixou o comando após a revelação de casos extraconjugais, um deles com uma executiva ligada a uma empresa acusada por autorida", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml"},
+{"id": "china-robos-amor", "name": "novo · captura das 8h — China tenta proibir que pessoas se apaixonem por robôs", "type": "news", "desc": "Apenas a manchete foi lida nesta captura: não há confirmação do instrumento legal, do órgão que propôs a regra nem de vigência. O tema entra", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml"},
+{"id": "semaglutida-mash-nice", "name": "novo · captura das 8h — Semaglutida é recomendada na Inglaterra para gordura grave no fígado; no SUS, decisão fica para 2027", "type": "news", "desc": "O Nice, órgão que decide o que o NHS oferece, indicou a semaglutida (Wegovy, injeção semanal) para adultos com esteato-hepatite metabólica (", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/06/semaglutida-ganha-nova-indicacao-como-remedio-contra-gordura-grave-no-figado-veja-cenario-no-sus-e-no-nhs.ghtml"},
+{"id": "gas-lacrimogeneo-mulheres", "name": "novo · captura das 8h — O gás lacrimogêneo pode ser mais perigoso para as mulheres?", "type": "news", "desc": "Material explicativo sobre diferenças de dose e resposta por peso corporal e mucosa. O estudo citado não foi conferido em fonte primária nes", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/06/o-gas-lacrimogeneo-pode-ser-mais-perigoso-para-as-mulheres.ghtml"},
+{"id": "alergias-adulto", "name": "novo · captura das 8h — Como você pode desenvolver alergias depois de adulto", "type": "news", "desc": "Explicação sobre alergias que aparecem na vida adulta, com fatores ambientais e mudanças de exposição. Material de orientação geral, sem dad", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/06/como-voce-pode-desenvolver-alergias-depois-de-adulto.ghtml"},
+{"id": "bbc-health-semana", "name": "5/12 · leitura desta captura — BBC Health: bem-estar no lugar de notícia factual nova", "type": "news", "desc": "As quatro matérias da editoria na captura tratam de ressaca e alimentação, coceira de inverno, o primeiro Natal sem alguém e a carga mental ", "color": "#7ee2a8", "size": 6, "url": "https://www.bbc.com/news/health"},
+{"id": "batatas-solo-lunar", "name": "novo · captura das 8h — Batatas crescem em solo que imita o da Lua, desde que recebam matéria orgânica", "type": "news", "desc": "Pesquisadores da Universidade Estadual do Oregon cultivaram batatas em cinco tipos de material criados para imitar o regolito lunar e public", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml"},
+{"id": "nobre-amazonia", "name": "5/12 · leitura desta captura — Carlos Nobre leva propostas para conter o ponto de não retorno da Amazônia", "type": "news", "desc": "Manchete do Valor sobre soluções apresentadas pelo cientista para evitar a savanização da floresta. O corpo está sob assinatura: não foram l", "color": "#61dfd3", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/05/cientista-carlos-nobre-traz-solues-para-conter-ponto-de-no-retorno-da-amaznia.ghtml"},
+{"id": "nasa-roda-lunar", "name": "4/12 · leitura desta captura — Ex-funcionário da Nasa é acusado de roubar roda de robô lunar de US$ 40 mil e tentar vendê-la no Facebook", "type": "news", "desc": "A peça integrava um robô de teste lunar. A acusação é da Justiça americana; não há, na captura, sentença nem defesa do acusado.", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/04/ex-funcionario-da-nasa-rouba-roda-de-robo-lunar-avaliada-em-mais-de-us-40-mil-e-tenta-vender-no-facebook.ghtml"},
+{"id": "final-copa-brasil", "name": "novo · captura das 8h — Grêmio e Palmeiras decidem a Copa do Brasil às 16h, na primeira final em jogo único", "type": "news", "desc": "A partida será no Mané Garrincha, em Brasília, com transmissão da TV Globo. O Palmeiras chega como campeão da Libertadores de 2026, com vitó", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/06/final-da-copa-do-brasil-gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"},
+{"id": "f1-hadjar-pole", "name": "novo · captura das 8h — Hadjar faz a primeira pole da carreira em Abu Dhabi; Verstappen sai em quarto", "type": "news", "desc": "O francês marcou 1min23s956 em Yas Marina, com Antonelli e Russell nas duas Mercedes logo atrás e Verstappen apenas em quarto. A corrida que", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/motor/formula-1/noticia/2026/12/06/analise-pole-inedita-de-isack-hadjar-indica-final-eletrizante-da-f1-em-abu-dhabi.ghtml"},
+{"id": "copa-feminina-2027", "name": "5/12 · leitura desta captura — Sete seleções europeias se classificam para a Copa do Mundo feminina de 2027", "type": "news", "desc": "A lista das classificadas está no texto do ge; o sorteio e as sedes não foram conferidos nesta captura.", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/05/sete-selecoes-europeias-se-classificam-para-a-copa-do-mundo-feminina-2027-veja-quais.ghtml"},
+{"id": "popo-fms9", "name": "novo · captura das 8h — Popó enfrenta dois irmãos gêmeos ao mesmo tempo e nocauteia os dois no FMS 9", "type": "news", "desc": "O evento é de exibição, sem valor de ranking. A noite teve ainda duelo de sósias de Neymar e luta de mascotes.", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/combate/noticia/2026/12/06/popo-encara-dupla-de-gemeos-ao-mesmo-tempo-no-ringue-e-nocauteia-ambos-no-fms-9.ghtml"},
+{"id": "primavera-sound-dia1", "name": "novo · captura das 8h — Primavera Sound volta a São Paulo com Strokes, Lily Allen e FKA Twigs no primeiro dia", "type": "news", "desc": "O festival não acontecia há dois anos. O primeiro dia, no sábado (5), no Autódromo de Interlagos, teve chuva e frio, e passou por pop confes", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml"},
+{"id": "marlyne-barrett", "name": "novo · captura das 8h — Marlyne Barrett, estrela de \"Chicago Med\", morre aos 48 anos", "type": "news", "desc": "A atriz interpretava a enfermeira Maggie Lockwood na série. A causa da morte não consta na manchete lida nesta captura.", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/noticia/2026/12/05/marlyne-barrett-estrela-de-chicago-med-morre-aos-48-anos.ghtml"},
+{"id": "novelas-paquistanesas", "name": "novo · captura das 8h — Novelas paquistanesas ganham público na Índia apesar da ruptura entre os países", "type": "news", "desc": "O texto trata do consumo de ficção paquistanesa por espectadores indianos em plataformas de streaming, num contexto de relações diplomáticas", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/cq0l3x4228y7o"},
+{"id": "palavra-do-ano-2026", "name": "novo · captura das 8h — Como os dicionários escolhem a palavra do ano — e por que \"slopaganda\" entrou na disputa", "type": "news", "desc": "A reportagem explica o critério das editoras: uma palavra que capture o clima do ano, não a mais usada. A lista completa das escolhas de 202", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c3ewv8e1q2evo"},
+{"id": "tanker-war-1988", "name": "1981–1988 — Guerra dos Petroleiros: 451 ataques a navios no Golfo", "type": "antecedent", "desc": "Antecedente: 283 ataques do Iraque e 168 do Irã a navios mercantes; precedente direto do bloqueio atual.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Tanker_war"},
+{"id": "earnest-will-1987", "name": "1987 — Operação Earnest Will rebandeira petroleiros kuwaitianos", "type": "antecedent", "desc": "Antecedente: escolta naval americana no Golfo, que tornou o conflito regional um compromisso permanente dos EUA.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Operation_Earnest_Will"},
+{"id": "gulf-oman-2019", "name": "13/06/2019 — Dois petroleiros atacados no Golfo de Omã", "type": "antecedent", "desc": "Antecedente: ataques sem autoria assumida, com troca de acusações entre EUA e Irã.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/June_2019_Gulf_of_Oman_incident"},
+{"id": "hormuz-2026-inicio", "name": "28/02/2026 — EUA e Israel atacam o Irã e o estreito é bloqueado", "type": "antecedent", "desc": "Antecedente: início da crise que fechou Ormuz e desencadeou a maior disrupção de energia desde os anos 1970.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"},
+{"id": "brent-100-2026", "name": "08/03/2026 — Brent passa de US$ 100 e chega a US$ 126 no pico", "type": "antecedent", "desc": "Antecedente: maior alta mensal da história do petróleo; faixa de 52 semanas vai de US$ 58,80 a US$ 126,39.", "color": "#61dfd3", "size": 5, "url": "https://www.oilpriceapi.com/live/brent-crude-oil-price"},
+{"id": "islamabad-2026", "name": "17/06/2026 — Memorando de Islamabad tenta encerrar a guerra", "type": "antecedent", "desc": "Antecedente: acordo que previa reabrir o estreito e foi desfeito em três dias.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"},
+{"id": "jmic-2026", "name": "29/11/2026 — 17 navios atacados em Ormuz desde 1º de novembro", "type": "antecedent", "desc": "Antecedente: contagem do Joint Maritime Information Center, com ameaça classificada como severa.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"},
+{"id": "ec95-2016", "name": "15/12/2016 — Emenda 95 cria o teto de gastos", "type": "antecedent", "desc": "Antecedente: regra fiscal anterior, substituída pelo arcabouço de 2023.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Emenda_Constitucional_95"},
+{"id": "arcabouco-2023", "name": "30/08/2023 — Lei Complementar 200 institui o novo arcabouço fiscal", "type": "antecedent", "desc": "Antecedente: regra vigente que a PEC de 2026 quer reforçar com gatilhos.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Arcabou%C3%A7o_fiscal"},
+{"id": "conselhao-2023", "name": "2023 — Trabuco critica a Selic e diz que a dívida externa não é problema", "type": "antecedent", "desc": "Antecedente: fala no Conselhão que volta a circular quando ele assume a Fazenda.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml"},
+{"id": "resmetirom-2024", "name": "14/03/2024 — FDA aprova o primeiro remédio para MASH", "type": "antecedent", "desc": "Antecedente: resmetirom inaugura o tratamento específico da doença gordurosa do fígado.", "color": "#61dfd3", "size": 5, "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease"},
+{"id": "wegovy-mash-2025", "name": "2025 — FDA aprova semaglutida para MASH", "type": "antecedent", "desc": "Antecedente: a molécula da obesidade passa a tratar doença de órgão, abrindo a disputa por cobertura pública.", "color": "#61dfd3", "size": 5, "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-treatment-serious-liver-disease-known-mash"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "ormuz-petroleiro-mina", "label": "Editoria"},
+{"source": "mundo", "target": "ucrania-drone-zaporizhzhia", "label": "Editoria"},
+{"source": "mundo", "target": "hamas-sabih-morto", "label": "Editoria"},
+{"source": "mundo", "target": "armas-orbita", "label": "Editoria"},
+{"source": "mundo", "target": "paraguai-brasileiros", "label": "Editoria"},
+{"source": "politica", "target": "trabuco-conselhao-2023", "label": "Editoria"},
+{"source": "politica", "target": "jose-rocha-trilha", "label": "Editoria"},
+{"source": "politica", "target": "bolsonaro-alta", "label": "Editoria"},
+{"source": "politica", "target": "camilo-santana-relator-pec", "label": "Editoria"},
+{"source": "politica", "target": "eleitos-crime-organizado", "label": "Editoria"},
+{"source": "economia", "target": "ocde-corte-pib", "label": "Editoria"},
+{"source": "economia", "target": "brent-fechamento", "label": "Editoria"},
+{"source": "economia", "target": "pobreza-minimo-2012", "label": "Editoria"},
+{"source": "economia", "target": "bilionarios-61", "label": "Editoria"},
+{"source": "tecnologia", "target": "openai-anthropic-criptografia", "label": "Editoria"},
+{"source": "tecnologia", "target": "nvidia-escandalo", "label": "Editoria"},
+{"source": "tecnologia", "target": "china-robos-amor", "label": "Editoria"},
+{"source": "saude", "target": "semaglutida-mash-nice", "label": "Editoria"},
+{"source": "saude", "target": "gas-lacrimogeneo-mulheres", "label": "Editoria"},
+{"source": "saude", "target": "alergias-adulto", "label": "Editoria"},
+{"source": "saude", "target": "bbc-health-semana", "label": "Editoria"},
+{"source": "ciencia", "target": "batatas-solo-lunar", "label": "Editoria"},
+{"source": "ciencia", "target": "nobre-amazonia", "label": "Editoria"},
+{"source": "ciencia", "target": "nasa-roda-lunar", "label": "Editoria"},
+{"source": "esporte", "target": "final-copa-brasil", "label": "Editoria"},
+{"source": "esporte", "target": "f1-hadjar-pole", "label": "Editoria"},
+{"source": "esporte", "target": "copa-feminina-2027", "label": "Editoria"},
+{"source": "esporte", "target": "popo-fms9", "label": "Editoria"},
+{"source": "cultura", "target": "primavera-sound-dia1", "label": "Editoria"},
+{"source": "cultura", "target": "marlyne-barrett", "label": "Editoria"},
+{"source": "cultura", "target": "novelas-paquistanesas", "label": "Editoria"},
+{"source": "cultura", "target": "palavra-do-ano-2026", "label": "Editoria"},
+{"source": "ormuz-petroleiro-mina", "target": "hormuz-2026-inicio", "label": "bloqueio que fechou o estreito"},
+{"source": "ormuz-petroleiro-mina", "target": "tanker-war-1988", "label": "precedente de minas no Golfo"},
+{"source": "ormuz-petroleiro-mina", "target": "earnest-will-1987", "label": "escolta naval que virou doutrina"},
+{"source": "ormuz-petroleiro-mina", "target": "gulf-oman-2019", "label": "ataque anterior sem autoria"},
+{"source": "ormuz-petroleiro-mina", "target": "jmic-2026", "label": "17 navios atacados em novembro"},
+{"source": "ormuz-petroleiro-mina", "target": "brent-100-2026", "label": "prêmio de preço do barril"},
+{"source": "brent-fechamento", "target": "brent-100-2026", "label": "pico de março de 2026"},
+{"source": "brent-fechamento", "target": "hormuz-2026-inicio", "label": "origem do choque de oferta"},
+{"source": "islamabad-2026", "target": "hormuz-2026-inicio", "label": "tentativa de encerrar a crise"},
+{"source": "ocde-corte-pib", "target": "brent-100-2026", "label": "conflito citado na revisão"},
+{"source": "trabuco-conselhao-2023", "target": "conselhao-2023", "label": "mesma fala de 2023"},
+{"source": "camilo-santana-relator-pec", "target": "arcabouco-2023", "label": "regra que a PEC reforça"},
+{"source": "camilo-santana-relator-pec", "target": "ec95-2016", "label": "teto substituído em 2023"},
+{"source": "semaglutida-mash-nice", "target": "resmetirom-2024", "label": "primeiro remédio da classe"},
+{"source": "semaglutida-mash-nice", "target": "wegovy-mash-2025", "label": "aprovação que abriu a indicação"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="../arquivo-dados.js" defer></script>
+<script src="../arquivo.js" defer></script>
+</body>
+</html>

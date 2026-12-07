@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 6/12/2026, 20h: EUA confirmam que um F-16 foi atingido por engano por outra aeronave americana em Ormuz; Eisenkot diz que formou governo em Israel e pode encerrar 18 anos de Netanyahu; Palmeiras vence o Grêmio e é penta da Copa do Brasil.">
+<title>Jornal Digital — Edição de 6 de dezembro de 2026, 20h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+:root{--bg:#e9eef0;--panel:#f8faf9;--line:#c7d2d5;--txt:#132d36;--mut:#49616a;--acc:#075d64;--night:#10262e;--paper:#fff;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid #b25409;outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:#fff;color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:#c7e0df;font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:#b25409}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid #b25409}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:#b25409;color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:#dceaea;color:#16444a;font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:#c7e0df;font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--card,#fff);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<link rel="stylesheet" href="./assets/lavanda.css">
+<link rel="stylesheet" href="./assets/tokens.css">
+<link rel="stylesheet" href="./assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 6/12/2026, 20h14 (Brasília) · captura entre 20h00 e 20h40 · edições das 14h e das 8h de 6/12 no arquivo</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 20h de 6/12 — captura das 20h00 às 20h40, publicada em 6/12, 20h14</p>
+    <h1 id="manchete">EUA confirmam que um caça F-16 foi atingido por engano por outra aeronave americana em Ormuz</h1>
+    <p>O <strong>Comando Central dos Estados Unidos</strong> admitiu neste domingo (6) que o caça que caiu na sexta-feira (4) perto do <strong>Estreito de Ormuz</strong> foi atingido por engano por outra aeronave americana. O piloto se ejetou numa manobra de emergência "devido a um erro de mira" e foi resgatado por um <strong>barco-robô</strong> da empresa Saronic, segundo o <em>Wall Street Journal</em> — a segunda vez na guerra em que esse tipo de equipamento salva militares dos EUA. A queda aconteceu em meio a uma ofensiva de drones e mísseis do Irã contra forças americanas e navios comerciais no estreito, fechado à navegação normal desde 28 de fevereiro. No mesmo domingo, <strong>Gadi Eisenkot</strong> comunicou ao presidente israelense que formou governo e pode encerrar <strong>18 anos de Netanyahu</strong>, e o <strong>Palmeiras venceu o Grêmio por 2 a 1</strong> para conquistar o pentacampeonato da Copa do Brasil.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#mundo" data-open-story="f16-fogo-amigo-ormuz">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-06-1400.html">Edição das 14h de 6/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="f16-fogo-amigo-ormuz">EUA confirmam fogo amigo: F-16 foi atingido por outra aeronave americana</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="israel-eisenkot-governo">Eisenkot diz que formou governo e pode tirar Netanyahu do poder</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="copa-brasil-palmeiras-penta">Palmeiras bate o Grêmio por 2 a 1 e é penta da Copa do Brasil</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="hamas-chefe-militar-morto">Israel mata o chefe da ala militar do Hamas na Cidade de Gaza</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="trump-fed-alta">Trump critica o Fed às vésperas de provável alta de juros</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="kevin-godley-morte">Morre Kevin Godley, do 10cc e pioneiro do videoclipe</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="lula-nomes-governo">Lula promete anunciar mais ministros a partir desta semana</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="milei-lula-mercosul">Milei acusa Lula de "abraçar os que puseram duas bombas" na Argentina</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-f16-fogo-amigo-ormuz"><span class="new-tag">novo · captura das 20h</span><h3>EUA confirmam que um F-16 foi atingido por engano por outra aeronave americana em Ormuz</h3><p>O Comando Central dos EUA (Centcom) informou neste domingo (6) que o piloto do caça que caiu na sexta-feira (4) perto do Estreito de Ormuz se ejetou numa manobra de emergência "devido a um erro de mira de outra aeronave americana". As autoridades não disseram se o avião foi abatido. Segundo o Wall Street Journal, o piloto foi resgatado por um barco-robô da empresa americana Saronic, o Corsair — a segunda vez na guerra em que esse tipo de equipamento salva militares dos EUA. Trump confirmou a operação e disse que não se sabia se a aeronave foi atingida por ataque ou sofreu falha mecânica. A queda ocorreu em meio a uma ofensiva de drones e mísseis do Irã contra forças americanas e navios comerciais no estreito. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-israel-eisenkot-governo"><span class="new-tag">novo · captura das 20h</span><h3>Eisenkot diz a Herzog que conseguiu formar governo e pode encerrar 18 anos de Netanyahu</h3><p>O líder da oposição israelense, Gadi Eisenkot, comunicou ao presidente Isaac Herzog que fechou um acordo para formar um novo governo, menos de três horas antes do fim do prazo para a coalizão. A proposta é de um governo minoritário: 47 parlamentares do bloco de Eisenkot, com apoio externo do Ra'am e, se necessário, da Lista Conjunta — 19 cadeiras somadas. O Knesset tem sete dias para votar. Se passar, Eisenkot substitui Benjamin Netanyahu, que soma mais de 18 anos no cargo em três mandatos não consecutivos. A BBC registra que Netanyahu acusa o rival de nunca ter querido um governo de unidade. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-hamas-chefe-militar-morto"><span class="new-tag">novo · captura das 20h</span><h3>Israel mata o chefe da ala militar do Hamas em ataque noturno na Cidade de Gaza</h3><p>O Exército israelense (IDF) confirmou a morte de Nafez Sabih, chefe do braço armado do Hamas, em operação conjunta com o Shin Bet. Netanyahu e o ministro da Defesa, Israel Katz, confirmaram o alvo. O Ministério da Saúde de Gaza, administrado pelo Hamas, informou seis mortos no prédio atingido, entre eles crianças, segundo a BBC. O IDF afirma que tomou medidas para reduzir danos a civis, com munição de precisão e vigilância aérea. O ataque ocorreu na mesma noite em que Eisenkot anunciou o acordo de governo. <a href="https://www.bbc.com/news/articles/cmkgk17zkgqeo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-milei-lula-mercosul"><span class="new-tag">novo · captura das 20h</span><h3>Milei acusa Lula de "abraçar os que puseram duas bombas na Argentina"</h3><p>Em série de mensagens nas redes sociais neste domingo (6), o presidente argentino criticou o discurso de Lula na cúpula do Mercosul, na sexta-feira (4). Ao republicar um vídeo com a frase "Lula é uma vergonha", disse que o brasileiro "abraça os que puseram duas bombas na Argentina" — referência aos atentados de 1992 e 1994 em Buenos Aires. Também afirmou que o governo brasileiro quer impor política protecionista que prejudicaria os sócios do bloco "em benefício de seus amigos". O G1 não registra resposta do Planalto na captura. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-schumer-aposentadoria"><span class="new-tag">novo · captura das 20h</span><h3>Chuck Schumer, líder democrata no Senado dos EUA, não disputará reeleição em 2028</h3><p>O senador, que será o líder da maioria na próxima legislatura, anunciou que não buscará novo mandato. "É aqui que eu passo o bastão", disse, segundo a BBC. Schumer foi eleito pela primeira vez em 1974 e é o líder democrata no Senado desde 2017; a saída abre disputa pela chefia da bancada num momento em que os democratas assumem o controle do Congresso. <a href="https://www.bbc.com/news/articles/c804w3w6el56o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-tornados-eua-sul"><span class="new-tag">novo · captura das 20h</span><h3>Tornados atingem estados do sul dos EUA; Texas, Arkansas, Louisiana e Mississippi registram destruição</h3><p>A BBC publica vídeo com danos materiais em cidades do sul do país. Múltiplos tornados foram reportados nos quatro estados, mas o número de feridos, de mortos e de casas atingidas não consta no material lido nesta captura — o dado fica pendente de balanço oficial. <a href="https://www.bbc.com/news/videos/cq8j4k87k0l2o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-nigeria-plateau-ataques"><span class="new-tag">novo · captura das 20h</span><h3>Ataques matam dezenas em Plateau, na Nigéria, segundo grupo local</h3><p>A BBC reporta "dezenas de mortos" em ataques na região de Plateau, com base em um grupo comunitário local. Não há, na captura, confirmação do número pelo governo nigeriano nem detalhe sobre autoria; a região tem histórico de conflito entre criadores e agricultores e de ataques armados. <a href="https://www.bbc.com/news/articles/c6ewv711r4n0o">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card" id="pauta-stf-dosimetria-placar"><span class="new-tag">em curso · atualizado</span><h3>Placar de 6 a 0 pela Lei da Dosimetria se mantém; faltam quatro ministros até 15 de dezembro</h3><p>A maioria formada no domingo (6) com o voto de Flávio Dino segue de pé e não houve novo voto até esta captura. Carmen Lúcia, Luiz Fux, Edson Fachin e André Mendonça ainda podem votar no plenário virtual; qualquer um pode abrir divergência e mudar o resultado. A lei reduz de um terço a dois terços penas de crimes contra o Estado Democrático de Direito cometidos em multidão, impede a soma de golpe de Estado e abolição violenta do Estado e permite progressão após um sexto da pena. O recálculo é caso a caso, no juízo da execução. <a href="https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-lula-nomes-governo"><span class="new-tag">novo · captura das 20h</span><h3>Lula diz que vai anunciar mais nomes do governo a partir da próxima semana</h3><p>O presidente afirmou que conversará com partidos aliados nesta semana para fechar a composição e que novos anúncios saem a partir de segunda. O Valor registra a fala em manchete; a lista de ministros e o critério de partilha entre PT e Centrão não constam nesta captura. <a href="https://valor.globo.com/politica/noticia/2026/12/06/lula-diz-que-vai-anunciar-mais-nomes-do-novo-governo-a-partir-da-proxima-semana.ghtml">Valor</a>.</p></article>
+    <article class="card" id="pauta-lula-live-mercosul-20h"><span class="new-tag">registro do dia</span><h3>Lula critica "lambe-botas" no Mercosul e responde a Macron sobre carne brasileira</h3><p>Na live deste domingo, o presidente disse que países da região apostam em "quem for o mais puxa-saco dos EUA" e chamou de "asneira" a fala de Macron sobre carne brasileira. Criticou o "Escudo das Américas" e a "prepotência" de Trump nas Filipinas. Apareceu de chapéu e óculos escuros após blefaroplastia e retirada de lesão de pele no sábado (5), e afirmou estar livre de câncer de pele. <a href="https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-jango-50-anos-20h"><span class="new-tag">registro do dia</span><h3>Cinquenta anos da morte de Jango: o livro que sustenta envenenamento e a perícia inconclusiva</h3><p>João Goulart morreu em 6 de dezembro de 1976, em Mercedes, na Argentina, oficialmente de infarto. O livro do filho João Vicente Goulart com o jornalista Alex Solnik defende assassinato por agentes do regime. A exumação de 2013, autorizada pela Comissão Nacional da Verdade, teve laudo divulgado em dezembro de 2014 e foi inconclusivo sobre envenenamento por causa da deterioração dos restos. <a href="https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-gilmar-regimento-master-20h"><span class="new-tag">registro do dia</span><h3>Gilmar propõe mudança no regimento que pode levar o Caso Master ao plenário do STF</h3><p>A proposta altera regras de sorteio e de prevenção, o que pode deslocar para o plenário processos hoje nas mãos de um relator. O caso Master envolve a liquidação do banco e a prisão de Daniel Vorcaro. O efeito prático sobre o processo não está definido na manchete lida. <a href="https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-pcc-cv-lavagem-20h"><span class="new-tag">registro do dia</span><h3>PCC e CV usam a mesma rede de lavagem no interior de SP e em Mato Grosso do Sul</h3><p>Investigações em cinco Estados apontam conexões financeiras entre as duas facções, e 25 suspeitos foram presos, segundo o Valor. Trata-se de investigação e prisão preventiva, não de condenação. <a href="https://valor.globo.com/brasil/noticia/2026/12/06/cv-e-pcc-usam-mesma-rede-de-lavagem-de-dinheiro-no-interior-de-sp-e-em-mato-grosso-do-sul.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-trump-fed-alta"><span class="new-tag">novo · captura das 20h</span><h3>Trump critica o Fed às vésperas de provável alta de juros</h3><p>Em publicação neste domingo (6), o presidente dos EUA disse que "os juros estão altos demais" e que "o Federal Reserve é o culpado". A fala sai antes da reunião de política monetária desta semana, que o Valor trata como provável alta — movimento oposto ao que Trump pede. O corpo da reportagem está sob assinatura; a justificativa do Fed e o tamanho esperado da alta não foram lidos. <a href="https://valor.globo.com/financas/noticia/2026/12/06/trump-critica-o-fed-s-vsperas-de-provvel-alta-de-juros.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-trabuco-grau-investimento"><span class="new-tag">novo · captura das 20h</span><h3>Trabuco reacende a discussão sobre grau de investimento, mas desafios seguem relevantes</h3><p>Segundo o Valor, especialistas avaliam que o objetivo dependeria de aprovação de medidas estruturais no início do mandato de Lula. A reportagem é de 8h deste domingo e o corpo está sob assinatura: não há, na captura, nota de agência, prazo nem condição formal para o Brasil recuperar o selo. <a href="https://valor.globo.com/financas/intraday/post/2026/12/trabuco-reacende-discussao-sobre-grau-de-investimento-mas-desafios-sao-relevantes.ghtml">Valor</a>.</p></article>
+    <article class="card" id="pauta-pobreza-menor-nivel"><span class="new-tag">contexto</span><h3>Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores</h3><p>Dado do G1 publicado na sexta (4) e que ainda não tinha entrado na capa: o contingente de trabalhadores pobres recuou ao menor patamar em 14 anos, segundo a reportagem. A metodologia e a fonte do indicador não constam no trecho lido; o número é registrado com a data de publicação, não como novidade desta captura. <a href="https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-desigualdade-cinco-indicadores"><span class="new-tag">novo · captura das 20h</span><h3>Menos pobreza, mas mais desigualdade: cinco indicadores sociais do Brasil</h3><p>Especial do Valor reúne cinco indicadores e aponta queda da pobreza com aumento da desigualdade. Os números de cada indicador estão no corpo sob assinatura e não foram lidos nesta captura; fica o título e a direção geral, não as magnitudes. <a href="https://valor.globo.com/brasil/especial/menos-pobreza-mas-mais-desigualdade-confira-o-que-mudou-em-cinco-indicadores-sociais-do-brasil.ghtml">Valor</a>.</p></article>
+    <article class="card" id="pauta-mercado-fechamento-4-20h"><span class="new-tag">sem pregão</span><h3>Dólar a R$ 5,7078 e Ibovespa a 170.284 pontos: último fechamento, de sexta (4)</h3><p>Não há pregão neste domingo. Os números são os de sexta-feira: dólar comercial com alta de 0,40%, euro a R$ 6,1819 e Ibovespa em queda de 0,25%. São o ponto de partida da abertura de segunda-feira, não cotação nova. <a href="https://valor.globo.com/">Valor</a>.</p></article>
+    <article class="card" id="pauta-ifi-juro-neutro-20h"><span class="new-tag">contexto</span><h3>IFI eleva a estimativa de juro neutro do Brasil para 6,1% ao ano</h3><p>Estimativa divulgada na sexta (4): menos espaço para cortar a Selic sem pressionar a inflação e dívida mais cara. O dado é de instituição fiscal do Senado e serve de referência para a curva de juros, não é decisão do Copom. <a href="https://valor.globo.com/financas/noticia/2026/12/04/ifi-aumenta-estimativa-de-juro-neutro-da-economia-brasileira-para-61-pontos-percentuais-ao-ano.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card" id="pauta-china-robos-afeto"><span class="new-tag">lacuna registrada</span><h3>China tenta proibir que pessoas se apaixonem por robôs</h3><p>Apenas a manchete foi lida: não há, nesta captura, o instrumento legal, o alcance, a vigência nem a autoridade que propôs a medida. O item entra como sinalização de pauta, não como norma confirmada — a lacuna está assumida em vez de preenchida por suposição. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-meta-australia-menores-20h"><span class="new-tag">registro do dia</span><h3>Meta remove 1,5 milhão de contas de menores na Austrália após a idade mínima de 16 anos</h3><p>A remoção ocorre desde que a Austrália passou a exigir 16 anos para redes sociais, em 10/12/2025. A empresa diz ter reforçado a identificação por IA depois que o regulador constatou que a maioria dos menores ainda acessava as plataformas. As multas recaem sobre as plataformas, não sobre adolescentes ou pais. Na França, a proibição para menores de 15 anos foi parcialmente barrada em agosto de 2026; a UE propõe banimento para menores de 13. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/06/meta-remove-mais-de-15-milhao-de-contas-de-menores-na-australia-apos-proibicao-de-redes-sociais.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-nvidia-maquina-dinheiro"><span class="new-tag">novo · captura das 20h</span><h3>Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares</h3><p>Material explicativo do G1 sobre o tamanho da empresa e o ciclo de data centers de IA. Não traz, na parte lida, número auditado de receita nem prazo — os valores citados no título ("trilhões") não foram conferidos em balanço nesta captura. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-nvidia-alice-huang-20h"><span class="new-tag">registro do dia</span><h3>Chefe da CIA comenta o caso Nvidia e diz que chineses são obrigados a compartilhar informações com Pequim</h3><p>Na primeira manifestação sobre o caso, o diretor da CIA falou sobre Alice Huang e citou a lei de inteligência chinesa. O G1 não detalha, na parte lida, o que a agência apurou nem o desfecho do caso na empresa. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-ia-seguranca-internet"><span class="new-tag">contexto</span><h3>Como o desenvolvimento da IA ameaça a segurança da internet — e até que ponto se preocupar</h3><p>Análise publicada no sábado (5) sobre riscos de segurança ligados a modelos de linguagem: não é anúncio de incidente nem relatório de autoridade. Serve como contexto, com data explícita. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-agente-ia-vida"><span class="new-tag">novo · captura das 20h</span><h3>Deixei um agente de IA organizar minha vida por um mês — e ele ficou protetor demais</h3><p>Relato de repórter da BBC que deu a um agente de IA acesso a aparelhos e dados pessoais por um mês, para testar automação de tarefas do dia a dia. É experiência individual relatada, não estudo com amostra: não sustenta generalização sobre comportamento de agentes. <a href="https://www.bbc.com/news/articles/cxvg21mzypyyo">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card" id="pauta-semaglutida-mash-20h"><span class="new-tag">registro do dia</span><h3>Semaglutida é recomendada na Inglaterra para gordura grave no fígado; no SUS, análise foi adiada</h3><p>O Nice, órgão que avalia tecnologias no sistema público inglês, recomendou a semaglutida para MASH com fibrose moderada ou avançada, sem cirrose — documento preliminar. No Brasil, a Conitec adiou a análise e a incorporação no SUS ficou para 2027, segundo o G1. Recomendação preliminar não equivale a incorporação imediata nem a prescrição. <a href="https://g1.globo.com/saude/noticia/2026/12/06/semaglutida-ganha-nova-indicacao-como-remedio-contra-gordura-grave-no-figado-veja-cenario-no-sus-e-no-nhs.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-hiv-america-latina-20h"><span class="new-tag">registro do dia</span><h3>A nova onda de infecções por HIV na América Latina: "baixamos a guarda"</h3><p>Reportagem de sábado (5) sobre o aumento de casos na região. Os números por país não foram conferidos nesta captura; o texto é registrado com a data, sem tratamento de dado novo. <a href="https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passado-e-baixamos-a-guarda.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-gas-lacrimogeneo-mulheres"><span class="new-tag">novo · captura das 20h</span><h3>O gás lacrimogêneo pode ser mais perigoso para as mulheres?</h3><p>Reportagem discute diferenças de efeito por sexo. Trata-se de pergunta em apuração e de relatos, não de conclusão de estudo revisado: nenhum dado quantitativo foi lido nesta captura. <a href="https://g1.globo.com/saude/noticia/2026/12/06/o-gas-lacrimogeneo-pode-ser-mais-perigoso-para-as-mulheres.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-alergias-adulto"><span class="new-tag">novo · captura das 20h</span><h3>Como você pode desenvolver alergias depois de adulto</h3><p>Explicativo sobre alergias de início tardio. Sem estatística de prevalência na parte lida; conteúdo de serviço, não notícia de evento. <a href="https://g1.globo.com/saude/noticia/2026/12/06/como-voce-pode-desenvolver-alergias-depois-de-adulto.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-menos-sexo-menos-filhos"><span class="new-tag">novo · captura das 20h</span><h3>Menos sexo, menos filhos: qual o papel da tecnologia nessa mudança</h3><p>Reportagem liga queda de fecundidade e mudança de comportamento a aplicativos, trabalho remoto e smartphones. A relação é discutida como hipótese por especialistas, não como causa demonstrada — o texto não apresenta experimento nem dado causal. <a href="https://g1.globo.com/saude/noticia/2026/12/06/menos-sexo-menos-filhos-qual-o-papel-da-tecnologia-nessa-mudanca.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-bbc-health-lacuna-20h"><span class="new-tag">lacuna registrada</span><h3>BBC Health: sem notícia factual nova; a seção traz só bem-estar e explicação</h3><p>A captura da seção repete os mesmos temas das 14h — cérebro de mães na gravidez, cirurgia cerebral em multilíngues, ressaca, coceira de inverno, carga mental. Nenhum fato novo de saúde pública foi publicado até esta captura. A lacuna fica registrada, sem substituição por assunto de outra editoria. <a href="https://www.bbc.com/health">BBC Health</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card" id="pauta-batatas-lua-20h"><span class="new-tag">registro do dia</span><h3>Batatas crescem em solo que imita o regolito lunar, desde que recebam matéria orgânica</h3><p>Estudo da Universidade Estadual do Oregon publicado na "npj Microgravity". O experimento usou solo simulado em laboratório, não solo lunar real nem cultivo na Lua — a diferença é central para a leitura do resultado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-tumbas-maias-20h"><span class="new-tag">registro do dia</span><h3>Arqueólogos descobrem tumbas reais maias intactas na Guatemala</h3><p>Achado raro por não terem sido saqueadas. Datação, instituição responsável e número de sepultamentos não constam na manchete lida; o item fica como registro do dia, com a ressalva. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-astronauta-maratona-iss"><span class="new-tag">novo · captura das 20h</span><h3>Astronauta da Nasa vai correr maratona de 42 km a bordo da Estação Espacial Internacional</h3><p>A corrida será feita em esteira na ISS, com o corpo preso por cintas para compensar a ausência de gravidade. Tempo esperado e recorde anterior não constam na manchete lida; o feito é esportivo e de divulgação científica, sem resultado de pesquisa associado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/astronauta-da-nasa-vai-correr-maratona-de-42-km-a-bordo-da-estacao-espacial-internacional.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-segundo-redefinicao"><span class="new-tag">contexto</span><h3>Por que cientistas querem redefinir o segundo</h3><p>Reportagem de sexta (4) sobre a revisão da definição da unidade de tempo. Não há, na captura, data de decisão nem efeito prático imediato para o dia a dia. <a href="https://g1.globo.com/ciencia/noticia/2026/12/04/por-que-cientistas-estao-mudando-a-forma-como-medimos-o-tempo-e-querem-redefinir-o-segundo.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-supercao-experimento"><span class="new-tag">registro do dia</span><h3>O experimento que tentou criar um "supercão" e por que fracassou</h3><p>Material de sábado (5) sobre tentativa de edição genética em cães. Sem publicação científica citada na captura; o caso é tratado como história de pesquisa, não como resultado consolidado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/05/o-experimento-que-tentou-criar-um-supercao-e-por-que-fracassou.ghtml">G1</a>.</p></article>
+    <article class="card" id="pauta-nobre-amazonia-20h"><span class="new-tag">contexto</span><h3>Carlos Nobre leva propostas para conter o ponto de não retorno da Amazônia</h3><p>Manchete do Valor de sábado (5); corpo sob assinatura. As propostas e os números do ponto de não retorno não foram lidos nesta captura. <a href="https://valor.globo.com/brasil/noticia/2026/12/05/cientista-carlos-nobre-traz-solues-para-conter-ponto-de-no-retorno-da-amaznia.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-copa-brasil-palmeiras-penta"><span class="new-tag">novo · captura das 20h</span><h3>Palmeiras vence o Grêmio por 2 a 1 e conquista o pentacampeonato da Copa do Brasil</h3><p>Com 67 mil pessoas no Mané Garrincha, em Brasília, o Palmeiras conquistou o quinto título da Copa do Brasil — o quarto havia sido em 2020, justamente sobre o Grêmio. O primeiro gol saiu de pênalti de Flaco López, aos 25 minutos do primeiro tempo, após o árbitro Bruno Arleu de Araújo revisar no VAR um toque de mão de Wallace na área; o Grêmio reclamou de falta no lance, e o comentarista PC Oliveira referendou a marcação. A renda de R$ 13,2 milhões é a maior da temporada no futebol brasileiro. <a href="https://ge.globo.com/gato-mestre/noticia/2026/12/06/final-da-copa-do-brasil-quebra-recordes-de-publico-e-renda-na-copa-do-brasil-2026.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-gremio-vice-penalti"><span class="new-tag">novo · captura das 20h</span><h3>Grêmio reclama do pênalti e fecha o vice com R$ 34 milhões de premiação</h3><p>O zagueiro Wallace disse que houve empurrão no lance do pênalti marcado por toque de mão: "Ele me empurrou". Kannemann foi expulso no banco de reservas. O clube gaúcho faturou R$ 34 milhões com o vice, segundo o ge. Renato desconversou sobre renovação: "Quero tomar meu chopinho". <a href="https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/06/veja-reacoes-e-memes-do-vice-campeonato-do-gremio-na-copa-do-brasil.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-mancity-420-milhoes"><span class="new-tag">novo · captura das 20h</span><h3>Manchester City gastou £ 420 milhões em contratações depois de saber do veredicto</h3><p>Segundo a BBC Sport, o clube fez os gastos após conhecer a decisão da comissão independente que o considerou culpado das acusações financeiras. O dado reforça a discussão sobre sanção: não houve, até esta captura, punição esportiva anunciada — e o clube nega irregularidades. <a href="https://www.bbc.com/sport/football/articles/cxlyldv7dmj7o">BBC Sport</a>.</p></article>
+    <article class="card is-new" id="pauta-premier-arsenal-tottenham"><span class="new-tag">novo · captura das 20h</span><h3>Arsenal empata com o Tottenham e segue na liderança; Sunderland vence o Newcastle</h3><p>O clássico londrino terminou empatado, e a BBC trata o Arsenal como o time a ser batido na temporada. No derby do nordeste inglês, o Sunderland venceu o Newcastle, que teve Amar Dedic expulso após 154 segundos em campo — o lateral pediu desculpas. Placares completos e classificação não foram conferidos ao fim da captura. <a href="https://www.bbc.com/sport/football/articles/crx20epv4p14o">BBC Sport</a>.</p></article>
+    <article class="card" id="pauta-f1-abu-dhabi-20h"><span class="new-tag">registro do dia</span><h3>Verstappen vence em Abu Dhabi; Antonelli fecha o título e a Mercedes leva os construtores</h3><p>Verstappen ultrapassou Piastri na penúltima volta e venceu a etapa final; Antonelli completou o pódio. O italiano já era campeão desde o GP da Cidade do México, com quatro corridas de antecedência, e a Mercedes fechou o nono título de construtores. Bortoleto abandonou com falha hidráulica e terminou em 14º, com 15 pontos. <a href="https://ge.globo.com/motor/formula-1/noticia/2026/12/06/gp-de-abu-dhabi-verstappen-passa-na-penultima-volta-e-vence-bortoleto-abandona.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-marquez-aposentadoria"><span class="new-tag">novo · captura das 20h</span><h3>Marc Márquez anuncia aposentadoria em vídeo inspirado em "Love Actually"</h3><p>O anúncio foi feito em vídeo publicado pela BBC Sport, que não traz, na captura, data de saída efetiva nem total de títulos. O piloto espanhol deixa o motociclismo como um dos maiores da história da MotoGP; os números da carreira não foram conferidos aqui. <a href="https://www.bbc.com/sport/motorsport/videos/cwp83zp55l8go">BBC Sport</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-kevin-godley-morte"><span class="new-tag">novo · captura das 20h</span><h3>Morre Kevin Godley, aos 81 anos, fundador do 10cc e pioneiro dos videoclipes</h3><p>A morte foi confirmada pela família, segundo a BBC, sem causa divulgada na captura. Godley fundou o 10cc em 1972, com Graham Gouldman, Eric Stewart e Lol Creme, e depois virou diretor de videoclipes — assinando trabalhos para artistas como Police e Duran Duran. A reportagem não detalha a discografia completa nem a data exata da morte. <a href="https://www.bbc.com/news/articles/cqrmg8m28gd2o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-primavera-sound-dia2"><span class="new-tag">novo · captura das 20h</span><h3>Primavera Sound tem segundo dia com Gorillaz, Yung Lean e Arca em Interlagos</h3><p>O primeiro dia, no sábado, teve chuva, Strokes em boa forma, Lily Allen teatral e FKA Twigs. O festival ocorre em São Paulo e a captura foi feita antes do fim da noite de domingo: os relatos do segundo dia ainda estavam em atualização. <a href="https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-marlyne-barrett-morte"><span class="new-tag">novo · captura das 20h</span><h3>Marlyne Barrett, estrela de "Chicago Med", morre aos 48 anos</h3><p>A atriz morreu após "breve doença", segundo representante ouvido pela revista People e reproduzido pela BBC. Ela também atuou em "The Wire". Causa da morte não foi divulgada na captura. <a href="https://www.bbc.com/news/articles/c6vg2j2x92dno">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-palavras-do-ano"><span class="new-tag">novo · captura das 20h</span><h3>"Slopaganda"? Como os dicionários escolhem a palavra do ano</h3><p>Reportagem da BBC sobre o processo de escolha da palavra do ano, com um editor do Oxford English Dictionary. É pauta de comportamento e linguagem, sem ranking oficial divulgado na captura. <a href="https://www.bbc.com/news/articles/c3ewv8e1q2evo">BBC</a>.</p></article>
+    <article class="card" id="pauta-celine-dion-shows"><span class="new-tag">registro do dia</span><h3>Celine Dion anuncia os primeiros shows no Reino Unido em oito anos</h3><p>Datas, locais e preços não constam na manchete lida. O anúncio marca a volta da cantora aos palcos britânicos após o afastamento por causa da síndrome da pessoa rígida. <a href="https://www.bbc.com/news/articles/cm702lg869j1o">BBC</a>.</p></article>
+    <article class="card" id="pauta-momentos-pop-2026-20h"><span class="new-tag">registro do dia</span><h3>Os 15 momentos de cultura pop que definiram 2026</h3><p>Retrospectiva editorial da BBC, de Bad Bunny a Brooklyn Beckham, passando por Taylor Swift e Count Binface. Não é ranking com critério métrico nem pesquisa de audiência. <a href="https://www.bbc.com/news/articles/c6gr8814lzxeo">BBC</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Três ligações entre as pautas de hoje e decisões anteriores. Datas absolutas, mecanismo e evidência contrária em cada item; relação sem fonte não entra.</p>
+  <article class="correlation"><h3>Do USS Stark ao F-16 de 2026: por que a falha em Ormuz quase sempre é de identificação</h3><ol class="timeline">
+<li><time datetime="1981">1981–1988</time>Guerra dos Petroleiros, dentro do conflito Irã-Iraque: 283 ataques iraquianos a navios mercantes e 168 iranianos, no Golfo e em Ormuz. <a href="https://en.wikipedia.org/wiki/Tanker_war">Wikipedia, Tanker War</a>.</li>
+<li><time datetime="17/05/1987">17/05/1987</time>Um jato iraquiano dispara dois mísseis Exocet contra a fragata americana USS Stark: 37 militares mortos e 21 feridos. O Iraque pediu desculpas e disse que o piloto confundiu a fragata com um petroleiro iraniano. <a href="https://en.wikipedia.org/wiki/USS_Stark_incident">Wikipedia, USS Stark</a>.</li>
+<li><time datetime="18/04/1988">18/04/1988</time>A Operação Praying Mantis ataca alvos navais iranianos em retaliação ao minamento de um navio americano quatro dias antes — a maior batalha naval dos EUA desde a Segunda Guerra. <a href="https://en.wikipedia.org/wiki/Operation_Praying_Mantis">Wikipedia, Praying Mantis</a>.</li>
+<li><time datetime="03/07/1988">03/07/1988</time>O cruzador USS Vincennes derruba o voo 655 da Iran Air, um Airbus A300, confundido com um caça F-14: 290 mortos, no mesmo estreito. <a href="https://en.wikipedia.org/wiki/Iran_Air_Flight_655">Wikipedia, Iran Air 655</a>.</li>
+<li><time datetime="14/04/1994">14/04/1994</time>Dois F-15 americanos confundem dois helicópteros Black Hawk com Mi-24 iraquianos e os derrubam no norte do Iraque: 26 mortos, entre militares e civis de cinco países. <a href="https://en.wikipedia.org/wiki/1994_Black_Hawk_shootdown_incident">Wikipedia, incidente Black Hawk</a>.</li>
+<li><time datetime="28/02/2026">28/02/2026</time>EUA e Israel lançam campanha aérea contra o Irã; o país passa a bloquear a navegação em Ormuz, minar o estreito e abordar navios mercantes. <a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis">Wikipedia, crise de Ormuz de 2026</a>.</li>
+<li><time datetime="05/12/2026">05/12/2026</time>Um caça americano cai perto de Ormuz e o piloto é resgatado; causa e circunstâncias não confirmadas naquele momento. <a href="https://www.bbc.com/news/articles/ck868y92xjy6o">BBC, 5/12</a>.</li>
+<li><time datetime="06/12/2026">06/12/2026</time>O Centcom confirma que o F-16 foi atingido por erro de mira de outra aeronave americana; o piloto se ejeta e é resgatado por barco-robô. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml">G1, 6/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> Em Ormuz, o erro raramente está na intenção e quase sempre na identificação. Num estreito de 39 km de largura útil, com navios comerciais, drones, mísseis e aeronaves militares no mesmo espaço aéreo, a cadeia que separa "aliado" de "alvo" — radar, IFF, visão, coordenação entre pacotes — é comprimida em segundos. Foi assim em 1988, quando um Airbus de 290 pessoas foi lido como caça; em 1994, quando dois helicópteros foram lidos como Hind; e é assim agora, com um F-16 lido como alvo por outra aeronave do mesmo lado. Cada um desses episódios produziu investigação e mudança de procedimento, não punição exemplar: o padrão que se repete é o de regras de engajamento corrigidas depois do erro.</p>
+<p><strong>Evidência contrária e lacunas.</strong> O paralelo tem limites que a própria nota americana expõe: o Centcom não disse que o avião foi abatido, e "erro de mira" pode significar um míssil disparado por outra aeronave do mesmo pacote, não um intercepto contra alvo iraniano. O piloto sobreviveu e não há confirmação de responsabilidade iraniana na queda. Além disso, o USS Stark não foi fogo amigo: foi um ataque iraquiano com erro de identificação do outro lado — o mecanismo comum é a leitura errada do alvo, não a mesma cadeia de comando. E a cronologia desta guerra ainda é preliminar: o número de aeronaves perdidas por fogo próprio desde 28/02 não foi divulgado.</p></article>
+  <article class="correlation"><h3>De 1996 a 2026: como Netanyahu chegou a 18 anos e por que uma coalizão de 47 cadeiras pode encerrá-los</h3><ol class="timeline">
+<li><time datetime="1996">1996</time>Netanyahu é eleito primeiro-ministro pela primeira vez e governa até 1999. <a href="https://en.wikipedia.org/wiki/Benjamin_Netanyahu">Wikipedia, Netanyahu</a>.</li>
+<li><time datetime="2009">2009</time>Volta ao cargo e permanece até 2021, o mais longo período contínuo de um premiê israelense. <a href="https://en.wikipedia.org/wiki/Benjamin_Netanyahu">Wikipedia</a>.</li>
+<li><time datetime="12/2022">12/2022</time>Assume o terceiro mandato, com a coalizão mais à direita da história do país. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml">G1, 6/12/2026</a>.</li>
+<li><time datetime="09/2025">09/2025</time>Gadi Eisenkot, ex-chefe do Estado-Maior das Forças Armadas (2015–2019), funda o partido Yashar e passa a liderar a oposição. <a href="https://en.wikipedia.org/wiki/Gadi_Eisenkot">Wikipedia, Eisenkot</a>.</li>
+<li><time datetime="27/10/2026">27/10/2026</time>Israel realiza eleição legislativa para o 26º Knesset, com Eisenkot como principal desafiante de Netanyahu. <a href="https://en.wikipedia.org/wiki/2026_Israeli_legislative_election">Wikipedia, eleição de 2026</a>.</li>
+<li><time datetime="06/12/2026">06/12/2026</time>Eisenkot informa ao presidente Isaac Herzog que formou governo, menos de três horas antes do fim do prazo: 47 cadeiras do bloco, com apoio externo de Ra'am e, se necessário, da Lista Conjunta. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml">G1, 6/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> O sistema israelense não elege primeiro-ministro: elege 120 cadeiras e deixa a coalizão ser montada depois. Netanyahu sobreviveu 18 anos porque aprendeu a somar maioria com partidos pequenos e a manter a coalizão coesa sob pressão. Eisenkot tenta o caminho inverso: um governo minoritário de 47 cadeiras que governa com apoio externo de 19 cadeiras árabes, sem incluí-las no gabinete. É aritmética, não ideologia — e é frágil por construção, porque cada votação passa a depender de quem está fora do governo.</p>
+<p><strong>Evidência contrária e lacunas.</strong> Nada está decidido: o Knesset tem sete dias para votar, Netanyahu acusa o rival de nunca ter querido unidade, e a votação pode falhar. Um governo minoritário dependente de apoio externo pode cair na primeira crise orçamentária. E a guerra em Gaza segue no mesmo fim de semana — Israel matou o chefe da ala militar do Hamas na noite anterior —, o que limita a margem de qualquer premiê, inclusive deste.</p></article>
+  <article class="correlation"><h3>Palmeiras e Grêmio, seis anos depois: o mesmo final, o quinto título e um pênalti de VAR</h3><ol class="timeline">
+<li><time datetime="1998">1998</time>Palmeiras conquista a Copa do Brasil pela primeira vez. <a href="https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_de_1998">Wikipedia, Copa do Brasil de 1998</a>.</li>
+<li><time datetime="2012">2012</time>Segundo título, na edição disputada entre março e julho daquele ano. <a href="https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_de_2012">Wikipedia, Copa do Brasil de 2012</a>.</li>
+<li><time datetime="2015">2015</time>Terceiro título; o clube garante vaga na Libertadores do ano seguinte. <a href="https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_de_2015">Wikipedia, Copa do Brasil de 2015</a>.</li>
+<li><time datetime="2020">2020</time>Quarto título, justamente sobre o Grêmio, em jogos de ida, em Porto Alegre, e de volta, em São Paulo. <a href="https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_de_2020">Wikipedia, Copa do Brasil de 2020</a>.</li>
+<li><time datetime="06/12/2026">06/12/2026</time>Palmeiras 2 a 1 no Grêmio, no Mané Garrincha, com 67 mil pagantes e renda de R$ 13,2 milhões: quinto título, recorde de público e de renda da temporada. <a href="https://ge.globo.com/gato-mestre/noticia/2026/12/06/final-da-copa-do-brasil-quebra-recordes-de-publico-e-renda-na-copa-do-brasil-2026.ghtml">ge, 6/12</a>.</li></ol>
+<p><strong>Nexo e mecanismo.</strong> A final de 2026 repete a de 2020 em elenco e em desfecho, mas o caminho até o gol mudou: o primeiro saiu de pênalti marcado por toque de mão após revisão do VAR, aos 25 minutos do primeiro tempo. A decisão por vídeo é o que separa as duas finais — em 2020, o critério era só o campo. Do lado do dinheiro, o jogo também virou recorde: R$ 13,2 milhões de renda é a maior da temporada no futebol brasileiro, e o vice rendeu R$ 34 milhões ao Grêmio em premiação.</p>
+<p><strong>Evidência contrária e lacunas.</strong> Cinco títulos não fazem do Palmeiras o maior vencedor: o Cruzeiro segue à frente na lista, e o próprio ge trata a perseguição como "cola no líder". A comparação entre 2020 e 2026 tem limite de elenco e de formato de disputa. E o pênalti é contestado: o Grêmio reclama de empurrão no lance, e a leitura de "toque de mão" depende da interpretação do árbitro — o que a regra permite questionar, mesmo com o VAR.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Este globo reúne as localidades verificadas desta captura das 20h de 6/12. As edições anteriores, com os globos delas, estão no arquivo.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+<li><strong>Vida cotidiana:</strong> o pênalti que decidiu a Copa do Brasil vai ser discutido em todo bar do país na segunda-feira, e o recorde de público no Mané Garrincha mostra que o estádio de Brasília voltou a ser palco de decisão. Em Israel, sete dias de votação no Knesset definem se um governo minoritário começa a governar — e, com ele, o rumo de uma guerra em curso.</li>
+<li><strong>Macroeconomia:</strong> a crítica de Trump ao Fed às vésperas de uma provável alta de juros expõe o conflito entre Casa Branca e banco central num momento de mercado de trabalho fraco (6 mil vagas fechadas em novembro). No Brasil, o juro neutro estimado em 6,1% e a PEC de ajuste definem o espaço de corte da Selic em 2027.</li>
+<li><strong>Finanças:</strong> dólar a R$ 5,7078 e Ibovespa a 170.284 pontos (fechamento de sexta, 4/12) são a base da abertura de segunda. Um barril de Brent perto de US$ 90 com Ormuz fechado mantém o prêmio geopolítico; cada episódio de fogo amigo ou mina renova o custo do seguro marítimo e o frete.</li>
+<li><strong>Cenário global:</strong> a confirmação do fogo amigo americano em Ormuz enfraquece a narrativa de controle da coalizão sobre o estreito, justamente quando o Irã mantém o bloqueio desde fevereiro. Se Eisenkot formar governo, Israel muda de mão no meio de uma guerra — e a morte do chefe militar do Hamas na mesma noite mostra que a transição não interrompe a ofensiva.</li></ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 6 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">20h — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-06-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-05-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" style="width:min(42rem,90vw);border:1px solid #8895a8;border-radius:1rem;padding:1.5rem">
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 4/12/2026, 20h08 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência da edição: ver relatório.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": 26.57, "lng": 56.25, "name": "Estreito de Ormuz, Irã", "title": "F-16 americano é atingido por engano por outra aeronave dos EUA; estreito fechado desde 28/02", "story": "f16-fogo-amigo-ormuz", "color": "#ff6b6b", "size": 0.9},
+{"lat": 31.78, "lng": 35.22, "name": "Jerusalém, Israel", "title": "Eisenkot diz a Herzog que formou governo e pode encerrar 18 anos de Netanyahu", "story": "israel-eisenkot-governo", "color": "#ff6b6b", "size": 0.9},
+{"lat": 31.5, "lng": 34.47, "name": "Cidade de Gaza, Gaza", "title": "Israel mata Nafez Sabih, chefe da ala militar do Hamas, em ataque noturno", "story": "hamas-chefe-militar-morto", "color": "#ff6b6b", "size": 0.9},
+{"lat": -15.79, "lng": -47.88, "name": "Brasília, Brasil", "title": "Palmeiras vence o Grêmio por 2 a 1 no Mané Garrincha e é penta da Copa do Brasil", "story": "copa-brasil-palmeiras-penta", "color": "#ff6b6b", "size": 0.9},
+{"lat": -34.6, "lng": -58.38, "name": "Buenos Aires, Argentina", "title": "Milei acusa Lula de \"abraçar os que puseram duas bombas\" na Argentina", "story": "milei-lula-mercosul", "color": "#ff6b6b", "size": 0.9},
+{"lat": 38.9, "lng": -77.04, "name": "Washington, EUA", "title": "Trump critica o Fed às vésperas de provável alta de juros", "story": "trump-fed-alta", "color": "#ff6b6b", "size": 0.9},
+{"lat": 53.48, "lng": -2.24, "name": "Manchester, Reino Unido", "title": "City gastou £ 420 milhões em contratações depois de saber do veredicto", "story": "mancity-420-milhoes", "color": "#ff6b6b", "size": 0.9},
+{"lat": -23.7, "lng": -46.7, "name": "Interlagos, São Paulo, Brasil", "title": "Segundo dia do Primavera Sound, com Gorillaz, Yung Lean e Arca", "story": "primavera-sound-dia2", "color": "#ff6b6b", "size": 0.9},
+{"lat": 24.47, "lng": 54.6, "name": "Yas Marina, Abu Dhabi", "title": "Verstappen vence a etapa final da F1; Antonelli fecha o título", "story": "f1-abu-dhabi-20h", "color": "#ff6b6b", "size": 0.9},
+{"lat": 40.71, "lng": -74.01, "name": "Nova York, EUA", "title": "Atriz Marlyne Barrett, de \"Chicago Med\", morre aos 48 anos", "story": "marlyne-barrett-morte", "color": "#ff6b6b", "size": 0.9},
+{"lat": 9.06, "lng": 7.49, "name": "Abuja, Nigéria", "title": "Ataques matam dezenas em Plateau, segundo grupo local", "story": "nigeria-plateau-ataques", "color": "#ff6b6b", "size": 0.9}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div style="background:rgba(0,0,0,.8);padding:6px 10px;border-radius:6px;color:#fff;font-size:12px"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "f16-fogo-amigo-ormuz", "name": "novo · captura das 20h — EUA confirmam que um F-16 foi atingido por engano por outra aeronave americana em Ormuz", "type": "news", "desc": "O Comando Central dos EUA (Centcom) informou neste domingo (6) que o piloto do caça que caiu na sexta-feira (4) perto do Estreito de Ormuz s", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml"},
+{"id": "israel-eisenkot-governo", "name": "novo · captura das 20h — Eisenkot diz a Herzog que conseguiu formar governo e pode encerrar 18 anos de Netanyahu", "type": "news", "desc": "O líder da oposição israelense, Gadi Eisenkot, comunicou ao presidente Isaac Herzog que fechou um acordo para formar um novo governo, menos ", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml"},
+{"id": "hamas-chefe-militar-morto", "name": "novo · captura das 20h — Israel mata o chefe da ala militar do Hamas em ataque noturno na Cidade de Gaza", "type": "news", "desc": "O Exército israelense (IDF) confirmou a morte de Nafez Sabih, chefe do braço armado do Hamas, em operação conjunta com o Shin Bet. Netanyahu", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo"},
+{"id": "milei-lula-mercosul", "name": "novo · captura das 20h — Milei acusa Lula de \"abraçar os que puseram duas bombas na Argentina\"", "type": "news", "desc": "Em série de mensagens nas redes sociais neste domingo (6), o presidente argentino criticou o discurso de Lula na cúpula do Mercosul, na sext", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml"},
+{"id": "schumer-aposentadoria", "name": "novo · captura das 20h — Chuck Schumer, líder democrata no Senado dos EUA, não disputará reeleição em 2028", "type": "news", "desc": "O senador, que será o líder da maioria na próxima legislatura, anunciou que não buscará novo mandato. \"É aqui que eu passo o bastão\", disse,", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/c804w3w6el56o"},
+{"id": "tornados-eua-sul", "name": "novo · captura das 20h — Tornados atingem estados do sul dos EUA; Texas, Arkansas, Louisiana e Mississippi registram destruição", "type": "news", "desc": "A BBC publica vídeo com danos materiais em cidades do sul do país. Múltiplos tornados foram reportados nos quatro estados, mas o número de f", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/videos/cq8j4k87k0l2o"},
+{"id": "nigeria-plateau-ataques", "name": "novo · captura das 20h — Ataques matam dezenas em Plateau, na Nigéria, segundo grupo local", "type": "news", "desc": "A BBC reporta \"dezenas de mortos\" em ataques na região de Plateau, com base em um grupo comunitário local. Não há, na captura, confirmação d", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/c6ewv711r4n0o"},
+{"id": "stf-dosimetria-placar", "name": "em curso · atualizado — Placar de 6 a 0 pela Lei da Dosimetria se mantém; faltam quatro ministros até 15 de dezembro", "type": "news", "desc": "A maioria formada no domingo (6) com o voto de Flávio Dino segue de pé e não houve novo voto até esta captura. Carmen Lúcia, Luiz Fux, Edson", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/stf-maioria-lei-dosimetria.ghtml"},
+{"id": "lula-nomes-governo", "name": "novo · captura das 20h — Lula diz que vai anunciar mais nomes do governo a partir da próxima semana", "type": "news", "desc": "O presidente afirmou que conversará com partidos aliados nesta semana para fechar a composição e que novos anúncios saem a partir de segunda", "color": "#ffcf99", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/06/lula-diz-que-vai-anunciar-mais-nomes-do-novo-governo-a-partir-da-proxima-semana.ghtml"},
+{"id": "lula-live-mercosul-20h", "name": "registro do dia — Lula critica \"lambe-botas\" no Mercosul e responde a Macron sobre carne brasileira", "type": "news", "desc": "Na live deste domingo, o presidente disse que países da região apostam em \"quem for o mais puxa-saco dos EUA\" e chamou de \"asneira\" a fala d", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml"},
+{"id": "jango-50-anos-20h", "name": "registro do dia — Cinquenta anos da morte de Jango: o livro que sustenta envenenamento e a perícia inconclusiva", "type": "news", "desc": "João Goulart morreu em 6 de dezembro de 1976, em Mercedes, na Argentina, oficialmente de infarto. O livro do filho João Vicente Goulart com ", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml"},
+{"id": "gilmar-regimento-master-20h", "name": "registro do dia — Gilmar propõe mudança no regimento que pode levar o Caso Master ao plenário do STF", "type": "news", "desc": "A proposta altera regras de sorteio e de prevenção, o que pode deslocar para o plenário processos hoje nas mãos de um relator. O caso Master", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml"},
+{"id": "pcc-cv-lavagem-20h", "name": "registro do dia — PCC e CV usam a mesma rede de lavagem no interior de SP e em Mato Grosso do Sul", "type": "news", "desc": "Investigações em cinco Estados apontam conexões financeiras entre as duas facções, e 25 suspeitos foram presos, segundo o Valor. Trata-se de", "color": "#ffcf99", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/06/cv-e-pcc-usam-mesma-rede-de-lavagem-de-dinheiro-no-interior-de-sp-e-em-mato-grosso-do-sul.ghtml"},
+{"id": "trump-fed-alta", "name": "novo · captura das 20h — Trump critica o Fed às vésperas de provável alta de juros", "type": "news", "desc": "Em publicação neste domingo (6), o presidente dos EUA disse que \"os juros estão altos demais\" e que \"o Federal Reserve é o culpado\". A fala ", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/financas/noticia/2026/12/06/trump-critica-o-fed-s-vsperas-de-provvel-alta-de-juros.ghtml"},
+{"id": "trabuco-grau-investimento", "name": "novo · captura das 20h — Trabuco reacende a discussão sobre grau de investimento, mas desafios seguem relevantes", "type": "news", "desc": "Segundo o Valor, especialistas avaliam que o objetivo dependeria de aprovação de medidas estruturais no início do mandato de Lula. A reporta", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/financas/intraday/post/2026/12/trabuco-reacende-discussao-sobre-grau-de-investimento-mas-desafios-sao-relevantes.ghtml"},
+{"id": "pobreza-menor-nivel", "name": "contexto — Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores", "type": "news", "desc": "Dado do G1 publicado na sexta (4) e que ainda não tinha entrado na capa: o contingente de trabalhadores pobres recuou ao menor patamar em 14", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/04/pobreza-cai-ao-menor-nivel-desde-2012.ghtml"},
+{"id": "desigualdade-cinco-indicadores", "name": "novo · captura das 20h — Menos pobreza, mas mais desigualdade: cinco indicadores sociais do Brasil", "type": "news", "desc": "Especial do Valor reúne cinco indicadores e aponta queda da pobreza com aumento da desigualdade. Os números de cada indicador estão no corpo", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/brasil/especial/menos-pobreza-mas-mais-desigualdade-confira-o-que-mudou-em-cinco-indicadores-sociais-do-brasil.ghtml"},
+{"id": "mercado-fechamento-4-20h", "name": "sem pregão — Dólar a R$ 5,7078 e Ibovespa a 170.284 pontos: último fechamento, de sexta (4)", "type": "news", "desc": "Não há pregão neste domingo. Os números são os de sexta-feira: dólar comercial com alta de 0,40%, euro a R$ 6,1819 e Ibovespa em queda de 0,", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/"},
+{"id": "ifi-juro-neutro-20h", "name": "contexto — IFI eleva a estimativa de juro neutro do Brasil para 6,1% ao ano", "type": "news", "desc": "Estimativa divulgada na sexta (4): menos espaço para cortar a Selic sem pressionar a inflação e dívida mais cara. O dado é de instituição fi", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/financas/noticia/2026/12/04/ifi-aumenta-estimativa-de-juro-neutro-da-economia-brasileira-para-61-pontos-percentuais-ao-ano.ghtml"},
+{"id": "china-robos-afeto", "name": "lacuna registrada — China tenta proibir que pessoas se apaixonem por robôs", "type": "news", "desc": "Apenas a manchete foi lida: não há, nesta captura, o instrumento legal, o alcance, a vigência nem a autoridade que propôs a medida. O item e", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml"},
+{"id": "meta-australia-menores-20h", "name": "registro do dia — Meta remove 1,5 milhão de contas de menores na Austrália após a idade mínima de 16 anos", "type": "news", "desc": "A remoção ocorre desde que a Austrália passou a exigir 16 anos para redes sociais, em 10/12/2025. A empresa diz ter reforçado a identificaçã", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/meta-remove-mais-de-15-milhao-de-contas-de-menores-na-australia-apos-proibicao-de-redes-sociais.ghtml"},
+{"id": "nvidia-maquina-dinheiro", "name": "novo · captura das 20h — Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares", "type": "news", "desc": "Material explicativo do G1 sobre o tamanho da empresa e o ciclo de data centers de IA. Não traz, na parte lida, número auditado de receita n", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml"},
+{"id": "nvidia-alice-huang-20h", "name": "registro do dia — Chefe da CIA comenta o caso Nvidia e diz que chineses são obrigados a compartilhar informações com Pequim", "type": "news", "desc": "Na primeira manifestação sobre o caso, o diretor da CIA falou sobre Alice Huang e citou a lei de inteligência chinesa. O G1 não detalha, na ", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml"},
+{"id": "ia-seguranca-internet", "name": "contexto — Como o desenvolvimento da IA ameaça a segurança da internet — e até que ponto se preocupar", "type": "news", "desc": "Análise publicada no sábado (5) sobre riscos de segurança ligados a modelos de linguagem: não é anúncio de incidente nem relatório de autori", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml"},
+{"id": "agente-ia-vida", "name": "novo · captura das 20h — Deixei um agente de IA organizar minha vida por um mês — e ele ficou protetor demais", "type": "news", "desc": "Relato de repórter da BBC que deu a um agente de IA acesso a aparelhos e dados pessoais por um mês, para testar automação de tarefas do dia ", "color": "#a3e635", "size": 6, "url": "https://www.bbc.com/news/articles/cxvg21mzypyyo"},
+{"id": "semaglutida-mash-20h", "name": "registro do dia — Semaglutida é recomendada na Inglaterra para gordura grave no fígado; no SUS, análise foi adiada", "type": "news", "desc": "O Nice, órgão que avalia tecnologias no sistema público inglês, recomendou a semaglutida para MASH com fibrose moderada ou avançada, sem cir", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/06/semaglutida-ganha-nova-indicacao-como-remedio-contra-gordura-grave-no-figado-veja-cenario-no-sus-e-no-nhs.ghtml"},
+{"id": "hiv-america-latina-20h", "name": "registro do dia — A nova onda de infecções por HIV na América Latina: \"baixamos a guarda\"", "type": "news", "desc": "Reportagem de sábado (5) sobre o aumento de casos na região. Os números por país não foram conferidos nesta captura; o texto é registrado co", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passado-e-baixamos-a-guarda.ghtml"},
+{"id": "gas-lacrimogeneo-mulheres", "name": "novo · captura das 20h — O gás lacrimogêneo pode ser mais perigoso para as mulheres?", "type": "news", "desc": "Reportagem discute diferenças de efeito por sexo. Trata-se de pergunta em apuração e de relatos, não de conclusão de estudo revisado: nenhum", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/06/o-gas-lacrimogeneo-pode-ser-mais-perigoso-para-as-mulheres.ghtml"},
+{"id": "alergias-adulto", "name": "novo · captura das 20h — Como você pode desenvolver alergias depois de adulto", "type": "news", "desc": "Explicativo sobre alergias de início tardio. Sem estatística de prevalência na parte lida; conteúdo de serviço, não notícia de evento.", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/06/como-voce-pode-desenvolver-alergias-depois-de-adulto.ghtml"},
+{"id": "menos-sexo-menos-filhos", "name": "novo · captura das 20h — Menos sexo, menos filhos: qual o papel da tecnologia nessa mudança", "type": "news", "desc": "Reportagem liga queda de fecundidade e mudança de comportamento a aplicativos, trabalho remoto e smartphones. A relação é discutida como hip", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/06/menos-sexo-menos-filhos-qual-o-papel-da-tecnologia-nessa-mudanca.ghtml"},
+{"id": "bbc-health-lacuna-20h", "name": "lacuna registrada — BBC Health: sem notícia factual nova; a seção traz só bem-estar e explicação", "type": "news", "desc": "A captura da seção repete os mesmos temas das 14h — cérebro de mães na gravidez, cirurgia cerebral em multilíngues, ressaca, coceira de inve", "color": "#7ee2a8", "size": 6, "url": "https://www.bbc.com/health"},
+{"id": "batatas-lua-20h", "name": "registro do dia — Batatas crescem em solo que imita o regolito lunar, desde que recebam matéria orgânica", "type": "news", "desc": "Estudo da Universidade Estadual do Oregon publicado na \"npj Microgravity\". O experimento usou solo simulado em laboratório, não solo lunar r", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml"},
+{"id": "tumbas-maias-20h", "name": "registro do dia — Arqueólogos descobrem tumbas reais maias intactas na Guatemala", "type": "news", "desc": "Achado raro por não terem sido saqueadas. Datação, instituição responsável e número de sepultamentos não constam na manchete lida; o item fi", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/arqueologos-descobrem-tumbas-reais-maias-intactas-na-guatemala.ghtml"},
+{"id": "astronauta-maratona-iss", "name": "novo · captura das 20h — Astronauta da Nasa vai correr maratona de 42 km a bordo da Estação Espacial Internacional", "type": "news", "desc": "A corrida será feita em esteira na ISS, com o corpo preso por cintas para compensar a ausência de gravidade. Tempo esperado e recorde anteri", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/astronauta-da-nasa-vai-correr-maratona-de-42-km-a-bordo-da-estacao-espacial-internacional.ghtml"},
+{"id": "segundo-redefinicao", "name": "contexto — Por que cientistas querem redefinir o segundo", "type": "news", "desc": "Reportagem de sexta (4) sobre a revisão da definição da unidade de tempo. Não há, na captura, data de decisão nem efeito prático imediato pa", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/04/por-que-cientistas-estao-mudando-a-forma-como-medimos-o-tempo-e-querem-redefinir-o-segundo.ghtml"},
+{"id": "supercao-experimento", "name": "registro do dia — O experimento que tentou criar um \"supercão\" e por que fracassou", "type": "news", "desc": "Material de sábado (5) sobre tentativa de edição genética em cães. Sem publicação científica citada na captura; o caso é tratado como histór", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/05/o-experimento-que-tentou-criar-um-supercao-e-por-que-fracassou.ghtml"},
+{"id": "nobre-amazonia-20h", "name": "contexto — Carlos Nobre leva propostas para conter o ponto de não retorno da Amazônia", "type": "news", "desc": "Manchete do Valor de sábado (5); corpo sob assinatura. As propostas e os números do ponto de não retorno não foram lidos nesta captura.", "color": "#61dfd3", "size": 6, "url": "https://valor.globo.com/brasil/noticia/2026/12/05/cientista-carlos-nobre-traz-solues-para-conter-ponto-de-no-retorno-da-amaznia.ghtml"},
+{"id": "copa-brasil-palmeiras-penta", "name": "novo · captura das 20h — Palmeiras vence o Grêmio por 2 a 1 e conquista o pentacampeonato da Copa do Brasil", "type": "news", "desc": "Com 67 mil pessoas no Mané Garrincha, em Brasília, o Palmeiras conquistou o quinto título da Copa do Brasil — o quarto havia sido em 2020, j", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/gato-mestre/noticia/2026/12/06/final-da-copa-do-brasil-quebra-recordes-de-publico-e-renda-na-copa-do-brasil-2026.ghtml"},
+{"id": "gremio-vice-penalti", "name": "novo · captura das 20h — Grêmio reclama do pênalti e fecha o vice com R$ 34 milhões de premiação", "type": "news", "desc": "O zagueiro Wallace disse que houve empurrão no lance do pênalti marcado por toque de mão: \"Ele me empurrou\". Kannemann foi expulso no banco ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2026/12/06/veja-reacoes-e-memes-do-vice-campeonato-do-gremio-na-copa-do-brasil.ghtml"},
+{"id": "mancity-420-milhoes", "name": "novo · captura das 20h — Manchester City gastou £ 420 milhões em contratações depois de saber do veredicto", "type": "news", "desc": "Segundo a BBC Sport, o clube fez os gastos após conhecer a decisão da comissão independente que o considerou culpado das acusações financeir", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport/football/articles/cxlyldv7dmj7o"},
+{"id": "premier-arsenal-tottenham", "name": "novo · captura das 20h — Arsenal empata com o Tottenham e segue na liderança; Sunderland vence o Newcastle", "type": "news", "desc": "O clássico londrino terminou empatado, e a BBC trata o Arsenal como o time a ser batido na temporada. No derby do nordeste inglês, o Sunderl", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport/football/articles/crx20epv4p14o"},
+{"id": "f1-abu-dhabi-20h", "name": "registro do dia — Verstappen vence em Abu Dhabi; Antonelli fecha o título e a Mercedes leva os construtores", "type": "news", "desc": "Verstappen ultrapassou Piastri na penúltima volta e venceu a etapa final; Antonelli completou o pódio. O italiano já era campeão desde o GP ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/motor/formula-1/noticia/2026/12/06/gp-de-abu-dhabi-verstappen-passa-na-penultima-volta-e-vence-bortoleto-abandona.ghtml"},
+{"id": "marquez-aposentadoria", "name": "novo · captura das 20h — Marc Márquez anuncia aposentadoria em vídeo inspirado em \"Love Actually\"", "type": "news", "desc": "O anúncio foi feito em vídeo publicado pela BBC Sport, que não traz, na captura, data de saída efetiva nem total de títulos. O piloto espanh", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport/motorsport/videos/cwp83zp55l8go"},
+{"id": "kevin-godley-morte", "name": "novo · captura das 20h — Morre Kevin Godley, aos 81 anos, fundador do 10cc e pioneiro dos videoclipes", "type": "news", "desc": "A morte foi confirmada pela família, segundo a BBC, sem causa divulgada na captura. Godley fundou o 10cc em 1972, com Graham Gouldman, Eric ", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/cqrmg8m28gd2o"},
+{"id": "primavera-sound-dia2", "name": "novo · captura das 20h — Primavera Sound tem segundo dia com Gorillaz, Yung Lean e Arca em Interlagos", "type": "news", "desc": "O primeiro dia, no sábado, teve chuva, Strokes em boa forma, Lily Allen teatral e FKA Twigs. O festival ocorre em São Paulo e a captura foi ", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/06/primavera-sound-sp-2026-1o-dia-tem-strokes-em-boa-forma-lily-allen-teatral-e-fka-twigs-alucinante.ghtml"},
+{"id": "marlyne-barrett-morte", "name": "novo · captura das 20h — Marlyne Barrett, estrela de \"Chicago Med\", morre aos 48 anos", "type": "news", "desc": "A atriz morreu após \"breve doença\", segundo representante ouvido pela revista People e reproduzido pela BBC. Ela também atuou em \"The Wire\".", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c6vg2j2x92dno"},
+{"id": "palavras-do-ano", "name": "novo · captura das 20h — \"Slopaganda\"? Como os dicionários escolhem a palavra do ano", "type": "news", "desc": "Reportagem da BBC sobre o processo de escolha da palavra do ano, com um editor do Oxford English Dictionary. É pauta de comportamento e ling", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c3ewv8e1q2evo"},
+{"id": "celine-dion-shows", "name": "registro do dia — Celine Dion anuncia os primeiros shows no Reino Unido em oito anos", "type": "news", "desc": "Datas, locais e preços não constam na manchete lida. O anúncio marca a volta da cantora aos palcos britânicos após o afastamento por causa d", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/cm702lg869j1o"},
+{"id": "momentos-pop-2026-20h", "name": "registro do dia — Os 15 momentos de cultura pop que definiram 2026", "type": "news", "desc": "Retrospectiva editorial da BBC, de Bad Bunny a Brooklyn Beckham, passando por Taylor Swift e Count Binface. Não é ranking com critério métri", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c6gr8814lzxeo"},
+{"id": "tanker-war-1981", "name": "1981–1988 — Guerra dos Petroleiros no Golfo", "type": "antecedent", "desc": "Antecedente: 283 ataques iraquianos e 168 iranianos a navios mercantes em Ormuz.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Tanker_war"},
+{"id": "stark-1987", "name": "17/05/1987 — USS Stark atingida por dois Exocet iraquianos; 37 mortos", "type": "antecedent", "desc": "Antecedente: erro de identificação transformou uma fragata em alvo.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/USS_Stark_incident"},
+{"id": "praying-mantis-1988", "name": "18/04/1988 — Operação Praying Mantis", "type": "antecedent", "desc": "Antecedente: retaliação ao minamento de navio americano, maior batalha naval desde 1945.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Operation_Praying_Mantis"},
+{"id": "iran-air-655", "name": "03/07/1988 — USS Vincennes derruba o voo 655 da Iran Air; 290 mortos", "type": "antecedent", "desc": "Antecedente: Airbus confundido com caça no mesmo estreito.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Iran_Air_Flight_655"},
+{"id": "black-hawk-1994", "name": "14/04/1994 — F-15 confundem Black Hawk com Mi-24; 26 mortos", "type": "antecedent", "desc": "Antecedente: fogo amigo por identificação errada, com controle de AWACS.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/1994_Black_Hawk_shootdown_incident"},
+{"id": "ormuz-2026-fechamento", "name": "28/02/2026 — Começa a campanha aérea; Ormuz é bloqueado", "type": "antecedent", "desc": "Antecedente: nove meses de bloqueio e minas no estreito.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"},
+{"id": "netanyahu-1996", "name": "1996 — Primeiro mandato de Netanyahu", "type": "antecedent", "desc": "Antecedente: início dos três mandatos que somam mais de 18 anos.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"},
+{"id": "eleicao-israel-2026", "name": "27/10/2026 — Eleição legislativa em Israel", "type": "antecedent", "desc": "Antecedente: pleito que fez de Eisenkot o principal desafiante.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"},
+{"id": "yashar-2025", "name": "09/2025 — Eisenkot funda o partido Yashar", "type": "antecedent", "desc": "Antecedente: base política da coalizão que tenta formar governo.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"},
+{"id": "copa-2020-final", "name": "2020 — Palmeiras vence o Grêmio e leva o 4º título", "type": "antecedent", "desc": "Antecedente: mesma final, seis anos antes, sem VAR.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_de_2020"},
+{"id": "copa-2015-titulo", "name": "2015 — Palmeiras conquista o 3º título da Copa do Brasil", "type": "antecedent", "desc": "Antecedente: sequência de títulos que leva ao penta de 2026.", "color": "#61dfd3", "size": 5, "url": "https://pt.wikipedia.org/wiki/Copa_do_Brasil_de_Futebol_de_2015"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "f16-fogo-amigo-ormuz", "label": "Editoria"},
+{"source": "mundo", "target": "israel-eisenkot-governo", "label": "Editoria"},
+{"source": "mundo", "target": "hamas-chefe-militar-morto", "label": "Editoria"},
+{"source": "mundo", "target": "milei-lula-mercosul", "label": "Editoria"},
+{"source": "mundo", "target": "schumer-aposentadoria", "label": "Editoria"},
+{"source": "mundo", "target": "tornados-eua-sul", "label": "Editoria"},
+{"source": "mundo", "target": "nigeria-plateau-ataques", "label": "Editoria"},
+{"source": "politica", "target": "stf-dosimetria-placar", "label": "Editoria"},
+{"source": "politica", "target": "lula-nomes-governo", "label": "Editoria"},
+{"source": "politica", "target": "lula-live-mercosul-20h", "label": "Editoria"},
+{"source": "politica", "target": "jango-50-anos-20h", "label": "Editoria"},
+{"source": "politica", "target": "gilmar-regimento-master-20h", "label": "Editoria"},
+{"source": "politica", "target": "pcc-cv-lavagem-20h", "label": "Editoria"},
+{"source": "economia", "target": "trump-fed-alta", "label": "Editoria"},
+{"source": "economia", "target": "trabuco-grau-investimento", "label": "Editoria"},
+{"source": "economia", "target": "pobreza-menor-nivel", "label": "Editoria"},
+{"source": "economia", "target": "desigualdade-cinco-indicadores", "label": "Editoria"},
+{"source": "economia", "target": "mercado-fechamento-4-20h", "label": "Editoria"},
+{"source": "economia", "target": "ifi-juro-neutro-20h", "label": "Editoria"},
+{"source": "tecnologia", "target": "china-robos-afeto", "label": "Editoria"},
+{"source": "tecnologia", "target": "meta-australia-menores-20h", "label": "Editoria"},
+{"source": "tecnologia", "target": "nvidia-maquina-dinheiro", "label": "Editoria"},
+{"source": "tecnologia", "target": "nvidia-alice-huang-20h", "label": "Editoria"},
+{"source": "tecnologia", "target": "ia-seguranca-internet", "label": "Editoria"},
+{"source": "tecnologia", "target": "agente-ia-vida", "label": "Editoria"},
+{"source": "saude", "target": "semaglutida-mash-20h", "label": "Editoria"},
+{"source": "saude", "target": "hiv-america-latina-20h", "label": "Editoria"},
+{"source": "saude", "target": "gas-lacrimogeneo-mulheres", "label": "Editoria"},
+{"source": "saude", "target": "alergias-adulto", "label": "Editoria"},
+{"source": "saude", "target": "menos-sexo-menos-filhos", "label": "Editoria"},
+{"source": "saude", "target": "bbc-health-lacuna-20h", "label": "Editoria"},
+{"source": "ciencia", "target": "batatas-lua-20h", "label": "Editoria"},
+{"source": "ciencia", "target": "tumbas-maias-20h", "label": "Editoria"},
+{"source": "ciencia", "target": "astronauta-maratona-iss", "label": "Editoria"},
+{"source": "ciencia", "target": "segundo-redefinicao", "label": "Editoria"},
+{"source": "ciencia", "target": "supercao-experimento", "label": "Editoria"},
+{"source": "ciencia", "target": "nobre-amazonia-20h", "label": "Editoria"},
+{"source": "esporte", "target": "copa-brasil-palmeiras-penta", "label": "Editoria"},
+{"source": "esporte", "target": "gremio-vice-penalti", "label": "Editoria"},
+{"source": "esporte", "target": "mancity-420-milhoes", "label": "Editoria"},
+{"source": "esporte", "target": "premier-arsenal-tottenham", "label": "Editoria"},
+{"source": "esporte", "target": "f1-abu-dhabi-20h", "label": "Editoria"},
+{"source": "esporte", "target": "marquez-aposentadoria", "label": "Editoria"},
+{"source": "cultura", "target": "kevin-godley-morte", "label": "Editoria"},
+{"source": "cultura", "target": "primavera-sound-dia2", "label": "Editoria"},
+{"source": "cultura", "target": "marlyne-barrett-morte", "label": "Editoria"},
+{"source": "cultura", "target": "palavras-do-ano", "label": "Editoria"},
+{"source": "cultura", "target": "celine-dion-shows", "label": "Editoria"},
+{"source": "cultura", "target": "momentos-pop-2026-20h", "label": "Editoria"},
+{"source": "f16-fogo-amigo-ormuz", "target": "stark-1987", "label": "mesmo erro de identificação"},
+{"source": "f16-fogo-amigo-ormuz", "target": "iran-air-655", "label": "alvo lido errado no estreito"},
+{"source": "f16-fogo-amigo-ormuz", "target": "black-hawk-1994", "label": "fogo amigo por identificação"},
+{"source": "f16-fogo-amigo-ormuz", "target": "ormuz-2026-fechamento", "label": "guerra que fechou o estreito"},
+{"source": "f16-fogo-amigo-ormuz", "target": "tanker-war-1981", "label": "precedente da Guerra dos Petroleiros"},
+{"source": "f16-fogo-amigo-ormuz", "target": "praying-mantis-1988", "label": "escalada naval anterior"},
+{"source": "israel-eisenkot-governo", "target": "eleicao-israel-2026", "label": "eleição de outubro"},
+{"source": "israel-eisenkot-governo", "target": "netanyahu-1996", "label": "18 anos que podem terminar"},
+{"source": "israel-eisenkot-governo", "target": "yashar-2025", "label": "partido que sustenta a coalizão"},
+{"source": "copa-brasil-palmeiras-penta", "target": "copa-2020-final", "label": "mesma final, seis anos antes"},
+{"source": "copa-brasil-palmeiras-penta", "target": "copa-2015-titulo", "label": "sequência de títulos"},
+{"source": "gremio-vice-penalti", "target": "copa-2020-final", "label": "revés contra o mesmo rival"},
+{"source": "trump-fed-alta", "target": "mercado-fechamento-4-20h", "label": "mesma semana de mercado"},
+{"source": "trabuco-grau-investimento", "target": "ifi-juro-neutro-20h", "label": "mesma agenda fiscal"},
+{"source": "mancity-420-milhoes", "target": "copa-brasil-palmeiras-penta", "label": "dinheiro no esporte"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

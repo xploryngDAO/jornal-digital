@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 7/12/2026, 8h: Malásia retoma a busca pelo MH370; proposta fiscal brasileira, ataque à LG, semaglutida nacional e destaques de esporte e cultura.">
+<title>Jornal Digital — Edição de 7 de dezembro de 2026, 8h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+#leitura{width:min(42rem,90vw);border:1px solid var(--lm-border-strong);border-radius:var(--radius-xl);padding:1.5rem;background:var(--lm-surface);color:var(--lm-ink)}
+.globe-label{background:var(--lm-ink);color:var(--lm-canvas);padding:6px 10px;border-radius:var(--radius-xs);font-size:12px}
+:root{--bg:var(--lm-canvas);--panel:var(--lm-surface);--line:var(--lm-border);--txt:var(--lm-ink);--mut:var(--lm-muted);--acc:var(--lm-accent);--night:var(--lm-ink);--paper:var(--lm-canvas);--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--lm-accent);outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:var(--lm-surface);color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:var(--lm-canvas);font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:var(--lm-accent)}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid var(--lm-warning)}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--lm-warning-soft);color:var(--lm-warning-ink);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:var(--lm-accent-soft);color:var(--lm-on-accent-soft);font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:var(--lm-canvas);font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--lm-surface);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<link rel="stylesheet" href="./assets/lavanda.css">
+<link rel="stylesheet" href="./assets/tokens.css">
+<link rel="stylesheet" href="./assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 7/12/2026, 8h00 (Brasília) · captura de 7h59 a 8h04 · edição anterior de 6/12, 20h14 no arquivo</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 8h de 7/12 · captura entre 7h59 e 8h04, horário de Brasília</p>
+    <h1 id="manchete">Malásia retoma a busca pelo voo MH370 após quase 13 anos sem localizar a aeronave</h1>
+    <p>As buscas pelo voo <strong>MH370</strong> recomeçaram no sul do Oceano Índico, segundo o Ministério dos Transportes da Malásia e a cobertura independente da BBC e da Associated Press. A nova operação pode somar <strong>60 dias</strong> e cobre uma região descrita como de maior probabilidade; o polígono exato não foi divulgado. O Boeing 777 levava <strong>239 pessoas</strong> quando desapareceu em <strong>8 de março de 2014</strong>. A Malásia fixou <strong>30 de junho de 2027</strong> como prazo contratual para a busca, mas nenhum destroço foi localizado até esta captura. No Brasil, o Valor relata uma PEC de ajuste que poderia reduzir despesas em cerca de R$ 80 bilhões em 2027; a proposta ainda não foi publicada. A LG Energy Solution retomou operações em 7 de 15 fábricas após um ataque cibernético, e a Anvisa aprovou semaglutida nacional para controle de peso.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#mundo" data-open-story="mh370-search-2026">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-06-2000.html">Edição anterior: 6/12, 20h14</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="mh370-search-2026">Malásia retoma a busca pelo voo MH370 no sul do Índico</a></li>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="eisenkot-coalizao-2026">Eisenkot propõe governo de emergência; Netanyahu o acusa de se aliar a apoiadores do terrorismo</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="deputados-eleitos-contestacoes">Seis deputados eleitos tiveram candidaturas contestadas por suspeitas de ligação com facções</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="pec-fiscal-80bi">Valor estima economia de R$ 80 bilhões em 2027 com corte de emendas e custeio</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="lg-cyber-productions">LG Energy Solution retoma a produção em 7 de 15 fábricas após ataque cibernético</a></li>
+      <li><span>Saúde</span><a href="#saude" data-open-story="semaglutida-ozivy-obesidade">Anvisa aprova Ozivy nacional para controle de peso e registra outro produto para diabetes</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="palmeiras-premio-96m">Campanha do penta rende R$ 96 milhões ao Palmeiras na Copa do Brasil</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="harry-potter-serie-tv">Elenco da nova série de Harry Potter promete histórias e espaços inéditos de Hogwarts</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-mh370-search-2026"><span class="new-tag">novo · captura das 8h</span><h3>Malásia retoma a busca pelo voo MH370 no sul do Índico</h3><p>O Ministério dos Transportes da Malásia diz que a busca em águas profundas recomeçou em 6/12 e poderá somar 60 dias, em uma área descrita como de maior probabilidade. A operação anterior de Ocean Infinity terminou sem localizar os destroços em 23/1/2026; a área exata desta nova busca não foi divulgada nas matérias consultadas. A aeronave levava 239 pessoas quando desapareceu em 8/3/2014. <a href="https://g1.globo.com/mundo/noticia/2026/12/07/malasia-confirma-retomada-buscas-voo-mh370.ghtml">G1 · BBC · Ministério dos Transportes da Malásia</a>.</p></article>
+    <article class="card is-new" id="pauta-eisenkot-coalizao-2026"><span class="new-tag">atualização · captura das 8h</span><h3>Eisenkot propõe governo de emergência; Netanyahu o acusa de se aliar a apoiadores do terrorismo</h3><p>Após anunciar em 6/12 que havia formado governo, Gadi Eisenkot disse à BBC que apresentará um governo de emergência enquanto continua a negociar para ampliar a coalizão. Netanyahu acusa o rival de se unir a grupos que apoiam o terrorismo; essa é uma acusação política, não um fato independente estabelecido. O Knesset ainda precisa votar a confiança no governo. <a href="https://www.bbc.com/news/articles/c6z9d0gqe2pno">BBC · G1</a>.</p></article>
+    <article class="card is-new" id="pauta-paquistao-india-mina"><span class="new-tag">novo · alegação em disputa</span><h3>Paquistão acusa agência indiana de planejar ataque a mina que matou oito pessoas</h3><p>Islamabad atribuiu à agência de inteligência da Índia um ataque a uma mina de cobre. Nova Délhi rejeitou a acusação como infundada, segundo a BBC. A autoria não está confirmada de forma independente na captura; o número de mortos é o informado pela cobertura. <a href="https://www.bbc.com/news/articles/c60rkxvdvp54o">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-deputados-eleitos-contestacoes"><span class="new-tag">novo · captura das 8h</span><h3>Seis deputados eleitos tiveram candidaturas contestadas por suspeitas de ligação com facções</h3><p>O G1 informa que 42 candidaturas foram questionadas por suspeita de ligação com organizações criminosas ou corrupção: 23 foram barradas, 18 aprovadas e uma foi retirada. Seis pessoas eleitas — cinco no Rio de Janeiro e uma em São Paulo — estavam entre os casos. Contestação eleitoral e suspeita não equivalem a condenação criminal; os fundamentos e resultados variam por candidato. <a href="https://g1.globo.com/politica/noticia/2026/12/07/deputados-eleitos-crime-organizado.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-pec-fiscal-80bi"><span class="new-tag">novo · proposta ainda não apresentada</span><h3>Valor estima economia de R$ 80 bilhões em 2027 com corte de emendas e custeio</h3><p>Segundo a abertura da reportagem do Valor, o governo prevê anunciar nesta segunda uma nova rodada de ajuste, com uma PEC que poderia economizar perto de R$ 80 bilhões em despesas em 2027 e novas medidas de receita. O texto integral e o detalhamento não foram acessados nesta captura; não há proposta formal ou economia aprovada a registrar ainda. <a href="https://valor.globo.com/brasil/noticia/2026/12/07/por-r-80-bi-governo-preve-cortar-emendas-e-custeio.ghtml">Valor Econômico · leitura parcial</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-lg-cyber-productions"><span class="new-tag">novo · incidente em apuração</span><h3>LG Energy Solution retoma a produção em 7 de 15 fábricas após ataque cibernético</h3><p>A fabricante informou que suspendeu a produção global após detectar um ataque externo e que sete unidades já passaram por inspeção de segurança. As demais devem voltar gradualmente. A empresa não identificou publicamente o autor nem confirmou ransomware; o impacto financeiro ainda não foi estimado. A companhia fornece baterias a montadoras, mas não há confirmação de interrupção de entregas a clientes. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-retoma-producao-apos-ataque-cibernetico.ghtml">G1 · Reuters · Yonhap</a>.</p></article>
+    <article class="card is-new" id="pauta-taiwan-export-chips"><span class="new-tag">novo · revisão sem regras detalhadas</span><h3>Taiwan revisa controles de exportação de chips avançados após investigação sobre Nvidia</h3><p>O Ministério de Assuntos Econômicos de Taiwan declarou que está revisando medidas para ampliar os controles e cooperar com os Estados Unidos em apurações sobre possíveis envios ilegais à China. O ministério não divulgou detalhes. Revisão regulatória não significa que uma nova proibição já esteja em vigor, nem confirma que a Nvidia exportou ilegalmente. <a href="https://g1.globo.com/economia/noticia/2026/12/07/taiwan-revisa-controles-de-exportacao-de-chips-apos-escandalo-da-nvidia.ghtml">G1 · declaração do Ministério de Assuntos Econômicos de Taiwan</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-semaglutida-ozivy-obesidade"><span class="new-tag">novo · registro da Anvisa</span><h3>Anvisa aprova Ozivy nacional para controle de peso e registra outro produto para diabetes</h3><p>A Anvisa aprovou em 7/12 o Ozivy, semaglutida fabricada no Brasil, para controle de peso — o produto já tinha registro para diabetes — e o Glinovy para diabetes tipo 2. A agência informa que o insumo farmacêutico do Ozivy é fabricado na China. Registro sanitário não confirma preço final, cobertura pelo SUS ou disponibilidade imediata. <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida">Anvisa · G1</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+<p class="section-note">Nenhuma pauta científica nova foi confirmada nesta captura. O item mais recente encontrado no G1 é de 6/12: um estudo em solo simulado, não na Lua, sobre cultivo de batatas. Ele permanece como referência anterior, não como notícia de hoje. <a href="https://g1.globo.com/ciencia/noticia/2026/12/06/estudo-mostra-que-batatas-podem-crescer-em-solo-parecido-com-o-da-lua.ghtml">G1, 6/12</a>.</p>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-palmeiras-premio-96m"><span class="new-tag">novo · números reportados pelo ge</span><h3>Campanha do penta rende R$ 96 milhões ao Palmeiras na Copa do Brasil</h3><p>O ge calcula R$ 78 milhões pela conquista e R$ 96 milhões somando as fases anteriores. O valor da premiação foi reportado pelo veículo; não conferimos a tabela financeira da CBF nem as demonstrações do clube. O Palmeiras ainda disputa o Intercontinental, com estreia prevista para 9/12. <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/palmeiras-arrecada-quase-r-100-milhoes-na-campanha-do-titulo-da-copa-do-brasil.ghtml">ge</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-harry-potter-serie-tv"><span class="new-tag">novo · adaptação anunciada</span><h3>Elenco da nova série de Harry Potter promete histórias e espaços inéditos de Hogwarts</h3><p>A BBC visitou o set da produção da HBO: cada um dos sete livros será adaptado para a TV, começando por A Pedra Filosofal. A franquia volta à tela cerca de 25 anos depois do primeiro filme. A fonte oficial da franquia confirma estreia no Natal de 2026; o horário de lançamento simultâneo citado pela BBC não foi confirmado pela página oficial consultada. <a href="https://www.bbc.com/news/articles/cq39g790rmngo">BBC · Wizarding World</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Datas absolutas, fontes primárias quando disponíveis, mecanismo e limites. A proximidade temporal, sozinha, não prova causalidade.</p>
+  <article class="correlation"><h3>MH370: a busca recomeça depois de três operações sem localizar o avião</h3><ol class="timeline">
+    <li><time datetime="2014-03-08">08/03/2014</time>O voo Kuala Lumpur–Pequim desaparece com 239 pessoas a bordo. <a href="https://www.atsb.gov.au/mh370-search-overview">ATSB, histórico oficial da busca</a>.</li>
+    <li><time datetime="2017-01-17">17/01/2017</time>Encerra-se a busca subaquática liderada pela Austrália depois de 1.046 dias e mais de 120 mil km² de sonar sem localizar a aeronave. <a href="https://www.atsb.gov.au/investigations/ae-2014-054">Relatório final do ATSB</a>.</li>
+    <li><time datetime="2018">2018</time>A Ocean Infinity realiza outra busca por três meses; também termina sem localizar os destroços, segundo a BBC. <a href="https://www.bbc.com/news/articles/cmz9d05ypvzqo">BBC, 7/12/2026</a>.</li>
+    <li><time datetime="2025-03-25">25/03/2025</time>A Malásia fecha novo acordo “no find, no fee” para uma área estimada de 15 mil km² no sul do Índico. <a href="https://www.mot.gov.my/en/Kenyataan%20Media/Year%202026/MH370%20Search%20Operation%202025-2026%20-%20Update%20to%20Families.pdf">Ministério dos Transportes da Malásia</a>.</li>
+    <li><time datetime="2026-01-23">23/01/2026</time>A segunda fase desse acordo termina: 7.571 km² do leito foram sondados e não houve achado que confirme a localização. O comunicado oficial é de 8/3/2026. <a href="https://www.mot.gov.my/en/Kenyataan%20Media/Year%202026/MH370%20Search%20Operation%202025-2026%20-%20Update%20to%20Families.pdf">Ministério dos Transportes</a>.</li>
+    <li><time datetime="2026-12-06">06/12/2026</time>Recomeça uma nova operação de até 60 dias, com prazo contratual até 30/06/2027. <a href="https://g1.globo.com/mundo/noticia/2026/12/07/malasia-confirma-retomada-buscas-voo-mh370.ghtml">G1, citando o comunicado do governo</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A nova etapa retoma uma busca contratada por área de maior probabilidade; revisões de trajetória e sondagens do leito marinho orientam onde procurar, não garantem que o avião esteja dentro do setor. O acordo prevê pagamento condicionado à localização, segundo a cobertura da BBC.</p><p><strong>Limites e explicações alternativas.</strong> Duas buscas anteriores falharam; correntes podem deslocar destroços e os dados de satélite não identificaram o local exato. A causa do desaparecimento continua desconhecida até que evidência física permita nova investigação. A retomada oferece uma possibilidade de resposta às famílias, não prova nova sobre a causa.</p></article>
+  <article class="correlation"><h3>Ajuste fiscal: da regra de 2016 ao arcabouço de 2023 e à PEC ainda não apresentada</h3><ol class="timeline">
+    <li><time datetime="2016-12-15">15/12/2016</time>A Emenda Constitucional 95 institui um limite para o crescimento das despesas primárias federais. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm">Texto da EC 95/2016</a>.</li>
+    <li><time datetime="2023-08-30">30/08/2023</time>A Lei Complementar 200 cria o novo regime fiscal, com metas de resultado primário e regras para a expansão das despesas. <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm">Texto da LC 200/2023</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>O Valor relata que o governo prepara uma PEC que poderia economizar cerca de R$ 80 bilhões em 2027, com redução de emendas e custeio, além de propostas de receita. <a href="https://valor.globo.com/brasil/noticia/2026/12/07/por-r-80-bi-governo-preve-cortar-emendas-e-custeio.ghtml">Valor, leitura parcial</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> Limites de despesa e metas fiscais orientam o orçamento, mas não determinam por si só quais programas serão reduzidos. O valor de R$ 80 bilhões é estimativa jornalística sobre uma proposta, não economia já realizada.</p><p><strong>Contrapesos e impactos possíveis.</strong> O próprio Valor informa que o pacote também prevê medidas de receita. Se cortes forem aprovados, os efeitos dependerão da composição — emendas, custeio e eventuais serviços — e da aprovação no Congresso. No cotidiano, podem alterar investimentos e despesas públicas; para juros e dívida, o efeito depende de execução e credibilidade, não é automático.</p></article>
+  <article class="correlation"><h3>Do ataque à Norsk Hydro em 2019 à interrupção industrial da LG em 2026</h3><ol class="timeline">
+    <li><time datetime="2019-03-19">19/03/2019</time>A Norsk Hydro sofreu ataque cibernético que afetou a operação global; a área Extruded Solutions teve os maiores problemas e outras unidades mantiveram produção próxima do normal com procedimentos manuais. Depois, a empresa informou ter retomado operações normais. <a href="https://www.hydro.com/en/global/media/on-the-agenda/cyber-attack/">Norsk Hydro, relato da empresa</a>.</li>
+    <li><time datetime="2026-12-06">06/12/2026</time>A LG Energy Solution detecta um ataque externo e suspende produção em suas 15 unidades globais; sete voltam após inspeções de segurança no dia seguinte. <a href="https://en.yna.co.kr/view/AEN20261207004054320">Yonhap, com declaração da empresa</a> · <a href="https://www.reuters.com/world/asia-pacific/lg-energy-solution-says-it-resumes-operations-seven-plants-after-cyberattack-2026-12-07/">Reuters</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> Isolar redes ou sistemas suspeitos pode conter a propagação, mas também interromper linhas de produção. Nos dois casos, a resposta e a recuperação operacional são centrais; isso não estabelece que os ataques compartilhem autor, método ou motivação.</p><p><strong>Limites e impactos possíveis.</strong> A LG não confirmou ransomware, autoria, roubo de dados nem valor de perdas. Sete fábricas voltaram; o calendário das outras oito não foi anunciado. Como a empresa fornece baterias a montadoras, atrasos na cadeia são um cenário possível, não um impacto confirmado em entregas ou preços.</p></article>
+  <article class="correlation"><h3>Semaglutida: nova indicação no Brasil muda o rótulo, não garante acesso pelo SUS</h3><ol class="timeline">
+    <li><time datetime="2026-06">06/2026</time>O G1 informa que o Ozivy já tinha registro para diabetes tipo 2, mas não para obesidade. <a href="https://g1.globo.com/saude/noticia/2026/12/07/anvisa-aprova-versao-de-caneta-de-semaglutida-da-ozivy-contra-a-obesidade.ghtml">G1, 7/12/2026</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>A Anvisa registra o Ozivy para controle de peso e o Glinovy para diabetes tipo 2. O Ozivy é o primeiro medicamento fabricado no Brasil aprovado para controle de peso, segundo a agência. <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida">Anvisa</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A indicação aprovada define para que uso o medicamento pode ser comercializado conforme a bula. Não determina preço, disponibilidade imediata, prescrição individual nem incorporação ao SUS.</p><p><strong>Contrapesos e impactos possíveis.</strong> A agência diz que o ingrediente ativo do Ozivy é fabricado na China. O aumento de alternativas nacionais pode ampliar a oferta ao longo do tempo, mas preço, produção, segurança em pacientes individuais e cobertura pública precisam de confirmação separada.</p></article>
+  <article class="correlation"><h3>Palmeiras e Grêmio repetem a final; o resultado e o formato mudam</h3><ol class="timeline">
+    <li><time datetime="2021-03-07">07/03/2021</time>Na final da Copa do Brasil de 2020, disputada em dois jogos, o Palmeiras venceu o Grêmio por 2 a 0 na partida de volta e ficou com o título. <a href="https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2020/166061/palmeiras-x-gremio/817215">CBF, súmula e resultado</a>.</li>
+    <li><time datetime="2026-12-06">06/12/2026</time>O Palmeiras vence por 2 a 1 em final de jogo único; o ge calcula R$ 78 milhões pelo título e R$ 96 milhões pela campanha. <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/palmeiras-arrecada-quase-r-100-milhoes-na-campanha-do-titulo-da-copa-do-brasil.ghtml">ge, 6/12/2026</a>.</li>
+  </ol><p><strong>Mecanismo e limites.</strong> A repetição do confronto permite comparar dois resultados e formatos, mas não prova continuidade tática nem causa financeira. Os valores de premiação são do ge; não conferimos o demonstrativo do clube. A premiação melhora a receita da temporada, enquanto custos, impostos e distribuição aos atletas não estão disponíveis nesta captura.</p></article>
+  <article class="correlation"><h3>Harry Potter volta à TV 25 anos depois do primeiro filme</h3><ol class="timeline">
+    <li><time datetime="2001">2001</time>Estreia o primeiro filme da série, cuja história já havia sido publicada em livros; a BBC situa o novo projeto um quarto de século depois do filme.</li>
+    <li><time datetime="2026-12">Natal de 2026</time>A página oficial da franquia confirma a estreia da primeira temporada de HBO no Natal de 2026; a BBC relata que cada livro terá adaptação televisiva própria. <a href="https://www.harrypotter.com/news/watch-the-first-teaser-for-hbo-original-harry-potter-series-premiering-christmas-2026">Wizarding World</a> · <a href="https://www.bbc.com/news/articles/cq39g790rmngo">BBC</a>.</li>
+  </ol><p><strong>Leitura.</strong> A adaptação serial promete mais tempo de tela e novos detalhes, mas a entrevista não prova que o público prefira a nova versão nem que ela substitua os filmes existentes. Horário e disponibilidade variam por mercado; a página oficial consultada confirma apenas a janela do Natal.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Localidades pertinentes desta captura. O ponto do Índico indica apenas a região ampla; a área exata da busca não foi divulgada.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+  <li><strong>Vida cotidiana — fato e limite:</strong> parentes de 239 pessoas têm uma nova janela de busca, mas não uma resposta garantida. No Brasil, o registro do Ozivy amplia a indicação aprovada; preço, estoque e cobertura pelo SUS ainda não foram confirmados.</li>
+  <li><strong>Macroeconomia — proposta:</strong> a estimativa de R$ 80 bilhões em ajustes pode alterar a composição do orçamento de 2027 se a PEC for anunciada e aprovada. Serviços, investimentos e emendas dependem do texto e da votação; não tratei o valor como corte efetivado.</li>
+  <li><strong>Finanças — observação:</strong> o ge atribui R$ 96 milhões à campanha do Palmeiras na Copa do Brasil. É receita bruta de premiação reportada, não lucro. Para a LG, não há estimativa pública de perdas ou de impacto em entregas; alterações na cadeia de baterias permanecem cenário.</li>
+  <li><strong>Cenário global — inferência:</strong> a retomada do MH370 reacende cooperação e cobrança por transparência, sem resolver a causa do desaparecimento. Taiwan diz revisar controles de chips em coordenação com os EUA; efeitos sobre entregas dependem de regras que ainda não foram detalhadas.</li>
+  <li><strong>Cenários a acompanhar:</strong> resultado e duração da busca, apresentação e tramitação da PEC, volta das oito unidades restantes da LG, publicação de normas taiwanesas e preços/disponibilidade da semaglutida. Nenhum desses desfechos está confirmado nesta captura.</li>
+</ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 6 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">8h · Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">8h · Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">8h · Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">8h · Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">8h · Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">8h · Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-06-2000.html">20h · Edição</a> · <a href="edicoes/noticias-2026-12-06-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-05-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" >
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 7/12/2026, 8h00 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência: ver relatório interno.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+  {
+    "lat": -35.0,
+    "lng": 88.0,
+    "name": "Sul do Oceano Índico (região ampla)",
+    "title": "Nova busca do MH370; área exata de 15 mil km² não detalhada nesta captura",
+    "story": "mh370-search-2026",
+    "color": "#ff6b6b",
+    "size": 1.1
+  },
+  {
+    "lat": 31.78,
+    "lng": 35.22,
+    "name": "Jerusalém, Israel",
+    "title": "Eisenkot propõe governo de emergência; ainda depende de voto no Knesset",
+    "story": "eisenkot-coalizao-2026",
+    "color": "#ff6b6b",
+    "size": 0.9
+  },
+  {
+    "lat": 37.57,
+    "lng": 126.98,
+    "name": "Seul, Coreia do Sul (sede da LG Energy Solution)",
+    "title": "Sete de 15 fábricas da LG retomam produção; unidades específicas não identificadas",
+    "story": "lg-cyber-productions",
+    "color": "#a3e635",
+    "size": 0.9
+  },
+  {
+    "lat": 25.03,
+    "lng": 121.57,
+    "name": "Taiwan (região)",
+    "title": "Ministério revisa controles de exportação de chips; novas regras ainda não detalhadas",
+    "story": "taiwan-export-chips",
+    "color": "#a3e635",
+    "size": 0.9
+  },
+  {
+    "lat": -15.79,
+    "lng": -47.88,
+    "name": "Brasília, Brasil",
+    "title": "Governo prevê anunciar PEC fiscal; valor de R$ 80 bi ainda é estimativa",
+    "story": "pec-fiscal-80bi",
+    "color": "#ffd166",
+    "size": 0.9
+  },
+  {
+    "lat": -15.79,
+    "lng": -47.88,
+    "name": "Brasília, Brasil · final da Copa",
+    "title": "Palmeiras recebe premiação reportada de R$ 96 mi pela campanha; final no Mané Garrincha",
+    "story": "palmeiras-premio-96m",
+    "color": "#818cf8",
+    "size": 0.9
+  }
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div class="globe-label"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+  {
+    "id": "mundo",
+    "name": "Mundo",
+    "type": "hub",
+    "desc": "",
+    "color": "#ffd166",
+    "size": 5,
+    "url": ""
+  },
+  {
+    "id": "politica",
+    "name": "Política",
+    "type": "hub",
+    "desc": "",
+    "color": "#ffd166",
+    "size": 5,
+    "url": ""
+  },
+  {
+    "id": "economia",
+    "name": "Economia",
+    "type": "hub",
+    "desc": "",
+    "color": "#ffd166",
+    "size": 5,
+    "url": ""
+  },
+  {
+    "id": "tecnologia",
+    "name": "Tecnologia",
+    "type": "hub",
+    "desc": "",
+    "color": "#ffd166",
+    "size": 5,
+    "url": ""
+  },
+  {
+    "id": "saude",
+    "name": "Saúde",
+    "type": "hub",
+    "desc": "",
+    "color": "#ffd166",
+    "size": 5,
+    "url": ""
+  },
+  {
+    "id": "ciencia",
+    "name": "Ciência",
+    "type": "hub",
+    "desc": "",
+    "color": "#ffd166",
+    "size": 5,
+    "url": ""
+  },
+  {
+    "id": "esporte",
+    "name": "Esporte",
+    "type": "hub",
+    "desc": "",
+    "color": "#ffd166",
+    "size": 5,
+    "url": ""
+  },
+  {
+    "id": "cultura",
+    "name": "Cultura",
+    "type": "hub",
+    "desc": "",
+    "color": "#ffd166",
+    "size": 5,
+    "url": ""
+  },
+  {
+    "id": "mh370-search-2026",
+    "name": "7/12 · Malásia retoma a busca pelo voo MH370 no sul do Índico",
+    "type": "news",
+    "desc": "O Ministério dos Transportes da Malásia diz que a busca em águas profundas recomeçou em 6/12 e poderá somar 60 dias, em uma área descrita como de maior probabilidade. A operação anterior de Ocean Infinity terminou sem localizar os destroços em 23/1/2026; a áre",
+    "color": "#ff6b6b",
+    "size": 6,
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/07/malasia-confirma-retomada-buscas-voo-mh370.ghtml"
+  },
+  {
+    "id": "eisenkot-coalizao-2026",
+    "name": "7/12 · Eisenkot propõe governo de emergência; Netanyahu o acusa de se aliar a apoiadores do terrorismo",
+    "type": "news",
+    "desc": "Após anunciar em 6/12 que havia formado governo, Gadi Eisenkot disse à BBC que apresentará um governo de emergência enquanto continua a negociar para ampliar a coalizão. Netanyahu acusa o rival de se unir a grupos que apoiam o terrorismo; essa é uma acusação p",
+    "color": "#ff6b6b",
+    "size": 6,
+    "url": "https://www.bbc.com/news/articles/c6z9d0gqe2pno"
+  },
+  {
+    "id": "paquistao-india-mina",
+    "name": "7/12 · Paquistão acusa agência indiana de planejar ataque a mina que matou oito pessoas",
+    "type": "news",
+    "desc": "Islamabad atribuiu à agência de inteligência da Índia um ataque a uma mina de cobre. Nova Délhi rejeitou a acusação como infundada, segundo a BBC. A autoria não está confirmada de forma independente na captura; o número de mortos é o informado pela cobertura.",
+    "color": "#ff6b6b",
+    "size": 6,
+    "url": "https://www.bbc.com/news/articles/c60rkxvdvp54o"
+  },
+  {
+    "id": "deputados-eleitos-contestacoes",
+    "name": "7/12 · Seis deputados eleitos tiveram candidaturas contestadas por suspeitas de ligação com facções",
+    "type": "news",
+    "desc": "O G1 informa que 42 candidaturas foram questionadas por suspeita de ligação com organizações criminosas ou corrupção: 23 foram barradas, 18 aprovadas e uma foi retirada. Seis pessoas eleitas — cinco no Rio de Janeiro e uma em São Paulo — estavam entre os casos",
+    "color": "#ffcf99",
+    "size": 6,
+    "url": "https://g1.globo.com/politica/noticia/2026/12/07/deputados-eleitos-crime-organizado.ghtml"
+  },
+  {
+    "id": "pec-fiscal-80bi",
+    "name": "7/12 · Valor estima economia de R$ 80 bilhões em 2027 com corte de emendas e custeio",
+    "type": "news",
+    "desc": "Segundo a abertura da reportagem do Valor, o governo prevê anunciar nesta segunda uma nova rodada de ajuste, com uma PEC que poderia economizar perto de R$ 80 bilhões em despesas em 2027 e novas medidas de receita. O texto integral e o detalhamento não foram a",
+    "color": "#ffd166",
+    "size": 6,
+    "url": "https://valor.globo.com/brasil/noticia/2026/12/07/por-r-80-bi-governo-preve-cortar-emendas-e-custeio.ghtml"
+  },
+  {
+    "id": "lg-cyber-productions",
+    "name": "7/12 · LG Energy Solution retoma a produção em 7 de 15 fábricas após ataque cibernético",
+    "type": "news",
+    "desc": "A fabricante informou que suspendeu a produção global após detectar um ataque externo e que sete unidades já passaram por inspeção de segurança. As demais devem voltar gradualmente. A empresa não identificou publicamente o autor nem confirmou ransomware; o imp",
+    "color": "#a3e635",
+    "size": 6,
+    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/07/lg-retoma-producao-apos-ataque-cibernetico.ghtml"
+  },
+  {
+    "id": "taiwan-export-chips",
+    "name": "7/12 · Taiwan revisa controles de exportação de chips avançados após investigação sobre Nvidia",
+    "type": "news",
+    "desc": "O Ministério de Assuntos Econômicos de Taiwan declarou que está revisando medidas para ampliar os controles e cooperar com os Estados Unidos em apurações sobre possíveis envios ilegais à China. O ministério não divulgou detalhes. Revisão regulatória não signif",
+    "color": "#a3e635",
+    "size": 6,
+    "url": "https://g1.globo.com/economia/noticia/2026/12/07/taiwan-revisa-controles-de-exportacao-de-chips-apos-escandalo-da-nvidia.ghtml"
+  },
+  {
+    "id": "semaglutida-ozivy-obesidade",
+    "name": "7/12 · Anvisa aprova Ozivy nacional para controle de peso e registra outro produto para diabetes",
+    "type": "news",
+    "desc": "A Anvisa aprovou em 7/12 o Ozivy, semaglutida fabricada no Brasil, para controle de peso — o produto já tinha registro para diabetes — e o Glinovy para diabetes tipo 2. A agência informa que o insumo farmacêutico do Ozivy é fabricado na China. Registro sanitár",
+    "color": "#7ee2a8",
+    "size": 6,
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida"
+  },
+  {
+    "id": "palmeiras-premio-96m",
+    "name": "7/12 · Campanha do penta rende R$ 96 milhões ao Palmeiras na Copa do Brasil",
+    "type": "news",
+    "desc": "O ge calcula R$ 78 milhões pela conquista e R$ 96 milhões somando as fases anteriores. O valor da premiação foi reportado pelo veículo; não conferimos a tabela financeira da CBF nem as demonstrações do clube. O Palmeiras ainda disputa o Intercontinental, com e",
+    "color": "#818cf8",
+    "size": 6,
+    "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/06/palmeiras-arrecada-quase-r-100-milhoes-na-campanha-do-titulo-da-copa-do-brasil.ghtml"
+  },
+  {
+    "id": "harry-potter-serie-tv",
+    "name": "7/12 · Elenco da nova série de Harry Potter promete histórias e espaços inéditos de Hogwarts",
+    "type": "news",
+    "desc": "A BBC visitou o set da produção da HBO: cada um dos sete livros será adaptado para a TV, começando por A Pedra Filosofal. A franquia volta à tela cerca de 25 anos depois do primeiro filme. A fonte oficial da franquia confirma estreia no Natal de 2026; o horári",
+    "color": "#c084fc",
+    "size": 6,
+    "url": "https://www.bbc.com/news/articles/cq39g790rmngo"
+  },
+  {
+    "id": "mh370-2014",
+    "name": "08/03/2014 · desaparecimento do MH370",
+    "desc": "239 pessoas a bordo; trajetória e destroços não localizados.",
+    "url": "https://www.atsb.gov.au/mh370-search-overview",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "mh370-2017",
+    "name": "17/01/2017 · busca oficial suspensa",
+    "desc": "1.046 dias e mais de 120 mil km² sondados sem localizar a aeronave.",
+    "url": "https://www.atsb.gov.au/investigations/ae-2014-054",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "mh370-2018",
+    "name": "2018 · Ocean Infinity busca por três meses",
+    "desc": "Operação anterior terminou sem localizar os destroços.",
+    "url": "https://www.bbc.com/news/articles/cmz9d05ypvzqo",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "mh370-2025",
+    "name": "25/03/2025 · novo contrato de busca",
+    "desc": "Área estimada em 15 mil km², acordo sem achado, sem pagamento.",
+    "url": "https://www.mot.gov.my/en/Kenyataan%20Media/Year%202026/MH370%20Search%20Operation%202025-2026%20-%20Update%20to%20Families.pdf",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "mh370-2026jan",
+    "name": "23/01/2026 · fase anterior termina sem achado",
+    "desc": "7.571 km² sondados; comunicado do Ministério de 8/3/2026.",
+    "url": "https://www.mot.gov.my/en/Kenyataan%20Media/Year%202026/MH370%20Search%20Operation%202025-2026%20-%20Update%20to%20Families.pdf",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "ec95-2016",
+    "name": "15/12/2016 · EC 95 cria limite de despesas",
+    "desc": "Regra fiscal federal anterior ao atual arcabouço.",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "lc200-2023",
+    "name": "30/08/2023 · LC 200 cria novo regime fiscal",
+    "desc": "Metas de resultado primário e regras de expansão de despesas.",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "hydro-2019",
+    "name": "19/03/2019 · ataque cibernético à Norsk Hydro",
+    "desc": "Operação global afetada; resposta usou procedimentos manuais e recuperação segura.",
+    "url": "https://www.hydro.com/en/global/media/on-the-agenda/cyber-attack/",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "cb-2020-final",
+    "name": "07/03/2021 · Palmeiras 2 x 0 Grêmio",
+    "desc": "Jogo de volta da final da Copa do Brasil de 2020.",
+    "url": "https://www.cbf.com.br/futebol-brasileiro/jogos/copa-do-brasil/masculino/2020/166061/palmeiras-x-gremio/817215",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "israel-formation-2026-12-06",
+    "name": "06/12/2026 · Eisenkot anuncia que formou governo",
+    "desc": "Na manhã seguinte, ele descreve um governo de emergência e diz que seguirá negociando apoio.",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "semaglutida-diabetes-2026",
+    "name": "06/2026 · Ozivy aprovado para diabetes",
+    "desc": "Indicação para controle de peso veio em novo registro de 07/12/2026.",
+    "url": "https://g1.globo.com/saude/noticia/2026/12/07/anvisa-aprova-versao-de-caneta-de-semaglutida-da-ozivy-contra-a-obesidade.ghtml",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  },
+  {
+    "id": "hp-first-film-2001",
+    "name": "2001 · estreia do primeiro filme de Harry Potter",
+    "desc": "A nova produção de TV é apresentada pela BBC como retorno 25 anos depois.",
+    "url": "https://www.bbc.com/news/articles/cq39g790rmngo",
+    "type": "antecedent",
+    "color": "#61dfd3",
+    "size": 5
+  }
+];
+
+const graphLinks = [
+  {
+    "source": "mundo",
+    "target": "mh370-search-2026",
+    "label": "Editoria"
+  },
+  {
+    "source": "mundo",
+    "target": "eisenkot-coalizao-2026",
+    "label": "Editoria"
+  },
+  {
+    "source": "mundo",
+    "target": "paquistao-india-mina",
+    "label": "Editoria"
+  },
+  {
+    "source": "politica",
+    "target": "deputados-eleitos-contestacoes",
+    "label": "Editoria"
+  },
+  {
+    "source": "economia",
+    "target": "pec-fiscal-80bi",
+    "label": "Editoria"
+  },
+  {
+    "source": "tecnologia",
+    "target": "lg-cyber-productions",
+    "label": "Editoria"
+  },
+  {
+    "source": "tecnologia",
+    "target": "taiwan-export-chips",
+    "label": "Editoria"
+  },
+  {
+    "source": "saude",
+    "target": "semaglutida-ozivy-obesidade",
+    "label": "Editoria"
+  },
+  {
+    "source": "esporte",
+    "target": "palmeiras-premio-96m",
+    "label": "Editoria"
+  },
+  {
+    "source": "cultura",
+    "target": "harry-potter-serie-tv",
+    "label": "Editoria"
+  },
+  {
+    "source": "mh370-search-2026",
+    "target": "mh370-2014",
+    "label": "origem da busca"
+  },
+  {
+    "source": "mh370-search-2026",
+    "target": "mh370-2017",
+    "label": "busca anterior"
+  },
+  {
+    "source": "mh370-search-2026",
+    "target": "mh370-2018",
+    "label": "busca anterior"
+  },
+  {
+    "source": "mh370-search-2026",
+    "target": "mh370-2025",
+    "label": "contrato que orienta a operação"
+  },
+  {
+    "source": "mh370-search-2026",
+    "target": "mh370-2026jan",
+    "label": "fase anterior sem achado"
+  },
+  {
+    "source": "pec-fiscal-80bi",
+    "target": "ec95-2016",
+    "label": "antecedente de regra fiscal"
+  },
+  {
+    "source": "pec-fiscal-80bi",
+    "target": "lc200-2023",
+    "label": "arcabouço vigente"
+  },
+  {
+    "source": "lg-cyber-productions",
+    "target": "hydro-2019",
+    "label": "paralelo operacional; sem nexo causal"
+  },
+  {
+    "source": "palmeiras-premio-96m",
+    "target": "cb-2020-final",
+    "label": "mesmo confronto em outra edição"
+  },
+  {
+    "source": "eisenkot-coalizao-2026",
+    "target": "israel-formation-2026-12-06",
+    "label": "continuação da negociação"
+  },
+  {
+    "source": "semaglutida-ozivy-obesidade",
+    "target": "semaglutida-diabetes-2026",
+    "label": "ampliação de indicação"
+  },
+  {
+    "source": "harry-potter-serie-tv",
+    "target": "hp-first-film-2001",
+    "label": "retorno da franquia à tela"
+  }
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

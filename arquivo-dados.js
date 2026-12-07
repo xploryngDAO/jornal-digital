@@ -1,73 +1,136 @@
 window.pautasArquivadas = [
   {
-    "title": "Malásia retoma a busca pelo voo MH370 no sul do Índico",
-    "body": "O Ministério dos Transportes da Malásia diz que a busca em águas profundas recomeçou em 6/12 e poderá somar 60 dias, em uma área descrita como de maior probabilidade. A operação anterior de Ocean Infinity terminou sem localizar os destroços em 23/1/2026; a área exata desta nova busca não foi divulgada nas matérias consultadas. A aeronave levava 239 pessoas quando desapareceu em 8/3/2014. G1 · BBC · Ministério dos Transportes da Malásia .",
+    "title": "Começa julgamento federal do autor do ataque racista de Buffalo",
+    "body": "Payton Gendron já cumpre prisão perpétua pela condenação estadual pelo ataque de 2022, que matou dez pessoas negras. O processo federal pode resultar em pena de morte; a condenação e a pena ainda não foram decididas neste julgamento. G1 · NPR .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Eisenkot propõe governo de emergência; Netanyahu o acusa de se aliar a apoiadores do terrorismo",
-    "body": "Após anunciar em 6/12 que havia formado governo, Gadi Eisenkot disse à BBC que apresentará um governo de emergência enquanto continua a negociar para ampliar a coalizão. Netanyahu acusa o rival de se unir a grupos que apoiam o terrorismo; essa é uma acusação política, não um fato independente estabelecido. O Knesset ainda precisa votar a confiança no governo. BBC · G1 .",
+    "title": "Reino Unido anuncia novo pacote de mísseis Storm Shadow para a Ucrânia",
+    "body": "O governo britânico prevê começar as entregas em janeiro de 2027, durante visita de Volodymyr Zelensky a Londres. A quantidade e o cronograma detalhado não foram divulgados. BBC · Governo do Reino Unido .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Paquistão acusa agência indiana de planejar ataque a mina que matou oito pessoas",
-    "body": "Islamabad atribuiu à agência de inteligência da Índia um ataque a uma mina de cobre. Nova Délhi rejeitou a acusação como infundada, segundo a BBC. A autoria não está confirmada de forma independente na captura; o número de mortos é o informado pela cobertura. BBC .",
-    "topic": "mundo",
-    "date": "capa vigente",
-    "url": "#mundo"
-  },
-  {
-    "title": "Seis deputados eleitos tiveram candidaturas contestadas por suspeitas de ligação com facções",
-    "body": "O G1 informa que 42 candidaturas foram questionadas por suspeita de ligação com organizações criminosas ou corrupção: 23 foram barradas, 18 aprovadas e uma foi retirada. Seis pessoas eleitas — cinco no Rio de Janeiro e uma em São Paulo — estavam entre os casos. Contestação eleitoral e suspeita não equivalem a condenação criminal; os fundamentos e resultados variam por candidato. G1 .",
+    "title": "Anvisa transfere supervisão da fiscalização enquanto apura denúncias contra diretor",
+    "body": "A mudança aprovada em 6/12 entrou em vigor hoje. Daniel Pereira continua diretor, nega irregularidades e é investigado pela PF. A agência diz que enviou auditoria à CGU e formou força-tarefa; denúncias não são conclusões nem prova de favorecimento. G1 · Anvisa · UOL .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Valor estima economia de R$ 80 bilhões em 2027 com corte de emendas e custeio",
-    "body": "Segundo a abertura da reportagem do Valor, o governo prevê anunciar nesta segunda uma nova rodada de ajuste, com uma PEC que poderia economizar perto de R$ 80 bilhões em despesas em 2027 e novas medidas de receita. O texto integral e o detalhamento não foram acessados nesta captura; não há proposta formal ou economia aprovada a registrar ainda. Valor Econômico · leitura parcial .",
+    "title": "Governo prepara segunda etapa do ajuste fiscal; apresentação é esperada às 15h",
+    "body": "O G1 relata potencial de R$ 70 bilhões a R$ 80 bilhões anuais, com propostas para Previdência, BPC, emendas e custeio. O Valor noticia possíveis tributos sobre big techs e bancos, com chamada que estima até R$ 60 bilhões para o novo tributo; o artigo está sob assinatura. Outra cobertura atribui ao pacote um limite de gastos de 2% quando a dívida subir. Às 14h não havia texto formal; estimativas e medidas seguem atribuídas a fontes. G1 · Valor — acesso parcial · O Globo .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "LG Energy Solution retoma a produção em 7 de 15 fábricas após ataque cibernético",
-    "body": "A fabricante informou que suspendeu a produção global após detectar um ataque externo e que sete unidades já passaram por inspeção de segurança. As demais devem voltar gradualmente. A empresa não identificou publicamente o autor nem confirmou ransomware; o impacto financeiro ainda não foi estimado. A companhia fornece baterias a montadoras, mas não há confirmação de interrupção de entregas a clientes. G1 · Reuters · Yonhap .",
+    "title": "Tesla e SpaceX encerram conversas sobre fusão sem acordo de avaliação",
+    "body": "A Tesla informou à SEC que as partes não chegaram a acordo sobre os termos e dissolveu seu comitê especial. A estimativa de US$ 3,5 trilhões era de uma possível operação reportada pela imprensa, não um preço acordado. Não houve fusão nem integração. SEC · G1 · Reuters, via U.S. News .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "Taiwan revisa controles de exportação de chips avançados após investigação sobre Nvidia",
-    "body": "O Ministério de Assuntos Econômicos de Taiwan declarou que está revisando medidas para ampliar os controles e cooperar com os Estados Unidos em apurações sobre possíveis envios ilegais à China. O ministério não divulgou detalhes. Revisão regulatória não significa que uma nova proibição já esteja em vigor, nem confirma que a Nvidia exportou ilegalmente. G1 · declaração do Ministério de Assuntos Econômicos de Taiwan .",
-    "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
-  },
-  {
-    "title": "Anvisa aprova Ozivy nacional para controle de peso e registra outro produto para diabetes",
-    "body": "A Anvisa aprovou em 7/12 o Ozivy, semaglutida fabricada no Brasil, para controle de peso — o produto já tinha registro para diabetes — e o Glinovy para diabetes tipo 2. A agência informa que o insumo farmacêutico do Ozivy é fabricado na China. Registro sanitário não confirma preço final, cobertura pelo SUS ou disponibilidade imediata. Anvisa · G1 .",
+    "title": "Nigéria é declarada livre de Ebola após 42 dias sem transmissão secundária",
+    "body": "O caso de Bundibugyo identificado em outubro foi importado; 62 contatos completaram o monitoramento sem novo caso. A declaração vale para a Nigéria, não para toda a região: a OMS ainda registrava transmissão na RDC em 4/12. BBC · Africa CDC · OMS — Nigéria · OMS — RDC .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
   },
   {
-    "title": "Campanha do penta rende R$ 96 milhões ao Palmeiras na Copa do Brasil",
-    "body": "O ge calcula R$ 78 milhões pela conquista e R$ 96 milhões somando as fases anteriores. O valor da premiação foi reportado pelo veículo; não conferimos a tabela financeira da CBF nem as demonstrações do clube. O Palmeiras ainda disputa o Intercontinental, com estreia prevista para 9/12. ge .",
+    "title": "Nature publica dez perfis de pessoas que ajudaram a moldar a ciência em 2026",
+    "body": "A lista anual, em seu 16º ano, reúne profissionais de saúde pública, clima, glaciologia e epidemiologia; inclui uma gestora da OMS que atuou no surto de Ebola na RDC. É uma seleção editorial, não ranking de descobertas nem avaliação por pares. Nature · G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Brasil cai nas quartas do Mundial Sub-17 após perder para a Itália nos pênaltis",
+    "body": "Após 0 a 0 no tempo regulamentar, a Itália venceu por 3 a 2 nas cobranças e eliminou o Brasil. O resultado encerra a campanha brasileira no torneio; não permite inferir uma tendência sobre as categorias de base. FIFA · ge .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
   },
   {
-    "title": "Elenco da nova série de Harry Potter promete histórias e espaços inéditos de Hogwarts",
-    "body": "A BBC visitou o set da produção da HBO: cada um dos sete livros será adaptado para a TV, começando por A Pedra Filosofal. A franquia volta à tela cerca de 25 anos depois do primeiro filme. A fonte oficial da franquia confirma estreia no Natal de 2026; o horário de lançamento simultâneo citado pela BBC não foi confirmado pela página oficial consultada. BBC · Wizarding World .",
+    "title": "“The Odyssey” lidera o Globo de Ouro de 2027; “The Secret Agent” e Wagner Moura são indicados",
+    "body": "“The Odyssey” soma nove indicações. O filme brasileiro “The Secret Agent” concorre a melhor drama, e Wagner Moura a ator em drama. “The Invite” e “La Bola Negra” têm sete cada; “Beef” lidera a TV com cinco. A cerimônia está prevista para 10/01/2027; indicação não antecipa vitória ou bilheteria. BBC Culture · Lista oficial · Calendário oficial .",
     "topic": "cultura",
     "date": "capa vigente",
     "url": "#cultura"
+  },
+  {
+    "title": "Malásia retoma a busca pelo voo MH370 no sul do Índico",
+    "body": "O Ministério dos Transportes da Malásia diz que a busca em águas profundas recomeçou em 6/12 e poderá somar 60 dias, em uma área descrita como de maior probabilidade. A operação anterior de Ocean Infinity terminou sem localizar os destroços em 23/1/2026; a área exata desta nova busca não foi divulgada nas matérias consultadas. A aeronave levava 239 pessoas quando desapareceu em 8/3/2014. G1 · BBC · Ministério dos Transportes da Malásia .",
+    "topic": "mundo",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#mundo"
+  },
+  {
+    "title": "Eisenkot propõe governo de emergência; Netanyahu o acusa de se aliar a apoiadores do terrorismo",
+    "body": "Após anunciar em 6/12 que havia formado governo, Gadi Eisenkot disse à BBC que apresentará um governo de emergência enquanto continua a negociar para ampliar a coalizão. Netanyahu acusa o rival de se unir a grupos que apoiam o terrorismo; essa é uma acusação política, não um fato independente estabelecido. O Knesset ainda precisa votar a confiança no governo. BBC · G1 .",
+    "topic": "mundo",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#mundo"
+  },
+  {
+    "title": "Paquistão acusa agência indiana de planejar ataque a mina que matou oito pessoas",
+    "body": "Islamabad atribuiu à agência de inteligência da Índia um ataque a uma mina de cobre. Nova Délhi rejeitou a acusação como infundada, segundo a BBC. A autoria não está confirmada de forma independente na captura; o número de mortos é o informado pela cobertura. BBC .",
+    "topic": "mundo",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#mundo"
+  },
+  {
+    "title": "Seis deputados eleitos tiveram candidaturas contestadas por suspeitas de ligação com facções",
+    "body": "O G1 informa que 42 candidaturas foram questionadas por suspeita de ligação com organizações criminosas ou corrupção: 23 foram barradas, 18 aprovadas e uma foi retirada. Seis pessoas eleitas — cinco no Rio de Janeiro e uma em São Paulo — estavam entre os casos. Contestação eleitoral e suspeita não equivalem a condenação criminal; os fundamentos e resultados variam por candidato. G1 .",
+    "topic": "politica",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#politica"
+  },
+  {
+    "title": "Valor estima economia de R$ 80 bilhões em 2027 com corte de emendas e custeio",
+    "body": "Segundo a abertura da reportagem do Valor, o governo prevê anunciar nesta segunda uma nova rodada de ajuste, com uma PEC que poderia economizar perto de R$ 80 bilhões em despesas em 2027 e novas medidas de receita. O texto integral e o detalhamento não foram acessados nesta captura; não há proposta formal ou economia aprovada a registrar ainda. Valor Econômico · leitura parcial .",
+    "topic": "economia",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#economia"
+  },
+  {
+    "title": "LG Energy Solution retoma a produção em 7 de 15 fábricas após ataque cibernético",
+    "body": "A fabricante informou que suspendeu a produção global após detectar um ataque externo e que sete unidades já passaram por inspeção de segurança. As demais devem voltar gradualmente. A empresa não identificou publicamente o autor nem confirmou ransomware; o impacto financeiro ainda não foi estimado. A companhia fornece baterias a montadoras, mas não há confirmação de interrupção de entregas a clientes. G1 · Reuters · Yonhap .",
+    "topic": "tecnologia",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#tecnologia"
+  },
+  {
+    "title": "Taiwan revisa controles de exportação de chips avançados após investigação sobre Nvidia",
+    "body": "O Ministério de Assuntos Econômicos de Taiwan declarou que está revisando medidas para ampliar os controles e cooperar com os Estados Unidos em apurações sobre possíveis envios ilegais à China. O ministério não divulgou detalhes. Revisão regulatória não significa que uma nova proibição já esteja em vigor, nem confirma que a Nvidia exportou ilegalmente. G1 · declaração do Ministério de Assuntos Econômicos de Taiwan .",
+    "topic": "tecnologia",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#tecnologia"
+  },
+  {
+    "title": "Anvisa aprova Ozivy nacional para controle de peso e registra outro produto para diabetes",
+    "body": "A Anvisa aprovou em 7/12 o Ozivy, semaglutida fabricada no Brasil, para controle de peso — o produto já tinha registro para diabetes — e o Glinovy para diabetes tipo 2. A agência informa que o insumo farmacêutico do Ozivy é fabricado na China. Registro sanitário não confirma preço final, cobertura pelo SUS ou disponibilidade imediata. Anvisa · G1 .",
+    "topic": "saude",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#saude"
+  },
+  {
+    "title": "Campanha do penta rende R$ 96 milhões ao Palmeiras na Copa do Brasil",
+    "body": "O ge calcula R$ 78 milhões pela conquista e R$ 96 milhões somando as fases anteriores. O valor da premiação foi reportado pelo veículo; não conferimos a tabela financeira da CBF nem as demonstrações do clube. O Palmeiras ainda disputa o Intercontinental, com estreia prevista para 9/12. ge .",
+    "topic": "esporte",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#esporte"
+  },
+  {
+    "title": "Elenco da nova série de Harry Potter promete histórias e espaços inéditos de Hogwarts",
+    "body": "A BBC visitou o set da produção da HBO: cada um dos sete livros será adaptado para a TV, começando por A Pedra Filosofal. A franquia volta à tela cerca de 25 anos depois do primeiro filme. A fonte oficial da franquia confirma estreia no Natal de 2026; o horário de lançamento simultâneo citado pela BBC não foi confirmado pela página oficial consultada. BBC · Wizarding World .",
+    "topic": "cultura",
+    "date": "07/12/2026 às 08:00",
+    "url": "edicoes/2026-12-07-0800.html#cultura"
   },
   {
     "title": "EUA confirmam que um F-16 foi atingido por engano por outra aeronave americana em Ormuz",

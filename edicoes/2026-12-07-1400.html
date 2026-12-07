@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 7/12/2026, 14h: ajuste fiscal ainda sem texto; julgamento federal do ataque de Buffalo, mudança na Anvisa, Nigéria livre de Ebola e Brasil eliminado no Mundial Sub-17.">
+<title>Jornal Digital — Edição de 7 de dezembro de 2026, 14h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+#leitura{width:min(42rem,90vw);border:1px solid var(--lm-border-strong);border-radius:var(--radius-xl);padding:1.5rem;background:var(--lm-surface);color:var(--lm-ink)}
+.globe-label{background:var(--lm-ink);color:var(--lm-canvas);padding:6px 10px;border-radius:var(--radius-xs);font-size:12px}
+:root{--bg:var(--lm-canvas);--panel:var(--lm-surface);--line:var(--lm-border);--txt:var(--lm-ink);--mut:var(--lm-muted);--acc:var(--lm-accent);--night:var(--lm-ink);--paper:var(--lm-canvas);--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--lm-accent);outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:var(--lm-surface);color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:var(--lm-canvas);font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:var(--lm-accent)}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid var(--lm-warning)}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--lm-warning-soft);color:var(--lm-warning-ink);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:var(--lm-accent-soft);color:var(--lm-on-accent-soft);font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:var(--lm-canvas);font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--lm-surface);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<link rel="stylesheet" href="./assets/lavanda.css">
+<link rel="stylesheet" href="./assets/tokens.css">
+<link rel="stylesheet" href="./assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 7/12/2026, 14h00 (Brasília) · captura entre 13h55 e 14h08 · edição das 8h arquivada</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 14h de 7/12 — captura entre 13h55 e 14h08</p>
+    <h1 id="manchete">Nova etapa do ajuste fiscal deve ser apresentada às 15h; texto ainda não está público</h1>
+    <p>O governo prepara uma segunda etapa do ajuste fiscal, com potencial estimado de <strong>R$ 70 bilhões a R$ 80 bilhões anuais</strong> em medidas ainda em discussão, segundo o G1. O Valor noticia possível tributação de big techs e bancos, mas a matéria está sob assinatura e informa que os detalhes seriam apresentados às 15h, <strong>depois desta captura</strong>. Nada disso está aprovado ou executado. Nesta edição, a Justiça federal inicia o julgamento do ataque racista de Buffalo, a Anvisa muda a supervisão da fiscalização em meio a uma investigação ainda inconclusiva e a Nigéria completa 42 dias sem transmissão secundária de Ebola. O Brasil também é eliminado pela Itália no Mundial Sub-17.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#economia" data-open-story="ajuste-fiscal-etapa-2-2026">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-07-0800.html">Edição das 8h</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="buffalo-trial-2026">Julgamento federal do ataque racista de Buffalo começa</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="anvisa-supervisao-2026">Anvisa muda supervisão enquanto apura denúncias</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="ajuste-fiscal-etapa-2-2026">Novo pacote fiscal ainda sem texto público às 14h</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="tesla-spacex-talks-ended-2026">Tesla e SpaceX encerram conversas sobre fusão</a></li>
+      <li><span>Saúde</span><a href="#saude" data-open-story="nigeria-ebola-free-2026">Nigéria completa 42 dias sem transmissão secundária de Ebola</a></li>
+      <li><span>Ciência</span><a href="#ciencia" data-open-story="natures-10-2026">Nature publica sua seleção anual de perfis científicos</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="brasil-italia-sub17-2026">Brasil é eliminado pela Itália no Mundial Sub-17</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="globes-nominations-2027">“The Secret Agent” e Wagner Moura concorrem ao Globo de Ouro</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-buffalo-trial-2026"><span class="new-tag">novo · julgamento federal em curso</span><h3>Começa julgamento federal do autor do ataque racista de Buffalo</h3><p>Payton Gendron já cumpre prisão perpétua pela condenação estadual pelo ataque de 2022, que matou dez pessoas negras. O processo federal pode resultar em pena de morte; a condenação e a pena ainda não foram decididas neste julgamento. <a href="https://g1.globo.com/mundo/noticia/2026/12/07/atirador-que-matou-10-pessoas-negras-em-supermercado-de-nova-york-vai-a-julgamento-que-pode-resultar-em-pena-de-morte.ghtml">G1</a> · <a href="https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins">NPR</a>.</p></article>
+    <article class="card is-new" id="pauta-uk-missiles-ukraine-2027"><span class="new-tag">novo · entrega futura anunciada</span><h3>Reino Unido anuncia novo pacote de mísseis Storm Shadow para a Ucrânia</h3><p>O governo britânico prevê começar as entregas em janeiro de 2027, durante visita de Volodymyr Zelensky a Londres. A quantidade e o cronograma detalhado não foram divulgados. <a href="https://www.bbc.com/news/articles/cwm2m90e470zo">BBC</a> · <a href="https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership">Governo do Reino Unido</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-anvisa-supervisao-2026"><span class="new-tag">novo · investigação em andamento</span><h3>Anvisa transfere supervisão da fiscalização enquanto apura denúncias contra diretor</h3><p>A mudança aprovada em 6/12 entrou em vigor hoje. Daniel Pereira continua diretor, nega irregularidades e é investigado pela PF. A agência diz que enviou auditoria à CGU e formou força-tarefa; denúncias não são conclusões nem prova de favorecimento. <a href="https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml">G1</a> · <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/sobre-apuracao-da-policia-federal">Anvisa</a> · <a href="https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/03/diretor-da-anvisa-investigado-pela-policia-federal-e-afastado-do-cargo.htm">UOL</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-ajuste-fiscal-etapa-2-2026"><span class="new-tag">novo · propostas preliminares</span><h3>Governo prepara segunda etapa do ajuste fiscal; apresentação é esperada às 15h</h3><p>O G1 relata potencial de R$ 70 bilhões a R$ 80 bilhões anuais, com propostas para Previdência, BPC, emendas e custeio. O Valor noticia possíveis tributos sobre big techs e bancos, com chamada que estima até R$ 60 bilhões para o novo tributo; o artigo está sob assinatura. Outra cobertura atribui ao pacote um limite de gastos de 2% quando a dívida subir. Às 14h não havia texto formal; estimativas e medidas seguem atribuídas a fontes. <a href="https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml">G1</a> · <a href="https://valor.globo.com/brasil/noticia/2026/12/07/novo-pacote-fiscal-prev-taxao-das-big-techs-e-aumento-de-csll-para-bancos.ghtml">Valor — acesso parcial</a> · <a href="https://oglobo.globo.com/economia/noticia/2026/12/07/pacote-fiscal-deve-incluir-taxacao-maior-para-bancos-e-para-o-agronegocio.ghtml">O Globo</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-tesla-spacex-talks-ended-2026"><span class="new-tag">novo · encerramento confirmado à SEC</span><h3>Tesla e SpaceX encerram conversas sobre fusão sem acordo de avaliação</h3><p>A Tesla informou à SEC que as partes não chegaram a acordo sobre os termos e dissolveu seu comitê especial. A estimativa de US$ 3,5 trilhões era de uma possível operação reportada pela imprensa, não um preço acordado. Não houve fusão nem integração. <a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm">SEC</a> · <a href="https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml">G1</a> · <a href="https://money.usnews.com/investing/news/articles/2026-12-07/tesla-spacex-end-merger-talks">Reuters, via U.S. News</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-nigeria-ebola-free-2026"><span class="new-tag">novo · declaração nacional</span><h3>Nigéria é declarada livre de Ebola após 42 dias sem transmissão secundária</h3><p>O caso de Bundibugyo identificado em outubro foi importado; 62 contatos completaram o monitoramento sem novo caso. A declaração vale para a Nigéria, não para toda a região: a OMS ainda registrava transmissão na RDC em 4/12. <a href="https://www.bbc.com/news/articles/c8e39dwndrelo">BBC</a> · <a href="https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/">Africa CDC</a> · <a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630">OMS — Nigéria</a> · <a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632">OMS — RDC</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-natures-10-2026"><span class="new-tag">novo · seleção editorial anual</span><h3>Nature publica dez perfis de pessoas que ajudaram a moldar a ciência em 2026</h3><p>A lista anual, em seu 16º ano, reúne profissionais de saúde pública, clima, glaciologia e epidemiologia; inclui uma gestora da OMS que atuou no surto de Ebola na RDC. É uma seleção editorial, não ranking de descobertas nem avaliação por pares. <a href="https://www.nature.com/articles/d41586-026-03978-0">Nature</a> · <a href="https://g1.globo.com/ciencia/noticia/2026/12/07/veja-quem-sao-as-10-pessoas-que-marcaram-a-ciencia-em-2026-segundo-a-nature-brasileiro-e-destaque-para-2027.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-brasil-italia-sub17-2026"><span class="new-tag">novo · resultado confirmado pela FIFA</span><h3>Brasil cai nas quartas do Mundial Sub-17 após perder para a Itália nos pênaltis</h3><p>Após 0 a 0 no tempo regulamentar, a Itália venceu por 3 a 2 nas cobranças e eliminou o Brasil. O resultado encerra a campanha brasileira no torneio; não permite inferir uma tendência sobre as categorias de base. <a href="https://www.fifa.com/en/match-centre/match/102/292937/292953/400022666">FIFA</a> · <a href="https://ge.globo.com/pr/futebol/jogo/07-12-2026/italia-brasil-mundial-sub-17.ghtml">ge</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-globes-nominations-2027"><span class="new-tag">novo · lista oficial publicada</span><h3>“The Odyssey” lidera o Globo de Ouro de 2027; “The Secret Agent” e Wagner Moura são indicados</h3><p>“The Odyssey” soma nove indicações. O filme brasileiro “The Secret Agent” concorre a melhor drama, e Wagner Moura a ator em drama. “The Invite” e “La Bola Negra” têm sete cada; “Beef” lidera a TV com cinco. A cerimônia está prevista para 10/01/2027; indicação não antecipa vitória ou bilheteria. <a href="https://www.bbc.com/news/articles/c6kg7wk2mwy3o">BBC Culture</a> · <a href="https://goldenglobes.com/nominations/2026">Lista oficial</a> · <a href="https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/">Calendário oficial</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Datas absolutas, fontes primárias quando disponíveis, mecanismo e limites. A proximidade temporal, sozinha, não prova causalidade.</p>
+  <article class="correlation"><h3>Buffalo: condenação estadual não encerra o processo federal</h3><ol class="timeline">
+    <li><time datetime="2022-05-14">14/05/2022</time>Dez pessoas negras são mortas no ataque racista ao supermercado Tops; três são feridas. <a href="https://www.justice.gov/archives/opa/pr/accused-tops-shooter-charged-federal-hate-crimes-and-using-firearm-commit-murder">Departamento de Justiça dos EUA</a>.</li>
+    <li><time datetime="2022-06-15">15/06/2022</time>O governo federal apresenta acusações de crimes de ódio e crimes com arma de fogo. <a href="https://www.justice.gov/archives/opa/pr/accused-tops-shooter-charged-federal-hate-crimes-and-using-firearm-commit-murder">DOJ</a>.</li>
+    <li><time datetime="2022-11-28">28/11/2022</time>Gendron se declara culpado no processo estadual; a lei prevê prisão perpétua sem liberdade condicional. <a href="https://www4.erie.gov/da/sites/www4.erie.gov.da/files/archive/index.php-12.html?q=press%2Fbroome-county-teen-serve-life-prison-without-parole-killing-ten-victims-and-attempting-kill-th">Promotoria do Condado de Erie</a> · <a href="https://www.npr.org/2022/11/28/1138700312/buffalo-tops-shooter-guilty-plea-state-charges">NPR</a>.</li>
+    <li><time datetime="2023-02-15">15/02/2023</time>A sentença estadual formaliza prisão perpétua sem liberdade condicional. <a href="https://www4.erie.gov/da/sites/www4.erie.gov.da/files/archive/index.php-12.html?q=press%2Fbroome-county-teen-serve-life-prison-without-parole-killing-ten-victims-and-attempting-kill-th">Promotoria do Condado de Erie</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>Começa o processo federal, no qual promotores podem pedir a pena capital. <a href="https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins">NPR</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> Processos estaduais e federais podem tratar de infrações distintas. <strong>Limites.</strong> A possibilidade de pena capital não é resultado: exige decisão unânime dos jurados, e ainda não há veredito. O impacto principal recai sobre sobreviventes e famílias, além do debate jurídico sobre crimes de ódio e pena de morte.</p></article>
+  <article class="correlation"><h3>Anvisa: auditoria e mudança de supervisão em meio a alegações ainda não provadas</h3><ol class="timeline">
+    <li><time datetime="2023">2023</time>A nomeação do irmão de Daniel Pereira para a direção da ProGenéricos gera debate sobre potencial conflito; o G1 informa que ele deixou a entidade. Isso não prova irregularidade na Anvisa. <a href="https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml">G1</a>.</li>
+    <li><time datetime="2026-04">04/2026</time>A diretoria determina auditoria interna sobre áreas ligadas à manipulação de agonistas de GLP-1. <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/sobre-apuracao-da-policia-federal">Anvisa</a>.</li>
+    <li><time datetime="2026-12-02">02/12/2026</time>A agência diz que a auditoria está em andamento e que conclusões dependem da apuração. <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/sobre-apuracao-da-policia-federal">Anvisa</a>.</li>
+    <li><time datetime="2026-12-07">04–07/12/2026</time>A auditoria é enviada à CGU; a supervisão da fiscalização passa à presidência da agência. Pereira permanece diretor, nega irregularidades e segue sob investigação. <a href="https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A mudança permite revisão e validação de processos enquanto auditoria e investigação continuam. <strong>Limites.</strong> As alegações de favorecimento, pagamentos indevidos e prejuízo a concorrentes não foram comprovadas. Não há evidência nesta captura de que a apuração tenha afetado os registros de semaglutida divulgados pela Anvisa na edição das 8h.</p></article>
+  <article class="correlation"><h3>Ajuste fiscal: do teto de 2016 à segunda etapa ainda sem texto</h3><ol class="timeline">
+    <li><time datetime="2016-12-15">15/12/2016</time>A EC 95 cria limite para o crescimento das despesas primárias federais. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm">Planalto</a>.</li>
+    <li><time datetime="2023-08-30">30/08/2023</time>A LC 200 institui o novo regime fiscal, com metas e regra de crescimento da despesa. <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm">Planalto</a>.</li>
+    <li><time datetime="2026-11-24">24/11/2026</time>O Congresso aprova a primeira etapa, que permite limitar a execução de despesas para cumprir metas primárias a partir de 2027. <a href="https://www.camara.leg.br/noticias/1322152-camara-aprova-ajuste-fiscal-sem-alteracoes-projeto-segue-para-sancao-presidencial">Câmara dos Deputados</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026, 14h</time>Governo prepara nova PEC e projeto de lei; medidas e estimativas variam entre relatos, sem texto formal disponível. <a href="https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml">G1</a> · <a href="https://valor.globo.com/brasil/noticia/2026/12/07/novo-pacote-fiscal-prev-taxao-das-big-techs-e-aumento-de-csll-para-bancos.ghtml">Valor, acesso parcial</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> Limites de despesa e metas podem influenciar dívida, juros e orçamento, mas não determinam quais serviços serão reduzidos. <strong>Contrapesos e cenários.</strong> Há relatos de medidas tanto de despesa quanto de arrecadação. O limite de 2% e os números de R$ 60 bilhões ou R$ 70–80 bilhões são atribuídos a fontes, não a um texto público. Aprovação, desenho final e execução determinarão os efeitos em benefícios, serviços, investimento e custo de financiamento.</p></article>
+  <article class="correlation"><h3>Tesla e SpaceX: proposta explorada, sem acordo ou integração</h3><ol class="timeline">
+    <li><time datetime="2026-10">10/2026</time>As companhias formam comitês especiais para examinar uma possível combinação; a decisão é atribuída aos comitês. <a href="https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml">G1</a>.</li>
+    <li><time datetime="2026-11">11/2026</time>Reportagens estimam a operação em até US$ 3,5 trilhões; não era preço acordado. <a href="https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>A Tesla informa à SEC que as partes encerraram as conversas por falta de acordo sobre os termos e dissolve seu comitê. <a href="https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm">SEC</a>.</li>
+  </ol><p><strong>Mecanismo e limite.</strong> Sem acordo sobre avaliação e termos, não há combinação societária. A integração de veículos elétricos, foguetes, satélites e IA era um cenário, não um plano fechado; a mudança pode alterar expectativas de mercado, mas não define o efeito financeiro futuro em cada empresa.</p></article>
+  <article class="correlation"><h3>Ebola: declaração nacional não encerra o surto regional</h3><ol class="timeline">
+    <li><time datetime="2014-10-20">20/10/2014</time>A OMS declara a Nigéria livre de Ebola após 42 dias sem novos casos; a resposta limitou o surto a 20 casos confirmados e prováveis. <a href="https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6339a5.htm">CDC</a> · <a href="https://www.afro.who.int/countries/nigeria/news/who-declares-nigeria-ebola-free">OMS África</a>.</li>
+    <li><time datetime="2026-05-15">15/05/2026</time>A OMS registra o início do surto de Bundibugyo na República Democrática do Congo. <a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632">OMS</a>.</li>
+    <li><time datetime="2026-10-20">20/10/2026</time>A Nigéria confirma um caso importado em Abuja e identifica 62 contatos. <a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630">OMS</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>Após 42 dias sem transmissão secundária, o país declara o surto encerrado; a OMS ainda registra transmissão na RDC em 04/12. <a href="https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/">Africa CDC</a> · <a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632">OMS</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> Isolamento, rastreamento e acompanhamento dos contatos impediram transmissão secundária detectada na Nigéria. <strong>Limites.</strong> A declaração é nacional e não elimina o risco de importação nem encerra o surto na RDC. A OMS recomenda vigilância contínua; uma sequência temporal não prova que uma ação isolada tenha sido suficiente por si só.</p></article>
+  <article class="correlation"><h3>Mundial Sub-17: o título de 2019 e a eliminação de 2026 são campanhas distintas</h3><ol class="timeline">
+    <li><time datetime="2019-11-17">17/11/2019</time>Brasil vence o México por 2 a 1 e conquista seu quarto título mundial Sub-17. <a href="https://inside.fifa.com/tournaments/mens/u17worldcup/brazil2019/news/brazil-defeat-mexico-to-take-top-prize-at-fifa-u-17-world-cup">FIFA</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>Itália elimina o Brasil nas quartas do Mundial do Qatar após 0 a 0 e 3 a 2 nos pênaltis. <a href="https://www.fifa.com/en/match-centre/match/102/292937/292953/400022666">FIFA</a>.</li>
+  </ol><p><strong>Leitura.</strong> O título anterior confirma a conquista de 2019, não uma tendência da categoria; formatos, elencos e torneios são distintos. A eliminação encerra a campanha de 2026 e não altera o título anterior.</p></article>
+  <article class="correlation"><h3>Globo de Ouro: indicações abrem a corrida, não antecipam os vencedores</h3><ol class="timeline">
+    <li><time datetime="2026-12-01">01/12/2026</time>A organização anuncia que os indicados da 84ª edição sairiam em 07/12 e que a cerimônia seria em 10/01/2027. <a href="https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/">Golden Globes</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>A lista oficial inclui “The Secret Agent” e Wagner Moura; “The Odyssey” lidera a contagem divulgada pela BBC com nove indicações. <a href="https://goldenglobes.com/nominations/2026">Golden Globes</a> · <a href="https://www.bbc.com/news/articles/c6kg7wk2mwy3o">BBC</a>.</li>
+    <li><time datetime="2027-01-10">10/01/2027</time>Data prevista para a cerimônia da 84ª edição. <a href="https://goldenglobes.com/nominations/2026">Golden Globes</a>.</li>
+  </ol><p><strong>Mecanismo e limite.</strong> Indicações podem ampliar a atenção internacional sobre obras e artistas; não equivalem a prêmio, audiência ou receita garantida. A cerimônia ainda não ocorreu.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Localidades pertinentes e verificadas desta captura; o ponto indica o local da pauta, não causalidade entre notícias.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+  <li><strong>Vida cotidiana:</strong> mudanças fiscais sobre BPC, Previdência ou serviços poderiam afetar famílias, mas nenhuma delas foi votada. O fim do surto na Nigéria reduz o risco local documentado, sem dispensar vigilância.</li>
+  <li><strong>Macroeconomia:</strong> se aprovado, o pacote pode influenciar dívida e metas orçamentárias; as projeções variam e ainda não há texto nem cálculo independente.</li>
+  <li><strong>Finanças:</strong> o fim das conversas Tesla–SpaceX retira um cenário de fusão, sem definir sozinho o preço futuro das ações. O pacote pode alterar expectativas de risco, mas não há base para atribuir movimento de mercado a medida ainda não formalizada.</li>
+  <li><strong>Cenário global:</strong> enquanto a Nigéria encerra seu foco de transmissão, a RDC ainda registra Ebola. A nova remessa britânica pode sustentar a defesa ucraniana, mas o volume não foi divulgado; as indicações do Globo de Ouro ampliam a presença internacional do cinema brasileiro, sem garantir vitória.</li>
+</ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 7 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">14h — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-07-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-07-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-06-2000.html">20h · Edição</a> · <a href="edicoes/noticias-2026-12-06-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-05-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" >
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 7/12/2026, 8h00 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência: ver relatório interno.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": 42.8864, "lng": -78.8784, "name": "Buffalo, Nova York, EUA", "title": "Começa o julgamento federal do ataque racista de 2022", "story": "buffalo-trial-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 51.5072, "lng": -0.1276, "name": "Londres, Reino Unido", "title": "Reino Unido anuncia novo pacote de mísseis para a Ucrânia", "story": "uk-missiles-ukraine-2027", "color": "#ff6b6b", "size": 0.9},
+{"lat": -15.7939, "lng": -47.8828, "name": "Brasília, Brasil", "title": "Anvisa transfere supervisão e governo prepara pacote fiscal", "story": "anvisa-supervisao-2026", "color": "#ffcf99", "size": 0.9},
+{"lat": 9.0765, "lng": 7.3986, "name": "Abuja, Nigéria", "title": "Nigéria completa 42 dias sem transmissão secundária de Ebola", "story": "nigeria-ebola-free-2026", "color": "#7ee2a8", "size": 0.9},
+{"lat": 25.315, "lng": 51.49, "name": "Doha, Qatar", "title": "Itália elimina o Brasil nas quartas do Mundial Sub-17", "story": "brasil-italia-sub17-2026", "color": "#818cf8", "size": 0.9}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div class="globe-label"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "buffalo-trial-2026", "name": "Começa julgamento federal do autor do ataque racista de Buffalo", "type": "news", "desc": "Payton Gendron já cumpre prisão perpétua pela condenação estadual pelo ataque de 2022, que matou dez pessoas negras. O processo federal pode resultar em pena de morte; a condenação", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/07/atirador-que-matou-10-pessoas-negras-em-supermercado-de-nova-york-vai-a-julgamento-que-pode-resultar-em-pena-de-morte.ghtml"},
+{"id": "uk-missiles-ukraine-2027", "name": "Reino Unido anuncia novo pacote de mísseis Storm Shadow para a Ucrânia", "type": "news", "desc": "O governo britânico prevê começar as entregas em janeiro de 2027, durante visita de Volodymyr Zelensky a Londres. A quantidade e o cronograma detalhado não foram divulgados.", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cwm2m90e470zo"},
+{"id": "anvisa-supervisao-2026", "name": "Anvisa transfere supervisão da fiscalização enquanto apura denúncias contra diretor", "type": "news", "desc": "A mudança aprovada em 6/12 entrou em vigor hoje. Daniel Pereira continua diretor, nega irregularidades e é investigado pela PF. A agência diz que enviou auditoria à CGU e formou fo", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml"},
+{"id": "ajuste-fiscal-etapa-2-2026", "name": "Governo prepara segunda etapa do ajuste fiscal; apresentação é esperada às 15h", "type": "news", "desc": "O G1 relata potencial de R$ 70 bilhões a R$ 80 bilhões anuais, com propostas para Previdência, BPC, emendas e custeio. O Valor noticia possíveis tributos sobre big techs e bancos, ", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/07/governo-anuncia-nesta-segunda-nova-etapa-do-pacote-fiscal-para-equilibrar-contas-publicas.ghtml"},
+{"id": "tesla-spacex-talks-ended-2026", "name": "Tesla e SpaceX encerram conversas sobre fusão sem acordo de avaliação", "type": "news", "desc": "A Tesla informou à SEC que as partes não chegaram a acordo sobre os termos e dissolveu seu comitê especial. A estimativa de US$ 3,5 trilhões era de uma possível operação reportada ", "color": "#a3e635", "size": 6, "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"},
+{"id": "nigeria-ebola-free-2026", "name": "Nigéria é declarada livre de Ebola após 42 dias sem transmissão secundária", "type": "news", "desc": "O caso de Bundibugyo identificado em outubro foi importado; 62 contatos completaram o monitoramento sem novo caso. A declaração vale para a Nigéria, não para toda a região: a OMS a", "color": "#7ee2a8", "size": 6, "url": "https://www.bbc.com/news/articles/c8e39dwndrelo"},
+{"id": "natures-10-2026", "name": "Nature publica dez perfis de pessoas que ajudaram a moldar a ciência em 2026", "type": "news", "desc": "A lista anual, em seu 16º ano, reúne profissionais de saúde pública, clima, glaciologia e epidemiologia; inclui uma gestora da OMS que atuou no surto de Ebola na RDC. É uma seleção", "color": "#61dfd3", "size": 6, "url": "https://www.nature.com/articles/d41586-026-03978-0"},
+{"id": "brasil-italia-sub17-2026", "name": "Brasil cai nas quartas do Mundial Sub-17 após perder para a Itália nos pênaltis", "type": "news", "desc": "Após 0 a 0 no tempo regulamentar, a Itália venceu por 3 a 2 nas cobranças e eliminou o Brasil. O resultado encerra a campanha brasileira no torneio; não permite inferir uma tendênc", "color": "#818cf8", "size": 6, "url": "https://www.fifa.com/en/match-centre/match/102/292937/292953/400022666"},
+{"id": "globes-nominations-2027", "name": "“The Odyssey” lidera o Globo de Ouro de 2027; “The Secret Agent” e Wagner Moura são indicados", "type": "news", "desc": "“The Odyssey” soma nove indicações. O filme brasileiro “The Secret Agent” concorre a melhor drama, e Wagner Moura a ator em drama. “The Invite” e “La Bola Negra” têm sete cada; “Be", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c6kg7wk2mwy3o"},
+{"id": "bfl-attack-2022", "name": "14/05/2022 — ataque de Buffalo mata dez pessoas negras", "type": "antecedent", "desc": "Ataque racista em Buffalo; base factual dos processos estadual e federal.", "color": "#61dfd3", "size": 5, "url": "https://www.justice.gov/archives/opa/pr/accused-tops-shooter-charged-federal-hate-crimes-and-using-firearm-commit-murder"},
+{"id": "bfl-charges-2022", "name": "15/06/2022 — acusações federais de crimes de ódio", "type": "antecedent", "desc": "Processo federal distinto da condenação estadual.", "color": "#61dfd3", "size": 5, "url": "https://www.justice.gov/archives/opa/pr/accused-tops-shooter-charged-federal-hate-crimes-and-using-firearm-commit-murder"},
+{"id": "bfl-plea-2022", "name": "28/11/2022 — declaração de culpa no processo estadual", "type": "antecedent", "desc": "A lei estadual prevê prisão perpétua sem liberdade condicional.", "color": "#61dfd3", "size": 5, "url": "https://www4.erie.gov/da/sites/www4.erie.gov.da/files/archive/index.php-12.html?q=press%2Fbroome-county-teen-serve-life-prison-without-parole-killing-ten-victims-and-attempting-kill-th"},
+{"id": "bfl-sentence-2023", "name": "15/02/2023 — sentença estadual de prisão perpétua", "type": "antecedent", "desc": "Sentença formal anterior ao julgamento federal de 2026.", "color": "#61dfd3", "size": 5, "url": "https://www4.erie.gov/da/sites/www4.erie.gov.da/files/archive/index.php-12.html?q=press%2Fbroome-county-teen-serve-life-prison-without-parole-killing-ten-victims-and-attempting-kill-th"},
+{"id": "anvisa-audit-2026", "name": "04/2026 — auditoria interna sobre GLP-1", "type": "antecedent", "desc": "A Anvisa diz que a auditoria antecede as denúncias públicas atuais.", "color": "#61dfd3", "size": 5, "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/sobre-apuracao-da-policia-federal"},
+{"id": "ec95-2016", "name": "15/12/2016 — EC 95 limita crescimento da despesa", "type": "antecedent", "desc": "Regra fiscal anterior para contextualizar a discussão de limites.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"},
+{"id": "lc200-2023", "name": "30/08/2023 — LC 200 cria novo regime fiscal", "type": "antecedent", "desc": "Regra de metas e crescimento de despesas.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"},
+{"id": "lc239-2026", "name": "24/11/2026 — Congresso aprova primeira etapa fiscal", "type": "antecedent", "desc": "Primeira etapa antecede a proposta ainda sem texto da captura.", "color": "#61dfd3", "size": 5, "url": "https://www.camara.leg.br/noticias/1322152-camara-aprova-ajuste-fiscal-sem-alteracoes-projeto-segue-para-sancao-presidencial"},
+{"id": "tesla-committees-2026", "name": "10/2026 — comitês especiais avaliam possível combinação", "type": "antecedent", "desc": "Discussões encerradas sem acordo sobre termos ou avaliação.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml"},
+{"id": "nigeria-ebola-2014", "name": "20/10/2014 — OMS declara Nigéria livre de Ebola", "type": "antecedent", "desc": "Resposta anterior nacional, sem implicar que o surto atual tenha a mesma origem.", "color": "#61dfd3", "size": 5, "url": "https://www.afro.who.int/countries/nigeria/news/who-declares-nigeria-ebola-free"},
+{"id": "drcongo-ebola-2026", "name": "04/12/2026 — transmissão de Bundibugyo continua na RDC", "type": "antecedent", "desc": "Contrapeso à declaração de fim do foco na Nigéria.", "color": "#61dfd3", "size": 5, "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632"},
+{"id": "natures10-2025", "name": "08/12/2025 — edição anterior de Nature’s 10", "type": "antecedent", "desc": "Antecedente da série editorial anual; não é ranking científico.", "color": "#61dfd3", "size": 5, "url": "https://www.nature.com/immersive/d41586-025-03848-1/index.html"},
+{"id": "brazil-u17-2019", "name": "17/11/2019 — Brasil conquista o quarto Mundial Sub-17", "type": "antecedent", "desc": "Título anterior; campanha e elenco diferentes do torneio de 2026.", "color": "#61dfd3", "size": 5, "url": "https://inside.fifa.com/tournaments/mens/u17worldcup/brazil2019/news/brazil-defeat-mexico-to-take-top-prize-at-fifa-u-17-world-cup"},
+{"id": "globes-calendar-2027", "name": "01/12/2026 — Golden Globes anuncia calendário da 84ª edição", "type": "antecedent", "desc": "As indicações iniciam a corrida; cerimônia prevista para janeiro de 2027.", "color": "#61dfd3", "size": 5, "url": "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "buffalo-trial-2026", "label": "Editoria"},
+{"source": "mundo", "target": "uk-missiles-ukraine-2027", "label": "Editoria"},
+{"source": "politica", "target": "anvisa-supervisao-2026", "label": "Editoria"},
+{"source": "economia", "target": "ajuste-fiscal-etapa-2-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "tesla-spacex-talks-ended-2026", "label": "Editoria"},
+{"source": "saude", "target": "nigeria-ebola-free-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "natures-10-2026", "label": "Editoria"},
+{"source": "esporte", "target": "brasil-italia-sub17-2026", "label": "Editoria"},
+{"source": "cultura", "target": "globes-nominations-2027", "label": "Editoria"},
+{"source": "buffalo-trial-2026", "target": "bfl-attack-2022", "label": "ataque julgado"},
+{"source": "buffalo-trial-2026", "target": "bfl-charges-2022", "label": "processo federal"},
+{"source": "buffalo-trial-2026", "target": "bfl-plea-2022", "label": "condenação estadual"},
+{"source": "buffalo-trial-2026", "target": "bfl-sentence-2023", "label": "prisão perpétua estadual"},
+{"source": "anvisa-supervisao-2026", "target": "anvisa-audit-2026", "label": "auditoria em andamento"},
+{"source": "ajuste-fiscal-etapa-2-2026", "target": "ec95-2016", "label": "regra fiscal anterior"},
+{"source": "ajuste-fiscal-etapa-2-2026", "target": "lc200-2023", "label": "regime fiscal vigente"},
+{"source": "ajuste-fiscal-etapa-2-2026", "target": "lc239-2026", "label": "primeira etapa aprovada"},
+{"source": "tesla-spacex-talks-ended-2026", "target": "tesla-committees-2026", "label": "comitês encerram conversas"},
+{"source": "nigeria-ebola-free-2026", "target": "nigeria-ebola-2014", "label": "declaração nacional anterior"},
+{"source": "nigeria-ebola-free-2026", "target": "drcongo-ebola-2026", "label": "surto regional ainda ativo"},
+{"source": "natures-10-2026", "target": "natures10-2025", "label": "série anual"},
+{"source": "natures-10-2026", "target": "drcongo-ebola-2026", "label": "perfil ligado à resposta na RDC"},
+{"source": "brasil-italia-sub17-2026", "target": "brazil-u17-2019", "label": "título anterior, campanha distinta"},
+{"source": "globes-nominations-2027", "target": "globes-calendar-2027", "label": "calendário da 84ª edição"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

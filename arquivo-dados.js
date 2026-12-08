@@ -1,87 +1,213 @@
 window.pautasArquivadas = [
   {
-    "title": "AfD elege primeiro premiê estadual da extrema direita alemã desde 1945",
-    "body": "Ulrich Siegmund, 36 anos, recebeu 44 votos no parlamento da Saxônia-Anhalt, cinco deles de fora do partido, e foi empossado em Magdeburg. Mais de mil pessoas protestaram e deputados viraram as costas. O chanceler Friedrich Merz disse que “nossa democracia é forte e não acabou”. BBC · Valor .",
+    "title": "Ocasio-Cortez anuncia candidatura ao Senado de Nova York em 2028",
+    "body": "A deputada democrata disputa a vaga do líder da minoria no Senado, Chuck Schumer, que anunciou aposentadoria no fim do mandato depois de mais de 40 anos no Congresso. Em vídeo publicado no X nesta terça (8), ela disse que a saída dele levou muitos nova-iorquinos a perguntar “o que vem agora”. A decisão descarta uma candidatura presidencial em 2028. BBC .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Acusações contra adolescentes no caso do chef morto no metrô de NY viram homicídio",
-    "body": "Liang Jie Cai, 42 anos, morreu após ser espancado por três adolescentes de 12, 15 e 17 anos. O mais jovem responde por pena máxima de 18 meses por causa da idade; o caso gerou revolta e incidente diplomático. BBC .",
+    "title": "Pentágono prepara retirada de tropas da Europa e corte de ajuda à Ucrânia em caso de paralisação",
+    "body": "O secretário de Defesa, Pete Hegseth, redigiu diretiva que suspende o apoio americano à Ucrânia e retira militares de países europeus se o governo dos EUA paralisar. O prazo para o acordo orçamentário termina à meia-noite de sexta (11). O texto é uma minuta de pressão sobre democratas e republicanos, não uma decisão em execução. BBC .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Governo propõe CIDE-Digital de 5% sobre a receita de big techs",
-    "body": "Pagariam empresas com receita global de ao menos € 750 milhões e receita no Brasil de ao menos R$ 100 milhões, com exceções para serviços financeiros, publicidade sem compra de anúncios e empresas jornalísticas. A estimativa é arrecadar R$ 7 bilhões em 2027; líderes da Câmara discutem o texto nesta terça. G1 · Valor .",
+    "title": "Senado pauta projeto que pune bancos por negar contas a políticos e pode levar Brasil à “lista cinza”",
+    "body": "O PL 2.720/2023 prevê pena de dois a quatro anos de prisão e multa para quem negar serviços financeiros por causa da condição política ou da situação judicial do cliente. O presidente do Senado, Davi Alcolumbre, incluiu o texto na pauta desta terça; se aprovado sem mudanças, vai à sanção, e alterações o devolvem à Câmara. Especialistas ouvidos pelo g1 apontam risco de o país ser incluído na lista do Gafi, que na atualização de 30/10/2026 reunia 18 países e territórios. G1 · Valor .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Anvisa anula autorizações de farmácia de canetas emagrecedoras ligada a diretor",
-    "body": "A agência anulou a Autorização de Funcionamento e a Autorização Especial da Oura Pharma, de Brasília, depois que a Vigilância Sanitária do DF confirmou a declaração apresentada mas informou a inexistência de licenciamento do estabelecimento. A empresa pertence a um sócio do irmão do diretor Daniel Pereira, que nega irregularidades e segue investigado pela PF. G1 .",
+    "title": "Comissão especial da Câmara pauta redução da maioridade penal para 16 anos",
+    "body": "A PEC 31/2015 prevê prisão a partir dos 16 anos para todos os crimes, em estabelecimentos separados dos adultos. Governistas defendem limite apenas para crimes hediondos. Se aprovada na comissão, a proposta ainda passa por dois turnos no plenário e pelo Senado. A página de acompanhamento do g1 estava marcada como “Encerrada” às 14h, sem placar divulgado: o resultado não foi confirmado nesta captura. G1 — acompanhamento .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Pacote fiscal projeta R$ 100,4 bilhões em 2027 e corte de 30% em emendas",
-    "body": "O texto combina limites ao crescimento de gastos, corte de 30% das emendas parlamentares e aumento de tributos sobre bancos, grandes plataformas e parte do agronegócio. Com as medidas aprovadas em novembro, o impacto chega a R$ 161,2 bilhões em 2027 e a R$ 645,9 bilhões até 2030, segundo o governo. O Valor relata teto de 1,8% para despesas; nada está aprovado. G1 · G1 — quem paga · Valor — teto de 1,8% .",
+    "title": "Moraes deixa deputado eleito entrar na defesa de Bolsonaro, mas proíbe visitas",
+    "body": "O ministro autorizou o Major Vitor Hugo (PL-GO) a atuar na defesa técnica do ex-presidente, mas vetou visitas e falou em “evidente desvio de finalidade” no pedido. Bolsonaro já tem 31 advogados habilitados e autorizados a visitá-lo, segundo a decisão, que mandou comunicar o Núcleo de Custódia da PM. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Pacote fiscal quer pagar merenda e transporte escolar com dinheiro do Fundeb",
+    "body": "Pela proposta, a União poderá usar parte dos recursos que aporta ao Fundeb para custear alimentação e transporte escolar, hoje pagos pelos programas PNAE e PNATE com orçamento próprio. O texto também eleva de 4% para 8% a fatia do fundo destinada a matrículas em tempo integral, o que, segundo Consed e Consec, exige cerca de R$ 13 bilhões por ano sem nova complementação federal. O Ministério do Planejamento projeta impacto de R$ 7,5 bilhões em 2027 e R$ 32,3 bilhões em quatro anos; nada está aprovado. G1 · Planalto — EC 108/2020 .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "Brasil anuncia primeira emissão de títulos da dívida pública na China",
-    "body": "Os “panda bonds” podem chegar a US$ 750 milhões, segundo o Valor, ou R$ 4,27 bilhões na conta do G1. A operação busca diversificar financiadores e ampliar o acesso a investidores asiáticos; depende das condições de mercado. Valor · G1 .",
+    "title": "Mercado cobra ajuste de R$ 3 trilhões em dez anos, quase o triplo do plano do governo",
+    "body": "Cartas e boletins de bancos e gestoras da Faria Lima convergem em cortar R$ 3 trilhões até 2036, cerca de R$ 300 bilhões por ano. Entre as propostas estão desvincular BPC e aposentadorias do reajuste do salário mínimo (economia estimada em R$ 787 bilhões em dez anos) e limitar saúde e educação à inflação (R$ 800 bilhões). O pacote do governo prevê até R$ 78,4 bilhões em 2027 e perto de R$ 300 bilhões entre 2027 e 2030. O juro real está em 9,05%, o maior do mundo, e o Copom decide a Selic até quarta (9). G1 · Valor .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "New York Times processa a SpaceX por treinar o Grok com seus artigos",
-    "body": "A ação foi protocolada em tribunal federal de São Francisco e pede indenização bilionária. O jornal alega que o chatbot “recita” seu conteúdo e desvia tráfego; a SpaceX não respondeu de imediato. É uma alegação inicial, não uma decisão judicial. G1 .",
+    "title": "Dívida global bate recorde de US$ 372 trilhões no terceiro trimestre",
+    "body": "O Instituto de Finanças Internacionais (IIF) registrou alta de mais de US$ 6 trilhões no trimestre e de US$ 16 trilhões no ano até setembro, puxada por China e Estados Unidos. O estoque equivale a quase 311% do PIB mundial, contra 309% no fim de 2025. A disputa por recursos entre governos e empresas de inteligência artificial ocorre com custo de financiamento ainda elevado, segundo a Reuters. G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "EUA denunciam executivo por desviar servidores com chips da Nvidia para a China",
+    "body": "A denúncia tornada pública nesta terça (8) afirma que um executivo chinês, atuando pela Megaspeed, combinou com empresários o envio à China de servidores com chips de IA de alto desempenho da Nvidia. É a alegação mais direta do governo Trump contra a empresa de Cingapura, que foi liderada por Alice Huang, envolvida em relacionamento extraconjugal com o CEO Jensen Huang. Segundo o g1, é o primeiro processo judicial sobre desvio de chips da Nvidia desde o escândalo; a denúncia é acusação, não condenação. G1 · BBC .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "Reino Unido bane redes sociais para menores de 16 anos a partir de 26 de maio",
-    "body": "Cerca de 200 serviços devem entrar no escopo, entre eles YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads. Jogos, música, podcasts, notícias e comércio eletrônico ficam de fora, e WhatsApp e Signal não são atingidos; as empresas terão de se autoavaliar até o fim de abril. BBC · BBC — perguntas e respostas .",
-    "topic": "tecnologia",
-    "date": "capa vigente",
-    "url": "#tecnologia"
-  },
-  {
-    "title": "Estudo associa cafeína em crianças a sono pior e menor área do córtex",
-    "body": "A análise do King's College London usou dados de 9.632 crianças de 9 a 11 anos nos EUA e foi publicada na “Biological Psychiatry: Cognitive Neuroscience and Neuroimaging”. Uma das hipóteses é que o efeito passe pelo sono; o desenho observacional não prova causa nem define quantidade segura. G1 .",
+    "title": "Justiça do Quênia declara inconstitucional acordo de saúde de US$ 2,5 bilhões com os EUA",
+    "body": "A Alta Corte concluiu que o governo violou exigências de participação pública e de proteção de dados ao assinar o acordo de cinco anos, há um ano. A juíza Patricia Nyaundi afirmou que “a conformidade constitucional não é opcional”. O Quênia foi o primeiro país a aderir à estratégia global de saúde “America First”, depois do desmonte da USAID: os EUA prometeram US$ 1,6 bilhão e o país se comprometeu a elevar o próprio gasto em US$ 850 milhões. BBC .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
   },
   {
-    "title": "Nasa divulga as primeiras imagens do telescópio Roman",
-    "body": "Uma única imagem do centro da Via Láctea reúne cerca de 300 milhões de estrelas e mais de 10 bilhões de pixels. O observatório fica a 1,5 milhão de km da Terra e tem campo de visão ao menos 100 vezes maior que o do Hubble; são imagens de demonstração, não resultado científico revisado. G1 · BBC .",
+    "title": "Fumar maconha passa a ser classificado como provavelmente cancerígeno pela agência da OMS",
+    "body": "A Agência Internacional de Pesquisa sobre o Câncer (IARC) colocou o fumo de cannabis no grupo 2A, o segundo mais alto da escala, mesma categoria da carne vermelha. É a primeira posição oficial da agência, publicada na “Lancet Oncology” em 4/12. Fumada com tabaco, a classificação sobe ao grupo 1. No Brasil, a parcela de pessoas de 14 anos ou mais que já experimentaram passou de 6,2% em 2012 para cerca de 15% em 2023, segundo o Lenad III. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Nasa apresenta imagens do telescópio Roman e diz que ele cobre mais céu que qualquer antecessor",
+    "body": "A nebulosa de Órion foi registrada em 11 horas de observação. O diretor da Nasa, Jared Isaacman, afirmou que o equipamento captou “uma porção maior do Universo do que qualquer outro que já enviamos ao espaço”. O telescópio chegou ao primeiro ponto de observação 100 dias após o início da missão, prevista para cinco anos. São imagens de demonstração de capacidade, não resultado científico revisado. G1 · NASA .",
     "topic": "ciencia",
     "date": "capa vigente",
     "url": "#ciencia"
   },
   {
-    "title": "Palmeiras chega a Doha e estreia contra o Toluca no Intercontinental",
-    "body": "O jogo é nesta quarta, às 14h (Brasília). O clube busca o quarto título de 2026, depois de Paulistão, Libertadores e Copa do Brasil; Jhon Arias participou diretamente dos gols das três finais. A presidente Leila Pereira falou em “alguns milhões de reais” gastos com avião fretado. ge · ge — Copa Intercontinental .",
+    "title": "Terceiro maior buraco na camada de ozônio já registrado se fecha de forma abrupta",
+    "body": "O buraco chegou a ocupar 27,44 milhões de km² sobre a Antártica, quase duas vezes o tamanho do continente, e fechou antes do esperado, segundo o observatório europeu Copernicus. Cientistas afirmam que a camada segue em recuperação, mas o fechamento precoce não deve ser lido como sinal de recuperação acelerada. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Fury e Joshua lutam nesta sexta em Cardiff pelo cinturão vago da WBA",
+    "body": "Os dois ex-campeões mundiais dos pesos-pesados se enfrentam no Principality Stadium, mais de uma década depois do início da rivalidade. A previsão é de entrada no ringue não antes de 1h GMT de sábado (22h de sexta em Brasília), para atender à televisão americana. Fury, 38, diz que precisa de um round para saber o que fazer; Joshua, 37, foi derrubado duas vezes na primeira rodada contra Kristian Prenga em julho antes de vencer. BBC Sport .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
   },
   {
-    "title": "Bad Bunny é eleito “ícone do ano” pela revista Time",
-    "body": "O sexto álbum, “DeBÍ TiRAR MáS FOToS”, rendeu três Grammys e foi o primeiro disco em espanhol a vencer Álbum do Ano; o show no intervalo do Super Bowl, predominantemente em espanhol, teve sete Emmys segundo a revista. É uma escolha editorial, não um prêmio competitivo. G1 .",
+    "title": "Palmeiras enfrenta o Toluca nesta quarta pelo Intercontinental, no Catar",
+    "body": "O jogo é às 14h (Brasília), no estádio Jassim Bin Hamad, em Doha. O Toluca soma seis títulos desde a chegada do técnico Antonio “Turco” Mohamed, em dezembro de 2024, e tem vocação ofensiva. O Palmeiras busca o quarto título de 2026, depois de Paulistão, Libertadores e Copa do Brasil. ge · ge — tabela .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Arsenal renova com Declan Rice até 2031",
+    "body": "O volante inglês de 27 anos assinou novo vínculo até junho de 2031, com opção de mais uma temporada, segundo a imprensa europeia; o contrato anterior ia até 2028. Ele é um dos principais jogadores do time de Mikel Arteta. ge · BBC Sport .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Banksy homenageia Michael Caine com grafite perto de Whitehall",
+    "body": "A obra usa duas câmeras de segurança como olhos e algumas linhas de spray para boca e nariz do ator, morto em 1º/12 aos 93 anos. A imagem foi publicada no Instagram de Banksy com a legenda “R.I.P. Michael Caine”. O grafite apareceu no muro da Gwydyr House, sede do escritório do governo britânico para o País de Gales, e já divide opiniões entre quem passou pelo local. BBC .",
     "topic": "cultura",
     "date": "capa vigente",
     "url": "#cultura"
+  },
+  {
+    "title": "Equipe de Carlinhos Brown pede anulação da marca “Mano Brown” e cantor diz que não sabia",
+    "body": "O pedido foi protocolado no INPI contra o registro concedido à empresa do rapper dos Racionais MCs. Após a repercussão, Carlinhos Brown afirmou que não tinha conhecimento da disputa: “Alguém errou, e errou feio. Esse equívoco não partiu de mim, nem de Mano Brown”, disse, prometendo medidas depois de apurar os fatos. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "AfD elege primeiro premiê estadual da extrema direita alemã desde 1945",
+    "body": "Ulrich Siegmund, 36 anos, recebeu 44 votos no parlamento da Saxônia-Anhalt, cinco deles de fora do partido, e foi empossado em Magdeburg. Mais de mil pessoas protestaram e deputados viraram as costas. O chanceler Friedrich Merz disse que “nossa democracia é forte e não acabou”. BBC · Valor .",
+    "topic": "mundo",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#mundo"
+  },
+  {
+    "title": "Acusações contra adolescentes no caso do chef morto no metrô de NY viram homicídio",
+    "body": "Liang Jie Cai, 42 anos, morreu após ser espancado por três adolescentes de 12, 15 e 17 anos. O mais jovem responde por pena máxima de 18 meses por causa da idade; o caso gerou revolta e incidente diplomático. BBC .",
+    "topic": "mundo",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#mundo"
+  },
+  {
+    "title": "Governo propõe CIDE-Digital de 5% sobre a receita de big techs",
+    "body": "Pagariam empresas com receita global de ao menos € 750 milhões e receita no Brasil de ao menos R$ 100 milhões, com exceções para serviços financeiros, publicidade sem compra de anúncios e empresas jornalísticas. A estimativa é arrecadar R$ 7 bilhões em 2027; líderes da Câmara discutem o texto nesta terça. G1 · Valor .",
+    "topic": "politica",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#politica"
+  },
+  {
+    "title": "Anvisa anula autorizações de farmácia de canetas emagrecedoras ligada a diretor",
+    "body": "A agência anulou a Autorização de Funcionamento e a Autorização Especial da Oura Pharma, de Brasília, depois que a Vigilância Sanitária do DF confirmou a declaração apresentada mas informou a inexistência de licenciamento do estabelecimento. A empresa pertence a um sócio do irmão do diretor Daniel Pereira, que nega irregularidades e segue investigado pela PF. G1 .",
+    "topic": "politica",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#politica"
+  },
+  {
+    "title": "Pacote fiscal projeta R$ 100,4 bilhões em 2027 e corte de 30% em emendas",
+    "body": "O texto combina limites ao crescimento de gastos, corte de 30% das emendas parlamentares e aumento de tributos sobre bancos, grandes plataformas e parte do agronegócio. Com as medidas aprovadas em novembro, o impacto chega a R$ 161,2 bilhões em 2027 e a R$ 645,9 bilhões até 2030, segundo o governo. O Valor relata teto de 1,8% para despesas; nada está aprovado. G1 · G1 — quem paga · Valor — teto de 1,8% .",
+    "topic": "economia",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#economia"
+  },
+  {
+    "title": "Brasil anuncia primeira emissão de títulos da dívida pública na China",
+    "body": "Os “panda bonds” podem chegar a US$ 750 milhões, segundo o Valor, ou R$ 4,27 bilhões na conta do G1. A operação busca diversificar financiadores e ampliar o acesso a investidores asiáticos; depende das condições de mercado. Valor · G1 .",
+    "topic": "economia",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#economia"
+  },
+  {
+    "title": "New York Times processa a SpaceX por treinar o Grok com seus artigos",
+    "body": "A ação foi protocolada em tribunal federal de São Francisco e pede indenização bilionária. O jornal alega que o chatbot “recita” seu conteúdo e desvia tráfego; a SpaceX não respondeu de imediato. É uma alegação inicial, não uma decisão judicial. G1 .",
+    "topic": "tecnologia",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#tecnologia"
+  },
+  {
+    "title": "Reino Unido bane redes sociais para menores de 16 anos a partir de 26 de maio",
+    "body": "Cerca de 200 serviços devem entrar no escopo, entre eles YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads. Jogos, música, podcasts, notícias e comércio eletrônico ficam de fora, e WhatsApp e Signal não são atingidos; as empresas terão de se autoavaliar até o fim de abril. BBC · BBC — perguntas e respostas .",
+    "topic": "tecnologia",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#tecnologia"
+  },
+  {
+    "title": "Estudo associa cafeína em crianças a sono pior e menor área do córtex",
+    "body": "A análise do King's College London usou dados de 9.632 crianças de 9 a 11 anos nos EUA e foi publicada na “Biological Psychiatry: Cognitive Neuroscience and Neuroimaging”. Uma das hipóteses é que o efeito passe pelo sono; o desenho observacional não prova causa nem define quantidade segura. G1 .",
+    "topic": "saude",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#saude"
+  },
+  {
+    "title": "Nasa divulga as primeiras imagens do telescópio Roman",
+    "body": "Uma única imagem do centro da Via Láctea reúne cerca de 300 milhões de estrelas e mais de 10 bilhões de pixels. O observatório fica a 1,5 milhão de km da Terra e tem campo de visão ao menos 100 vezes maior que o do Hubble; são imagens de demonstração, não resultado científico revisado. G1 · BBC .",
+    "topic": "ciencia",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#ciencia"
+  },
+  {
+    "title": "Palmeiras chega a Doha e estreia contra o Toluca no Intercontinental",
+    "body": "O jogo é nesta quarta, às 14h (Brasília). O clube busca o quarto título de 2026, depois de Paulistão, Libertadores e Copa do Brasil; Jhon Arias participou diretamente dos gols das três finais. A presidente Leila Pereira falou em “alguns milhões de reais” gastos com avião fretado. ge · ge — Copa Intercontinental .",
+    "topic": "esporte",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#esporte"
+  },
+  {
+    "title": "Bad Bunny é eleito “ícone do ano” pela revista Time",
+    "body": "O sexto álbum, “DeBÍ TiRAR MáS FOToS”, rendeu três Grammys e foi o primeiro disco em espanhol a vencer Álbum do Ano; o show no intervalo do Super Bowl, predominantemente em espanhol, teve sete Emmys segundo a revista. É uma escolha editorial, não um prêmio competitivo. G1 .",
+    "topic": "cultura",
+    "date": "08/12/2026 às 10:40",
+    "url": "edicoes/2026-12-08-1040.html#cultura"
   },
   {
     "title": "Começa julgamento federal do autor do ataque racista de Buffalo",

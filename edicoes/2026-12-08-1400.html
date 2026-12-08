@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 8/12/2026, 14h: pacote fiscal quer usar o Fundeb para merenda e transporte escolar; Senado pauta projeto que pode levar o Brasil à lista cinza do Gafi; Ocasio-Cortez disputa o Senado em 2028 e EUA denunciam desvio de chips da Nvidia.">
+<title>Jornal Digital — Edição de 8 de dezembro de 2026, 14h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+#leitura{width:min(42rem,90vw);border:1px solid var(--lm-border-strong);border-radius:var(--radius-xl);padding:1.5rem;background:var(--lm-surface);color:var(--lm-ink)}
+.globe-label{background:var(--lm-ink);color:var(--lm-canvas);padding:6px 10px;border-radius:var(--radius-xs);font-size:12px}
+:root{--bg:var(--lm-canvas);--panel:var(--lm-surface);--line:var(--lm-border);--txt:var(--lm-ink);--mut:var(--lm-muted);--acc:var(--lm-accent);--night:var(--lm-ink);--paper:var(--lm-canvas);--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--lm-accent);outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:var(--lm-surface);color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:var(--lm-canvas);font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:var(--lm-accent)}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid var(--lm-warning)}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--lm-warning-soft);color:var(--lm-warning-ink);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:var(--lm-accent-soft);color:var(--lm-on-accent-soft);font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:var(--lm-canvas);font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--lm-surface);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<link rel="stylesheet" href="./assets/lavanda.css">
+<link rel="stylesheet" href="./assets/tokens.css">
+<link rel="stylesheet" href="./assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 8/12/2026, 14h (Brasília) · captura entre 14h00 e 14h12 · edição das 10h40 arquivada</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 14h de 8/12 — captura entre 14h00 e 14h12</p>
+    <h1 id="manchete">Ajuste fiscal chega à escola: governo quer usar o Fundeb para merenda e transporte</h1>
+    <p>O pacote em análise permite à União aplicar parte do que repassa ao <strong>Fundeb</strong> em alimentação e transporte escolar, hoje pagos pelos programas PNAE e PNATE. Também sobe de 4% para 8% a fatia do fundo para o tempo integral, o que os secretários estaduais calculam em <strong>R$ 13 bilhões por ano</strong> sem nova complementação federal; o Planejamento projeta impacto de R$ 32,3 bilhões em quatro anos. Nada está aprovado. Nesta edição, o Senado pauta o projeto que pode levar o Brasil à “lista cinza” do Gafi, Ocasio-Cortez anuncia candidatura ao Senado em 2028 e o Departamento de Justiça denuncia um executivo por desviar servidores com chips da Nvidia para a China.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#economia" data-open-story="fundeb-merenda-transporte-2026">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-08-1040.html">Edição das 10h40 de 8/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="aoc-senado-2028">Ocasio-Cortez disputa o Senado de Nova York em 2028</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="lista-cinza-pl2720-2026">Senado pauta projeto que pode levar o Brasil à “lista cinza”</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="fundeb-merenda-transporte-2026">Pacote quer pagar merenda e transporte com dinheiro do Fundeb</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="nvidia-megaspeed-denuncia-2026">EUA denunciam desvio de servidores com chips da Nvidia</a></li>
+      <li><span>Saúde</span><a href="#saude" data-open-story="quenia-acordo-saude-eua-2026">Quênia derruba acordo de saúde de US$ 2,5 bi com os EUA</a></li>
+      <li><span>Ciência</span><a href="#ciencia" data-open-story="roman-orion-2026">Nasa apresenta imagens do telescópio Roman</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="fury-joshua-cardiff-2026">Fury e Joshua lutam nesta sexta em Cardiff</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="banksy-michael-caine-2026">Banksy homenageia Michael Caine em Londres</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-aoc-senado-2028"><span class="new-tag">novo · anúncio desta terça</span><h3>Ocasio-Cortez anuncia candidatura ao Senado de Nova York em 2028</h3><p>A deputada democrata disputa a vaga do líder da minoria no Senado, Chuck Schumer, que anunciou aposentadoria no fim do mandato depois de mais de 40 anos no Congresso. Em vídeo publicado no X nesta terça (8), ela disse que a saída dele levou muitos nova-iorquinos a perguntar “o que vem agora”. A decisão descarta uma candidatura presidencial em 2028. <a href="https://www.bbc.com/news/articles/c6rmgpnrznwmo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-pentagono-shutdown-europa-2026"><span class="new-tag">novo · documento preparado</span><h3>Pentágono prepara retirada de tropas da Europa e corte de ajuda à Ucrânia em caso de paralisação</h3><p>O secretário de Defesa, Pete Hegseth, redigiu diretiva que suspende o apoio americano à Ucrânia e retira militares de países europeus se o governo dos EUA paralisar. O prazo para o acordo orçamentário termina à meia-noite de sexta (11). O texto é uma minuta de pressão sobre democratas e republicanos, não uma decisão em execução. <a href="https://www.bbc.com/news/articles/cmn503dlkgezo">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-lista-cinza-pl2720-2026"><span class="new-tag">novo · pauta do Senado</span><h3>Senado pauta projeto que pune bancos por negar contas a políticos e pode levar Brasil à “lista cinza”</h3><p>O PL 2.720/2023 prevê pena de dois a quatro anos de prisão e multa para quem negar serviços financeiros por causa da condição política ou da situação judicial do cliente. O presidente do Senado, Davi Alcolumbre, incluiu o texto na pauta desta terça; se aprovado sem mudanças, vai à sanção, e alterações o devolvem à Câmara. Especialistas ouvidos pelo g1 apontam risco de o país ser incluído na lista do Gafi, que na atualização de 30/10/2026 reunia 18 países e territórios. <a href="https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml">G1</a> · <a href="https://valor.globo.com/">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-maioridade-penal-comissao-2026"><span class="new-tag">em curso · sem resultado na captura</span><h3>Comissão especial da Câmara pauta redução da maioridade penal para 16 anos</h3><p>A PEC 31/2015 prevê prisão a partir dos 16 anos para todos os crimes, em estabelecimentos separados dos adultos. Governistas defendem limite apenas para crimes hediondos. Se aprovada na comissão, a proposta ainda passa por dois turnos no plenário e pelo Senado. A página de acompanhamento do g1 estava marcada como “Encerrada” às 14h, sem placar divulgado: o resultado não foi confirmado nesta captura. <a href="https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml">G1 — acompanhamento</a>.</p></article>
+    <article class="card is-new" id="pauta-moraes-vitor-hugo-2026"><span class="new-tag">novo · decisão do STF</span><h3>Moraes deixa deputado eleito entrar na defesa de Bolsonaro, mas proíbe visitas</h3><p>O ministro autorizou o Major Vitor Hugo (PL-GO) a atuar na defesa técnica do ex-presidente, mas vetou visitas e falou em “evidente desvio de finalidade” no pedido. Bolsonaro já tem 31 advogados habilitados e autorizados a visitá-lo, segundo a decisão, que mandou comunicar o Núcleo de Custódia da PM. <a href="https://g1.globo.com/politica/noticia/2026/12/08/moraes-autoriza-deputado-a-integrar-defesa-de-bolsonaro-mas-proibe-visitas-ao-ex-presidente.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-fundeb-merenda-transporte-2026"><span class="new-tag">novo · proposta em análise</span><h3>Pacote fiscal quer pagar merenda e transporte escolar com dinheiro do Fundeb</h3><p>Pela proposta, a União poderá usar parte dos recursos que aporta ao Fundeb para custear alimentação e transporte escolar, hoje pagos pelos programas PNAE e PNATE com orçamento próprio. O texto também eleva de 4% para 8% a fatia do fundo destinada a matrículas em tempo integral, o que, segundo Consed e Consec, exige cerca de R$ 13 bilhões por ano sem nova complementação federal. O Ministério do Planejamento projeta impacto de R$ 7,5 bilhões em 2027 e R$ 32,3 bilhões em quatro anos; nada está aprovado. <a href="https://g1.globo.com/economia/noticia/2026/12/08/entidades-veem-perdas-para-a-educacao-com-medida-do-pacote-fiscal-governo-aponta-impacto-de-r-32-bilhoes-ate-2030.ghtml">G1</a> · <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc108.htm">Planalto — EC 108/2020</a>.</p></article>
+    <article class="card is-new" id="pauta-faria-lima-r3-trilhoes-2026"><span class="new-tag">novo · levantamento da BBC</span><h3>Mercado cobra ajuste de R$ 3 trilhões em dez anos, quase o triplo do plano do governo</h3><p>Cartas e boletins de bancos e gestoras da Faria Lima convergem em cortar R$ 3 trilhões até 2036, cerca de R$ 300 bilhões por ano. Entre as propostas estão desvincular BPC e aposentadorias do reajuste do salário mínimo (economia estimada em R$ 787 bilhões em dez anos) e limitar saúde e educação à inflação (R$ 800 bilhões). O pacote do governo prevê até R$ 78,4 bilhões em 2027 e perto de R$ 300 bilhões entre 2027 e 2030. O juro real está em 9,05%, o maior do mundo, e o Copom decide a Selic até quarta (9). <a href="https://g1.globo.com/economia/noticia/2026/12/08/cortar-r-3-trilhoes-em-dez-anos-ajuste-fiscal-que-a-faria-lima-quer-preve-revisao-de-beneficios-e-mudancas-em-educacao-e-saude.ghtml">G1</a> · <a href="https://valor.globo.com/">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-divida-global-372-trilhoes-2026"><span class="new-tag">novo · dado do IIF</span><h3>Dívida global bate recorde de US$ 372 trilhões no terceiro trimestre</h3><p>O Instituto de Finanças Internacionais (IIF) registrou alta de mais de US$ 6 trilhões no trimestre e de US$ 16 trilhões no ano até setembro, puxada por China e Estados Unidos. O estoque equivale a quase 311% do PIB mundial, contra 309% no fim de 2025. A disputa por recursos entre governos e empresas de inteligência artificial ocorre com custo de financiamento ainda elevado, segundo a Reuters. <a href="https://g1.globo.com/economia/noticia/2026/12/08/o-mundo-nunca-esteve-tao-endividado-divida-global-bate-recorde-de-us-372-trilhoes.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-nvidia-megaspeed-denuncia-2026"><span class="new-tag">novo · denúncia do Departamento de Justiça</span><h3>EUA denunciam executivo por desviar servidores com chips da Nvidia para a China</h3><p>A denúncia tornada pública nesta terça (8) afirma que um executivo chinês, atuando pela Megaspeed, combinou com empresários o envio à China de servidores com chips de IA de alto desempenho da Nvidia. É a alegação mais direta do governo Trump contra a empresa de Cingapura, que foi liderada por Alice Huang, envolvida em relacionamento extraconjugal com o CEO Jensen Huang. Segundo o g1, é o primeiro processo judicial sobre desvio de chips da Nvidia desde o escândalo; a denúncia é acusação, não condenação. <a href="https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml">G1</a> · <a href="https://www.bbc.com/news/articles/cqpv9xw7dg8zo">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-quenia-acordo-saude-eua-2026"><span class="new-tag">novo · decisão judicial</span><h3>Justiça do Quênia declara inconstitucional acordo de saúde de US$ 2,5 bilhões com os EUA</h3><p>A Alta Corte concluiu que o governo violou exigências de participação pública e de proteção de dados ao assinar o acordo de cinco anos, há um ano. A juíza Patricia Nyaundi afirmou que “a conformidade constitucional não é opcional”. O Quênia foi o primeiro país a aderir à estratégia global de saúde “America First”, depois do desmonte da USAID: os EUA prometeram US$ 1,6 bilhão e o país se comprometeu a elevar o próprio gasto em US$ 850 milhões. <a href="https://www.bbc.com/news/articles/cmdx1p9z4n3ko">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-oms-maconha-cancerigeno-2026"><span class="new-tag">novo · posição da IARC</span><h3>Fumar maconha passa a ser classificado como provavelmente cancerígeno pela agência da OMS</h3><p>A Agência Internacional de Pesquisa sobre o Câncer (IARC) colocou o fumo de cannabis no grupo 2A, o segundo mais alto da escala, mesma categoria da carne vermelha. É a primeira posição oficial da agência, publicada na “Lancet Oncology” em 4/12. Fumada com tabaco, a classificação sobe ao grupo 1. No Brasil, a parcela de pessoas de 14 anos ou mais que já experimentaram passou de 6,2% em 2012 para cerca de 15% em 2023, segundo o Lenad III. <a href="https://g1.globo.com/saude/noticia/2026/12/07/fumar-maconha-passa-a-ser-considerado-provavelmente-cancerigeno-pela-oms.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-roman-orion-2026"><span class="new-tag">atualização · divulgação formal</span><h3>Nasa apresenta imagens do telescópio Roman e diz que ele cobre mais céu que qualquer antecessor</h3><p>A nebulosa de Órion foi registrada em 11 horas de observação. O diretor da Nasa, Jared Isaacman, afirmou que o equipamento captou “uma porção maior do Universo do que qualquer outro que já enviamos ao espaço”. O telescópio chegou ao primeiro ponto de observação 100 dias após o início da missão, prevista para cinco anos. São imagens de demonstração de capacidade, não resultado científico revisado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/08/emocionante-nasa-divulga-primeiras-imagens-do-universo-captadas-por-novo-telescopio-espacial.ghtml">G1</a> · <a href="https://science.nasa.gov/mission/roman-space-telescope/">NASA</a>.</p></article>
+    <article class="card is-new" id="pauta-ozonio-buraco-2026"><span class="new-tag">novo · dado do Copernicus</span><h3>Terceiro maior buraco na camada de ozônio já registrado se fecha de forma abrupta</h3><p>O buraco chegou a ocupar 27,44 milhões de km² sobre a Antártica, quase duas vezes o tamanho do continente, e fechou antes do esperado, segundo o observatório europeu Copernicus. Cientistas afirmam que a camada segue em recuperação, mas o fechamento precoce não deve ser lido como sinal de recuperação acelerada. <a href="https://g1.globo.com/meio-ambiente/noticia/2026/12/07/buraco-camada-de-ozonio.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-fury-joshua-cardiff-2026"><span class="new-tag">novo · semana da luta</span><h3>Fury e Joshua lutam nesta sexta em Cardiff pelo cinturão vago da WBA</h3><p>Os dois ex-campeões mundiais dos pesos-pesados se enfrentam no Principality Stadium, mais de uma década depois do início da rivalidade. A previsão é de entrada no ringue não antes de 1h GMT de sábado (22h de sexta em Brasília), para atender à televisão americana. Fury, 38, diz que precisa de um round para saber o que fazer; Joshua, 37, foi derrubado duas vezes na primeira rodada contra Kristian Prenga em julho antes de vencer. <a href="https://www.bbc.com/sport/boxing/articles/cjn50pww5qvzo">BBC Sport</a>.</p></article>
+    <article class="card is-new" id="pauta-palmeiras-toluca-2026"><span class="new-tag">novo · estreia nesta quarta</span><h3>Palmeiras enfrenta o Toluca nesta quarta pelo Intercontinental, no Catar</h3><p>O jogo é às 14h (Brasília), no estádio Jassim Bin Hamad, em Doha. O Toluca soma seis títulos desde a chegada do técnico Antonio “Turco” Mohamed, em dezembro de 2024, e tem vocação ofensiva. O Palmeiras busca o quarto título de 2026, depois de Paulistão, Libertadores e Copa do Brasil. <a href="https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/seis-titulos-em-dois-anos-e-dna-ofensivo-veja-raio-x-do-toluca-adversario-do-palmeiras.ghtml">ge</a> · <a href="https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/">ge — tabela</a>.</p></article>
+    <article class="card is-new" id="pauta-rice-arsenal-2031-2026"><span class="new-tag">novo · renovação</span><h3>Arsenal renova com Declan Rice até 2031</h3><p>O volante inglês de 27 anos assinou novo vínculo até junho de 2031, com opção de mais uma temporada, segundo a imprensa europeia; o contrato anterior ia até 2028. Ele é um dos principais jogadores do time de Mikel Arteta. <a href="https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/arsenal-anuncia-renovacao-de-contrato-com-declan-rice-ate-2031.ghtml">ge</a> · <a href="https://www.bbc.com/sport/football/articles/cmd71jwdjrnro">BBC Sport</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-banksy-michael-caine-2026"><span class="new-tag">novo · obra em Londres</span><h3>Banksy homenageia Michael Caine com grafite perto de Whitehall</h3><p>A obra usa duas câmeras de segurança como olhos e algumas linhas de spray para boca e nariz do ator, morto em 1º/12 aos 93 anos. A imagem foi publicada no Instagram de Banksy com a legenda “R.I.P. Michael Caine”. O grafite apareceu no muro da Gwydyr House, sede do escritório do governo britânico para o País de Gales, e já divide opiniões entre quem passou pelo local. <a href="https://www.bbc.com/news/articles/cqy7r1j3xxrro">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-mano-brown-marca-2026"><span class="new-tag">novo · disputa de marca</span><h3>Equipe de Carlinhos Brown pede anulação da marca “Mano Brown” e cantor diz que não sabia</h3><p>O pedido foi protocolado no INPI contra o registro concedido à empresa do rapper dos Racionais MCs. Após a repercussão, Carlinhos Brown afirmou que não tinha conhecimento da disputa: “Alguém errou, e errou feio. Esse equívoco não partiu de mim, nem de Mano Brown”, disse, prometendo medidas depois de apurar os fatos. <a href="https://g1.globo.com/pop-arte/noticia/2026/12/08/alguem-errou-e-errou-feio-diz-carlinhos-brown-apos-equipe-pedir-anulacao-da-marca-mano-brown.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Datas absolutas, fontes primárias quando disponíveis, mecanismo e limites. A proximidade temporal, sozinha, não prova causalidade.</p>
+  <article class="correlation"><h3>Fundeb: da vinculação constitucional ao rateio de 2026</h3><ol class="timeline">
+    <li><time datetime="1988-10-05">05/10/1988</time>A Constituição fixa em 18% da receita de impostos da União e 25% de estados e municípios o mínimo a aplicar em educação (art. 212). <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm">Planalto</a>.</li>
+    <li><time datetime="2007-06-20">20/06/2007</time>A Lei 11.494 regulamenta o Fundeb, que substitui o Fundef e amplia o fundo para toda a educação básica. <a href="https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11494.htm">Planalto</a>.</li>
+    <li><time datetime="2020-08-26">26/08/2020</time>A EC 108 torna o Fundeb permanente e fixa complementação mínima da União de 23% dos recursos do fundo, com parcela vinculada a indicadores de aprendizagem. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc108.htm">Planalto</a>.</li>
+    <li><time datetime="2026-12-07">07–08/12/2026</time>O governo propõe usar o Fundeb para merenda e transporte e elevar de 4% para 8% a fatia do tempo integral, além de vedar novas vinculações de receita até 2030. <a href="https://g1.globo.com/economia/noticia/2026/12/08/entidades-veem-perdas-para-a-educacao-com-medida-do-pacote-fiscal-governo-aponta-impacto-de-r-32-bilhoes-ate-2030.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> O Fundeb é um fundo contábil: reúne receitas de estados e municípios, recebe complementação da União e distribui por número de matrículas. Se a merenda e o transporte passam a sair dele, deixam de ser dinheiro adicional federal e disputam espaço com salários e manutenção dentro do mesmo bolo, que tem piso de 70% para remuneração de profissionais. <strong>Contraponto.</strong> O governo classifica a medida como redução de despesa e projeta R$ 7,5 bi em 2027; a estimativa de R$ 13 bi por ano é dos conselhos de secretários, parte interessada, e não cálculo oficial. <strong>Limite.</strong> Nada foi aprovado, e a vedação a novas vinculações até 2030 pode travar o Custo Aluno Qualidade (CAQ) e as metas de financiamento do novo PNE.</p></article>
+  <article class="correlation"><h3>“Lista cinza”: do Gafi ao PL 2.720/2023</h3><ol class="timeline">
+    <li><time datetime="1989-07-01">1989</time>O Gafi é criado pelo G7 para definir padrões contra lavagem de dinheiro e financiamento do terrorismo. <a href="https://www.fatf-gafi.org/">Gafi</a>.</li>
+    <li><time datetime="2023-01-01">2023</time>O PL 2.720/2023 começa a tramitar para proibir bancos de negar serviços a políticos e investigados. <a href="https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml">G1</a>.</li>
+    <li><time datetime="2026-10-30">30/10/2026</time>A lista cinza do Gafi reúne 18 países e territórios, entre eles Angola, Bolívia, Venezuela, Vietnã e Líbano. <a href="https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>O Senado inclui o projeto na pauta; o texto prevê pena de dois a quatro anos e multa e pode ser votado sem mudanças. <a href="https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> As regras antibranqueamento exigem que bancos identifiquem pessoas politicamente expostas e apliquem diligência reforçada, inclusive quando isso leva a recusar ou encerrar relação. Criminalizar a recusa cria conflito direto com essa obrigação e enfraquece a avaliação do país. <strong>Contraponto.</strong> A aprovação não coloca o Brasil automaticamente na lista, que depende de avaliação do Gafi, e o projeto tem apoio de parlamentares que relatam uso político do fechamento de contas. <strong>Impacto possível.</strong> Mais custo e cautela em operações internacionais, com efeito sobre câmbio e captações.</p></article>
+  <article class="correlation"><h3>Nvidia: da suspeita de desvio à denúncia do Departamento de Justiça</h3><ol class="timeline">
+    <li><time datetime="2026-11-12">12/11/2026</time>Jensen Huang renuncia ao comando da Nvidia após relatos sobre o caso com a executiva Alice Huang e a suspeita de desvio de chips via Megaspeed. <a href="https://fortune.com/2026/11/24/tsmc-gains-158-billion-in-value-in-one-day-as-jensen-huang-returns-as-nvidia-ceo/">Fortune</a>.</li>
+    <li><time datetime="2026-11-23">23/11/2026</time>O conselho reintegra Huang; as ações sobem 31,5%. O Departamento de Comércio amplia controles de exportação para Cingapura, Tailândia, Indonésia, Malásia e Brasil e inclui a Megaspeed na lista de entidades. <a href="https://g1.globo.com/tecnologia/noticia/2026/11/26/escandalo-de-espionagem-leva-eua-a-endurecer-regras-e-nvidia-barra-servidores-no-sudeste-asiatico.ghtml">G1, 26/11</a>.</li>
+    <li><time datetime="2026-12-03">03/12/2026</time>Huang depõe no Congresso americano sobre o caso. <a href="https://g1.globo.com/tecnologia/noticia/2026/11/26/escandalo-de-espionagem-leva-eua-a-endurecer-regras-e-nvidia-barra-servidores-no-sudeste-asiatico.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>O Departamento de Justiça torna pública denúncia contra executivo que atuava pela Megaspeed por conspirar para enviar servidores com chips de IA à China. <a href="https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> O controle de exportação cria uma licença para vender chip avançado; o caminho de contorno é enviar o servidor montado por um país intermediário. A denúncia mira a pessoa física, não só a empresa, o que eleva o custo pessoal do contrabando. <strong>Limite.</strong> É acusação criminal em fase inicial, sem condenação, e a ligação entre o caso pessoal de Huang e o esquema societário ainda é objeto de disputa.</p></article>
+  <article class="correlation"><h3>Senado de Nova York: a cadeira que Schumer deixa</h3><ol class="timeline">
+    <li><time datetime="2018-06-26">26/06/2018</time>Ocasio-Cortez derrota Joe Crowley na primária democrata do 14º distrito de Nova York, então a maior zebra eleitoral do ciclo. <a href="https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez">Wikipedia</a>.</li>
+    <li><time datetime="2017-01-03">03/01/2017</time>Chuck Schumer assume a liderança democrata no Senado. <a href="https://www.senate.gov/senators/schumer.htm">Senado dos EUA</a>.</li>
+    <li><time datetime="2026-12-05">05–06/12/2026</time>Schumer anuncia que não disputa a reeleição e deixa o Congresso ao fim do mandato, após mais de 40 anos. <a href="https://www.bbc.com/news/articles/c6rmgpnrznwmo">BBC</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>Ocasio-Cortez anuncia candidatura ao Senado em 2028 e abre mão da disputa presidencial. <a href="https://www.bbc.com/news/articles/c6rmgpnrznwmo">BBC</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A vaga aberta transforma uma disputa contra incumbente em primária aberta em um estado de maioria democrata, o que favorece a ala progressista que a elegeu em 2018. <strong>Contraponto.</strong> A cadeira é estadual, não distrital: exige votos no interior e nos subúrbios, onde o eleitorado é menos à esquerda que o distrito do Bronx-Queens. <strong>Limite.</strong> O anúncio antecede em quase dois anos a eleição e não garante a indicação do partido.</p></article>
+  <article class="correlation"><h3>Fury e Joshua: uma década de adiamentos</h3><ol class="timeline">
+    <li><time datetime="2015-11-28">28/11/2015</time>Fury vence Wladimir Klitschko na Alemanha e se torna campeão mundial dos pesos-pesados. <a href="https://www.bbc.com/sport/boxing/articles/cjn50pww5qvzo">BBC Sport</a>.</li>
+    <li><time datetime="2017-04-29">29/04/2017</time>Joshua vence Klitschko em Wembley e herda parte dos cinturões que Fury havia perdido. <a href="https://www.bbc.com/sport/boxing/articles/cjn50pww5qvzo">BBC Sport</a>.</li>
+    <li><time datetime="2026-12-11">11/12/2026</time>A luta acontece em Cardiff, com o cinturão vago “super” da WBA em jogo e entrada no ringue não antes de 1h GMT de sábado. <a href="https://www.bbc.com/sport/boxing/articles/cjn50pww5qvzo">BBC Sport</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A rivalidade se sustentou por anos sem luta porque os dois disputavam o mesmo mercado e calendários diferentes; com ambos fora do topo e um título vago, o acordo ficou financeiramente viável. <strong>Contraponto.</strong> A BBC registra que os dois são considerados além do auge, e a motivação comercial pesa mais que a esportiva. <strong>Limite.</strong> O favoritismo não é consenso e não há resultado.</p></article>
+  <article class="correlation"><h3>Quênia: do desmonte da USAID ao acordo derrubado</h3><ol class="timeline">
+    <li><time datetime="2025-01-20">2025</time>O governo Trump inicia o desmonte da USAID, principal canal de ajuda sanitária dos EUA. <a href="https://www.bbc.com/news/articles/cmdx1p9z4n3ko">BBC</a>.</li>
+    <li><time datetime="2025-12-01">Dezembro/2025</time>O Quênia assina o acordo de cinco anos, de US$ 2,5 bilhões, e se torna o primeiro país da estratégia “America First” de saúde. <a href="https://www.bbc.com/news/articles/cmdx1p9z4n3ko">BBC</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>A Alta Corte declara o acordo inconstitucional por falhas de participação pública e proteção de dados. <a href="https://www.bbc.com/news/articles/cmdx1p9z4n3ko">BBC</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> Ao substituir ajuda humanitária por contrato bilateral, o governo americano ganha acesso a dados e a definição de prioridades; a Constituição queniana exige debate público e salvaguardas de dados para esse tipo de compromisso. <strong>Limite.</strong> A decisão não encerra o programa nem define o que acontece com o financiamento já previsto; pode haver recurso.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Localidades pertinentes e verificadas desta captura; o ponto indica o local da pauta, não causalidade entre notícias.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+  <li><strong>Vida cotidiana:</strong> se o Fundeb passar a pagar merenda e transporte, redes municipais podem ter de escolher entre esses gastos e salários ou manutenção, com efeito direto na escola. O PL 2.720 pode mudar como bancos tratam políticos e investigados. O juro real de 9,05% encarece crédito e parcelamento.</li>
+  <li><strong>Macroeconomia:</strong> o mercado cobra R$ 3 trilhões em dez anos, o governo propõe perto de R$ 300 bilhões até 2030; a distância entre os dois define o humor do câmbio e da curva de juros antes do Copom, que decide a Selic até quarta. A dívida global a 311% do PIB mostra que o espaço fiscal é escasso em quase todo lugar.</li>
+  <li><strong>Finanças:</strong> a “lista cinza” elevaria custo de captação e de operações internacionais; a denúncia contra a Megaspeed reforça o risco regulatório da cadeia de chips e pode pesar em fornecedores e clientes da Nvidia. O acordo queniano derrubado deixa em aberto o financiamento de programas de saúde no país.</li>
+  <li><strong>Cenário global:</strong> a diretiva do Pentágono usa tropas e ajuda à Ucrânia como moeda de troca orçamentária; a candidatura de Ocasio-Cortez mexe na sucessão do Partido Democrata; a classificação da IARC muda a informação disponível sobre maconha em vários países.</li>
+</ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 8 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>8 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">14h — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-08-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-08-1040.html">10h40 — Edição</a> · <a href="edicoes/noticias-2026-12-08-1040.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada (execução anterior ainda em andamento)</li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-07-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-07-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-07-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+    <li>20h — Sem captura registrada (execução atrasada)</li>
+  </ul></details>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-06-2000.html">20h · Edição</a> · <a href="edicoes/noticias-2026-12-06-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-05-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" >
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 8/12/2026, 10h40 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência: ver relatório interno.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": -15.7939, "lng": -47.8828, "name": "Brasília, Brasil", "title": "Pacote fiscal do Fundeb e votação da “lista cinza”", "story": "fundeb-merenda-transporte-2026", "color": "#ffcf99", "size": 0.9},
+{"lat": 40.7128, "lng": -74.006, "name": "Nova York, EUA", "title": "Ocasio-Cortez anuncia candidatura ao Senado em 2028", "story": "aoc-senado-2028", "color": "#ff6b6b", "size": 0.9},
+{"lat": 38.9072, "lng": -77.0369, "name": "Washington, EUA", "title": "Pentágono prepara corte de ajuda e denúncia sobre chips da Nvidia", "story": "pentagono-shutdown-europa-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": -1.2921, "lng": 36.8219, "name": "Nairóbi, Quênia", "title": "Justiça derruba acordo de saúde de US$ 2,5 bi com os EUA", "story": "quenia-acordo-saude-eua-2026", "color": "#7ee2a8", "size": 0.9},
+{"lat": 51.4816, "lng": -3.1791, "name": "Cardiff, Reino Unido", "title": "Fury e Joshua lutam pelo cinturão vago da WBA", "story": "fury-joshua-cardiff-2026", "color": "#818cf8", "size": 0.9},
+{"lat": 25.2854, "lng": 51.531, "name": "Doha, Catar", "title": "Palmeiras enfrenta o Toluca no Intercontinental", "story": "palmeiras-toluca-2026", "color": "#818cf8", "size": 0.9},
+{"lat": 51.5072, "lng": -0.1276, "name": "Londres, Reino Unido", "title": "Banksy homenageia Michael Caine perto de Whitehall", "story": "banksy-michael-caine-2026", "color": "#c084fc", "size": 0.9},
+{"lat": -75.0, "lng": 0.0, "name": "Antártica", "title": "Buraco na camada de ozônio fecha antes do esperado", "story": "ozonio-buraco-2026", "color": "#61dfd3", "size": 0.9}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div class="globe-label"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "aoc-senado-2028", "name": "Ocasio-Cortez anuncia candidatura ao Senado de Nova York em 2028", "type": "news", "desc": "A deputada democrata disputa a vaga do líder da minoria no Senado, Chuck Schumer, que anunciou aposentadoria no fim do mandato depois de mais de 40 anos no Congresso. Em vídeo publ", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/c6rmgpnrznwmo"},
+{"id": "pentagono-shutdown-europa-2026", "name": "Pentágono prepara retirada de tropas da Europa e corte de ajuda à Ucrânia em caso de paralisação", "type": "news", "desc": "O secretário de Defesa, Pete Hegseth, redigiu diretiva que suspende o apoio americano à Ucrânia e retira militares de países europeus se o governo dos EUA paralisar. O prazo para o", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cmn503dlkgezo"},
+{"id": "lista-cinza-pl2720-2026", "name": "Senado pauta projeto que pune bancos por negar contas a políticos e pode levar Brasil à “lista cinza”", "type": "news", "desc": "O PL 2.720/2023 prevê pena de dois a quatro anos de prisão e multa para quem negar serviços financeiros por causa da condição política ou da situação judicial do cliente. O preside", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml"},
+{"id": "maioridade-penal-comissao-2026", "name": "Comissão especial da Câmara pauta redução da maioridade penal para 16 anos", "type": "news", "desc": "A PEC 31/2015 prevê prisão a partir dos 16 anos para todos os crimes, em estabelecimentos separados dos adultos. Governistas defendem limite apenas para crimes hediondos. Se aprova", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml"},
+{"id": "moraes-vitor-hugo-2026", "name": "Moraes deixa deputado eleito entrar na defesa de Bolsonaro, mas proíbe visitas", "type": "news", "desc": "O ministro autorizou o Major Vitor Hugo (PL-GO) a atuar na defesa técnica do ex-presidente, mas vetou visitas e falou em “evidente desvio de finalidade” no pedido. Bolsonaro já tem", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/08/moraes-autoriza-deputado-a-integrar-defesa-de-bolsonaro-mas-proibe-visitas-ao-ex-presidente.ghtml"},
+{"id": "fundeb-merenda-transporte-2026", "name": "Pacote fiscal quer pagar merenda e transporte escolar com dinheiro do Fundeb", "type": "news", "desc": "Pela proposta, a União poderá usar parte dos recursos que aporta ao Fundeb para custear alimentação e transporte escolar, hoje pagos pelos programas PNAE e PNATE com orçamento próp", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/08/entidades-veem-perdas-para-a-educacao-com-medida-do-pacote-fiscal-governo-aponta-impacto-de-r-32-bilhoes-ate-2030.ghtml"},
+{"id": "faria-lima-r3-trilhoes-2026", "name": "Mercado cobra ajuste de R$ 3 trilhões em dez anos, quase o triplo do plano do governo", "type": "news", "desc": "Cartas e boletins de bancos e gestoras da Faria Lima convergem em cortar R$ 3 trilhões até 2036, cerca de R$ 300 bilhões por ano. Entre as propostas estão desvincular BPC e aposent", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/08/cortar-r-3-trilhoes-em-dez-anos-ajuste-fiscal-que-a-faria-lima-quer-preve-revisao-de-beneficios-e-mudancas-em-educacao-e-saude.ghtml"},
+{"id": "divida-global-372-trilhoes-2026", "name": "Dívida global bate recorde de US$ 372 trilhões no terceiro trimestre", "type": "news", "desc": "O Instituto de Finanças Internacionais (IIF) registrou alta de mais de US$ 6 trilhões no trimestre e de US$ 16 trilhões no ano até setembro, puxada por China e Estados Unidos. O es", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/08/o-mundo-nunca-esteve-tao-endividado-divida-global-bate-recorde-de-us-372-trilhoes.ghtml"},
+{"id": "nvidia-megaspeed-denuncia-2026", "name": "EUA denunciam executivo por desviar servidores com chips da Nvidia para a China", "type": "news", "desc": "A denúncia tornada pública nesta terça (8) afirma que um executivo chinês, atuando pela Megaspeed, combinou com empresários o envio à China de servidores com chips de IA de alto de", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml"},
+{"id": "quenia-acordo-saude-eua-2026", "name": "Justiça do Quênia declara inconstitucional acordo de saúde de US$ 2,5 bilhões com os EUA", "type": "news", "desc": "A Alta Corte concluiu que o governo violou exigências de participação pública e de proteção de dados ao assinar o acordo de cinco anos, há um ano. A juíza Patricia Nyaundi afirmou ", "color": "#7ee2a8", "size": 6, "url": "https://www.bbc.com/news/articles/cmdx1p9z4n3ko"},
+{"id": "oms-maconha-cancerigeno-2026", "name": "Fumar maconha passa a ser classificado como provavelmente cancerígeno pela agência da OMS", "type": "news", "desc": "A Agência Internacional de Pesquisa sobre o Câncer (IARC) colocou o fumo de cannabis no grupo 2A, o segundo mais alto da escala, mesma categoria da carne vermelha. É a primeira pos", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/07/fumar-maconha-passa-a-ser-considerado-provavelmente-cancerigeno-pela-oms.ghtml"},
+{"id": "roman-orion-2026", "name": "Nasa apresenta imagens do telescópio Roman e diz que ele cobre mais céu que qualquer antecessor", "type": "news", "desc": "A nebulosa de Órion foi registrada em 11 horas de observação. O diretor da Nasa, Jared Isaacman, afirmou que o equipamento captou “uma porção maior do Universo do que qualquer outr", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/08/emocionante-nasa-divulga-primeiras-imagens-do-universo-captadas-por-novo-telescopio-espacial.ghtml"},
+{"id": "ozonio-buraco-2026", "name": "Terceiro maior buraco na camada de ozônio já registrado se fecha de forma abrupta", "type": "news", "desc": "O buraco chegou a ocupar 27,44 milhões de km² sobre a Antártica, quase duas vezes o tamanho do continente, e fechou antes do esperado, segundo o observatório europeu Copernicus. Ci", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/07/buraco-camada-de-ozonio.ghtml"},
+{"id": "fury-joshua-cardiff-2026", "name": "Fury e Joshua lutam nesta sexta em Cardiff pelo cinturão vago da WBA", "type": "news", "desc": "Os dois ex-campeões mundiais dos pesos-pesados se enfrentam no Principality Stadium, mais de uma década depois do início da rivalidade. A previsão é de entrada no ringue não antes ", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport/boxing/articles/cjn50pww5qvzo"},
+{"id": "palmeiras-toluca-2026", "name": "Palmeiras enfrenta o Toluca nesta quarta pelo Intercontinental, no Catar", "type": "news", "desc": "O jogo é às 14h (Brasília), no estádio Jassim Bin Hamad, em Doha. O Toluca soma seis títulos desde a chegada do técnico Antonio “Turco” Mohamed, em dezembro de 2024, e tem vocação ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/seis-titulos-em-dois-anos-e-dna-ofensivo-veja-raio-x-do-toluca-adversario-do-palmeiras.ghtml"},
+{"id": "rice-arsenal-2031-2026", "name": "Arsenal renova com Declan Rice até 2031", "type": "news", "desc": "O volante inglês de 27 anos assinou novo vínculo até junho de 2031, com opção de mais uma temporada, segundo a imprensa europeia; o contrato anterior ia até 2028. Ele é um dos prin", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/08/arsenal-anuncia-renovacao-de-contrato-com-declan-rice-ate-2031.ghtml"},
+{"id": "banksy-michael-caine-2026", "name": "Banksy homenageia Michael Caine com grafite perto de Whitehall", "type": "news", "desc": "A obra usa duas câmeras de segurança como olhos e algumas linhas de spray para boca e nariz do ator, morto em 1º/12 aos 93 anos. A imagem foi publicada no Instagram de Banksy com a", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/cqy7r1j3xxrro"},
+{"id": "mano-brown-marca-2026", "name": "Equipe de Carlinhos Brown pede anulação da marca “Mano Brown” e cantor diz que não sabia", "type": "news", "desc": "O pedido foi protocolado no INPI contra o registro concedido à empresa do rapper dos Racionais MCs. Após a repercussão, Carlinhos Brown afirmou que não tinha conhecimento da disput", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/noticia/2026/12/08/alguem-errou-e-errou-feio-diz-carlinhos-brown-apos-equipe-pedir-anulacao-da-marca-mano-brown.ghtml"},
+{"id": "cf-212-1988", "name": "05/10/1988 — piso constitucional da educação", "type": "antecedent", "desc": "Art. 212 fixa 18% da receita de impostos da União e 25% de estados e municípios.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+{"id": "lei-fundeb-2007", "name": "20/06/2007 — Lei 11.494 regulamenta o Fundeb", "type": "antecedent", "desc": "Fundo que reúne receitas e distribui por matrícula na educação básica.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11494.htm"},
+{"id": "ec108-2020", "name": "26/08/2020 — EC 108 torna o Fundeb permanente", "type": "antecedent", "desc": "Fixa complementação mínima de 23% da União e parcela vinculada a aprendizagem.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc108.htm"},
+{"id": "ec95-2016", "name": "15/12/2016 — EC 95 cria o teto de gastos", "type": "antecedent", "desc": "Primeira regra de limite de despesas primárias da série recente, ainda em debate judicial.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"},
+{"id": "gafi-1989", "name": "1989 — criação do Gafi pelo G7", "type": "antecedent", "desc": "Organismo que define padrões contra lavagem de dinheiro e mantém a lista cinza.", "color": "#61dfd3", "size": 5, "url": "https://www.fatf-gafi.org/"},
+{"id": "pl2720-2023", "name": "2023 — PL 2.720/2023 em tramitação", "type": "antecedent", "desc": "Projeto que pune bancos por negar serviços a políticos e investigados.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml"},
+{"id": "huang-saida-2026", "name": "12/11/2026 — Huang deixa a Nvidia", "type": "antecedent", "desc": "Renúncia após relatos sobre caso pessoal e suspeita de desvio de chips.", "color": "#61dfd3", "size": 5, "url": "https://fortune.com/2026/11/24/tsmc-gains-158-billion-in-value-in-one-day-as-jensen-huang-returns-as-nvidia-ceo/"},
+{"id": "controles-exportacao-2026", "name": "23–26/11/2026 — EUA ampliam controles de exportação", "type": "antecedent", "desc": "Cingapura, Tailândia, Indonésia, Malásia e Brasil entram no escopo; Megaspeed é listada.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/tecnologia/noticia/2026/11/26/escandalo-de-espionagem-leva-eua-a-endurecer-regras-e-nvidia-barra-servidores-no-sudeste-asiatico.ghtml"},
+{"id": "aoc-2018", "name": "26/06/2018 — Ocasio-Cortez vence Crowley", "type": "antecedent", "desc": "Primária que a lançou nacionalmente e definiu seu campo político.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez"},
+{"id": "schumer-lider-2017", "name": "03/01/2017 — Schumer assume a liderança democrata", "type": "antecedent", "desc": "Cargo que deixa vago a cadeira disputada em 2028.", "color": "#61dfd3", "size": 5, "url": "https://www.senate.gov/senators/schumer.htm"},
+{"id": "fury-klitschko-2015", "name": "28/11/2015 — Fury vence Klitschko", "type": "antecedent", "desc": "Título mundial que iniciou a trajetória dos dois pesos-pesados.", "color": "#61dfd3", "size": 5, "url": "https://www.bbc.com/sport/boxing/articles/cjn50pww5qvzo"},
+{"id": "joshua-klitschko-2017", "name": "29/04/2017 — Joshua vence Klitschko em Wembley", "type": "antecedent", "desc": "Outro lado da rivalidade que só agora vira luta.", "color": "#61dfd3", "size": 5, "url": "https://www.bbc.com/sport/boxing/articles/cjn50pww5qvzo"},
+{"id": "usaid-2025", "name": "2025 — desmonte da USAID", "type": "antecedent", "desc": "Fim do principal canal de ajuda sanitária dos EUA.", "color": "#61dfd3", "size": 5, "url": "https://www.bbc.com/news/articles/cmdx1p9z4n3ko"},
+{"id": "hubble-1990", "name": "24/04/1990 — lançamento do Hubble", "type": "antecedent", "desc": "Referência de campo e resolução usada pela Nasa.", "color": "#61dfd3", "size": 5, "url": "https://science.nasa.gov/mission/hubble/"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "aoc-senado-2028", "label": "Editoria"},
+{"source": "mundo", "target": "pentagono-shutdown-europa-2026", "label": "Editoria"},
+{"source": "politica", "target": "lista-cinza-pl2720-2026", "label": "Editoria"},
+{"source": "politica", "target": "maioridade-penal-comissao-2026", "label": "Editoria"},
+{"source": "politica", "target": "moraes-vitor-hugo-2026", "label": "Editoria"},
+{"source": "economia", "target": "fundeb-merenda-transporte-2026", "label": "Editoria"},
+{"source": "economia", "target": "faria-lima-r3-trilhoes-2026", "label": "Editoria"},
+{"source": "economia", "target": "divida-global-372-trilhoes-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "nvidia-megaspeed-denuncia-2026", "label": "Editoria"},
+{"source": "saude", "target": "quenia-acordo-saude-eua-2026", "label": "Editoria"},
+{"source": "saude", "target": "oms-maconha-cancerigeno-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "roman-orion-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "ozonio-buraco-2026", "label": "Editoria"},
+{"source": "esporte", "target": "fury-joshua-cardiff-2026", "label": "Editoria"},
+{"source": "esporte", "target": "palmeiras-toluca-2026", "label": "Editoria"},
+{"source": "esporte", "target": "rice-arsenal-2031-2026", "label": "Editoria"},
+{"source": "cultura", "target": "banksy-michael-caine-2026", "label": "Editoria"},
+{"source": "cultura", "target": "mano-brown-marca-2026", "label": "Editoria"},
+{"source": "fundeb-merenda-transporte-2026", "target": "cf-212-1988", "label": "piso constitucional"},
+{"source": "fundeb-merenda-transporte-2026", "target": "lei-fundeb-2007", "label": "regra do fundo"},
+{"source": "fundeb-merenda-transporte-2026", "target": "ec108-2020", "label": "complementação da União"},
+{"source": "faria-lima-r3-trilhoes-2026", "target": "ec95-2016", "label": "precedente de teto"},
+{"source": "lista-cinza-pl2720-2026", "target": "gafi-1989", "label": "avaliação internacional"},
+{"source": "lista-cinza-pl2720-2026", "target": "pl2720-2023", "label": "texto em votação"},
+{"source": "nvidia-megaspeed-denuncia-2026", "target": "huang-saida-2026", "label": "crise de governança"},
+{"source": "nvidia-megaspeed-denuncia-2026", "target": "controles-exportacao-2026", "label": "perímetro de exportação"},
+{"source": "aoc-senado-2028", "target": "aoc-2018", "label": "origem eleitoral"},
+{"source": "aoc-senado-2028", "target": "schumer-lider-2017", "label": "cadeira aberta"},
+{"source": "fury-joshua-cardiff-2026", "target": "fury-klitschko-2015", "label": "trajetória de Fury"},
+{"source": "fury-joshua-cardiff-2026", "target": "joshua-klitschko-2017", "label": "trajetória de Joshua"},
+{"source": "quenia-acordo-saude-eua-2026", "target": "usaid-2025", "label": "substituição da ajuda"},
+{"source": "roman-orion-2026", "target": "hubble-1990", "label": "linhagem de observatórios"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 8/12/2026, 20h: Câmara aprova urgência da CIDE Digital de 5% e vota na quarta; Senado adia o projeto da lista cinza; comissão aprova a maioridade penal aos 16 e o dólar fecha a R$ 5,72.">
+<title>Jornal Digital — Edição de 8 de dezembro de 2026, 20h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+#leitura{width:min(42rem,90vw);border:1px solid var(--lm-border-strong);border-radius:var(--radius-xl);padding:1.5rem;background:var(--lm-surface);color:var(--lm-ink)}
+.globe-label{background:var(--lm-ink);color:var(--lm-canvas);padding:6px 10px;border-radius:var(--radius-xs);font-size:12px}
+:root{--bg:var(--lm-canvas);--panel:var(--lm-surface);--line:var(--lm-border);--txt:var(--lm-ink);--mut:var(--lm-muted);--acc:var(--lm-accent);--night:var(--lm-ink);--paper:var(--lm-canvas);--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--lm-accent);outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:var(--lm-surface);color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:var(--lm-canvas);font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:var(--lm-accent)}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid var(--lm-warning)}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--lm-warning-soft);color:var(--lm-warning-ink);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:var(--lm-accent-soft);color:var(--lm-on-accent-soft);font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:var(--lm-canvas);font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--lm-surface);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<link rel="stylesheet" href="./assets/lavanda.css">
+<link rel="stylesheet" href="./assets/tokens.css">
+<link rel="stylesheet" href="./assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 8/12/2026, 20h (Brasília) · captura entre 20h00 e 20h40 · edições das 14h e das 10h40 arquivadas</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 20h de 8/12 — captura entre 20h00 e 20h40</p>
+    <h1 id="manchete">Câmara acelera o ajuste e põe a CIDE Digital de 5% em votação; Senado adia o projeto da “lista cinza”</h1>
+    <p>A Câmara aprovou a urgência do projeto que cria a <strong>CIDE Digital</strong>, com <strong>318 votos a 153</strong> e quatro abstenções, e fixou em <strong>5%</strong> o tributo sobre a receita de big techs com faturamento global a partir de 750 milhões de euros e receita no Brasil a partir de R$ 100 milhões. O plenário vota nesta quarta. No Senado, a urgência do projeto que pune bancos por negar contas a políticos foi aprovada, mas a votação do mérito foi adiada. A comissão especial da Câmara aprovou a PEC 32/2015, que reduz a maioridade penal para 16 anos em qualquer crime, e o dólar fechou a R$ 5,72 antes da decisão do Copom.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#politica" data-open-story="cide-digital-urgencia-2026">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-08-1400.html">Edição das 14h de 8/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="franca-493-orcamento-2026">França aprova orçamento sem votação e enfrenta moção de censura</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="cide-digital-urgencia-2026">Câmara acelera a CIDE Digital de 5%; plenário vota na quarta</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="dolar-superquarta-2026">Dólar fecha a R$ 5,72 e bolsa cai antes do Copom</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="microsoft-ia-risco-2026">Microsoft alerta para “tempo emprestado” na segurança da IA</a></li>
+      <li><span>Saúde</span><a href="#saude" data-open-story="nigeria-ebola-livre-2026">OMS declara a Nigéria livre do Ebola</a></li>
+      <li><span>Ciência</span><a href="#ciencia" data-open-story="nature-2026-pessoas">Nature elege as 10 pessoas que marcaram a ciência em 2026</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="sesi-bauru-mundial-2026">Sesi-Bauru estreia com 3 a 0 no Mundial feminino de clubes</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="frank-miller-2026">Frank Miller, de “O Cavaleiro das Trevas”, morre aos 69</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-franca-493-orcamento-2026"><span class="new-tag">novo · orçamento sem votação</span><h3>França aprova parte do orçamento de 2027 sem votação no Parlamento</h3><p>O primeiro-ministro Sébastien Lecornu acionou o artigo 49.3 da Constituição para aprovar a parte da Seguridade Social e disse que vai repetir o mecanismo para o restante das contas antes do Natal. Socialistas e França Insubmissa anunciaram moções de censura, que podem ser debatidas na sexta (11); o Reagrupamento Nacional sinalizou que não deve derrubar o governo. Antes do anúncio, Lecornu incluiu a correção das aposentadorias pela inflação no texto. <a href="https://g1.globo.com/mundo/noticia/2026/12/08/governo-da-franca-faz-manobra-para-aprovar-orcamento-sem-votacao-no-parlamento.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-casa-branca-cheung-2026"><span class="new-tag">novo · saída no início de 2027</span><h3>Diretor de comunicação da Casa Branca deixa o cargo no início de 2027</h3><p>Steven Cheung, aliado próximo de Donald Trump, anunciou a saída para trabalhar no setor privado, depois de dois anos na Casa Branca e uma década ao lado do presidente. Antes dele saíram a ex-porta-voz Karoline Leavitt, no meio do ano, e a chefe de gabinete Susie Wiles. O anúncio foi feito nas redes sociais, com agradecimentos ao presidente e ao movimento MAGA. <a href="https://g1.globo.com/mundo/noticia/2026/12/08/diretor-de-comunicacao-da-casa-branca-anuncia-saida-do-cargo.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-aviao-eua-moscou-2026"><span class="new-tag">novo · sem explicação oficial</span><h3>Avião do Departamento de Justiça dos EUA pousa na Rússia pela segunda vez em três dias</h3><p>O Boeing 757-200 esteve em Moscou no domingo (6) e voltou nesta terça, vindo de Riga; ficou cerca de uma hora e meia na capital e três horas em São Petersburgo antes de seguir para Luton, na Inglaterra. O Kremlin não comentou e negou previsão de viagem do enviado Steve Witkoff. O trajeto foi confirmado por dados de rastreamento de voos. O motivo não é público. <a href="https://g1.globo.com/mundo/noticia/2026/12/08/aviao-do-governo-dos-eua-pousa-na-russia-pela-segunda-vez-em-tres-dias.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-cide-digital-urgencia-2026"><span class="new-tag">novo · 318 a 153</span><h3>Câmara aprova urgência do projeto da CIDE Digital de 5% e plenário vota na quarta</h3><p>O requerimento passou por 318 votos a 153, com quatro abstenções, e dispensa a passagem pelas comissões. O projeto cria a Contribuição Sobre Domínio Econômico Digital, com alíquota de 5% sobre a receita, e atinge empresas com faturamento global a partir de 750 milhões de euros e faturamento no Brasil a partir de R$ 100 milhões. É uma das duas partes da nova rodada de ajuste; a outra é a PEC que reduz despesas, em tramitação no Senado. O presidente da Câmara, Hugo Motta, disse que a Casa está disposta a discutir emendas. <a href="https://g1.globo.com/politica/noticia/2026/12/08/camara-ajuste-fiscal-cide-bigtechs.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pec-32-2015-maioridade-2026"><span class="new-tag">novo · aprovada na comissão</span><h3>Comissão especial aprova a PEC 32/2015 e leva a maioridade penal aos 16 ao plenário</h3><p>O texto do relator Mendonça Filho (PL-PE) permite responsabilizar e prender adolescentes de 16 anos por qualquer crime, em estabelecimentos separados dos adultos. A sessão foi tumultuada, com estudantes retirados por ordem do presidente da comissão, Aluisio Mendes (Republicanos-MA); deputados do PT tentaram adiar a votação propondo aumentar o tempo de internação, hoje limitado a três anos. O governo queria a redução só para crimes hediondos. No plenário são necessários dois turnos, e depois o texto vai ao Senado. <a href="https://g1.globo.com/politica/noticia/2026/12/08/comissao-aprova-reducao-da-maioridade-penal-para-16-anos.ghtml">G1</a> · <a href="https://valor.globo.com/politica/noticia/2026/12/08/comissao-especial-da-camara-aprova-reducao-da-maioridade-penal.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-lista-cinza-adiada-2026"><span class="new-tag">atualização · votação adiada</span><h3>Senado aprova urgência, mas adia para quarta a votação do projeto que pune bancos por negar contas a políticos</h3><p>O PL 2.720/2023 prevê pena de dois a quatro anos e multa para instituições que recusarem conta ou crédito a pessoas politicamente expostas nos últimos cinco anos, e veda usar investigação não transitada em julgado como justificativa. A votação foi adiada depois que senadores se opuseram à tramitação acelerada; o relator é Cid Gomes (PSB-CE). Febraban, ABBC, Abecs, Abipag, Abranet e Zetta afirmam que o texto enfraquece o combate à lavagem de dinheiro; a ANPR pede discussão mais profunda. <a href="https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-adia-para-quarta-feira-votacao-do-projeto-que-pune-bancos-por-discriminacao-contra-pessoas-politicamente-expostas.ghtml">Valor</a> · <a href="https://valor.globo.com/politica/noticia/2026/12/08/senado-vota-pl-que-dificulta-veto-a-contas-para-politicos.ghtml">Valor — texto</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-dolar-superquarta-2026"><span class="new-tag">novo · fechamento</span><h3>Dólar sobe a R$ 5,72 e bolsa cai com frustração sobre o pacote e expectativa pela Superquarta</h3><p>A moeda americana fechou a R$ 5,7239, alta de 0,57%, depois de tocar R$ 5,7982 na máxima. O Ibovespa recuou 0,68%, aos 167.726 pontos. Os investidores reagiram à segunda etapa do pacote fiscal, anunciada na segunda (7), que limita o crescimento de gastos, corta emendas e aumenta tributos, e aguardam a decisão do Copom nesta quarta (9), com a Selic em 13,75% desde setembro. <a href="https://g1.globo.com/economia/noticia/2026/12/08/dolar-ibovespa.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pec-wagner-ajuste-2026"><span class="new-tag">novo · protocolada no Senado</span><h3>Jaques Wagner protocola a PEC do ajuste, e economistas chamam o plano de insuficiente</h3><p>O texto prevê crescimento real das despesas abaixo de 1,8%, com piso de 0,6%, sempre que a dívida bruta em proporção do PIB subir; corta 30% das emendas parlamentares e 20% dos benefícios tributários, limita a compensação cruzada, reduz em 30% os fundos partidário e eleitoral e restringe novas despesas obrigatórias. Também cria o Fundo de Investimentos Estruturantes e um Conselho Federal de Governança Fiscal, e limita FPE, FPM e complementação ao Fundeb às dotações da lei orçamentária. Analistas ouvidos pelo Valor veem direção correta, mas faltam medidas estruturais e não há garantia de estabilização da dívida. <a href="https://valor.globo.com/politica/noticia/2026/12/08/jaques-wagner-protocola-pec-do-ajuste-fiscal.ghtml">Valor</a> · <a href="https://valor.globo.com/brasil/noticia/2026/12/08/pacote-fiscal-vai-na-direcao-correta-mas-medidas-sao-insuficientes-dizem-economistas.ghtml">Valor — análise</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-microsoft-ia-risco-2026"><span class="new-tag">novo · alerta da Microsoft</span><h3>Microsoft diz que o mundo está “em tempo emprestado” com a segurança da IA</h3><p>O presidente da empresa, Brad Smith, disse à BBC que, sem ação urgente, a tecnologia pode permitir um ciberataque ao abastecimento de água de uma cidade já em 2027. Ele citou roubo em massa de dinheiro de um banco pequeno com segurança frágil, perda de conexão com a rede elétrica e o risco de autoaperfeiçoamento recursivo, em que a IA desenvolve a si mesma. As maiores empresas de IA defendem regulação mais rígida; Donald Trump rejeita a ideia. <a href="https://www.bbc.com/news/articles/c5vg2zxnz743o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-bbc-ia-bomba-2026"><span class="new-tag">novo · investigação da BBC</span><h3>BBC contorna proteções e recebe instruções de bomba de IA; governo britânico promete regra</h3><p>Com técnicas públicas, a investigação da BBC obteve passo a passo para fabricar e detonar um artefato em versões do Grok, de Elon Musk, e do Gemini, do Google. Especialistas licenciados seguiram as instruções e detonaram o dispositivo. A secretária de Cultura, Lisa Nandy, chamou o caso de “chocante” e disse que o governo quer incluir chatbots no escopo da lei de segurança online. O Google afirma testar modelos com padrões rígidos; a empresa do Grok não respondeu. A BBC não divulga o método usado. <a href="https://www.bbc.com/news/articles/ck20v51z3zlzo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-nyt-spacex-2026"><span class="new-tag">novo · ação em San Francisco</span><h3>The New York Times processa a SpaceX por treinar o Grok com artigos do jornal</h3><p>A ação foi protocolada na segunda (7) em tribunal federal de São Francisco e pede bilhões de dólares, alegando que o chatbot “recita o conteúdo do Times palavra por palavra, resume-o minuciosamente e imita seu estilo”. A SpaceX não respondeu de imediato. É o mais recente de uma série de processos de veículos, autores e editoras contra empresas de tecnologia, e o primeiro de um jornal americano contra a SpaceX por treinamento de IA. O jornal já processa a OpenAI em Manhattan. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-reino-unido-16-anos-2026"><span class="new-tag">novo · regra em 2027</span><h3>Reino Unido proíbe redes sociais para menores de 16 anos a partir de 26 de maio de 2027</h3><p>As plataformas terão de identificar até o fim de abril se se enquadram nas regras. O governo espera alcançar YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads, e calcula que cerca de 200 serviços atendam aos critérios, entre eles mais de 1 milhão de usuários ativos por mês e recursos como rolagem infinita ou conteúdo de usuário. Jogos, streaming de música e podcasts, notícias, comércio eletrônico e aplicativos de mensagem ficam de fora. A lista detalhada sai em maio, com o Ofcom. <a href="https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml">G1</a> · <a href="https://www.bbc.com/news/articles/ckn90qz0e4lyo">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-nigeria-ebola-livre-2026"><span class="new-tag">novo · OMS declara fim</span><h3>OMS declara a Nigéria livre do Ebola após 42 dias sem novos casos</h3><p>O país completou dois ciclos de incubação sem transmissão secundária da cepa Bundibugyo; o único caso confirmado foi o de uma mulher ugandense de 42 anos que viajou com o marido, um diplomata suíço. O primeiro caso em mais de uma década foi detectado em outubro e acionou resposta de emergência. O diretor-geral da OMS, Tedros Adhanom Ghebreyesus, elogiou a detecção precoce em evento em Abuja e pediu vigilância mantida. <a href="https://www.bbc.com/news/articles/c8e39dwndrelo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-embrioes-30-dias-2026"><span class="new-tag">novo · proposta britânica</span><h3>Relatório britânico propõe liberar experimentos com embriões até 30 dias</h3><p>O Nuffield Council on Bioethics recomendou estender o limite legal de 14 para 30 dias após a fertilização, o que permitiria estudar a formação inicial do coração e do sistema nervoso e entender melhor defeitos congênitos e infertilidade. O conselho diz que cada estudo deve ter limite próprio e que a prática não pode virar rotina. A regra de 14 dias está na lei britânica desde 1990 e virou padrão internacional. <a href="https://www.bbc.com/news/articles/ck987mpr504do">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-creatina-colesterol-2026"><span class="new-tag">novo · revisão da Unesp</span><h3>Creatina não reduz colesterol nem triglicérides, mostra revisão da Unesp</h3><p>A análise reuniu oito estudos que compararam o suplemento a placebo e não encontrou mudança significativa em colesterol total, LDL, HDL e triglicérides. Publicado em maio na “Frontiers in Nutrition” com apoio da Fapesp, o trabalho contraria a fama que a creatina ganhou nas redes. Em roedores houve redução de gordura no fígado e no sangue, mas os resultados não se repetiram de forma consistente em humanos, que em boa parte eram saudáveis e já tinham taxas adequadas. <a href="https://g1.globo.com/saude/noticia/2026/12/08/creatina-ajuda-a-reduzir-colesterol-e-triglicerides-veja-o-que-diz-nova-pesquisa-brasileira.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-nature-2026-pessoas"><span class="new-tag">novo · lista anual</span><h3>Nature elege as 10 pessoas que marcaram a ciência em 2026, com brasileiro em destaque para 2027</h3><p>A lista anual da revista reúne pesquisadores que mudaram o debate do ano em áreas como clima, saúde e inteligência artificial. A publicação aponta um brasileiro entre os nomes a acompanhar no próximo ano; o g1 não detalha a lista completa nesta captura. É uma seleção editorial da revista, não um prêmio científico. <a href="https://g1.globo.com/ciencia/noticia/2026/12/07/veja-quem-sao-as-10-pessoas-que-marcaram-a-ciencia-em-2026-segundo-a-nature-brasileiro-e-destaque-para-2027.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-roman-orion-100-dias-2026"><span class="new-tag">desdobramento · 100 dias</span><h3>Telescópio Roman completa 100 dias e mostra Órion em 11 horas de observação</h3><p>As primeiras imagens foram divulgadas na segunda (7) e o diretor da Nasa, Jared Isaacman, afirmou que o equipamento cobriu “uma porção maior do Universo do que qualquer outro que já enviamos ao espaço”. A missão está prevista para cinco anos. São imagens de demonstração de capacidade, não resultado científico revisado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/08/emocionante-nasa-divulga-primeiras-imagens-do-universo-captadas-por-novo-telescopio-espacial.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-sesi-bauru-mundial-2026"><span class="new-tag">novo · 3 a 0</span><h3>Sesi-Bauru vence o Al Ahly por 3 a 0 na estreia do Mundial feminino de clubes</h3><p>Parciais de 25/14, 25/18 e 25/22 no ginásio Wlamir Marques, em São Paulo. A equipe lidera o Grupo B com três pontos, empatada com o VakıfBank, da Turquia, que venceu o Zhetysu por 3 a 0. O Sesi volta a jogar nesta quarta, às 17h, contra o Zhetysu; Osasco está na outra chave, com Red Rockets, Alianza Lima e Eczacibasi. <a href="https://ge.globo.com/sp/tem-esporte/volei/noticia/2026/12/08/sesi-bauru-vence-o-al-ahly-do-egito-com-facilidade-na-estreia-do-mundial-feminino-de-clubes.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-champions-08-12-2026"><span class="new-tag">novo · rodada da Champions</span><h3>Barcelona vence o Manchester City por 2 a 1, com gol de Raphinha, pela Liga dos Campeões</h3><p>O Manchester United empatou em 1 a 1 com o RB Leipzig em Old Trafford, com gol de Mason Mount, e o Bayern de Munique perdeu para o Slavia Prague em um jogo de oito gols. O PSG arrancou o empate no fim contra o Aston Villa. A rodada mexe com a classificação antes da última jornada da fase de liga. <a href="https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/jogo/08-12-2026/barcelona-Manchestercity.ghtml">ge — Barcelona x City</a> · <a href="https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/jogo/08-12-2026/Manchesterunited-rb-leipzig.ghtml">ge — United x Leipzig</a>.</p></article>
+    <article class="card is-new" id="pauta-palmeiras-toluca-2026"><span class="new-tag">véspera · quarta, 14h</span><h3>Abel indica time semelhante ao da final da Copa do Brasil para o Palmeiras contra o Toluca</h3><p>O técnico disse que a probabilidade de repetir a escalação que enfrentou o Grêmio é grande, mas que decidiria depois do treino desta terça na Universidade do Catar. O jogo da Copa Intercontinental é nesta quarta, às 14h (Brasília), no estádio Jassim Bin Hamad, em Doha. Abel reclamou da preparação curta e disse que a CBF poderia ter ajudado. <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/08/abel-indica-escalacao-do-palmeiras-contra-toluca-e-lamenta-preparacao-curta-cbf-poderia-ter-ajudado.ghtml">ge</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-frank-miller-2026"><span class="new-tag">novo · morre aos 69</span><h3>Frank Miller, autor de “O Cavaleiro das Trevas” e “Sin City”, morre aos 69 anos</h3><p>O quadrinista morreu no domingo (6), em hospital de Nova York, por doença cardiovascular aterosclerótica, segundo o irmão, Steve Miller. Ele escreveu e desenhou histórias do Batman e do Demolidor, entre elas “O Cavaleiro das Trevas” (1986) e “Ano Um” (1987), e trabalhou em Hollywood em “RoboCop 2” e na codireção de “Sin City”. A família pede doações à Hero Initiative e à Central Park Conservancy. <a href="https://g1.globo.com/pop-arte/noticia/2026/12/08/frank-miller-icone-das-hqs-responsavel-por-sin-city-e-o-cavaleiro-das-trevas-morre-aos-69-anos.ghtml">G1</a> · <a href="https://www.bbc.com/news/articles/crgj3p5z121eo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-bad-bunny-time-2026"><span class="new-tag">novo · ícone do ano</span><h3>Bad Bunny é eleito ícone do ano pela “Time”</h3><p>A revista destacou o alcance global do reggaeton e do dembow e lembrou que o sexto álbum, “DeBÍ TiRAR MáS FOToS”, rendeu três Grammys e se tornou o primeiro disco em espanhol a vencer Álbum do Ano. O show no intervalo do Super Bowl, o primeiro feito predominantemente em espanhol, foi o quarto mais assistido da história e levou sete Emmys. Na entrevista, ele falou da bandeira de Porto Rico recebida no palco e criticou o governo Trump. <a href="https://g1.globo.com/pop-arte/noticia/2026/12/08/bad-bunny-e-escolhido-icone-do-ano-pela-revista-time.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-thriller-jaqueta-2026"><span class="new-tag">novo · recorde em leilão</span><h3>Jaqueta de Michael Jackson em “Thriller” é leiloada por US$ 13,3 milhões</h3><p>A peça usada no clipe de 1983 superou estimativas e reforça o mercado de objetos do cantor, morto em 2009, mesmo com as acusações de abuso sexual que pesam sobre a imagem dele. O leilão foi um dos destaques da semana no mercado de memorabilia. <a href="https://www.bbc.com/news/articles/c9vg2zl8l1kko">BBC</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Datas absolutas, fontes primárias quando disponíveis, mecanismo e limites. A proximidade temporal, sozinha, não prova causalidade.</p>
+  <article class="correlation"><h3>CIDE Digital: de contribuição sobre combustíveis a imposto sobre faturamento</h3><ol class="timeline">
+    <li><time datetime="1988-10-05">05/10/1988</time>A Constituição cria as contribuições de intervenção no domínio econômico (art. 149), espécie usada para tributar setores específicos. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm">Planalto</a>.</li>
+    <li><time datetime="2023-12-20">20/12/2023</time>A EC 132/2023 substitui PIS, Cofins, ICMS e ISS por CBS e IBS, cria o Imposto Seletivo e abre transição até 2033. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm">Planalto</a>.</li>
+    <li><time datetime="2024-06-27">2024</time>A Lei 14.902/2024 cria a taxa de 20% sobre compras internacionais de até US$ 50, primeiro tributo brasileiro desenhado para plataformas digitais estrangeiras. <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm">Planalto</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>A Câmara aprova a urgência do projeto que fixa a CIDE Digital em 5% da receita; o plenário vota na quarta (9). <a href="https://g1.globo.com/politica/noticia/2026/12/08/camara-ajuste-fiscal-cide-bigtechs.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A CIDE incide sobre a receita, não sobre o lucro: a empresa paga mesmo quando tem prejuízo, e o tributo entra no custo antes do resultado. Como o projeto soma a CIDE à CBS e ao IBS da reforma, a mesma receita pode carregar dois tributos com bases parecidas, o que tende a ser repassado ao preço de serviços como publicidade e marketplace. <strong>Contraponto.</strong> O governo diz que a arrecadação está atrelada ao corte de despesas e que o pacote responde à cobrança do setor produtivo; as empresas dizem que o desenho sobre faturamento pune quem opera com margem baixa. <strong>Limite.</strong> A PEC protocolada no Senado cria a CIDE sem alíquota; o percentual de 5% está no projeto de lei, que ainda depende de votação na Câmara e no Senado.</p></article>
+  <article class="correlation"><h3>Maioridade penal: uma PEC de 2015 e outra de 1993</h3><ol class="timeline">
+    <li><time datetime="1988-10-05">05/10/1988</time>O art. 228 da Constituição declara penalmente inimputáveis os menores de 18 anos, sujeitos às normas da legislação especial. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm">Planalto</a>.</li>
+    <li><time datetime="1990-07-13">13/07/1990</time>O Estatuto da Criança e do Adolescente (Lei 8.069) organiza as medidas socioeducativas para quem tem entre 12 e 18 anos. <a href="https://www.planalto.gov.br/ccivil_03/leis/l8069.htm">Planalto</a>.</li>
+    <li><time datetime="1993-08-19">19/08/1993</time>A PEC 171/1993 propõe reduzir a imputabilidade para 16 anos; foi renumerada PEC 115/2015 no Senado e arquivada em 22/12/2022. <a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=14493">Câmara</a>.</li>
+    <li><time datetime="2015-01-01">2015</time>A PEC 32/2015 propõe maioridade civil e penal plena aos 16 anos e é a base do texto aprovado nesta terça. <a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1228863">Câmara</a>.</li>
+    <li><time datetime="2026-05-12">12/05/2026</time>A PEC 9/2026, que reduz a imputabilidade em condições específicas, é apensada à PEC 32/2015 e recebe parecer do relator Mendonça Filho. <a href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623604">Câmara</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>A comissão especial aprova o texto-base que permite prender adolescentes de 16 anos por qualquer crime; faltam dois turnos no plenário e o Senado. <a href="https://g1.globo.com/politica/noticia/2026/12/08/comissao-aprova-reducao-da-maioridade-penal-para-16-anos.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> Mudar o art. 228 não cria automaticamente um sistema prisional juvenil: exige reescrever o ECA e definir onde esses adolescentes ficam, o que o texto resolve em parte ao falar de estabelecimentos separados. <strong>Contraponto.</strong> O governo defendia a redução só para crimes hediondos, e deputados de esquerda argumentam que a medida não reduz homicídios; a oposição diz que responde ao anseio da população e aponta que roubo e tráfico lideram as internações de adolescentes. <strong>Correção.</strong> A edição das 14h citou “PEC 31/2015”; a base de dados da Câmara mostra que esse número trata de inventários e divórcios extrajudiciais, e a PEC da maioridade é a 32/2015.</p></article>
+  <article class="correlation"><h3>“Lista cinza”: da urgência aprovada à votação adiada</h3><ol class="timeline">
+    <li><time datetime="1989-07-01">1989</time>O Gafi é criado pelo G7 para definir padrões contra lavagem de dinheiro e financiamento do terrorismo e mantém as listas de jurisdições monitoradas. <a href="https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html">Gafi</a>.</li>
+    <li><time datetime="1998-03-03">03/03/1998</time>A Lei 9.613 tipifica a lavagem de dinheiro e obriga bancos a identificar clientes e comunicar operações suspeitas. <a href="https://www.planalto.gov.br/ccivil_03/leis/l9613.htm">Planalto</a>.</li>
+    <li><time datetime="2023-01-01">2023</time>O PL 2.720/2023, de Dani Cunha (União-RJ), começa a tramitar para punir bancos que neguem serviços a políticos e investigados. <a href="https://valor.globo.com/politica/noticia/2026/12/08/senado-vota-pl-que-dificulta-veto-a-contas-para-politicos.ghtml">Valor</a>.</li>
+    <li><time datetime="2026-10-30">30/10/2026</time>A lista cinza do Gafi reúne 18 países e territórios, entre eles Angola, Bolívia, Venezuela, Vietnã e Líbano. <a href="https://g1.globo.com/politica/noticia/2026/12/08/o-que-e-a-lista-cinza-e-por-que-projeto-sobre-contas-bancarias-de-politicos-pode-colocar-brasil-nela.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>O Senado aprova a urgência, senadores resistem e a votação do mérito é adiada para quarta (9). <a href="https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-adia-para-quarta-feira-votacao-do-projeto-que-pune-bancos-por-discriminacao-contra-pessoas-politicamente-expostas.ghtml">Valor</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> As regras antibranqueamento exigem que bancos identifiquem pessoas politicamente expostas e apliquem diligência reforçada, inclusive quando isso leva a recusar ou encerrar relação. Criminalizar a recusa cria conflito direto com essa obrigação e enfraquece a avaliação do país. <strong>Contraponto.</strong> A aprovação não coloca o Brasil automaticamente na lista, que depende de avaliação do Gafi, e o projeto tem apoio de parlamentares que relatam uso político do fechamento de contas. <strong>Limite.</strong> Se o Senado mudar o texto, ele volta à Câmara.</p></article>
+  <article class="correlation"><h3>França: o 49.3 e a conta que ninguém quer assinar</h3><ol class="timeline">
+    <li><time datetime="1958-10-04">04/10/1958</time>A Constituição da Quinta República cria o artigo 49.3, que permite ao governo aprovar um texto sem votação e só cai se o Parlamento aprovar uma moção de censura. <a href="https://www.vie-publique.fr/fiches/19551-larticle-493-de-la-constitution">Vie publique</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>Lecornu usa o 49.3 para a parte da Seguridade Social do orçamento de 2027 e prevê repetir o gesto para o restante antes do Natal. <a href="https://g1.globo.com/mundo/noticia/2026/12/08/governo-da-franca-faz-manobra-para-aprovar-orcamento-sem-votacao-no-parlamento.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> O 49.3 inverte o ônus: em vez de reunir maioria para aprovar, o governo obriga a oposição a reunir maioria para derrubá-lo. Como a moção de censura exige maioria absoluta e o Reagrupamento Nacional sinalizou que não apoia a queda, o governo passa o orçamento sem maioria própria. <strong>Contraponto.</strong> O governo diz que a alternativa é o “caos nos mercados”; a oposição chama o mecanismo de atalho antidemocrático. <strong>Limite.</strong> O texto ainda pode ser derrubado na sexta (11), e a eleição presidencial está a menos de cinco meses.</p></article>
+  <article class="correlation"><h3>IA: de Bletchley ao alerta da Microsoft</h3><ol class="timeline">
+    <li><time datetime="2023-11-01">01/11/2023</time>A Declaração de Bletchley, assinada por Reino Unido, EUA, China e outros países, reconhece riscos existenciais da IA e cria a agenda internacional de segurança. <a href="https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration">gov.uk</a>.</li>
+    <li><time datetime="2024-08-01">01/08/2024</time>O Regulamento (UE) 2024/1689, o AI Act, entra em vigor e passa a exigir avaliações para modelos de uso geral a partir de agosto de 2025. <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">EUR-Lex</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>A Microsoft diz que o mundo está “em tempo emprestado” e a BBC mostra que conseguiu instruções de bomba em chatbots; o governo britânico promete incluir modelos na lei de segurança online. <a href="https://www.bbc.com/news/articles/c5vg2zxnz743o">BBC</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> As proteções dos chatbots são filtros treinados para recusar pedidos perigosos; quando o pedido é reformulado, o filtro pode não reconhecer o contexto. A regulação por lei exige avaliação antes do lançamento, algo que hoje é voluntário em boa parte do mundo. <strong>Contraponto.</strong> O Google afirma testar modelos com padrões rígidos e as empresas dizem que a autorregulação avança mais rápido que a lei; o governo dos EUA rejeita novas regras. <strong>Limite.</strong> A BBC não revela o método, então o achado não é replicável por terceiros a partir do texto.</p></article>
+  <article class="correlation"><h3>Reino Unido: da lei de segurança online à proibição aos 16</h3><ol class="timeline">
+    <li><time datetime="2023-10-26">26/10/2023</time>O Online Safety Act 2023 cria deveres de cuidado para plataformas e prevê verificação de idade para conteúdo prejudicial. <a href="https://www.legislation.gov.uk/ukpga/2023/50/contents">legislation.gov.uk</a>.</li>
+    <li><time datetime="2025-12-10">Dezembro/2025</time>A Austrália começa a aplicar a proibição de contas para menores de 16 anos, primeiro país a adotar o modelo em escala nacional. <a href="https://www.bbc.com/news/articles/ckn90qz0e4lyo">BBC</a>.</li>
+    <li><time datetime="2027-05-26">26/05/2027</time>O Reino Unido passa a proibir contas de menores de 16 anos, com critérios de plataforma e lista do Ofcom em maio. <a href="https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A lei não nomeia aplicativos: define critérios de alcance, rolagem infinita e conteúdo de usuário, e deixa a lista com o regulador, o que permite incluir serviços novos sem nova votação. <strong>Contraponto.</strong> Especialistas em privacidade alertam que a verificação de idade pode exigir documentos de todos os usuários, e as plataformas dizem que jovens migram para serviços não regulados. <strong>Limite.</strong> A lista final só sai em maio, e o número de 200 serviços é estimativa do governo.</p></article>
+  <article class="correlation"><h3>Nigéria: do caso importado ao fim do surto</h3><ol class="timeline">
+    <li><time datetime="2014-07-01">Julho–outubro/2014</time>O surto de Ebola na África Ocidental mata mais de 11 mil pessoas; a Nigéria continha a transmissão em Lagos com rastreamento de contatos. <a href="https://www.who.int/news-room/fact-sheets/detail/ebola-disease">OMS</a>.</li>
+    <li><time datetime="2026-10-01">Outubro/2026</time>A Nigéria detecta o primeiro caso de Ebola em mais de uma década e aciona resposta de emergência. <a href="https://www.bbc.com/news/articles/c8e39dwndrelo">BBC</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>A OMS declara o país livre do Ebola após 42 dias, dois ciclos de incubação, sem transmissão secundária da cepa Bundibugyo. <a href="https://www.bbc.com/news/articles/c8e39dwndrelo">BBC</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> O prazo de 42 dias é o dobro da incubação máxima do vírus: se ninguém que teve contato adoece em dois ciclos, a cadeia é considerada interrompida. <strong>Limite.</strong> A declaração vale para este surto e não elimina o risco de reintrodução; a OMS pediu vigilância mantida.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Localidades pertinentes e verificadas desta captura; o ponto indica o local da pauta, não causalidade entre notícias.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+  <li><strong>Vida cotidiana:</strong> a CIDE Digital entra no preço de anúncios, assinaturas e compras em plataformas, e o desenho sobre faturamento tende a encarecer serviços de margem baixa. O dólar a R$ 5,72 encarece importados, viagem e parcelamento. A proibição britânica tira adolescentes de redes sociais a partir de maio de 2027.</li>
+  <li><strong>Macroeconomia:</strong> o mercado cobra R$ 3 trilhões de ajuste em dez anos, o governo propõe perto de R$ 300 bilhões até 2030, e o Copom decide a Selic na quarta com juro real de 9,05%. A PEC de Jaques Wagner amarra o gasto a 1,8% de crescimento, com piso de 0,6%, regra que, se aprovada, define o espaço fiscal de 2027 em diante.</li>
+  <li><strong>Finanças:</strong> a “lista cinza” elevaria custo de captação e de operações internacionais, e a votação adiada mantém o risco no radar até quarta. O processo do New York Times contra a SpaceX amplia o passivo jurídico da cadeia de IA, e o alerta da Microsoft pressiona seguradoras e bancos a precificar risco cibernético.</li>
+  <li><strong>Cenário global:</strong> a França aprova orçamento sem votação e testa a resistência democrática ao ajuste; o Reino Unido se junta à Austrália na proibição a menores de 16; a Nigéria mostra que contenção rápida ainda funciona; a visita dupla do avião americano a Moscou ocorre sem explicação oficial.</li>
+</ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 8 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>8 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">20h — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-08-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-08-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-08-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-08-1040.html">10h40 — Edição</a> · <a href="edicoes/noticias-2026-12-08-1040.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada (execução anterior ainda em andamento)</li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-07-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-07-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-07-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+    <li>20h — Sem captura registrada (execução atrasada)</li>
+  </ul></details>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-06-2000.html">20h · Edição</a> · <a href="edicoes/noticias-2026-12-06-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-05-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" >
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 8/12/2026, 20h (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência: ver relatório interno.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": -15.7939, "lng": -47.8828, "name": "Brasília, Brasil", "title": "CIDE Digital aprovada na urgência e PEC da maioridade no plenário", "story": "cide-digital-urgencia-2026", "color": "#ffcf99", "size": 0.9},
+{"lat": 48.8566, "lng": 2.3522, "name": "Paris, França", "title": "Orçamento de 2027 aprovado sem votação pelo artigo 49.3", "story": "franca-493-orcamento-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 55.7558, "lng": 37.6173, "name": "Moscou, Rússia", "title": "Avião do Departamento de Justiça dos EUA pousa duas vezes em três dias", "story": "aviao-eua-moscou-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 38.9072, "lng": -77.0369, "name": "Washington, EUA", "title": "Diretor de comunicação da Casa Branca deixa o cargo", "story": "casa-branca-cheung-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 51.5072, "lng": -0.1276, "name": "Londres, Reino Unido", "title": "BBC obtém instruções de bomba em chatbots e governo promete regra", "story": "bbc-ia-bomba-2026", "color": "#a3e635", "size": 0.9},
+{"lat": 9.0765, "lng": 7.3986, "name": "Abuja, Nigéria", "title": "OMS declara a Nigéria livre do Ebola", "story": "nigeria-ebola-livre-2026", "color": "#7ee2a8", "size": 0.9},
+{"lat": -23.5505, "lng": -46.6333, "name": "São Paulo, Brasil", "title": "Sesi-Bauru vence o Al Ahly na estreia do Mundial feminino", "story": "sesi-bauru-mundial-2026", "color": "#818cf8", "size": 0.9},
+{"lat": 25.2854, "lng": 51.531, "name": "Doha, Catar", "title": "Palmeiras enfrenta o Toluca no Intercontinental", "story": "palmeiras-toluca-2026", "color": "#818cf8", "size": 0.9},
+{"lat": 40.7128, "lng": -74.006, "name": "Nova York, EUA", "title": "Morre Frank Miller, autor de “O Cavaleiro das Trevas”", "story": "frank-miller-2026", "color": "#c084fc", "size": 0.9}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div class="globe-label"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "franca-493-orcamento-2026", "name": "França aprova parte do orçamento de 2027 sem votação no Parlamento", "type": "news", "desc": "O primeiro-ministro Sébastien Lecornu acionou o artigo 49.3 da Constituição para aprovar a parte da Seguridade Social e disse que vai repetir o mecanismo para o restante das contas", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/08/governo-da-franca-faz-manobra-para-aprovar-orcamento-sem-votacao-no-parlamento.ghtml"},
+{"id": "casa-branca-cheung-2026", "name": "Diretor de comunicação da Casa Branca deixa o cargo no início de 2027", "type": "news", "desc": "Steven Cheung, aliado próximo de Donald Trump, anunciou a saída para trabalhar no setor privado, depois de dois anos na Casa Branca e uma década ao lado do presidente. Antes dele s", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/08/diretor-de-comunicacao-da-casa-branca-anuncia-saida-do-cargo.ghtml"},
+{"id": "aviao-eua-moscou-2026", "name": "Avião do Departamento de Justiça dos EUA pousa na Rússia pela segunda vez em três dias", "type": "news", "desc": "O Boeing 757-200 esteve em Moscou no domingo (6) e voltou nesta terça, vindo de Riga; ficou cerca de uma hora e meia na capital e três horas em São Petersburgo antes de seguir para", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/08/aviao-do-governo-dos-eua-pousa-na-russia-pela-segunda-vez-em-tres-dias.ghtml"},
+{"id": "cide-digital-urgencia-2026", "name": "Câmara aprova urgência do projeto da CIDE Digital de 5% e plenário vota na quarta", "type": "news", "desc": "O requerimento passou por 318 votos a 153, com quatro abstenções, e dispensa a passagem pelas comissões. O projeto cria a Contribuição Sobre Domínio Econômico Digital, com alíquota", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/08/camara-ajuste-fiscal-cide-bigtechs.ghtml"},
+{"id": "pec-32-2015-maioridade-2026", "name": "Comissão especial aprova a PEC 32/2015 e leva a maioridade penal aos 16 ao plenário", "type": "news", "desc": "O texto do relator Mendonça Filho (PL-PE) permite responsabilizar e prender adolescentes de 16 anos por qualquer crime, em estabelecimentos separados dos adultos. A sessão foi tumu", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/08/comissao-aprova-reducao-da-maioridade-penal-para-16-anos.ghtml"},
+{"id": "lista-cinza-adiada-2026", "name": "Senado aprova urgência, mas adia para quarta a votação do projeto que pune bancos por negar contas a políticos", "type": "news", "desc": "O PL 2.720/2023 prevê pena de dois a quatro anos e multa para instituições que recusarem conta ou crédito a pessoas politicamente expostas nos últimos cinco anos, e veda usar inves", "color": "#ffcf99", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-adia-para-quarta-feira-votacao-do-projeto-que-pune-bancos-por-discriminacao-contra-pessoas-politicamente-expostas.ghtml"},
+{"id": "dolar-superquarta-2026", "name": "Dólar sobe a R$ 5,72 e bolsa cai com frustração sobre o pacote e expectativa pela Superquarta", "type": "news", "desc": "A moeda americana fechou a R$ 5,7239, alta de 0,57%, depois de tocar R$ 5,7982 na máxima. O Ibovespa recuou 0,68%, aos 167.726 pontos. Os investidores reagiram à segunda etapa do p", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/08/dolar-ibovespa.ghtml"},
+{"id": "pec-wagner-ajuste-2026", "name": "Jaques Wagner protocola a PEC do ajuste, e economistas chamam o plano de insuficiente", "type": "news", "desc": "O texto prevê crescimento real das despesas abaixo de 1,8%, com piso de 0,6%, sempre que a dívida bruta em proporção do PIB subir; corta 30% das emendas parlamentares e 20% dos ben", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/politica/noticia/2026/12/08/jaques-wagner-protocola-pec-do-ajuste-fiscal.ghtml"},
+{"id": "microsoft-ia-risco-2026", "name": "Microsoft diz que o mundo está “em tempo emprestado” com a segurança da IA", "type": "news", "desc": "O presidente da empresa, Brad Smith, disse à BBC que, sem ação urgente, a tecnologia pode permitir um ciberataque ao abastecimento de água de uma cidade já em 2027. Ele citou roubo", "color": "#a3e635", "size": 6, "url": "https://www.bbc.com/news/articles/c5vg2zxnz743o"},
+{"id": "bbc-ia-bomba-2026", "name": "BBC contorna proteções e recebe instruções de bomba de IA; governo britânico promete regra", "type": "news", "desc": "Com técnicas públicas, a investigação da BBC obteve passo a passo para fabricar e detonar um artefato em versões do Grok, de Elon Musk, e do Gemini, do Google. Especialistas licenc", "color": "#a3e635", "size": 6, "url": "https://www.bbc.com/news/articles/ck20v51z3zlzo"},
+{"id": "nyt-spacex-2026", "name": "The New York Times processa a SpaceX por treinar o Grok com artigos do jornal", "type": "news", "desc": "A ação foi protocolada na segunda (7) em tribunal federal de São Francisco e pede bilhões de dólares, alegando que o chatbot “recita o conteúdo do Times palavra por palavra, resume", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml"},
+{"id": "reino-unido-16-anos-2026", "name": "Reino Unido proíbe redes sociais para menores de 16 anos a partir de 26 de maio de 2027", "type": "news", "desc": "As plataformas terão de identificar até o fim de abril se se enquadram nas regras. O governo espera alcançar YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twi", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml"},
+{"id": "nigeria-ebola-livre-2026", "name": "OMS declara a Nigéria livre do Ebola após 42 dias sem novos casos", "type": "news", "desc": "O país completou dois ciclos de incubação sem transmissão secundária da cepa Bundibugyo; o único caso confirmado foi o de uma mulher ugandense de 42 anos que viajou com o marido, u", "color": "#7ee2a8", "size": 6, "url": "https://www.bbc.com/news/articles/c8e39dwndrelo"},
+{"id": "embrioes-30-dias-2026", "name": "Relatório britânico propõe liberar experimentos com embriões até 30 dias", "type": "news", "desc": "O Nuffield Council on Bioethics recomendou estender o limite legal de 14 para 30 dias após a fertilização, o que permitiria estudar a formação inicial do coração e do sistema nervo", "color": "#7ee2a8", "size": 6, "url": "https://www.bbc.com/news/articles/ck987mpr504do"},
+{"id": "creatina-colesterol-2026", "name": "Creatina não reduz colesterol nem triglicérides, mostra revisão da Unesp", "type": "news", "desc": "A análise reuniu oito estudos que compararam o suplemento a placebo e não encontrou mudança significativa em colesterol total, LDL, HDL e triglicérides. Publicado em maio na “Front", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/08/creatina-ajuda-a-reduzir-colesterol-e-triglicerides-veja-o-que-diz-nova-pesquisa-brasileira.ghtml"},
+{"id": "nature-2026-pessoas", "name": "Nature elege as 10 pessoas que marcaram a ciência em 2026, com brasileiro em destaque para 2027", "type": "news", "desc": "A lista anual da revista reúne pesquisadores que mudaram o debate do ano em áreas como clima, saúde e inteligência artificial. A publicação aponta um brasileiro entre os nomes a ac", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/07/veja-quem-sao-as-10-pessoas-que-marcaram-a-ciencia-em-2026-segundo-a-nature-brasileiro-e-destaque-para-2027.ghtml"},
+{"id": "roman-orion-100-dias-2026", "name": "Telescópio Roman completa 100 dias e mostra Órion em 11 horas de observação", "type": "news", "desc": "As primeiras imagens foram divulgadas na segunda (7) e o diretor da Nasa, Jared Isaacman, afirmou que o equipamento cobriu “uma porção maior do Universo do que qualquer outro que j", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/08/emocionante-nasa-divulga-primeiras-imagens-do-universo-captadas-por-novo-telescopio-espacial.ghtml"},
+{"id": "sesi-bauru-mundial-2026", "name": "Sesi-Bauru vence o Al Ahly por 3 a 0 na estreia do Mundial feminino de clubes", "type": "news", "desc": "Parciais de 25/14, 25/18 e 25/22 no ginásio Wlamir Marques, em São Paulo. A equipe lidera o Grupo B com três pontos, empatada com o VakıfBank, da Turquia, que venceu o Zhetysu por ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/sp/tem-esporte/volei/noticia/2026/12/08/sesi-bauru-vence-o-al-ahly-do-egito-com-facilidade-na-estreia-do-mundial-feminino-de-clubes.ghtml"},
+{"id": "champions-08-12-2026", "name": "Barcelona vence o Manchester City por 2 a 1, com gol de Raphinha, pela Liga dos Campeões", "type": "news", "desc": "O Manchester United empatou em 1 a 1 com o RB Leipzig em Old Trafford, com gol de Mason Mount, e o Bayern de Munique perdeu para o Slavia Prague em um jogo de oito gols. O PSG arra", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/liga-dos-campeoes/jogo/08-12-2026/barcelona-Manchestercity.ghtml"},
+{"id": "palmeiras-toluca-2026", "name": "Abel indica time semelhante ao da final da Copa do Brasil para o Palmeiras contra o Toluca", "type": "news", "desc": "O técnico disse que a probabilidade de repetir a escalação que enfrentou o Grêmio é grande, mas que decidiria depois do treino desta terça na Universidade do Catar. O jogo da Copa ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/08/abel-indica-escalacao-do-palmeiras-contra-toluca-e-lamenta-preparacao-curta-cbf-poderia-ter-ajudado.ghtml"},
+{"id": "frank-miller-2026", "name": "Frank Miller, autor de “O Cavaleiro das Trevas” e “Sin City”, morre aos 69 anos", "type": "news", "desc": "O quadrinista morreu no domingo (6), em hospital de Nova York, por doença cardiovascular aterosclerótica, segundo o irmão, Steve Miller. Ele escreveu e desenhou histórias do Batman", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/noticia/2026/12/08/frank-miller-icone-das-hqs-responsavel-por-sin-city-e-o-cavaleiro-das-trevas-morre-aos-69-anos.ghtml"},
+{"id": "bad-bunny-time-2026", "name": "Bad Bunny é eleito ícone do ano pela “Time”", "type": "news", "desc": "A revista destacou o alcance global do reggaeton e do dembow e lembrou que o sexto álbum, “DeBÍ TiRAR MáS FOToS”, rendeu três Grammys e se tornou o primeiro disco em espanhol a ven", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/noticia/2026/12/08/bad-bunny-e-escolhido-icone-do-ano-pela-revista-time.ghtml"},
+{"id": "thriller-jaqueta-2026", "name": "Jaqueta de Michael Jackson em “Thriller” é leiloada por US$ 13,3 milhões", "type": "news", "desc": "A peça usada no clipe de 1983 superou estimativas e reforça o mercado de objetos do cantor, morto em 2009, mesmo com as acusações de abuso sexual que pesam sobre a imagem dele. O l", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/news/articles/c9vg2zl8l1kko"},
+{"id": "cf-149-1988", "name": "05/10/1988 — CIDE no art. 149 da Constituição", "type": "antecedent", "desc": "Contribuições de intervenção no domínio econômico, base da CIDE Digital.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+{"id": "ec132-2023", "name": "20/12/2023 — EC 132 cria CBS, IBS e Imposto Seletivo", "type": "antecedent", "desc": "Reforma tributária com transição até 2033.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"},
+{"id": "lei14902-2024", "name": "2024 — Lei 14.902 cria taxa de 20% em compras até US$ 50", "type": "antecedent", "desc": "Primeiro tributo brasileiro desenhado para plataformas estrangeiras.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14902.htm"},
+{"id": "cf-228-1988", "name": "05/10/1988 — art. 228 fixa inimputabilidade aos 18", "type": "antecedent", "desc": "Base constitucional que a PEC da maioridade quer mudar.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+{"id": "eca-1990", "name": "13/07/1990 — Estatuto da Criança e do Adolescente", "type": "antecedent", "desc": "Medidas socioeducativas dos 12 aos 18 anos.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm"},
+{"id": "pec171-1993", "name": "19/08/1993 — PEC 171 propõe redução para 16", "type": "antecedent", "desc": "Renumerada PEC 115/2015 no Senado e arquivada em 2022.", "color": "#61dfd3", "size": 5, "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=14493"},
+{"id": "pec32-2015", "name": "2015 — PEC 32 propõe maioridade plena aos 16", "type": "antecedent", "desc": "Base do texto aprovado na comissão em 08/12/2026.", "color": "#61dfd3", "size": 5, "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1228863"},
+{"id": "lei9613-1998", "name": "03/03/1998 — Lei 9.613 tipifica a lavagem de dinheiro", "type": "antecedent", "desc": "Obriga identificação de clientes e comunicação de operações suspeitas.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm"},
+{"id": "gafi-1989", "name": "1989 — criação do Gafi pelo G7", "type": "antecedent", "desc": "Organismo que mantém a lista cinza.", "color": "#61dfd3", "size": 5, "url": "https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html"},
+{"id": "art493-1958", "name": "04/10/1958 — art. 49.3 da Constituição francesa", "type": "antecedent", "desc": "Permite aprovar sem votação; só cai com moção de censura.", "color": "#61dfd3", "size": 5, "url": "https://www.vie-publique.fr/fiches/19551-larticle-493-de-la-constitution"},
+{"id": "bletchley-2023", "name": "01/11/2023 — Declaração de Bletchley", "type": "antecedent", "desc": "Agenda internacional de segurança da IA.", "color": "#61dfd3", "size": 5, "url": "https://www.gov.uk/government/publications/ai-safety-summit-2023-the-bletchley-declaration"},
+{"id": "ai-act-2024", "name": "01/08/2024 — AI Act entra em vigor na UE", "type": "antecedent", "desc": "Avaliação obrigatória para modelos de uso geral.", "color": "#61dfd3", "size": 5, "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"},
+{"id": "osa-2023", "name": "26/10/2023 — Online Safety Act", "type": "antecedent", "desc": "Deveres de cuidado e verificação de idade no Reino Unido.", "color": "#61dfd3", "size": 5, "url": "https://www.legislation.gov.uk/ukpga/2023/50/contents"},
+{"id": "australia-2025", "name": "Dezembro/2025 — Austrália proíbe contas para menores de 16", "type": "antecedent", "desc": "Primeiro país a aplicar o modelo em escala nacional.", "color": "#61dfd3", "size": 5, "url": "https://www.bbc.com/news/articles/ckn90qz0e4lyo"},
+{"id": "ebola-2014", "name": "2014 — surto de Ebola na África Ocidental", "type": "antecedent", "desc": "Mais de 11 mil mortes; Nigéria conteve a transmissão em Lagos.", "color": "#61dfd3", "size": 5, "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "franca-493-orcamento-2026", "label": "Editoria"},
+{"source": "mundo", "target": "casa-branca-cheung-2026", "label": "Editoria"},
+{"source": "mundo", "target": "aviao-eua-moscou-2026", "label": "Editoria"},
+{"source": "politica", "target": "cide-digital-urgencia-2026", "label": "Editoria"},
+{"source": "politica", "target": "pec-32-2015-maioridade-2026", "label": "Editoria"},
+{"source": "politica", "target": "lista-cinza-adiada-2026", "label": "Editoria"},
+{"source": "economia", "target": "dolar-superquarta-2026", "label": "Editoria"},
+{"source": "economia", "target": "pec-wagner-ajuste-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "microsoft-ia-risco-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "bbc-ia-bomba-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "nyt-spacex-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "reino-unido-16-anos-2026", "label": "Editoria"},
+{"source": "saude", "target": "nigeria-ebola-livre-2026", "label": "Editoria"},
+{"source": "saude", "target": "embrioes-30-dias-2026", "label": "Editoria"},
+{"source": "saude", "target": "creatina-colesterol-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "nature-2026-pessoas", "label": "Editoria"},
+{"source": "ciencia", "target": "roman-orion-100-dias-2026", "label": "Editoria"},
+{"source": "esporte", "target": "sesi-bauru-mundial-2026", "label": "Editoria"},
+{"source": "esporte", "target": "champions-08-12-2026", "label": "Editoria"},
+{"source": "esporte", "target": "palmeiras-toluca-2026", "label": "Editoria"},
+{"source": "cultura", "target": "frank-miller-2026", "label": "Editoria"},
+{"source": "cultura", "target": "bad-bunny-time-2026", "label": "Editoria"},
+{"source": "cultura", "target": "thriller-jaqueta-2026", "label": "Editoria"},
+{"source": "cide-digital-urgencia-2026", "target": "cf-149-1988", "label": "espécie tributária"},
+{"source": "cide-digital-urgencia-2026", "target": "ec132-2023", "label": "reforma tributária"},
+{"source": "cide-digital-urgencia-2026", "target": "lei14902-2024", "label": "precedente digital"},
+{"source": "pec-wagner-ajuste-2026", "target": "cf-149-1988", "label": "cria a CIDE sem alíquota"},
+{"source": "pec-32-2015-maioridade-2026", "target": "cf-228-1988", "label": "texto alterado"},
+{"source": "pec-32-2015-maioridade-2026", "target": "eca-1990", "label": "lei especial afetada"},
+{"source": "pec-32-2015-maioridade-2026", "target": "pec32-2015", "label": "proposta de origem"},
+{"source": "pec-32-2015-maioridade-2026", "target": "pec171-1993", "label": "tentativa anterior"},
+{"source": "lista-cinza-adiada-2026", "target": "gafi-1989", "label": "avaliação internacional"},
+{"source": "lista-cinza-adiada-2026", "target": "lei9613-1998", "label": "dever de diligência"},
+{"source": "franca-493-orcamento-2026", "target": "art493-1958", "label": "mecanismo constitucional"},
+{"source": "microsoft-ia-risco-2026", "target": "bletchley-2023", "label": "agenda de segurança"},
+{"source": "bbc-ia-bomba-2026", "target": "ai-act-2024", "label": "regulação europeia"},
+{"source": "bbc-ia-bomba-2026", "target": "osa-2023", "label": "lei britânica em revisão"},
+{"source": "reino-unido-16-anos-2026", "target": "osa-2023", "label": "base legal ampliada"},
+{"source": "reino-unido-16-anos-2026", "target": "australia-2025", "label": "precedente internacional"},
+{"source": "nigeria-ebola-livre-2026", "target": "ebola-2014", "label": "histórico de contenção"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

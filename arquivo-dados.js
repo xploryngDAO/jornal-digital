@@ -1,129 +1,290 @@
 window.pautasArquivadas = [
   {
-    "title": "Ocasio-Cortez anuncia candidatura ao Senado de Nova York em 2028",
-    "body": "A deputada democrata disputa a vaga do líder da minoria no Senado, Chuck Schumer, que anunciou aposentadoria no fim do mandato depois de mais de 40 anos no Congresso. Em vídeo publicado no X nesta terça (8), ela disse que a saída dele levou muitos nova-iorquinos a perguntar “o que vem agora”. A decisão descarta uma candidatura presidencial em 2028. BBC .",
+    "title": "França aprova parte do orçamento de 2027 sem votação no Parlamento",
+    "body": "O primeiro-ministro Sébastien Lecornu acionou o artigo 49.3 da Constituição para aprovar a parte da Seguridade Social e disse que vai repetir o mecanismo para o restante das contas antes do Natal. Socialistas e França Insubmissa anunciaram moções de censura, que podem ser debatidas na sexta (11); o Reagrupamento Nacional sinalizou que não deve derrubar o governo. Antes do anúncio, Lecornu incluiu a correção das aposentadorias pela inflação no texto. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Pentágono prepara retirada de tropas da Europa e corte de ajuda à Ucrânia em caso de paralisação",
-    "body": "O secretário de Defesa, Pete Hegseth, redigiu diretiva que suspende o apoio americano à Ucrânia e retira militares de países europeus se o governo dos EUA paralisar. O prazo para o acordo orçamentário termina à meia-noite de sexta (11). O texto é uma minuta de pressão sobre democratas e republicanos, não uma decisão em execução. BBC .",
+    "title": "Diretor de comunicação da Casa Branca deixa o cargo no início de 2027",
+    "body": "Steven Cheung, aliado próximo de Donald Trump, anunciou a saída para trabalhar no setor privado, depois de dois anos na Casa Branca e uma década ao lado do presidente. Antes dele saíram a ex-porta-voz Karoline Leavitt, no meio do ano, e a chefe de gabinete Susie Wiles. O anúncio foi feito nas redes sociais, com agradecimentos ao presidente e ao movimento MAGA. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Senado pauta projeto que pune bancos por negar contas a políticos e pode levar Brasil à “lista cinza”",
-    "body": "O PL 2.720/2023 prevê pena de dois a quatro anos de prisão e multa para quem negar serviços financeiros por causa da condição política ou da situação judicial do cliente. O presidente do Senado, Davi Alcolumbre, incluiu o texto na pauta desta terça; se aprovado sem mudanças, vai à sanção, e alterações o devolvem à Câmara. Especialistas ouvidos pelo g1 apontam risco de o país ser incluído na lista do Gafi, que na atualização de 30/10/2026 reunia 18 países e territórios. G1 · Valor .",
+    "title": "Avião do Departamento de Justiça dos EUA pousa na Rússia pela segunda vez em três dias",
+    "body": "O Boeing 757-200 esteve em Moscou no domingo (6) e voltou nesta terça, vindo de Riga; ficou cerca de uma hora e meia na capital e três horas em São Petersburgo antes de seguir para Luton, na Inglaterra. O Kremlin não comentou e negou previsão de viagem do enviado Steve Witkoff. O trajeto foi confirmado por dados de rastreamento de voos. O motivo não é público. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Câmara aprova urgência do projeto da CIDE Digital de 5% e plenário vota na quarta",
+    "body": "O requerimento passou por 318 votos a 153, com quatro abstenções, e dispensa a passagem pelas comissões. O projeto cria a Contribuição Sobre Domínio Econômico Digital, com alíquota de 5% sobre a receita, e atinge empresas com faturamento global a partir de 750 milhões de euros e faturamento no Brasil a partir de R$ 100 milhões. É uma das duas partes da nova rodada de ajuste; a outra é a PEC que reduz despesas, em tramitação no Senado. O presidente da Câmara, Hugo Motta, disse que a Casa está disposta a discutir emendas. G1 .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Comissão especial da Câmara pauta redução da maioridade penal para 16 anos",
-    "body": "A PEC 31/2015 prevê prisão a partir dos 16 anos para todos os crimes, em estabelecimentos separados dos adultos. Governistas defendem limite apenas para crimes hediondos. Se aprovada na comissão, a proposta ainda passa por dois turnos no plenário e pelo Senado. A página de acompanhamento do g1 estava marcada como “Encerrada” às 14h, sem placar divulgado: o resultado não foi confirmado nesta captura. G1 — acompanhamento .",
+    "title": "Comissão especial aprova a PEC 32/2015 e leva a maioridade penal aos 16 ao plenário",
+    "body": "O texto do relator Mendonça Filho (PL-PE) permite responsabilizar e prender adolescentes de 16 anos por qualquer crime, em estabelecimentos separados dos adultos. A sessão foi tumultuada, com estudantes retirados por ordem do presidente da comissão, Aluisio Mendes (Republicanos-MA); deputados do PT tentaram adiar a votação propondo aumentar o tempo de internação, hoje limitado a três anos. O governo queria a redução só para crimes hediondos. No plenário são necessários dois turnos, e depois o texto vai ao Senado. G1 · Valor .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Moraes deixa deputado eleito entrar na defesa de Bolsonaro, mas proíbe visitas",
-    "body": "O ministro autorizou o Major Vitor Hugo (PL-GO) a atuar na defesa técnica do ex-presidente, mas vetou visitas e falou em “evidente desvio de finalidade” no pedido. Bolsonaro já tem 31 advogados habilitados e autorizados a visitá-lo, segundo a decisão, que mandou comunicar o Núcleo de Custódia da PM. G1 .",
+    "title": "Senado aprova urgência, mas adia para quarta a votação do projeto que pune bancos por negar contas a políticos",
+    "body": "O PL 2.720/2023 prevê pena de dois a quatro anos e multa para instituições que recusarem conta ou crédito a pessoas politicamente expostas nos últimos cinco anos, e veda usar investigação não transitada em julgado como justificativa. A votação foi adiada depois que senadores se opuseram à tramitação acelerada; o relator é Cid Gomes (PSB-CE). Febraban, ABBC, Abecs, Abipag, Abranet e Zetta afirmam que o texto enfraquece o combate à lavagem de dinheiro; a ANPR pede discussão mais profunda. Valor · Valor — texto .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Pacote fiscal quer pagar merenda e transporte escolar com dinheiro do Fundeb",
-    "body": "Pela proposta, a União poderá usar parte dos recursos que aporta ao Fundeb para custear alimentação e transporte escolar, hoje pagos pelos programas PNAE e PNATE com orçamento próprio. O texto também eleva de 4% para 8% a fatia do fundo destinada a matrículas em tempo integral, o que, segundo Consed e Consec, exige cerca de R$ 13 bilhões por ano sem nova complementação federal. O Ministério do Planejamento projeta impacto de R$ 7,5 bilhões em 2027 e R$ 32,3 bilhões em quatro anos; nada está aprovado. G1 · Planalto — EC 108/2020 .",
+    "title": "Dólar sobe a R$ 5,72 e bolsa cai com frustração sobre o pacote e expectativa pela Superquarta",
+    "body": "A moeda americana fechou a R$ 5,7239, alta de 0,57%, depois de tocar R$ 5,7982 na máxima. O Ibovespa recuou 0,68%, aos 167.726 pontos. Os investidores reagiram à segunda etapa do pacote fiscal, anunciada na segunda (7), que limita o crescimento de gastos, corta emendas e aumenta tributos, e aguardam a decisão do Copom nesta quarta (9), com a Selic em 13,75% desde setembro. G1 .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "Mercado cobra ajuste de R$ 3 trilhões em dez anos, quase o triplo do plano do governo",
-    "body": "Cartas e boletins de bancos e gestoras da Faria Lima convergem em cortar R$ 3 trilhões até 2036, cerca de R$ 300 bilhões por ano. Entre as propostas estão desvincular BPC e aposentadorias do reajuste do salário mínimo (economia estimada em R$ 787 bilhões em dez anos) e limitar saúde e educação à inflação (R$ 800 bilhões). O pacote do governo prevê até R$ 78,4 bilhões em 2027 e perto de R$ 300 bilhões entre 2027 e 2030. O juro real está em 9,05%, o maior do mundo, e o Copom decide a Selic até quarta (9). G1 · Valor .",
+    "title": "Jaques Wagner protocola a PEC do ajuste, e economistas chamam o plano de insuficiente",
+    "body": "O texto prevê crescimento real das despesas abaixo de 1,8%, com piso de 0,6%, sempre que a dívida bruta em proporção do PIB subir; corta 30% das emendas parlamentares e 20% dos benefícios tributários, limita a compensação cruzada, reduz em 30% os fundos partidário e eleitoral e restringe novas despesas obrigatórias. Também cria o Fundo de Investimentos Estruturantes e um Conselho Federal de Governança Fiscal, e limita FPE, FPM e complementação ao Fundeb às dotações da lei orçamentária. Analistas ouvidos pelo Valor veem direção correta, mas faltam medidas estruturais e não há garantia de estabilização da dívida. Valor · Valor — análise .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "Dívida global bate recorde de US$ 372 trilhões no terceiro trimestre",
-    "body": "O Instituto de Finanças Internacionais (IIF) registrou alta de mais de US$ 6 trilhões no trimestre e de US$ 16 trilhões no ano até setembro, puxada por China e Estados Unidos. O estoque equivale a quase 311% do PIB mundial, contra 309% no fim de 2025. A disputa por recursos entre governos e empresas de inteligência artificial ocorre com custo de financiamento ainda elevado, segundo a Reuters. G1 .",
-    "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
-  },
-  {
-    "title": "EUA denunciam executivo por desviar servidores com chips da Nvidia para a China",
-    "body": "A denúncia tornada pública nesta terça (8) afirma que um executivo chinês, atuando pela Megaspeed, combinou com empresários o envio à China de servidores com chips de IA de alto desempenho da Nvidia. É a alegação mais direta do governo Trump contra a empresa de Cingapura, que foi liderada por Alice Huang, envolvida em relacionamento extraconjugal com o CEO Jensen Huang. Segundo o g1, é o primeiro processo judicial sobre desvio de chips da Nvidia desde o escândalo; a denúncia é acusação, não condenação. G1 · BBC .",
+    "title": "Microsoft diz que o mundo está “em tempo emprestado” com a segurança da IA",
+    "body": "O presidente da empresa, Brad Smith, disse à BBC que, sem ação urgente, a tecnologia pode permitir um ciberataque ao abastecimento de água de uma cidade já em 2027. Ele citou roubo em massa de dinheiro de um banco pequeno com segurança frágil, perda de conexão com a rede elétrica e o risco de autoaperfeiçoamento recursivo, em que a IA desenvolve a si mesma. As maiores empresas de IA defendem regulação mais rígida; Donald Trump rejeita a ideia. BBC .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "Justiça do Quênia declara inconstitucional acordo de saúde de US$ 2,5 bilhões com os EUA",
-    "body": "A Alta Corte concluiu que o governo violou exigências de participação pública e de proteção de dados ao assinar o acordo de cinco anos, há um ano. A juíza Patricia Nyaundi afirmou que “a conformidade constitucional não é opcional”. O Quênia foi o primeiro país a aderir à estratégia global de saúde “America First”, depois do desmonte da USAID: os EUA prometeram US$ 1,6 bilhão e o país se comprometeu a elevar o próprio gasto em US$ 850 milhões. BBC .",
+    "title": "BBC contorna proteções e recebe instruções de bomba de IA; governo britânico promete regra",
+    "body": "Com técnicas públicas, a investigação da BBC obteve passo a passo para fabricar e detonar um artefato em versões do Grok, de Elon Musk, e do Gemini, do Google. Especialistas licenciados seguiram as instruções e detonaram o dispositivo. A secretária de Cultura, Lisa Nandy, chamou o caso de “chocante” e disse que o governo quer incluir chatbots no escopo da lei de segurança online. O Google afirma testar modelos com padrões rígidos; a empresa do Grok não respondeu. A BBC não divulga o método usado. BBC .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "The New York Times processa a SpaceX por treinar o Grok com artigos do jornal",
+    "body": "A ação foi protocolada na segunda (7) em tribunal federal de São Francisco e pede bilhões de dólares, alegando que o chatbot “recita o conteúdo do Times palavra por palavra, resume-o minuciosamente e imita seu estilo”. A SpaceX não respondeu de imediato. É o mais recente de uma série de processos de veículos, autores e editoras contra empresas de tecnologia, e o primeiro de um jornal americano contra a SpaceX por treinamento de IA. O jornal já processa a OpenAI em Manhattan. G1 .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Reino Unido proíbe redes sociais para menores de 16 anos a partir de 26 de maio de 2027",
+    "body": "As plataformas terão de identificar até o fim de abril se se enquadram nas regras. O governo espera alcançar YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads, e calcula que cerca de 200 serviços atendam aos critérios, entre eles mais de 1 milhão de usuários ativos por mês e recursos como rolagem infinita ou conteúdo de usuário. Jogos, streaming de música e podcasts, notícias, comércio eletrônico e aplicativos de mensagem ficam de fora. A lista detalhada sai em maio, com o Ofcom. G1 · BBC .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "OMS declara a Nigéria livre do Ebola após 42 dias sem novos casos",
+    "body": "O país completou dois ciclos de incubação sem transmissão secundária da cepa Bundibugyo; o único caso confirmado foi o de uma mulher ugandense de 42 anos que viajou com o marido, um diplomata suíço. O primeiro caso em mais de uma década foi detectado em outubro e acionou resposta de emergência. O diretor-geral da OMS, Tedros Adhanom Ghebreyesus, elogiou a detecção precoce em evento em Abuja e pediu vigilância mantida. BBC .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
+  },
+  {
+    "title": "Relatório britânico propõe liberar experimentos com embriões até 30 dias",
+    "body": "O Nuffield Council on Bioethics recomendou estender o limite legal de 14 para 30 dias após a fertilização, o que permitiria estudar a formação inicial do coração e do sistema nervoso e entender melhor defeitos congênitos e infertilidade. O conselho diz que cada estudo deve ter limite próprio e que a prática não pode virar rotina. A regra de 14 dias está na lei britânica desde 1990 e virou padrão internacional. BBC .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Creatina não reduz colesterol nem triglicérides, mostra revisão da Unesp",
+    "body": "A análise reuniu oito estudos que compararam o suplemento a placebo e não encontrou mudança significativa em colesterol total, LDL, HDL e triglicérides. Publicado em maio na “Frontiers in Nutrition” com apoio da Fapesp, o trabalho contraria a fama que a creatina ganhou nas redes. Em roedores houve redução de gordura no fígado e no sangue, mas os resultados não se repetiram de forma consistente em humanos, que em boa parte eram saudáveis e já tinham taxas adequadas. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Nature elege as 10 pessoas que marcaram a ciência em 2026, com brasileiro em destaque para 2027",
+    "body": "A lista anual da revista reúne pesquisadores que mudaram o debate do ano em áreas como clima, saúde e inteligência artificial. A publicação aponta um brasileiro entre os nomes a acompanhar no próximo ano; o g1 não detalha a lista completa nesta captura. É uma seleção editorial da revista, não um prêmio científico. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Telescópio Roman completa 100 dias e mostra Órion em 11 horas de observação",
+    "body": "As primeiras imagens foram divulgadas na segunda (7) e o diretor da Nasa, Jared Isaacman, afirmou que o equipamento cobriu “uma porção maior do Universo do que qualquer outro que já enviamos ao espaço”. A missão está prevista para cinco anos. São imagens de demonstração de capacidade, não resultado científico revisado. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Sesi-Bauru vence o Al Ahly por 3 a 0 na estreia do Mundial feminino de clubes",
+    "body": "Parciais de 25/14, 25/18 e 25/22 no ginásio Wlamir Marques, em São Paulo. A equipe lidera o Grupo B com três pontos, empatada com o VakıfBank, da Turquia, que venceu o Zhetysu por 3 a 0. O Sesi volta a jogar nesta quarta, às 17h, contra o Zhetysu; Osasco está na outra chave, com Red Rockets, Alianza Lima e Eczacibasi. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Barcelona vence o Manchester City por 2 a 1, com gol de Raphinha, pela Liga dos Campeões",
+    "body": "O Manchester United empatou em 1 a 1 com o RB Leipzig em Old Trafford, com gol de Mason Mount, e o Bayern de Munique perdeu para o Slavia Prague em um jogo de oito gols. O PSG arrancou o empate no fim contra o Aston Villa. A rodada mexe com a classificação antes da última jornada da fase de liga. ge — Barcelona x City · ge — United x Leipzig .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Abel indica time semelhante ao da final da Copa do Brasil para o Palmeiras contra o Toluca",
+    "body": "O técnico disse que a probabilidade de repetir a escalação que enfrentou o Grêmio é grande, mas que decidiria depois do treino desta terça na Universidade do Catar. O jogo da Copa Intercontinental é nesta quarta, às 14h (Brasília), no estádio Jassim Bin Hamad, em Doha. Abel reclamou da preparação curta e disse que a CBF poderia ter ajudado. ge .",
+    "topic": "esporte",
+    "date": "capa vigente",
+    "url": "#esporte"
+  },
+  {
+    "title": "Frank Miller, autor de “O Cavaleiro das Trevas” e “Sin City”, morre aos 69 anos",
+    "body": "O quadrinista morreu no domingo (6), em hospital de Nova York, por doença cardiovascular aterosclerótica, segundo o irmão, Steve Miller. Ele escreveu e desenhou histórias do Batman e do Demolidor, entre elas “O Cavaleiro das Trevas” (1986) e “Ano Um” (1987), e trabalhou em Hollywood em “RoboCop 2” e na codireção de “Sin City”. A família pede doações à Hero Initiative e à Central Park Conservancy. G1 · BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Bad Bunny é eleito ícone do ano pela “Time”",
+    "body": "A revista destacou o alcance global do reggaeton e do dembow e lembrou que o sexto álbum, “DeBÍ TiRAR MáS FOToS”, rendeu três Grammys e se tornou o primeiro disco em espanhol a vencer Álbum do Ano. O show no intervalo do Super Bowl, o primeiro feito predominantemente em espanhol, foi o quarto mais assistido da história e levou sete Emmys. Na entrevista, ele falou da bandeira de Porto Rico recebida no palco e criticou o governo Trump. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Jaqueta de Michael Jackson em “Thriller” é leiloada por US$ 13,3 milhões",
+    "body": "A peça usada no clipe de 1983 superou estimativas e reforça o mercado de objetos do cantor, morto em 2009, mesmo com as acusações de abuso sexual que pesam sobre a imagem dele. O leilão foi um dos destaques da semana no mercado de memorabilia. BBC .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Ocasio-Cortez anuncia candidatura ao Senado de Nova York em 2028",
+    "body": "A deputada democrata disputa a vaga do líder da minoria no Senado, Chuck Schumer, que anunciou aposentadoria no fim do mandato depois de mais de 40 anos no Congresso. Em vídeo publicado no X nesta terça (8), ela disse que a saída dele levou muitos nova-iorquinos a perguntar “o que vem agora”. A decisão descarta uma candidatura presidencial em 2028. BBC .",
+    "topic": "mundo",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#mundo"
+  },
+  {
+    "title": "Pentágono prepara retirada de tropas da Europa e corte de ajuda à Ucrânia em caso de paralisação",
+    "body": "O secretário de Defesa, Pete Hegseth, redigiu diretiva que suspende o apoio americano à Ucrânia e retira militares de países europeus se o governo dos EUA paralisar. O prazo para o acordo orçamentário termina à meia-noite de sexta (11). O texto é uma minuta de pressão sobre democratas e republicanos, não uma decisão em execução. BBC .",
+    "topic": "mundo",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#mundo"
+  },
+  {
+    "title": "Senado pauta projeto que pune bancos por negar contas a políticos e pode levar Brasil à “lista cinza”",
+    "body": "O PL 2.720/2023 prevê pena de dois a quatro anos de prisão e multa para quem negar serviços financeiros por causa da condição política ou da situação judicial do cliente. O presidente do Senado, Davi Alcolumbre, incluiu o texto na pauta desta terça; se aprovado sem mudanças, vai à sanção, e alterações o devolvem à Câmara. Especialistas ouvidos pelo g1 apontam risco de o país ser incluído na lista do Gafi, que na atualização de 30/10/2026 reunia 18 países e territórios. G1 · Valor .",
+    "topic": "politica",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#politica"
+  },
+  {
+    "title": "Comissão especial da Câmara pauta redução da maioridade penal para 16 anos",
+    "body": "A PEC 31/2015 prevê prisão a partir dos 16 anos para todos os crimes, em estabelecimentos separados dos adultos. Governistas defendem limite apenas para crimes hediondos. Se aprovada na comissão, a proposta ainda passa por dois turnos no plenário e pelo Senado. A página de acompanhamento do g1 estava marcada como “Encerrada” às 14h, sem placar divulgado: o resultado não foi confirmado nesta captura. G1 — acompanhamento .",
+    "topic": "politica",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#politica"
+  },
+  {
+    "title": "Moraes deixa deputado eleito entrar na defesa de Bolsonaro, mas proíbe visitas",
+    "body": "O ministro autorizou o Major Vitor Hugo (PL-GO) a atuar na defesa técnica do ex-presidente, mas vetou visitas e falou em “evidente desvio de finalidade” no pedido. Bolsonaro já tem 31 advogados habilitados e autorizados a visitá-lo, segundo a decisão, que mandou comunicar o Núcleo de Custódia da PM. G1 .",
+    "topic": "politica",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#politica"
+  },
+  {
+    "title": "Pacote fiscal quer pagar merenda e transporte escolar com dinheiro do Fundeb",
+    "body": "Pela proposta, a União poderá usar parte dos recursos que aporta ao Fundeb para custear alimentação e transporte escolar, hoje pagos pelos programas PNAE e PNATE com orçamento próprio. O texto também eleva de 4% para 8% a fatia do fundo destinada a matrículas em tempo integral, o que, segundo Consed e Consec, exige cerca de R$ 13 bilhões por ano sem nova complementação federal. O Ministério do Planejamento projeta impacto de R$ 7,5 bilhões em 2027 e R$ 32,3 bilhões em quatro anos; nada está aprovado. G1 · Planalto — EC 108/2020 .",
+    "topic": "economia",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#economia"
+  },
+  {
+    "title": "Mercado cobra ajuste de R$ 3 trilhões em dez anos, quase o triplo do plano do governo",
+    "body": "Cartas e boletins de bancos e gestoras da Faria Lima convergem em cortar R$ 3 trilhões até 2036, cerca de R$ 300 bilhões por ano. Entre as propostas estão desvincular BPC e aposentadorias do reajuste do salário mínimo (economia estimada em R$ 787 bilhões em dez anos) e limitar saúde e educação à inflação (R$ 800 bilhões). O pacote do governo prevê até R$ 78,4 bilhões em 2027 e perto de R$ 300 bilhões entre 2027 e 2030. O juro real está em 9,05%, o maior do mundo, e o Copom decide a Selic até quarta (9). G1 · Valor .",
+    "topic": "economia",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#economia"
+  },
+  {
+    "title": "Dívida global bate recorde de US$ 372 trilhões no terceiro trimestre",
+    "body": "O Instituto de Finanças Internacionais (IIF) registrou alta de mais de US$ 6 trilhões no trimestre e de US$ 16 trilhões no ano até setembro, puxada por China e Estados Unidos. O estoque equivale a quase 311% do PIB mundial, contra 309% no fim de 2025. A disputa por recursos entre governos e empresas de inteligência artificial ocorre com custo de financiamento ainda elevado, segundo a Reuters. G1 .",
+    "topic": "economia",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#economia"
+  },
+  {
+    "title": "EUA denunciam executivo por desviar servidores com chips da Nvidia para a China",
+    "body": "A denúncia tornada pública nesta terça (8) afirma que um executivo chinês, atuando pela Megaspeed, combinou com empresários o envio à China de servidores com chips de IA de alto desempenho da Nvidia. É a alegação mais direta do governo Trump contra a empresa de Cingapura, que foi liderada por Alice Huang, envolvida em relacionamento extraconjugal com o CEO Jensen Huang. Segundo o g1, é o primeiro processo judicial sobre desvio de chips da Nvidia desde o escândalo; a denúncia é acusação, não condenação. G1 · BBC .",
+    "topic": "tecnologia",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#tecnologia"
+  },
+  {
+    "title": "Justiça do Quênia declara inconstitucional acordo de saúde de US$ 2,5 bilhões com os EUA",
+    "body": "A Alta Corte concluiu que o governo violou exigências de participação pública e de proteção de dados ao assinar o acordo de cinco anos, há um ano. A juíza Patricia Nyaundi afirmou que “a conformidade constitucional não é opcional”. O Quênia foi o primeiro país a aderir à estratégia global de saúde “America First”, depois do desmonte da USAID: os EUA prometeram US$ 1,6 bilhão e o país se comprometeu a elevar o próprio gasto em US$ 850 milhões. BBC .",
+    "topic": "saude",
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#saude"
   },
   {
     "title": "Fumar maconha passa a ser classificado como provavelmente cancerígeno pela agência da OMS",
     "body": "A Agência Internacional de Pesquisa sobre o Câncer (IARC) colocou o fumo de cannabis no grupo 2A, o segundo mais alto da escala, mesma categoria da carne vermelha. É a primeira posição oficial da agência, publicada na “Lancet Oncology” em 4/12. Fumada com tabaco, a classificação sobe ao grupo 1. No Brasil, a parcela de pessoas de 14 anos ou mais que já experimentaram passou de 6,2% em 2012 para cerca de 15% em 2023, segundo o Lenad III. G1 .",
     "topic": "saude",
-    "date": "capa vigente",
-    "url": "#saude"
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#saude"
   },
   {
     "title": "Nasa apresenta imagens do telescópio Roman e diz que ele cobre mais céu que qualquer antecessor",
     "body": "A nebulosa de Órion foi registrada em 11 horas de observação. O diretor da Nasa, Jared Isaacman, afirmou que o equipamento captou “uma porção maior do Universo do que qualquer outro que já enviamos ao espaço”. O telescópio chegou ao primeiro ponto de observação 100 dias após o início da missão, prevista para cinco anos. São imagens de demonstração de capacidade, não resultado científico revisado. G1 · NASA .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#ciencia"
   },
   {
     "title": "Terceiro maior buraco na camada de ozônio já registrado se fecha de forma abrupta",
     "body": "O buraco chegou a ocupar 27,44 milhões de km² sobre a Antártica, quase duas vezes o tamanho do continente, e fechou antes do esperado, segundo o observatório europeu Copernicus. Cientistas afirmam que a camada segue em recuperação, mas o fechamento precoce não deve ser lido como sinal de recuperação acelerada. G1 .",
     "topic": "ciencia",
-    "date": "capa vigente",
-    "url": "#ciencia"
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#ciencia"
   },
   {
     "title": "Fury e Joshua lutam nesta sexta em Cardiff pelo cinturão vago da WBA",
     "body": "Os dois ex-campeões mundiais dos pesos-pesados se enfrentam no Principality Stadium, mais de uma década depois do início da rivalidade. A previsão é de entrada no ringue não antes de 1h GMT de sábado (22h de sexta em Brasília), para atender à televisão americana. Fury, 38, diz que precisa de um round para saber o que fazer; Joshua, 37, foi derrubado duas vezes na primeira rodada contra Kristian Prenga em julho antes de vencer. BBC Sport .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#esporte"
   },
   {
     "title": "Palmeiras enfrenta o Toluca nesta quarta pelo Intercontinental, no Catar",
     "body": "O jogo é às 14h (Brasília), no estádio Jassim Bin Hamad, em Doha. O Toluca soma seis títulos desde a chegada do técnico Antonio “Turco” Mohamed, em dezembro de 2024, e tem vocação ofensiva. O Palmeiras busca o quarto título de 2026, depois de Paulistão, Libertadores e Copa do Brasil. ge · ge — tabela .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#esporte"
   },
   {
     "title": "Arsenal renova com Declan Rice até 2031",
     "body": "O volante inglês de 27 anos assinou novo vínculo até junho de 2031, com opção de mais uma temporada, segundo a imprensa europeia; o contrato anterior ia até 2028. Ele é um dos principais jogadores do time de Mikel Arteta. ge · BBC Sport .",
     "topic": "esporte",
-    "date": "capa vigente",
-    "url": "#esporte"
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#esporte"
   },
   {
     "title": "Banksy homenageia Michael Caine com grafite perto de Whitehall",
     "body": "A obra usa duas câmeras de segurança como olhos e algumas linhas de spray para boca e nariz do ator, morto em 1º/12 aos 93 anos. A imagem foi publicada no Instagram de Banksy com a legenda “R.I.P. Michael Caine”. O grafite apareceu no muro da Gwydyr House, sede do escritório do governo britânico para o País de Gales, e já divide opiniões entre quem passou pelo local. BBC .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#cultura"
   },
   {
     "title": "Equipe de Carlinhos Brown pede anulação da marca “Mano Brown” e cantor diz que não sabia",
     "body": "O pedido foi protocolado no INPI contra o registro concedido à empresa do rapper dos Racionais MCs. Após a repercussão, Carlinhos Brown afirmou que não tinha conhecimento da disputa: “Alguém errou, e errou feio. Esse equívoco não partiu de mim, nem de Mano Brown”, disse, prometendo medidas depois de apurar os fatos. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "08/12/2026 às 14:00",
+    "url": "edicoes/2026-12-08-1400.html#cultura"
   },
   {
     "title": "AfD elege primeiro premiê estadual da extrema direita alemã desde 1945",

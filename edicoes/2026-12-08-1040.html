@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 8/12/2026, 10h40: governo detalha CIDE-Digital de 5% sobre big techs; pacote fiscal projeta R$ 100,4 bi em 2027, AfD assume governo estadual na Alemanha e Reino Unido confirma banimento de redes para menores de 16.">
+<title>Jornal Digital — Edição de 8 de dezembro de 2026, 10h40</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+#leitura{width:min(42rem,90vw);border:1px solid var(--lm-border-strong);border-radius:var(--radius-xl);padding:1.5rem;background:var(--lm-surface);color:var(--lm-ink)}
+.globe-label{background:var(--lm-ink);color:var(--lm-canvas);padding:6px 10px;border-radius:var(--radius-xs);font-size:12px}
+:root{--bg:var(--lm-canvas);--panel:var(--lm-surface);--line:var(--lm-border);--txt:var(--lm-ink);--mut:var(--lm-muted);--acc:var(--lm-accent);--night:var(--lm-ink);--paper:var(--lm-canvas);--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--lm-accent);outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:var(--lm-surface);color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:var(--lm-canvas);font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:var(--lm-accent)}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid var(--lm-warning)}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--lm-warning-soft);color:var(--lm-warning-ink);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:var(--lm-accent-soft);color:var(--lm-on-accent-soft);font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:var(--lm-canvas);font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--lm-surface);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<link rel="stylesheet" href="./assets/lavanda.css">
+<link rel="stylesheet" href="./assets/tokens.css">
+<link rel="stylesheet" href="./assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 8/12/2026, 10h40 (Brasília) · captura entre 10h35 e 10h58 · edição das 14h de 7/12 arquivada</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 10h40 de 8/12 — captura entre 10h35 e 10h58</p>
+    <h1 id="manchete">Governo detalha pacote fiscal: 5% sobre big techs e R$ 100,4 bilhões previstos para 2027</h1>
+    <p>O projeto da CIDE-Digital fixa <strong>5% sobre a receita</strong> de empresas com faturamento global de ao menos € 750 milhões e receita no Brasil de ao menos R$ 100 milhões, com estimativa de arrecadar R$ 7 bilhões em 2027. O pacote completo projeta <strong>R$ 100,4 bilhões de impacto em 2027</strong> e R$ 161,2 bilhões com as medidas aprovadas em novembro. Nada está aprovado. Nesta edição, a AfD elege o primeiro premiê estadual da extrema direita alemã desde 1945, a Anvisa anula autorizações de uma farmácia ligada ao irmão de um de seus diretores e o Reino Unido confirma o banimento de redes sociais para menores de 16 anos.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#economia" data-open-story="pacote-fiscal-1004-bi-2026">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-07-1400.html">Edição das 14h de 7/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="afd-premier-saxonia-2026">AfD assume governo estadual na Alemanha pela primeira vez desde 1945</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="cide-digital-big-techs-2026">Governo propõe CIDE-Digital de 5% sobre big techs</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="pacote-fiscal-1004-bi-2026">Pacote fiscal projeta R$ 100,4 bilhões em 2027</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="nyt-processa-spacex-2026">New York Times processa a SpaceX por treinar o Grok</a></li>
+      <li><span>Saúde</span><a href="#saude" data-open-story="cafeina-criancas-estudo-2026">Estudo liga cafeína em crianças a sono pior</a></li>
+      <li><span>Ciência</span><a href="#ciencia" data-open-story="roman-primeiras-imagens-2026">Nasa divulga primeiras imagens do telescópio Roman</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="palmeiras-intercontinental-2026">Palmeiras estreia contra o Toluca no Intercontinental</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="bad-bunny-time-2026">Bad Bunny é eleito ícone do ano pela Time</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-afd-premier-saxonia-2026"><span class="new-tag">novo · posse confirmada</span><h3>AfD elege primeiro premiê estadual da extrema direita alemã desde 1945</h3><p>Ulrich Siegmund, 36 anos, recebeu 44 votos no parlamento da Saxônia-Anhalt, cinco deles de fora do partido, e foi empossado em Magdeburg. Mais de mil pessoas protestaram e deputados viraram as costas. O chanceler Friedrich Merz disse que “nossa democracia é forte e não acabou”. <a href="https://www.bbc.com/news/articles/cj5y177legd0o">BBC</a> · <a href="https://valor.globo.com/mundo/noticia/2026/12/08/extrema-direita-volta-ao-poder-em-estado-na-alemanha-pela-1-vez-desde-a-segunda-guerra.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-nyc-subway-murder-charges-2026"><span class="new-tag">novo · acusações elevadas</span><h3>Acusações contra adolescentes no caso do chef morto no metrô de NY viram homicídio</h3><p>Liang Jie Cai, 42 anos, morreu após ser espancado por três adolescentes de 12, 15 e 17 anos. O mais jovem responde por pena máxima de 18 meses por causa da idade; o caso gerou revolta e incidente diplomático. <a href="https://www.bbc.com/news/articles/cm36grdj5wd5o">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-cide-digital-big-techs-2026"><span class="new-tag">novo · projeto apresentado</span><h3>Governo propõe CIDE-Digital de 5% sobre a receita de big techs</h3><p>Pagariam empresas com receita global de ao menos € 750 milhões e receita no Brasil de ao menos R$ 100 milhões, com exceções para serviços financeiros, publicidade sem compra de anúncios e empresas jornalísticas. A estimativa é arrecadar R$ 7 bilhões em 2027; líderes da Câmara discutem o texto nesta terça. <a href="https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml">G1</a> · <a href="https://valor.globo.com/politica/noticia/2026/12/07/governo-lula-aposta-em-tramitao-clere-do-novo-pacote-de-ajuste-fiscal-no-congresso.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-anvisa-anula-autorizacoes-2026"><span class="new-tag">novo · decisão administrativa</span><h3>Anvisa anula autorizações de farmácia de canetas emagrecedoras ligada a diretor</h3><p>A agência anulou a Autorização de Funcionamento e a Autorização Especial da Oura Pharma, de Brasília, depois que a Vigilância Sanitária do DF confirmou a declaração apresentada mas informou a inexistência de licenciamento do estabelecimento. A empresa pertence a um sócio do irmão do diretor Daniel Pereira, que nega irregularidades e segue investigado pela PF. <a href="https://g1.globo.com/politica/noticia/2026/12/08/anvisa-anula-autorizacoes-de-farmacia-de-canetas-emagrecedoras-cujo-dono-e-socio-do-irmao-de-diretor-da-agencia.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-pacote-fiscal-1004-bi-2026"><span class="new-tag">novo · números do pacote</span><h3>Pacote fiscal projeta R$ 100,4 bilhões em 2027 e corte de 30% em emendas</h3><p>O texto combina limites ao crescimento de gastos, corte de 30% das emendas parlamentares e aumento de tributos sobre bancos, grandes plataformas e parte do agronegócio. Com as medidas aprovadas em novembro, o impacto chega a R$ 161,2 bilhões em 2027 e a R$ 645,9 bilhões até 2030, segundo o governo. O Valor relata teto de 1,8% para despesas; nada está aprovado. <a href="https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml">G1</a> · <a href="https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml">G1 — quem paga</a> · <a href="https://valor.globo.com/brasil/noticia/2026/12/08/governo-propoe-teto-de-18-para-despesas-e-mira-r-1004-bi-em-ajuste-fiscal-para-2027.ghtml">Valor — teto de 1,8%</a>.</p></article>
+    <article class="card is-new" id="pauta-panda-bonds-brasil-2026"><span class="new-tag">novo · primeira emissão</span><h3>Brasil anuncia primeira emissão de títulos da dívida pública na China</h3><p>Os “panda bonds” podem chegar a US$ 750 milhões, segundo o Valor, ou R$ 4,27 bilhões na conta do G1. A operação busca diversificar financiadores e ampliar o acesso a investidores asiáticos; depende das condições de mercado. <a href="https://valor.globo.com/financas/noticia/2026/12/08/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines-de-ate-us-750-milhoes.ghtml">Valor</a> · <a href="https://g1.globo.com/economia/noticia/2026/12/08/panda-bonds-brasil-anuncia-primeira-emissao-de-titulos-da-divida-publica-na-china-entenda.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-nyt-processa-spacex-2026"><span class="new-tag">novo · ação judicial</span><h3>New York Times processa a SpaceX por treinar o Grok com seus artigos</h3><p>A ação foi protocolada em tribunal federal de São Francisco e pede indenização bilionária. O jornal alega que o chatbot “recita” seu conteúdo e desvia tráfego; a SpaceX não respondeu de imediato. É uma alegação inicial, não uma decisão judicial. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-reino-unido-ban-menores-16-2026"><span class="new-tag">novo · data confirmada</span><h3>Reino Unido bane redes sociais para menores de 16 anos a partir de 26 de maio</h3><p>Cerca de 200 serviços devem entrar no escopo, entre eles YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads. Jogos, música, podcasts, notícias e comércio eletrônico ficam de fora, e WhatsApp e Signal não são atingidos; as empresas terão de se autoavaliar até o fim de abril. <a href="https://www.bbc.com/news/articles/c6ly59eq830po">BBC</a> · <a href="https://www.bbc.com/news/articles/ckn90qz0e4lyo">BBC — perguntas e respostas</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-cafeina-criancas-estudo-2026"><span class="new-tag">novo · estudo observacional</span><h3>Estudo associa cafeína em crianças a sono pior e menor área do córtex</h3><p>A análise do King&#x27;s College London usou dados de 9.632 crianças de 9 a 11 anos nos EUA e foi publicada na “Biological Psychiatry: Cognitive Neuroscience and Neuroimaging”. Uma das hipóteses é que o efeito passe pelo sono; o desenho observacional não prova causa nem define quantidade segura. <a href="https://g1.globo.com/saude/noticia/2026/12/08/cafe-e-refrigerantes-saiba-se-existe-quantidade-segura-de-cafeina-para-criancas-veja-o-que-revela-novo-estudo.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-roman-primeiras-imagens-2026"><span class="new-tag">novo · imagens divulgadas</span><h3>Nasa divulga as primeiras imagens do telescópio Roman</h3><p>Uma única imagem do centro da Via Láctea reúne cerca de 300 milhões de estrelas e mais de 10 bilhões de pixels. O observatório fica a 1,5 milhão de km da Terra e tem campo de visão ao menos 100 vezes maior que o do Hubble; são imagens de demonstração, não resultado científico revisado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/07/nasa-imagens-telescopio-roman-veja-fotos.ghtml">G1</a> · <a href="https://www.bbc.com/news/articles/cq782zn2p104o">BBC</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-palmeiras-intercontinental-2026"><span class="new-tag">novo · estreia nesta quarta</span><h3>Palmeiras chega a Doha e estreia contra o Toluca no Intercontinental</h3><p>O jogo é nesta quarta, às 14h (Brasília). O clube busca o quarto título de 2026, depois de Paulistão, Libertadores e Copa do Brasil; Jhon Arias participou diretamente dos gols das três finais. A presidente Leila Pereira falou em “alguns milhões de reais” gastos com avião fretado. <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/08/arias-e-protagonista-em-todas-as-finais-pelo-palmeiras-por-que-nao-sonhar-em-conquistar-o-mundo.ghtml">ge</a> · <a href="https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/">ge — Copa Intercontinental</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-bad-bunny-time-2026"><span class="new-tag">novo · escolha editorial</span><h3>Bad Bunny é eleito “ícone do ano” pela revista Time</h3><p>O sexto álbum, “DeBÍ TiRAR MáS FOToS”, rendeu três Grammys e foi o primeiro disco em espanhol a vencer Álbum do Ano; o show no intervalo do Super Bowl, predominantemente em espanhol, teve sete Emmys segundo a revista. É uma escolha editorial, não um prêmio competitivo. <a href="https://g1.globo.com/pop-arte/noticia/2026/12/08/bad-bunny-e-escolhido-icone-do-ano-pela-revista-time.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Datas absolutas, fontes primárias quando disponíveis, mecanismo e limites. A proximidade temporal, sozinha, não prova causalidade.</p>
+  <article class="correlation"><h3>AfD: da fundação em 2013 ao primeiro governo estadual</h3><ol class="timeline">
+    <li><time datetime="2013-02-06">06/02/2013</time>A Alternativa para a Alemanha é fundada por Alexander Gauland, Bernd Lucke e Konrad Adam, com pauta inicialmente eurocética. <a href="https://en.wikipedia.org/wiki/Alternative_for_Germany">Wikipedia</a>.</li>
+    <li><time datetime="2026-09-06">Setembro/2026</time>A AfD vence a eleição estadual da Saxônia-Anhalt e o CDU de Merz perde metade dos votos; é essa base parlamentar que torna possível eleger um premiê do partido. <a href="https://www.bbc.com/news/articles/cvwyz29n0nn2o">BBC, 21/09/2026</a>.</li>
+    <li><time datetime="2026-09-20">20/09/2026</time>Em Mecklenburg-Vorpommern, a AfD fica à frente, mas os demais partidos mantêm a recusa de governar com ela; em Berlim, o CDU é superado pela Die Linke. <a href="https://www.bbc.com/news/articles/cvwyz29n0nn2o">BBC</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>Ulrich Siegmund é eleito premiê com 44 votos, cinco de fora da AfD, e toma posse em meio a protestos. <a href="https://www.bbc.com/news/articles/cj5y177legd0o">BBC</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> O premiê é escolhido pelo parlamento estadual, não por voto popular direto para o cargo. O cordão sanitário que isolava a AfD se rompeu onde a aritmética permitiu maioria com apoio externo. <strong>Contraponto.</strong> Os 44 votos mostram que o partido não se elegeu sozinho, e em outros estados a recusa de cooperação continua. <strong>Limite.</strong> A posse não prova estabilidade do governo nem repetição do resultado em eleições nacionais.</p></article>
+  <article class="correlation"><h3>Pacote fiscal: da EC 95 à CIDE-Digital</h3><ol class="timeline">
+    <li><time datetime="2001-12-19">19/12/2001</time>A Lei 10.336 cria a CIDE incidente sobre combustíveis, precedente do instrumento agora proposto para o setor digital. <a href="https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10336.htm">Planalto</a>.</li>
+    <li><time datetime="2016-12-15">15/12/2016</time>A EC 95 cria o teto de gastos primários federais. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm">Planalto</a>.</li>
+    <li><time datetime="2023-08-30">30/08/2023</time>A LC 200 institui o novo regime fiscal, com metas e regra de crescimento da despesa. <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm">Planalto</a>.</li>
+    <li><time datetime="2026-11-24">24/11/2026</time>O Congresso aprova a primeira etapa, que permite limitar a execução de despesas para cumprir metas a partir de 2027. <a href="https://www.camara.leg.br/noticias/1322152-camara-aprova-ajuste-fiscal-sem-alteracoes-projeto-segue-para-sancao-presidencial">Câmara dos Deputados</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>O governo anuncia a segunda etapa, com R$ 100,4 bi de impacto em 2027 e R$ 161,2 bi somando as medidas de novembro. <a href="https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>O projeto da CIDE-Digital fixa 5% sobre a receita de big techs, com estimativa de R$ 7 bi em 2027; líderes da Câmara começam a discutir o texto. <a href="https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A CIDE incide sobre uma atividade econômica e pode ser cobrada sem substituir o imposto de renda; aplicada à receita bruta, alcança empresas com pouca margem declarada no país. <strong>Contrapesos.</strong> O Valor ouve economistas que consideram as medidas insuficientes e setores que resistem no Congresso; o teto de 1,8% e a arrecadação são projeções do governo. <strong>Cenários.</strong> Aprovação integral, parcial ou derrota produzem efeitos diferentes sobre dívida, juros e orçamento.</p></article>
+  <article class="correlation"><h3>New York Times contra empresas de IA: a mesma tese, outro réu</h3><ol class="timeline">
+    <li><time datetime="2023-12-27">27/12/2023</time>O New York Times processa OpenAI e Microsoft por uso de seus artigos no treinamento de modelos e pede “bilhões” de dólares. <a href="https://www.bbc.com/news/technology-67826601">BBC</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>O jornal processa a SpaceX em São Francisco, alegando que o Grok foi treinado com milhões de artigos e reproduz o conteúdo. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A tese é a mesma de 2023, aplicada a outro dono de modelo: uso não autorizado de obra protegida no treinamento e desvio de tráfego. <strong>Limite.</strong> A ação é alegação inicial, não decisão; o resultado depende de como o tribunal tratar treinamento de IA e uso justo. <strong>Impacto possível.</strong> Custos de licenciamento e mudanças de produto, sem efeito imediato sobre o preço das ações.</p></article>
+  <article class="correlation"><h3>Anvisa: da denúncia à anulação em cinco dias</h3><ol class="timeline">
+    <li><time datetime="2026-12-03">03/12/2026</time>O g1 revela que a agência concedeu AFE e Autorização Especial à Oura Pharma antes de as instalações estarem prontas. <a href="https://g1.globo.com/politica/noticia/2026/12/08/anvisa-anula-autorizacoes-de-farmacia-de-canetas-emagrecedoras-cujo-dono-e-socio-do-irmao-de-diretor-da-agencia.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-07">06–07/12/2026</time>A Anvisa transfere a supervisão da fiscalização à presidência e envia auditoria à CGU; Daniel Pereira permanece diretor e nega irregularidades. <a href="https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>A agência anula as autorizações, depois que a vigilância do DF confirmou a declaração mas informou a inexistência de licenciamento. <a href="https://g1.globo.com/politica/noticia/2026/12/08/anvisa-anula-autorizacoes-de-farmacia-de-canetas-emagrecedoras-cujo-dono-e-socio-do-irmao-de-diretor-da-agencia.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A autorização sanitária depende de licenciamento local válido; sem ele, o ato perde base. <strong>Limite.</strong> A anulação não conclui a investigação sobre favorecimento nem prova irregularidade do diretor; PF e CGU seguem apurando.</p></article>
+  <article class="correlation"><h3>Redes para menores de 16: da lei de segurança online à data de vigência</h3><ol class="timeline">
+    <li><time datetime="2023-10-26">26/10/2023</time>O Online Safety Act torna-se lei no Reino Unido e cria deveres de proteção de crianças para plataformas. <a href="https://www.legislation.gov.uk/ukpga/2023/50/contents">legislation.gov.uk</a>.</li>
+    <li><time datetime="2026-12-08">08/12/2026</time>O governo confirma o banimento a partir de 26/05/2027 e publica os critérios que definem as plataformas atingidas. <a href="https://www.bbc.com/news/articles/c6ly59eq830po">BBC</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A lei de 2023 criou a estrutura regulatória; a decisão de 2026 fixa escopo, data e obrigações, incluindo verificação de idade e vigilância sobre VPNs. <strong>Limite.</strong> A lista final só será conhecida depois da autoavaliação das empresas, até o fim de abril; regras para jogos, mensageiros e horários noturnos ficaram para 2027.</p></article>
+  <article class="correlation"><h3>Telescópio Roman: campo largo sobre uma linhagem de observatórios</h3><ol class="timeline">
+    <li><time datetime="1990-04-24">24/04/1990</time>O Hubble é lançado e passa a observar em ultravioleta, visível e infravermelho próximo. <a href="https://science.nasa.gov/mission/hubble/">NASA</a>.</li>
+    <li><time datetime="2021-12-25">25/12/2021</time>O James Webb é lançado, com espelhos e instrumentos otimizados para o infravermelho. <a href="https://science.nasa.gov/mission/webb/">NASA</a>.</li>
+    <li><time datetime="2026-08">Agosto/2026</time>O Roman é lançado e segue para a mesma região do espaço do Webb, a 1,5 milhão de km da Terra. <a href="https://g1.globo.com/ciencia/noticia/2026/12/07/nasa-imagens-telescopio-roman-veja-fotos.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-07">07/12/2026</time>A Nasa divulga as primeiras imagens: 300 milhões de estrelas em uma imagem de mais de 10 bilhões de pixels. <a href="https://g1.globo.com/ciencia/noticia/2026/12/07/nasa-imagens-telescopio-roman-veja-fotos.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> O ganho não está em ver mais longe, mas em cobrir áreas muito maiores do céu por imagem, o que serve a levantamentos de milhões de galáxias e ao estudo da energia escura. <strong>Limite.</strong> Imagens de demonstração não substituem artigos revisados; os dados científicos virão depois.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Localidades pertinentes e verificadas desta captura; o ponto indica o local da pauta, não causalidade entre notícias.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+  <li><strong>Vida cotidiana:</strong> o banimento britânico muda o uso de redes por adolescentes no Reino Unido a partir de maio de 2027, com verificação de idade também para adultos; no Brasil, a CIDE-Digital só afetaria preços se aprovada e repassada. A anulação da Anvisa reduz o risco de canetas manipuladas sem licenciamento, mas não encerra a investigação.</li>
+  <li><strong>Macroeconomia:</strong> o pacote combina contenção de despesas, corte de emendas e nova receita; se aprovado como proposto, pode reduzir a trajetória da dívida, mas os números são projeções do governo e o mercado as considera insuficientes. Dólar e Ibovespa reagiram na manhã.</li>
+  <li><strong>Finanças:</strong> a emissão de panda bonds diversifica credores e cria referência de preço para futuras captações em yuan; o custo depende da demanda e do prêmio exigido. A ação do NYT contra a SpaceX adiciona risco jurídico ao treinamento de IA.</li>
+  <li><strong>Cenário global:</strong> um governo estadual da AfD testa a resistência institucional alemã e o isolamento do partido; o banimento britânico pressiona plataformas a mudar produto globalmente; a ação contra o Grok se soma às disputas de direitos autorais em IA.</li>
+</ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 8 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>8 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">10h40 — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-08-1040.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-07-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-07-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-07-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+    <li>20h — Sem captura registrada (execução atrasada)</li>
+  </ul></details>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-06-2000.html">20h · Edição</a> · <a href="edicoes/noticias-2026-12-06-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-05-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" >
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 8/12/2026, 10h40 (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência: ver relatório interno.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": 52.1205, "lng": 11.6276, "name": "Magdeburg, Saxônia-Anhalt, Alemanha", "title": "AfD elege o primeiro premiê estadual da extrema direita desde 1945", "story": "afd-premier-saxonia-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": -15.7939, "lng": -47.8828, "name": "Brasília, Brasil", "title": "Governo propõe CIDE-Digital e a Anvisa anula autorizações", "story": "cide-digital-big-techs-2026", "color": "#ffcf99", "size": 0.9},
+{"lat": 37.7749, "lng": -122.4194, "name": "São Francisco, EUA", "title": "New York Times processa a SpaceX por treinar o Grok", "story": "nyt-processa-spacex-2026", "color": "#a3e635", "size": 0.9},
+{"lat": 51.5072, "lng": -0.1276, "name": "Londres, Reino Unido", "title": "Reino Unido confirma banimento de redes para menores de 16", "story": "reino-unido-ban-menores-16-2026", "color": "#a3e635", "size": 0.9},
+{"lat": 25.2854, "lng": 51.531, "name": "Doha, Qatar", "title": "Palmeiras estreia contra o Toluca no Intercontinental", "story": "palmeiras-intercontinental-2026", "color": "#818cf8", "size": 0.9}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div class="globe-label"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "afd-premier-saxonia-2026", "name": "AfD elege primeiro premiê estadual da extrema direita alemã desde 1945", "type": "news", "desc": "Ulrich Siegmund, 36 anos, recebeu 44 votos no parlamento da Saxônia-Anhalt, cinco deles de fora do partido, e foi empossado em Magdeburg. Mais de mil pessoas protestaram e deputado", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cj5y177legd0o"},
+{"id": "nyc-subway-murder-charges-2026", "name": "Acusações contra adolescentes no caso do chef morto no metrô de NY viram homicídio", "type": "news", "desc": "Liang Jie Cai, 42 anos, morreu após ser espancado por três adolescentes de 12, 15 e 17 anos. O mais jovem responde por pena máxima de 18 meses por causa da idade; o caso gerou revo", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cm36grdj5wd5o"},
+{"id": "cide-digital-big-techs-2026", "name": "Governo propõe CIDE-Digital de 5% sobre a receita de big techs", "type": "news", "desc": "Pagariam empresas com receita global de ao menos € 750 milhões e receita no Brasil de ao menos R$ 100 milhões, com exceções para serviços financeiros, publicidade sem compra de anú", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml"},
+{"id": "anvisa-anula-autorizacoes-2026", "name": "Anvisa anula autorizações de farmácia de canetas emagrecedoras ligada a diretor", "type": "news", "desc": "A agência anulou a Autorização de Funcionamento e a Autorização Especial da Oura Pharma, de Brasília, depois que a Vigilância Sanitária do DF confirmou a declaração apresentada mas", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/08/anvisa-anula-autorizacoes-de-farmacia-de-canetas-emagrecedoras-cujo-dono-e-socio-do-irmao-de-diretor-da-agencia.ghtml"},
+{"id": "pacote-fiscal-1004-bi-2026", "name": "Pacote fiscal projeta R$ 100,4 bilhões em 2027 e corte de 30% em emendas", "type": "news", "desc": "O texto combina limites ao crescimento de gastos, corte de 30% das emendas parlamentares e aumento de tributos sobre bancos, grandes plataformas e parte do agronegócio. Com as medi", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml"},
+{"id": "panda-bonds-brasil-2026", "name": "Brasil anuncia primeira emissão de títulos da dívida pública na China", "type": "news", "desc": "Os “panda bonds” podem chegar a US$ 750 milhões, segundo o Valor, ou R$ 4,27 bilhões na conta do G1. A operação busca diversificar financiadores e ampliar o acesso a investidores a", "color": "#ffd166", "size": 6, "url": "https://valor.globo.com/financas/noticia/2026/12/08/brasil-anuncia-emissao-de-titulos-no-mercado-domestico-chines-de-ate-us-750-milhoes.ghtml"},
+{"id": "nyt-processa-spacex-2026", "name": "New York Times processa a SpaceX por treinar o Grok com seus artigos", "type": "news", "desc": "A ação foi protocolada em tribunal federal de São Francisco e pede indenização bilionária. O jornal alega que o chatbot “recita” seu conteúdo e desvia tráfego; a SpaceX não respond", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/08/new-york-times-processa-spacex-de-elon-musk-por-copiar-artigos-para-treinar-ia.ghtml"},
+{"id": "reino-unido-ban-menores-16-2026", "name": "Reino Unido bane redes sociais para menores de 16 anos a partir de 26 de maio", "type": "news", "desc": "Cerca de 200 serviços devem entrar no escopo, entre eles YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads. Jogos, música, podcasts, n", "color": "#a3e635", "size": 6, "url": "https://www.bbc.com/news/articles/c6ly59eq830po"},
+{"id": "cafeina-criancas-estudo-2026", "name": "Estudo associa cafeína em crianças a sono pior e menor área do córtex", "type": "news", "desc": "A análise do King's College London usou dados de 9.632 crianças de 9 a 11 anos nos EUA e foi publicada na “Biological Psychiatry: Cognitive Neuroscience and Neuroimaging”. Uma das ", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/08/cafe-e-refrigerantes-saiba-se-existe-quantidade-segura-de-cafeina-para-criancas-veja-o-que-revela-novo-estudo.ghtml"},
+{"id": "roman-primeiras-imagens-2026", "name": "Nasa divulga as primeiras imagens do telescópio Roman", "type": "news", "desc": "Uma única imagem do centro da Via Láctea reúne cerca de 300 milhões de estrelas e mais de 10 bilhões de pixels. O observatório fica a 1,5 milhão de km da Terra e tem campo de visão", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/07/nasa-imagens-telescopio-roman-veja-fotos.ghtml"},
+{"id": "palmeiras-intercontinental-2026", "name": "Palmeiras chega a Doha e estreia contra o Toluca no Intercontinental", "type": "news", "desc": "O jogo é nesta quarta, às 14h (Brasília). O clube busca o quarto título de 2026, depois de Paulistão, Libertadores e Copa do Brasil; Jhon Arias participou diretamente dos gols das ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/08/arias-e-protagonista-em-todas-as-finais-pelo-palmeiras-por-que-nao-sonhar-em-conquistar-o-mundo.ghtml"},
+{"id": "bad-bunny-time-2026", "name": "Bad Bunny é eleito “ícone do ano” pela revista Time", "type": "news", "desc": "O sexto álbum, “DeBÍ TiRAR MáS FOToS”, rendeu três Grammys e foi o primeiro disco em espanhol a vencer Álbum do Ano; o show no intervalo do Super Bowl, predominantemente em espanho", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/noticia/2026/12/08/bad-bunny-e-escolhido-icone-do-ano-pela-revista-time.ghtml"},
+{"id": "afd-founded-2013", "name": "06/02/2013 — fundação da AfD", "type": "antecedent", "desc": "Partido fundado com pauta eurocética; hoje é a principal força de extrema direita do país.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany"},
+{"id": "sa-election-2026", "name": "Setembro/2026 — AfD vence na Saxônia-Anhalt", "type": "antecedent", "desc": "Base parlamentar que permitiu eleger um premiê do partido.", "color": "#61dfd3", "size": 5, "url": "https://www.bbc.com/news/articles/cvwyz29n0nn2o"},
+{"id": "cide-2001", "name": "19/12/2001 — Lei 10.336 cria a CIDE sobre combustíveis", "type": "antecedent", "desc": "Precedente do instrumento tributário agora proposto para o setor digital.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10336.htm"},
+{"id": "ec95-2016", "name": "15/12/2016 — EC 95 cria o teto de gastos", "type": "antecedent", "desc": "Primeira regra de limite de despesas primárias da série recente.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"},
+{"id": "lc200-2023", "name": "30/08/2023 — LC 200 institui o novo regime fiscal", "type": "antecedent", "desc": "Regime vigente, com metas e regra de crescimento da despesa.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"},
+{"id": "primeira-etapa-2026", "name": "24/11/2026 — Congresso aprova a primeira etapa", "type": "antecedent", "desc": "Permite limitar a execução de despesas para cumprir metas a partir de 2027.", "color": "#61dfd3", "size": 5, "url": "https://www.camara.leg.br/noticias/1322152-camara-aprova-ajuste-fiscal-sem-alteracoes-projeto-segue-para-sancao-presidencial"},
+{"id": "nyt-openai-2023", "name": "27/12/2023 — NYT processa OpenAI e Microsoft", "type": "antecedent", "desc": "Mesma tese jurídica sobre treinamento de IA com artigos de imprensa.", "color": "#61dfd3", "size": 5, "url": "https://www.bbc.com/news/technology-67826601"},
+{"id": "anvisa-denuncia-2026", "name": "03/12/2026 — g1 revela autorizações precoces", "type": "antecedent", "desc": "Reportagem que originou a revisão e a anulação.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/politica/noticia/2026/12/08/anvisa-anula-autorizacoes-de-farmacia-de-canetas-emagrecedoras-cujo-dono-e-socio-do-irmao-de-diretor-da-agencia.ghtml"},
+{"id": "osa-2023", "name": "26/10/2023 — Online Safety Act vira lei", "type": "antecedent", "desc": "Estrutura legal dos deveres de proteção de crianças no Reino Unido.", "color": "#61dfd3", "size": 5, "url": "https://www.legislation.gov.uk/ukpga/2023/50/contents"},
+{"id": "hubble-1990", "name": "24/04/1990 — lançamento do Hubble", "type": "antecedent", "desc": "Observatório que definiu a referência de campo e resolução citada pela Nasa.", "color": "#61dfd3", "size": 5, "url": "https://science.nasa.gov/mission/hubble/"},
+{"id": "webb-2021", "name": "25/12/2021 — lançamento do James Webb", "type": "antecedent", "desc": "Antecessor que opera na mesma região orbital do Roman.", "color": "#61dfd3", "size": 5, "url": "https://science.nasa.gov/mission/webb/"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "afd-premier-saxonia-2026", "label": "Editoria"},
+{"source": "mundo", "target": "nyc-subway-murder-charges-2026", "label": "Editoria"},
+{"source": "politica", "target": "cide-digital-big-techs-2026", "label": "Editoria"},
+{"source": "politica", "target": "anvisa-anula-autorizacoes-2026", "label": "Editoria"},
+{"source": "economia", "target": "pacote-fiscal-1004-bi-2026", "label": "Editoria"},
+{"source": "economia", "target": "panda-bonds-brasil-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "nyt-processa-spacex-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "reino-unido-ban-menores-16-2026", "label": "Editoria"},
+{"source": "saude", "target": "cafeina-criancas-estudo-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "roman-primeiras-imagens-2026", "label": "Editoria"},
+{"source": "esporte", "target": "palmeiras-intercontinental-2026", "label": "Editoria"},
+{"source": "cultura", "target": "bad-bunny-time-2026", "label": "Editoria"},
+{"source": "afd-premier-saxonia-2026", "target": "afd-founded-2013", "label": "origem do partido"},
+{"source": "afd-premier-saxonia-2026", "target": "sa-election-2026", "label": "base eleitoral"},
+{"source": "cide-digital-big-techs-2026", "target": "cide-2001", "label": "precedente do instrumento"},
+{"source": "cide-digital-big-techs-2026", "target": "primeira-etapa-2026", "label": "segunda etapa do ajuste"},
+{"source": "pacote-fiscal-1004-bi-2026", "target": "ec95-2016", "label": "regra fiscal anterior"},
+{"source": "pacote-fiscal-1004-bi-2026", "target": "lc200-2023", "label": "regime fiscal vigente"},
+{"source": "pacote-fiscal-1004-bi-2026", "target": "primeira-etapa-2026", "label": "primeira etapa aprovada"},
+{"source": "nyt-processa-spacex-2026", "target": "nyt-openai-2023", "label": "mesma tese jurídica"},
+{"source": "anvisa-anula-autorizacoes-2026", "target": "anvisa-denuncia-2026", "label": "revelação da reportagem"},
+{"source": "reino-unido-ban-menores-16-2026", "target": "osa-2023", "label": "estrutura legal"},
+{"source": "roman-primeiras-imagens-2026", "target": "hubble-1990", "label": "linhagem de observatórios"},
+{"source": "roman-primeiras-imagens-2026", "target": "webb-2021", "label": "mesma região orbital"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

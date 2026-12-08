@@ -1,66 +1,150 @@
 window.pautasArquivadas = [
   {
-    "title": "Começa julgamento federal do autor do ataque racista de Buffalo",
-    "body": "Payton Gendron já cumpre prisão perpétua pela condenação estadual pelo ataque de 2022, que matou dez pessoas negras. O processo federal pode resultar em pena de morte; a condenação e a pena ainda não foram decididas neste julgamento. G1 · NPR .",
+    "title": "AfD elege primeiro premiê estadual da extrema direita alemã desde 1945",
+    "body": "Ulrich Siegmund, 36 anos, recebeu 44 votos no parlamento da Saxônia-Anhalt, cinco deles de fora do partido, e foi empossado em Magdeburg. Mais de mil pessoas protestaram e deputados viraram as costas. O chanceler Friedrich Merz disse que “nossa democracia é forte e não acabou”. BBC · Valor .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Reino Unido anuncia novo pacote de mísseis Storm Shadow para a Ucrânia",
-    "body": "O governo britânico prevê começar as entregas em janeiro de 2027, durante visita de Volodymyr Zelensky a Londres. A quantidade e o cronograma detalhado não foram divulgados. BBC · Governo do Reino Unido .",
+    "title": "Acusações contra adolescentes no caso do chef morto no metrô de NY viram homicídio",
+    "body": "Liang Jie Cai, 42 anos, morreu após ser espancado por três adolescentes de 12, 15 e 17 anos. O mais jovem responde por pena máxima de 18 meses por causa da idade; o caso gerou revolta e incidente diplomático. BBC .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Anvisa transfere supervisão da fiscalização enquanto apura denúncias contra diretor",
-    "body": "A mudança aprovada em 6/12 entrou em vigor hoje. Daniel Pereira continua diretor, nega irregularidades e é investigado pela PF. A agência diz que enviou auditoria à CGU e formou força-tarefa; denúncias não são conclusões nem prova de favorecimento. G1 · Anvisa · UOL .",
+    "title": "Governo propõe CIDE-Digital de 5% sobre a receita de big techs",
+    "body": "Pagariam empresas com receita global de ao menos € 750 milhões e receita no Brasil de ao menos R$ 100 milhões, com exceções para serviços financeiros, publicidade sem compra de anúncios e empresas jornalísticas. A estimativa é arrecadar R$ 7 bilhões em 2027; líderes da Câmara discutem o texto nesta terça. G1 · Valor .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Governo prepara segunda etapa do ajuste fiscal; apresentação é esperada às 15h",
-    "body": "O G1 relata potencial de R$ 70 bilhões a R$ 80 bilhões anuais, com propostas para Previdência, BPC, emendas e custeio. O Valor noticia possíveis tributos sobre big techs e bancos, com chamada que estima até R$ 60 bilhões para o novo tributo; o artigo está sob assinatura. Outra cobertura atribui ao pacote um limite de gastos de 2% quando a dívida subir. Às 14h não havia texto formal; estimativas e medidas seguem atribuídas a fontes. G1 · Valor — acesso parcial · O Globo .",
+    "title": "Anvisa anula autorizações de farmácia de canetas emagrecedoras ligada a diretor",
+    "body": "A agência anulou a Autorização de Funcionamento e a Autorização Especial da Oura Pharma, de Brasília, depois que a Vigilância Sanitária do DF confirmou a declaração apresentada mas informou a inexistência de licenciamento do estabelecimento. A empresa pertence a um sócio do irmão do diretor Daniel Pereira, que nega irregularidades e segue investigado pela PF. G1 .",
+    "topic": "politica",
+    "date": "capa vigente",
+    "url": "#politica"
+  },
+  {
+    "title": "Pacote fiscal projeta R$ 100,4 bilhões em 2027 e corte de 30% em emendas",
+    "body": "O texto combina limites ao crescimento de gastos, corte de 30% das emendas parlamentares e aumento de tributos sobre bancos, grandes plataformas e parte do agronegócio. Com as medidas aprovadas em novembro, o impacto chega a R$ 161,2 bilhões em 2027 e a R$ 645,9 bilhões até 2030, segundo o governo. O Valor relata teto de 1,8% para despesas; nada está aprovado. G1 · G1 — quem paga · Valor — teto de 1,8% .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "Tesla e SpaceX encerram conversas sobre fusão sem acordo de avaliação",
-    "body": "A Tesla informou à SEC que as partes não chegaram a acordo sobre os termos e dissolveu seu comitê especial. A estimativa de US$ 3,5 trilhões era de uma possível operação reportada pela imprensa, não um preço acordado. Não houve fusão nem integração. SEC · G1 · Reuters, via U.S. News .",
+    "title": "Brasil anuncia primeira emissão de títulos da dívida pública na China",
+    "body": "Os “panda bonds” podem chegar a US$ 750 milhões, segundo o Valor, ou R$ 4,27 bilhões na conta do G1. A operação busca diversificar financiadores e ampliar o acesso a investidores asiáticos; depende das condições de mercado. Valor · G1 .",
+    "topic": "economia",
+    "date": "capa vigente",
+    "url": "#economia"
+  },
+  {
+    "title": "New York Times processa a SpaceX por treinar o Grok com seus artigos",
+    "body": "A ação foi protocolada em tribunal federal de São Francisco e pede indenização bilionária. O jornal alega que o chatbot “recita” seu conteúdo e desvia tráfego; a SpaceX não respondeu de imediato. É uma alegação inicial, não uma decisão judicial. G1 .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "Nigéria é declarada livre de Ebola após 42 dias sem transmissão secundária",
-    "body": "O caso de Bundibugyo identificado em outubro foi importado; 62 contatos completaram o monitoramento sem novo caso. A declaração vale para a Nigéria, não para toda a região: a OMS ainda registrava transmissão na RDC em 4/12. BBC · Africa CDC · OMS — Nigéria · OMS — RDC .",
+    "title": "Reino Unido bane redes sociais para menores de 16 anos a partir de 26 de maio",
+    "body": "Cerca de 200 serviços devem entrar no escopo, entre eles YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest e Threads. Jogos, música, podcasts, notícias e comércio eletrônico ficam de fora, e WhatsApp e Signal não são atingidos; as empresas terão de se autoavaliar até o fim de abril. BBC · BBC — perguntas e respostas .",
+    "topic": "tecnologia",
+    "date": "capa vigente",
+    "url": "#tecnologia"
+  },
+  {
+    "title": "Estudo associa cafeína em crianças a sono pior e menor área do córtex",
+    "body": "A análise do King's College London usou dados de 9.632 crianças de 9 a 11 anos nos EUA e foi publicada na “Biological Psychiatry: Cognitive Neuroscience and Neuroimaging”. Uma das hipóteses é que o efeito passe pelo sono; o desenho observacional não prova causa nem define quantidade segura. G1 .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
   },
   {
-    "title": "Nature publica dez perfis de pessoas que ajudaram a moldar a ciência em 2026",
-    "body": "A lista anual, em seu 16º ano, reúne profissionais de saúde pública, clima, glaciologia e epidemiologia; inclui uma gestora da OMS que atuou no surto de Ebola na RDC. É uma seleção editorial, não ranking de descobertas nem avaliação por pares. Nature · G1 .",
+    "title": "Nasa divulga as primeiras imagens do telescópio Roman",
+    "body": "Uma única imagem do centro da Via Láctea reúne cerca de 300 milhões de estrelas e mais de 10 bilhões de pixels. O observatório fica a 1,5 milhão de km da Terra e tem campo de visão ao menos 100 vezes maior que o do Hubble; são imagens de demonstração, não resultado científico revisado. G1 · BBC .",
     "topic": "ciencia",
     "date": "capa vigente",
     "url": "#ciencia"
   },
   {
-    "title": "Brasil cai nas quartas do Mundial Sub-17 após perder para a Itália nos pênaltis",
-    "body": "Após 0 a 0 no tempo regulamentar, a Itália venceu por 3 a 2 nas cobranças e eliminou o Brasil. O resultado encerra a campanha brasileira no torneio; não permite inferir uma tendência sobre as categorias de base. FIFA · ge .",
+    "title": "Palmeiras chega a Doha e estreia contra o Toluca no Intercontinental",
+    "body": "O jogo é nesta quarta, às 14h (Brasília). O clube busca o quarto título de 2026, depois de Paulistão, Libertadores e Copa do Brasil; Jhon Arias participou diretamente dos gols das três finais. A presidente Leila Pereira falou em “alguns milhões de reais” gastos com avião fretado. ge · ge — Copa Intercontinental .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
   },
   {
-    "title": "“The Odyssey” lidera o Globo de Ouro de 2027; “The Secret Agent” e Wagner Moura são indicados",
-    "body": "“The Odyssey” soma nove indicações. O filme brasileiro “The Secret Agent” concorre a melhor drama, e Wagner Moura a ator em drama. “The Invite” e “La Bola Negra” têm sete cada; “Beef” lidera a TV com cinco. A cerimônia está prevista para 10/01/2027; indicação não antecipa vitória ou bilheteria. BBC Culture · Lista oficial · Calendário oficial .",
+    "title": "Bad Bunny é eleito “ícone do ano” pela revista Time",
+    "body": "O sexto álbum, “DeBÍ TiRAR MáS FOToS”, rendeu três Grammys e foi o primeiro disco em espanhol a vencer Álbum do Ano; o show no intervalo do Super Bowl, predominantemente em espanhol, teve sete Emmys segundo a revista. É uma escolha editorial, não um prêmio competitivo. G1 .",
     "topic": "cultura",
     "date": "capa vigente",
     "url": "#cultura"
+  },
+  {
+    "title": "Começa julgamento federal do autor do ataque racista de Buffalo",
+    "body": "Payton Gendron já cumpre prisão perpétua pela condenação estadual pelo ataque de 2022, que matou dez pessoas negras. O processo federal pode resultar em pena de morte; a condenação e a pena ainda não foram decididas neste julgamento. G1 · NPR .",
+    "topic": "mundo",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#mundo"
+  },
+  {
+    "title": "Reino Unido anuncia novo pacote de mísseis Storm Shadow para a Ucrânia",
+    "body": "O governo britânico prevê começar as entregas em janeiro de 2027, durante visita de Volodymyr Zelensky a Londres. A quantidade e o cronograma detalhado não foram divulgados. BBC · Governo do Reino Unido .",
+    "topic": "mundo",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#mundo"
+  },
+  {
+    "title": "Anvisa transfere supervisão da fiscalização enquanto apura denúncias contra diretor",
+    "body": "A mudança aprovada em 6/12 entrou em vigor hoje. Daniel Pereira continua diretor, nega irregularidades e é investigado pela PF. A agência diz que enviou auditoria à CGU e formou força-tarefa; denúncias não são conclusões nem prova de favorecimento. G1 · Anvisa · UOL .",
+    "topic": "politica",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#politica"
+  },
+  {
+    "title": "Governo prepara segunda etapa do ajuste fiscal; apresentação é esperada às 15h",
+    "body": "O G1 relata potencial de R$ 70 bilhões a R$ 80 bilhões anuais, com propostas para Previdência, BPC, emendas e custeio. O Valor noticia possíveis tributos sobre big techs e bancos, com chamada que estima até R$ 60 bilhões para o novo tributo; o artigo está sob assinatura. Outra cobertura atribui ao pacote um limite de gastos de 2% quando a dívida subir. Às 14h não havia texto formal; estimativas e medidas seguem atribuídas a fontes. G1 · Valor — acesso parcial · O Globo .",
+    "topic": "economia",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#economia"
+  },
+  {
+    "title": "Tesla e SpaceX encerram conversas sobre fusão sem acordo de avaliação",
+    "body": "A Tesla informou à SEC que as partes não chegaram a acordo sobre os termos e dissolveu seu comitê especial. A estimativa de US$ 3,5 trilhões era de uma possível operação reportada pela imprensa, não um preço acordado. Não houve fusão nem integração. SEC · G1 · Reuters, via U.S. News .",
+    "topic": "tecnologia",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#tecnologia"
+  },
+  {
+    "title": "Nigéria é declarada livre de Ebola após 42 dias sem transmissão secundária",
+    "body": "O caso de Bundibugyo identificado em outubro foi importado; 62 contatos completaram o monitoramento sem novo caso. A declaração vale para a Nigéria, não para toda a região: a OMS ainda registrava transmissão na RDC em 4/12. BBC · Africa CDC · OMS — Nigéria · OMS — RDC .",
+    "topic": "saude",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#saude"
+  },
+  {
+    "title": "Nature publica dez perfis de pessoas que ajudaram a moldar a ciência em 2026",
+    "body": "A lista anual, em seu 16º ano, reúne profissionais de saúde pública, clima, glaciologia e epidemiologia; inclui uma gestora da OMS que atuou no surto de Ebola na RDC. É uma seleção editorial, não ranking de descobertas nem avaliação por pares. Nature · G1 .",
+    "topic": "ciencia",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#ciencia"
+  },
+  {
+    "title": "Brasil cai nas quartas do Mundial Sub-17 após perder para a Itália nos pênaltis",
+    "body": "Após 0 a 0 no tempo regulamentar, a Itália venceu por 3 a 2 nas cobranças e eliminou o Brasil. O resultado encerra a campanha brasileira no torneio; não permite inferir uma tendência sobre as categorias de base. FIFA · ge .",
+    "topic": "esporte",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#esporte"
+  },
+  {
+    "title": "“The Odyssey” lidera o Globo de Ouro de 2027; “The Secret Agent” e Wagner Moura são indicados",
+    "body": "“The Odyssey” soma nove indicações. O filme brasileiro “The Secret Agent” concorre a melhor drama, e Wagner Moura a ator em drama. “The Invite” e “La Bola Negra” têm sete cada; “Beef” lidera a TV com cinco. A cerimônia está prevista para 10/01/2027; indicação não antecipa vitória ou bilheteria. BBC Culture · Lista oficial · Calendário oficial .",
+    "topic": "cultura",
+    "date": "07/12/2026 às 14:00",
+    "url": "edicoes/2026-12-07-1400.html#cultura"
   },
   {
     "title": "Malásia retoma a busca pelo voo MH370 no sul do Índico",

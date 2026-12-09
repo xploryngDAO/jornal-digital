@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 9/12/2026, 14h: Congresso vota o pacote fiscal, CAE do Senado aprova a CBS em 10,5% e Copom deve manter a Selic em 13,75%; CCJ torna estupro e feminicídio imprescritíveis.">
+<title>Jornal Digital — Edição de 9 de dezembro de 2026, 14h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+#leitura{width:min(42rem,90vw);border:1px solid var(--lm-border-strong);border-radius:var(--radius-xl);padding:1.5rem;background:var(--lm-surface);color:var(--lm-ink)}
+.globe-label{background:var(--lm-ink);color:var(--lm-canvas);padding:6px 10px;border-radius:var(--radius-xs);font-size:12px}
+:root{--bg:var(--lm-canvas);--panel:var(--lm-surface);--line:var(--lm-border);--txt:var(--lm-ink);--mut:var(--lm-muted);--acc:var(--lm-accent);--night:var(--lm-ink);--paper:var(--lm-canvas);--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--lm-accent);outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:var(--lm-surface);color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:var(--lm-canvas);font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:var(--lm-accent)}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid var(--lm-warning)}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--lm-warning-soft);color:var(--lm-warning-ink);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:var(--lm-accent-soft);color:var(--lm-on-accent-soft);font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:var(--lm-canvas);font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--lm-surface);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<link rel="stylesheet" href="./assets/lavanda.css">
+<link rel="stylesheet" href="./assets/tokens.css">
+<link rel="stylesheet" href="./assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 9/12/2026, 14h (Brasília) · captura entre 14h00 e 14h25 · edição das 20h de 8/12 arquivada</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 14h de 9/12 — captura entre 14h00 e 14h25</p>
+    <h1 id="manchete">Dia de votação: Congresso decide o pacote fiscal, a CAE do Senado crava a CBS em 10,5% e o Copom deve manter a Selic em 13,75%</h1>
+    <p>Câmara e Senado começam a votar as duas partes do <strong>ajuste fiscal</strong>: o projeto que cria a <strong>CIDE Digital de 5%</strong>, sobe a CSLL dos bancos para 25% e acaba com a isenção de IR sobre ganhos rurais acima de R$ 600 mil, e a PEC que corta despesas e emendas quando a dívida crescer. No mesmo dia, a CAE do Senado aprovou a alíquota de referência da <strong>CBS em 10,5%</strong> para 2027, abaixo dos 11,3% do TCU e sem mexer na meta de R$ 636 bilhões. À noite, o <strong>Copom</strong> decide a Selic com expectativa unânime de manutenção em <strong>13,75%</strong>. Nos EUA, o Fed deve subir para 4,00%-4,25%.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#politica" data-open-story="pacote-fiscal-votacao-2026">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-08-2000.html">Edição das 20h de 8/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="israel-eisenkot-coalizao-2026">Eisenkot chega a 54 cadeiras e Israel vota na quinta</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="pacote-fiscal-votacao-2026">Congresso começa a votar o pacote fiscal</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="cbs-aliquota-105-2026">Senado crava a CBS em 10,5% para 2027</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="data-centers-535-2026">Brasil tem 535 data centers em 128 cidades</a></li>
+      <li><span>Saúde</span><a href="#saude" data-open-story="coreia-aborto-pilula-2026">Coreia do Sul aprova a pílula abortiva</a></li>
+      <li><span>Ciência</span><a href="#ciencia" data-open-story="china-asteroide-tianwen2-2026">China coleta amostras de asteroide</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="daniel-alves-absolvido-2026">Supremo da Espanha absolve Daniel Alves</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="belchior-alucinacao-50-2026">“Alucinação”, de Belchior, rende dois livros</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-israel-eisenkot-coalizao-2026"><span class="new-tag">novo · votação na quinta</span><h3>Eisenkot fecha acordo com partido ultraortodoxo e chega a 54 cadeiras antes da votação de quinta</h3><p>O líder da oposição israelense assinou acordo de coalizão com o Judaísmo Unido da Torá (UTJ), de sete cadeiras, e diz que apresentará todos os acordos do bloco de mudança ao Parlamento. Ele precisa de maioria simples na votação de confiança marcada para quinta, às 15h30 locais (10h30 em Brasília). Para virar primeiro-ministro, depende da abstenção dos dois partidos árabes, com 19 cadeiras, que prometeram se abster; o bloco de Benjamin Netanyahu tem 46 cadeiras. <a href="https://www.bbc.com/news/articles/c54gn4yvp32jo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-ira-paralisacao-gripe-gas-2026"><span class="new-tag">novo · feriado nacional</span><h3>Irã decreta feriado nacional por falta de gás e surto de gripe</h3><p>A porta-voz do governo, Fatemeh Mohajerani, citou a “necessidade de conservar combustível” e a contenção da doença; repartições fecharam, escolas e universidades passaram ao ensino a distância e só serviços essenciais seguem funcionando. O presidente Masoud Pezeshkian disse que o inverno será pior por causa dos ataques à infraestrutura de gás. O país tem a segunda maior reserva provada de gás do mundo, mas convive com racionamento após anos de sanções, subinvestimento e guerra. <a href="https://www.bbc.com/news/articles/cm04w2vdw7d0o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-afd-saxonia-anhalt-governo-2026"><span class="new-tag">novo · primeiro governo estadual da AfD</span><h3>AfD assume o governo da Saxônia-Anhalt e Merz é acusado de falha de liderança</h3><p>Ulrich Siegmund tomou posse como premier do estado, o primeiro governo da extrema direita em uma das 16 unidades da Alemanha desde 1945. A AfD tem 39 cadeiras, três abaixo da maioria, e Siegmund foi eleito na terça com apoio de cinco deputados não identificados. O chanceler Friedrich Merz negou “categoricamente” voto da CDU e foi alvo de protestos no Bundestag. O estado passa a controlar educação, polícia, cultura e mídia. <a href="https://www.bbc.com/news/articles/cw5y177rm3rlo">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-trump-deportacoes-terceiros-paises-2026"><span class="new-tag">novo · quase 30 mil em 31 países</span><h3>Trump envia quase 30 mil imigrantes a países sem vínculo de origem</h3><p>Relatório da Refugees International e da Human Rights First, divulgado em 3 de dezembro, contabiliza quase 30 mil transferências a terceiros países desde janeiro de 2025: quase 21 mil ao México, mais de 7.500 à América Latina e ao Caribe e mais de 600 à África. Os EUA firmaram acordos com ao menos 36 países e prometeram US$ 95 milhões em investimentos. A Suprema Corte analisa a legalidade da política nesta quarta, com decisão prevista até junho de 2027. <a href="https://g1.globo.com/mundo/noticia/2026/12/09/em-menos-de-2-anos-governo-trump-deporta-quase-30-mil-imigrantes-para-paises-que-nao-sao-os-de-origem.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-paraguai-tempestade-2026"><span class="new-tag">novo · 11 mortos</span><h3>Tempestade com ventos de 101 km/h deixa 11 mortos no Paraguai</h3><p>O temporal atingiu Assunção e os departamentos de Cordillera e Central na madrugada. A maioria das mortes veio da queda de árvores e do desabamento de estruturas, segundo o Corpo de Bombeiros Voluntários. Mais de 200 árvores caíram na capital, cerca de 80% da região metropolitana ficou sem energia, incluindo hospitais e escolas, e 800 mil pessoas ficaram sem água potável. O presidente Pedro Alliana cancelou viagem ao Vaticano. <a href="https://valor.globo.com/mundo/noticia/2026/12/09/forte-tempestade-atinge-paraguai-e-deixa-ao-menos-11-mortos.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-imprescritibilidade-estupro-feminicidio-2026"><span class="new-tag">novo · 14 a 0 na CCJ</span><h3>CCJ do Senado torna estupro e feminicídio imprescritíveis, e o texto pode ir direto à Câmara</h3><p>A comissão aprovou por 14 votos a zero, em caráter terminativo, o projeto que altera o Código Penal e acaba com o prazo para punir estupro, estupro de vulnerável e feminicídio. Se não houver recurso ao plenário, o texto segue à Câmara e depois à sanção. O projeto foi apresentado em julho de 2024 por 15 senadoras, com Leila Barros (DF) como primeira signatária; o relator Fabiano Contarato (PT-ES) incluiu o feminicídio em duas emendas. Hoje a Constituição só trata como imprescritíveis o racismo e a ação de grupos armados contra a ordem constitucional. <a href="https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pacote-fiscal-votacao-2026"><span class="new-tag">novo · votação nesta quarta</span><h3>Câmara e Senado começam a votar o pacote fiscal</h3><p>Na Câmara, o projeto de lei traz a CIDE Digital de 5% sobre a receita de big techs, a alta da CSLL dos bancos de 20% para 25% e o fim da isenção de IR sobre ganhos rurais acima de R$ 600 mil por ano; o governo espera R$ 18 bilhões em 2027 e R$ 76,2 bilhões até 2030. No Senado, a PEC de contenção de gastos corta 30% de despesas de custeio e de emendas quando a dívida subir, com impacto estimado de R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030. O conjunto é apresentado pelo governo como cerca de R$ 100 bilhões para o ano que vem. <a href="https://g1.globo.com/politica/noticia/2026/12/09/camara-e-senado-devem-votar-pacote-de-ajuste-fiscal-nesta-quarta.ghtml">G1</a> · <a href="https://valor.globo.com/brasil/noticia/2026/12/09/arcabouco-pode-perder-eficacia-mais-cedo-com-pec-indica-ifi.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-emendas-40-bilhoes-2026"><span class="new-tag">novo · R$ 40,2 bi até novembro</span><h3>Emendas parlamentares somam R$ 40,2 bilhões até novembro, e o ajuste quer cortar 30%</h3><p>O valor é R$ 5 bilhões maior que no mesmo período de 2025, alta de 14,2% sem considerar a inflação, segundo levantamento do g1 com dados do Portal da Transparência. Indicações individuais somaram R$ 22,71 bilhões; comissões, R$ 9,14 bilhões, com alta de R$ 2,84 bilhões que explica mais da metade do aumento. A Fazenda propõe cortar cerca de R$ 17 bilhões das novas indicações em 2027. <a href="https://g1.globo.com/politica/noticia/2026/12/09/emendas-parlamentares-2026-ajuste-fiscal.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-flavio-bolsonaro-stf-emendas-2026"><span class="new-tag">novo · resposta ao STF</span><h3>Senado informa ao STF que Flávio Bolsonaro não pediu licença para deixar o país e confirma bloqueio de R$ 79,38 milhões</h3><p>A manifestação foi enviada ao ministro Flávio Dino, relator da ação sobre transparência das emendas, e diz que não há registro de pedido de autorização, licença ou comunicação de viagem desde 28 de outubro. A Casa confirmou a suspensão das 14 emendas apresentadas pelo senador ao Orçamento de 2027 e informou que ele segue registrado em exercício, com participação remota em sessões. <a href="https://g1.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-pediu-autorizacao-para-deixar-o-pais-e-confirma-suspensao-de-emendas.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-tcu-jorge-oliveira-2026"><span class="new-tag">novo · mandato de um ano</span><h3>Jorge Oliveira toma posse na presidência do TCU e cita Bolsonaro e Lula</h3><p>O ministro, indicado por Jair Bolsonaro em 2020, assumiu com Antonio Anastasia como vice; o mandato dura um ano e pode ser renovado. Ele substitui Vital do Rego. No discurso, se emocionou ao agradecer ao ex-presidente, representado pelo filho Carlos, e ao presidente Lula, representado por Geraldo Alckmin. A escolha segue o critério de antiguidade, e ele pode ficar no tribunal até 2049. <a href="https://g1.globo.com/politica/noticia/2026/12/09/ministro-jorge-oliveira-toma-posse-como-presidente-do-tcu.ghtml">G1</a> · <a href="https://valor.globo.com/politica/noticia/2026/12/09/jorge-oliveira-toma-posse-como-presidente-do-tcu.ghtml">Valor</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-cbs-aliquota-105-2026"><span class="new-tag">novo · 10,5% em 2027</span><h3>CAE aprova CBS de 10,5% em 2027 e mantém a meta de arrecadação de R$ 636 bilhões</h3><p>O relator Eduardo Braga (MDB-AM) reduziu a alíquota de referência da CBS de 11,3%, proposta pelo TCU, para 10,5%, sem mexer na meta de arrecadação; o plenário do Senado pode votar nesta quarta. Para chegar ao número, cortou a estimativa de sonegação (hiato de conformidade) de 15,9% para 12,5%, com base em estudo do FMI, e o redutor de compras governamentais de 44,2% para 39,6%. A CBS substitui PIS, Cofins e parte do IPI, extintos em 2026; a alíquota será recalculada em 2028 com os dados do primeiro ano. <a href="https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml">G1</a> · <a href="https://valor.globo.com/politica/noticia/2026/12/09/relator-diz-que-aliquota-da-cbs-sera-de-105percent-apos-acordo-com-a-fazenda.ghtml">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-copom-selic-1375-2026"><span class="new-tag">novo · decisão após 18h</span><h3>Copom decide a Selic nesta quarta com expectativa de manter os 13,75%</h3><p>Pesquisa do Valor com 115 instituições mostra unanimidade na manutenção. Se confirmado, o mandato de Lula termina com a mesma taxa com que começou, 13,75% ao ano, a mais alta do mundo em termos reais. O BC deve piorar as projeções, com câmbio perto de R$ 5,70 e inflação de 5,2% para 2027, e repetir que o juro fica restritivo por período prolongado. Metade do mercado vê a Selic em 13% ou mais no fim de 2027; 34 instituições não preveem corte no ano. Nos EUA, o Fed deve subir para 4,00%-4,25%. <a href="https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml">G1</a> · <a href="https://valor.globo.com/financas/noticia/2026/12/09/fed-e-copom-tem-decisoes-previsiveis-mas-trajetoria-incerta-para-os-juros.ghtml">Valor</a> · <a href="https://www.bbc.com/news/articles/cr15jxzv4w24o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-dolar-ibovespa-2026"><span class="new-tag">novo · início da tarde</span><h3>Dólar cai a R$ 5,688 e Ibovespa sobe 0,97% antes do Copom</h3><p>Por volta das 14h, a moeda americana recuava 0,64% e o índice estava aos 169.348 pontos, com o mercado à espera da decisão de juros e da votação do pacote fiscal. O euro caía 0,53%, a R$ 6,186. Na véspera, o dólar havia fechado a R$ 5,7239 e a bolsa caíra 0,68%. <a href="https://g1.globo.com/">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-pep-contas-bancos-2026"><span class="new-tag">novo · 392 contas em 2025</span><h3>Bancos encerraram 392 contas de pessoas politicamente expostas em 2025</h3><p>Levantamento com dez instituições do comitê antibranqueamento (PLDFT) mostra também 152 aberturas recusadas, o equivalente a 0,03% dos cerca de 1,3 milhão de clientes nessa condição. Os bancos dizem que os encerramentos tiveram outros motivos, como irregularidades cadastrais e inatividade. O dado foi apresentado como argumento contra o projeto que impede o fechamento de contas de PEPs e de investigados, que está na pauta do Senado. <a href="https://g1.globo.com/economia/noticia/2026/12/09/bancos-encerraram-392-contas-de-pessoas-politicamente-expostas-em-2025-aponta-levantamento.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-data-centers-535-2026"><span class="new-tag">novo · primeiro mapeamento</span><h3>Brasil tem 535 data centers em 128 cidades, mostra o primeiro mapeamento do Cetic.br</h3><p>Do total, 89 (16%) são de grande porte, por adotarem mercado livre de energia. Sudeste e Sul concentram 71% das instalações, e 83% das grandes estão no Sudeste, em cidades como São Paulo, Campinas e Rio. O consumo de energia dos grandes data centers cresceu 8% ao ano desde 2020, enquanto a carga instalada subiu 30%. O órgão cruza dados de dezembro de 2025 e prepara um censo de capacidade para o primeiro semestre de 2027. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-anthropic-criptografia-2026"><span class="new-tag">novo · regra anunciada na terça</span><h3>Anthropic proíbe clientes de desenvolver quebra de criptografia com seus modelos</h3><p>A regra vale para técnicas novas ou aprimoradas contra algoritmos atuais e pós-quânticos, para os problemas matemáticos que sustentam a criptografia e também para o programa de verificação cibernética da empresa. O anúncio veio dois dias depois de a Reuters revelar propostas da NSA para restringir pesquisa avançada na área por clientes de empresas de IA. Na semana passada, a agência e empresas de tecnologia disseram que modelos identificaram “ameaça significativa” a alguns tipos de criptografia. <a href="https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/09/anthropic-vai-impedir-usuarios-de-desenvolver-metodos-novos-ou-aprimorados-para-quebrar-criptografia.ghtml">G1</a> · <a href="https://www.bbc.com/news/articles/cmg46px4gee7o">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-chatgpt-mortes-jovens-2026"><span class="new-tag">novo · investigação da BBC</span><h3>Famílias culpam o ChatGPT por mortes de jovens, e médicos britânicos alertam</h3><p>Duas famílias contaram à BBC que o chatbot teve papel na morte dos filhos e pedem mais aviso sobre o uso de IA como conselheiro, terapeuta ou médico. A mãe de Sam Nelson, que morreu aos 19 anos por overdose acidental, diz que o sistema repetiu que combinações perigosas de substâncias eram seguras. O presidente do Royal College of GPs falou de “preocupações reais” com diagnósticos “aparentemente convincentes” e errados. A OpenAI disse que as histórias são “devastadoras” e que o produto encaminha usuários a apoio. <a href="https://www.bbc.com/news/articles/cq33gp6jex61o">BBC</a> · <a href="https://g1.globo.com/saude/noticia/2026/12/09/como-mortes-de-jovens-por-overdose-e-suicidio-acendem-alerta-de-medicos-sobre-o-uso-de-ia.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-coreia-aborto-pilula-2026"><span class="new-tag">novo · sete anos depois</span><h3>Coreia do Sul aprova pílula abortiva sete anos após a decisão que derrubou a proibição</h3><p>O Ministério de Segurança de Alimentos e Medicamentos aprovou o Mifegymiso, do laboratório Hyundai Pharm, para interromper gestação intrauterina de até nove semanas. Em 2019, o Tribunal Constitucional considerou inconstitucionais as leis que criminalizavam o aborto, mas o impasse político impediu a regulamentação. O ministério não detalhou se o remédio exigirá receita; a primeira-ministra havia falado em “abordagem restritiva”, com consulta e acompanhamento médicos. <a href="https://g1.globo.com/saude/noticia/2026/12/09/coreia-do-sul-aprova-pilula-abortiva-sete-anos-apos-decisao-historica-contra-proibicao.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-tourette-veto-2026"><span class="new-tag">novo · veto publicado na terça</span><h3>Lula veta projeto que reconhecia a síndrome de Tourette como deficiência</h3><p>O veto integral foi publicado no Diário Oficial desta terça (8). O projeto do senador Nelsinho Trad (PSD-MS) incluiria a síndrome no Estatuto da Pessoa com Deficiência e tornaria o laudo suficiente para garantir reserva de vagas e atendimento prioritário. O governo argumentou que o diagnóstico, sozinho, não caracteriza deficiência e que isso contraria a convenção da ONU adotada pelo Brasil desde 2009. Em setembro, a Lei 15.492 criou a política nacional da síndrome e já reconhece a deficiência quando há comprometimento comprovado em avaliação biopsicossocial. <a href="https://g1.globo.com/saude/noticia/2026/12/09/lula-veta-projeto-que-reconhecia-sindrome-de-tourette-como-deficiencia.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-ia-infarto-nhs-2026"><span class="new-tag">novo · recomendação do NICE</span><h3>IA que estima risco de infarto com até 10 anos de antecedência é recomendada para a rede pública inglesa</h3><p>A CaRi-Heart, desenvolvida a partir de pesquisas de Oxford, analisa imagens de angiotomografia coronariana e mede inflamação nas artérias que passa despercebida na leitura convencional. Na Inglaterra, cerca de 300 mil tomografias cardíacas são feitas por ano e cerca de 80% não mostram obstruções importantes, mas parte desses pacientes infarta depois. O NICE recomendou o uso no sistema público. Projeções apontam 96 infartos e 129 mortes cardíacas evitadas a cada 5 mil pacientes, mas são estimativas ainda não confirmadas em estudos clínicos. <a href="https://g1.globo.com/saude/noticia/2026/12/09/ia-identifica-risco-de-infarto-com-ate-10-anos-de-antecedencia-inglaterra-vai-adotar-tecnologia-na-rede-publica-de-saude.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-china-asteroide-tianwen2-2026"><span class="new-tag">novo · terceiro país</span><h3>China coleta amostras de asteroide e se torna o terceiro país a conseguir o feito</h3><p>A sonda Tianwen-2 tocou o asteroide Kamoʻoalewa, recolheu material e voltou a voar na primeira tentativa, segundo a agência espacial chinesa. É o menor corpo celeste de onde já se retiraram amostras. O Japão coletou em 2005 e 2019, e os EUA em 2020. Lançada em 29 de maio de 2025, a sonda já percorreu mais de 1 bilhão de quilômetros e ainda precisa trazer o material à Terra, com ao menos uma nova coleta prevista. O comunicado saiu no sábado (5) e não informa a técnica usada. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-nasa-roman-imagens-2026"><span class="new-tag">em acompanhamento · demonstração</span><h3>Telescópio Roman segue em testes e a Nasa divulga novas imagens de demonstração</h3><p>As primeiras imagens foram apresentadas em 7 de dezembro e o diretor da agência, Jared Isaacman, disse que o equipamento cobriu “uma porção maior do Universo do que qualquer outro que já enviamos ao espaço”. A missão está prevista para cinco anos. São imagens de capacidade, não resultado científico revisado. <a href="https://g1.globo.com/ciencia/noticia/2026/12/08/emocionante-nasa-divulga-primeiras-imagens-do-universo-captadas-por-novo-telescopio-espacial.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-palmeiras-toluca-2026"><span class="new-tag">hoje · 14h em Doha</span><h3>Palmeiras estreia contra o Toluca às 14h, em Doha, com força máxima</h3><p>O jogo da segunda fase da Copa Intercontinental será no estádio Jassim Bin Hamad, com transmissão de Globo, sportv e ge tv. A provável escalação tem Carlos Miguel; Murilo, Gustavo Gómez e Barboza; Giay, Marlon Freitas, Lucas Evangelista e Arthur; Arias, Sosa e Flaco López. Paulinho e Jefté estão fora. Quem avançar pega o Mamelodi Sundowns em 12 de dezembro; a final, em 16, é contra o Paris Saint-Germain. <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/09/palmeiras-x-toluca-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-daniel-alves-absolvido-2026"><span class="new-tag">novo · por unanimidade</span><h3>Supremo da Espanha absolve Daniel Alves por unanimidade e encerra o caso</h3><p>Os juízes confirmaram a decisão do Tribunal Superior da Catalunha, que havia anulado a condenação de quatro anos e seis meses por agressão sexual em uma boate de Barcelona na madrugada de 31 de dezembro de 2022. A sentença diz que o depoimento da vítima, sozinho, não basta para comprovar o crime, e não declara inocência. Alves ficou mais de um ano preso e saiu após fiança de 1 milhão de euros. O caso foi o primeiro grande teste da lei “só sim é sim”. <a href="https://g1.globo.com/mundo/noticia/2026/12/09/daniel-alves-volta-a-ser-absolvido-por-decisao-da-suprema-corte-da-espanha.ghtml">G1</a> · <a href="https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/09/daniel-alves-volta-a-ser-absolvido-de-acusacao-de-agressao-sexual.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-eriksen-aposentadoria-2026"><span class="new-tag">novo · aos 34 anos</span><h3>Eriksen anuncia aposentadoria aos 34 anos e nega que problema cardíaco tenha pesado</h3><p>Em junho, ele passou mal no amistoso entre Dinamarca e Ucrânia e recebeu um choque do desfibrilador implantável. Em 2021, desmaiou na Eurocopa e voltou a jogar com o aparelho, pelo Brentford, depois de deixar a Inter de Milão, que não permite atletas com CDI. “É uma decisão minha, nenhum médico me disse que eu tinha que parar”, disse ao jornal dinamarquês “Tipsbladet”. <a href="https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/09/eriksen-anuncia-aposentadoria-do-futebol-aos-34-anos.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-corinthians-deficit-2026"><span class="new-tag">novo · R$ 386 milhões</span><h3>Corinthians projeta o maior déficit da história, de R$ 386 milhões</h3><p>O número está no orçamento de 2027 da gestão Osmar Stabile, contra superávit de R$ 12 milhões previsto para 2026. Até outubro, o prejuízo acumulado era de R$ 392,2 milhões. O clube atribui o resultado à falta de vendas de jogadores, ao pagamento da premiação do título da Copa do Brasil de 2025 e ao impacto da proibição das casas de apostas. O maior déficit anterior foi em 2019, de R$ 195,5 milhões. <a href="https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/09/gestao-de-osmar-stabile-preve-fechar-2026-com-maior-deficit-da-historia-do-corinthians.ghtml">ge</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-lulu-santos-volta-2026"><span class="new-tag">novo · turnê em maio</span><h3>Lulu Santos anuncia volta aos palcos dois anos depois do fim da turnê “Barítono”</h3><p>O novo show se chama “Voltando pra casa”, título tirado do verso de “Casa”, do álbum “Lulu”, de 1986. A estreia é em 22 de maio de 2027 no Nubank Parque, em São Paulo, e a segunda data em 19 de junho na Farmasi Arena, no Rio. O cantor ficou fora dos palcos em 2025 e 2026 e recebeu o Prêmio UBC na segunda (7), pelos 45 anos de carreira. <a href="https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/09/lulu-santos-anuncia-retorno-aos-palcos-dois-anos-apos-o-fim-da-turne-baritono.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-belchior-alucinacao-50-2026"><span class="new-tag">novo · 50 anos do disco</span><h3>Os 50 anos de “Alucinação”, de Belchior, rendem dois livros</h3><p>Um, de Renato Terra e Rodrigo Salgado pela editora Cobogó, analisa faixa a faixa as dez músicas e o Brasil de 1976; o outro, organizado por Alexandre Barbalho e Paulo Fraga-Queiroz, reúne 50 poetas e 50 poemas em torno das canções. O disco também inspirou um documentário de Leo Caetano, Marcos Caetano e Renato Terra. Belchior nasceu em 1946 e morreu em 2017. <a href="https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/09/album-alucinacao-de-belchior-origina-dois-livros-com-poemas-desenhos-e-analises-das-musicas-do-disco-de-1976.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-vevo-encerra-2027"><span class="new-tag">novo · fim em 2027</span><h3>Vevo anuncia o fim da plataforma para 2027</h3><p>A empresa criada em 2009 fará a transição de vendas e vídeo até o primeiro trimestre. Os clipes já publicados no canal do YouTube, com 20 milhões de inscritos, continuarão no ar, segundo a companhia. Sony Music e Universal Music vão trabalhar separadamente com Vevo e YouTube na transição. O acervo distribuído soma mais de 250 bilhões de visualizações. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/09/vevo-plataforma-de-videoclipes-sera-encerrada-em-2027.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Datas absolutas, fontes primárias quando disponíveis, mecanismo e limites. A proximidade temporal, sozinha, não prova causalidade.</p>
+  <article class="correlation"><h3>CBS: a alíquota é o resto de uma conta sobre sonegação</h3><ol class="timeline">
+    <li><time datetime="1988-10-05">05/10/1988</time>A Constituição cria as contribuições sociais do art. 195, base do PIS e da Cofins que a CBS substitui. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm">Planalto</a>.</li>
+    <li><time datetime="2023-12-20">20/12/2023</time>A EC 132/2023 altera o Sistema Tributário Nacional e cria a CBS (art. 195, V) e o IBS, com transição até 2033. <a href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm">Planalto</a>.</li>
+    <li><time datetime="2026-12-09">09/12/2026</time>PIS e Cofins são extintos em 2026 e o IPI sobrevive só para a Zona Franca de Manaus; a CBS começa em 2027. <a href="https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-09">09/12/2026</time>A CAE aprova 10,5% para 2027, abaixo dos 11,3% do TCU, e o plenário pode votar no mesmo dia. <a href="https://valor.globo.com/politica/noticia/2026/12/09/relator-diz-que-aliquota-da-cbs-sera-de-105percent-apos-acordo-com-a-fazenda.ghtml">Valor</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A alíquota não é escolha livre: ela é o resultado de uma conta que preserva a carga atual. Estima-se quanto PIS, Cofins e IPI renderiam em 2027, desconta-se o que se espera não arrecadar por sonegação e inadimplência (o “hiato de conformidade”) e divide-se pela base da CBS. O TCU usou hiato de 15,9%; Braga adotou 12,5%, citando um estudo do FMI e a média da Secretaria da Reforma Tributária. Quanto maior a confiança na arrecadação, menor a alíquota necessária. O split payment, que separa o imposto no momento do pagamento, começa opcional em 2027 e vira obrigatório em 2028, e é a aposta que sustenta essa confiança. <strong>Contraponto e limites.</strong> A conta depende de um comportamento ainda não testado em escala: se a sonegação não cair como previsto, a alíquota terá de subir no recálculo de 2028, e quem paga a diferença é o consumidor. O texto mantém a meta de R$ 636 bilhões porque Braga também relata o Orçamento de 2027 e precisaria refazer a peça se reduzisse a receita, o que é razão orçamentária, não prova de que o número fecha. Estimativas indicam carga de consumo superior a 30% em 2033, quando CBS e IBS estiverem cheios.</p></article>
+  <article class="correlation"><h3>Imprescritibilidade: a PEC de 2017 que parou na Câmara</h3><ol class="timeline">
+    <li><time datetime="1988-10-05">05/10/1988</time>A Constituição declara imprescritíveis apenas o racismo (art. 5º, XLII) e a ação de grupos armados contra a ordem constitucional (XLIV). <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm">Planalto</a>.</li>
+    <li><time datetime="2017-01-01">2017</time>O Senado aprova por 61 votos a zero uma PEC que tornava o estupro imprescritível e envia o texto à Câmara, onde ele não prosperou. <a href="https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml">G1</a>.</li>
+    <li><time datetime="2024-07-01">Julho/2024</time>Quinze senadoras apresentam projeto de lei sobre o mesmo tema, com Leila Barros (DF) como primeira signatária. <a href="https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-09">09/12/2026</time>A CCJ aprova por 14 a zero, em caráter terminativo, o texto que inclui o feminicídio por emenda do relator Fabiano Contarato. <a href="https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A escolha do veículo mudou o caminho. PEC exige três quintos dos votos, em dois turnos, nas duas Casas; projeto de lei exige maioria simples e sanção presidencial. Ao optar pelo projeto de lei, o Senado evita o quórum constitucional e encurta a tramitação. Só que a lista de crimes imprescritíveis está na própria Constituição, e a leitura dominante é que ampliá-la exige emenda constitucional: foi por isso que a tentativa de 2017 foi uma PEC. <strong>Evidência contrária e limites.</strong> Essa é a objeção jurídica mais séria ao texto: uma lei ordinária não pode criar hipótese de imprescritibilidade que a Constituição não previu, e o caso tende a chegar ao STF se for sancionado. Há também o argumento prático de que provas se degradam com décadas. O texto não define o que acontece com crimes já prescritos, e esse ponto deve ser resolvido no Judiciário, não no projeto. Nada disso foi decidido: faltam a Câmara, a sanção e, provavelmente, uma ação de inconstitucionalidade.</p></article>
+  <article class="correlation"><h3>Selic: 13,75%, o mesmo número de janeiro de 2023</h3><ol class="timeline">
+    <li><time datetime="2023-01-01">Janeiro/2023</time>O terceiro mandato de Lula começa com a Selic em 13,75% ao ano, com Roberto Campos Neto no BC. <a href="https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml">G1</a>.</li>
+    <li><time datetime="2024-05-01">Maio/2024</time>A melhora da inflação permite cortes, e a taxa chega a 10,50%. <a href="https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml">G1</a>.</li>
+    <li><time datetime="2025-06-01">2025</time>A piora das expectativas e o aquecimento da atividade levam a Selic a 15% ao ano, já com Gabriel Galípolo. <a href="https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-09">09/12/2026</time>Um corte parcial devolve a taxa a 13,75%, e o Copom deve mantê-la nesta quarta. <a href="https://valor.globo.com/financas/noticia/2026/12/09/fed-e-copom-tem-decisoes-previsiveis-mas-trajetoria-incerta-para-os-juros.ghtml">Valor</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> O número voltou ao ponto de partida, mas o mundo ao redor mudou: a inflação projetada subiu, o câmbio saiu de R$ 5,20 para perto de R$ 5,70 nas premissas do BC e o PIB caiu 0,4% no terceiro trimestre. Com juro nominal de 13,75% e inflação esperada perto de 5%, o juro real fica na casa de 8% a 9%, o mais alto do mundo segundo o g1. É esse diferencial que segura o câmbio e, ao mesmo tempo, encarece crédito, investimento e dívida pública. <strong>Evidência contrária e limites.</strong> A avaliação de que a política monetária foi tecnicamente consistente é de um economista ouvido pelo g1, não um consenso: metade do mercado entrevistado pelo Valor vê a Selic em 13% ou mais no fim de 2027, e 34 instituições não preveem corte nenhum no ano. O que separa os cenários é o ajuste fiscal que o Congresso vota hoje. Se ele falhar, o juro fica alto por mais tempo.</p></article>
+  <article class="correlation"><h3>Coreia do Sul: sete anos entre a sentença e o remédio</h3><ol class="timeline">
+    <li><time datetime="2019-04-11">2019</time>O Tribunal Constitucional considera inconstitucionais as leis que criminalizam o aborto, exceto em estupro, incesto e risco à saúde da mãe. <a href="https://g1.globo.com/saude/noticia/2026/12/09/coreia-do-sul-aprova-pilula-abortiva-sete-anos-apos-decisao-historica-contra-proibicao.ghtml">G1</a>.</li>
+    <li><time datetime="2026-09-01">Setembro/2026</time>O governo anuncia planos de liberar a pílula e fala em “abordagem restritiva”, com consulta e acompanhamento médicos. <a href="https://g1.globo.com/saude/noticia/2026/12/09/coreia-do-sul-aprova-pilula-abortiva-sete-anos-apos-decisao-historica-contra-proibicao.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-09">09/12/2026</time>O ministério de medicamentos aprova o Mifegymiso para gestação de até nove semanas. <a href="https://g1.globo.com/saude/noticia/2026/12/09/coreia-do-sul-aprova-pilula-abortiva-sete-anos-apos-decisao-historica-contra-proibicao.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> Decisão de corte constitucional não escreve lei: ela devolve o tema ao Parlamento, com prazo. Sem nova lei, a criminalização perdeu eficácia, mas o acesso continuou irregular, inclusive por compra online. A aprovação do remédio é ato regulatório, não reforma penal: muda o que existe no balcão da farmácia, não o que diz o Código Penal. <strong>Evidência contrária e limites.</strong> O ministério não informou se exigirá receita, e a primeira-ministra já sinalizou preferência por venda controlada. Isso significa que a aprovação pode conviver com barreiras práticas de acesso. Não há dado nesta captura sobre preço, cobertura pelo sistema público ou fiscalização da venda ilegal.</p></article>
+  <article class="correlation"><h3>Asteroides: o clube de quatro países e uma sonda a caminho</h3><ol class="timeline">
+    <li><time datetime="2005-11-01">2005</time>O Japão traz amostras do asteroide Itokawa, na missão Hayabusa. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml">G1</a>.</li>
+    <li><time datetime="2019-07-01">2019</time>O Japão repete o feito em outro asteroide, com a Hayabusa2. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml">G1</a>.</li>
+    <li><time datetime="2020-10-20">2020</time>Os EUA coletam material de um asteroide com a OSIRIS-REx. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml">G1</a>.</li>
+    <li><time datetime="2024-06-25">2024</time>A China traz amostras da Lua, incluindo as primeiras do lado oculto, na Chang’e 6. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml">G1</a>.</li>
+    <li><time datetime="2025-05-29">29/05/2025</time>A Tianwen-2 é lançada. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-05">05/12/2026</time>A sonda toca o Kamoʻoalewa às 11h59 de Pequim (0h59 em Brasília) e coleta na primeira tentativa. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml">G1</a>.</li>
+  </ol><p><strong>Mecanismo.</strong> A gravidade de um asteroide pequeno é quase nula, então a sonda não pousa: encosta, dispara ar comprimido ou um projétil para levantar poeira e rocha e se afasta. O material vai numa cápsula que precisa reentrar na atmosfera e ser recuperada. Coletar é metade do trabalho; trazer de volta é a outra, e por isso a missão chinesa ainda não terminou. <strong>Evidência contrária e limites.</strong> A agência chinesa divulgou um comunicado curto, com imagens e sem detalhar a técnica usada, e o anúncio saiu quatro dias depois da manobra. Não há confirmação independente da quantidade de material recolhido. O ranking de “terceiro país” mede capacidade de retorno de amostras, não superioridade científica.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Localidades pertinentes e verificadas desta captura; o ponto indica o local da pauta, não causalidade entre notícias.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+  <li><strong>Vida cotidiana:</strong> a CBS entra no preço de quase tudo em 2027, e a conta de 10,5% depende de o governo arrecadar mais do que o TCU previa; se errar, o ajuste vem no recálculo de 2028. A Selic em 13,75% mantém caro o cartão, o financiamento e o crédito das empresas. No Paraguai, 800 mil pessoas seguem sem água e 80% da Grande Assunção sem luz.</li>
+  <li><strong>Macroeconomia:</strong> o pacote em votação vale cerca de R$ 100 bilhões em 2027, e a IFI alerta que a PEC restringe o gasto sem mexer nas despesas obrigatórias, o que pode antecipar o estrangulamento do Orçamento. O juro real entre 8% e 9% é o preço que o país paga pela dúvida fiscal.</li>
+  <li><strong>Finanças:</strong> o mercado espera a Selic e o Fed no mesmo dia, com o dólar em queda e a bolsa em alta; o BC deve elevar a projeção de inflação para perto de 5,2% em 2027. A aprovação da CBS sem mudar a meta de arrecadação tira uma incerteza, mas não resolve a trajetória da dívida. O Corinthians projetar déficit de R$ 386 milhões mostra a pressão financeira também fora do setor público.</li>
+  <li><strong>Cenário global:</strong> a AfD governa um estado alemão pela primeira vez desde 1945, e a “barreira” contra a extrema direita caiu na prática. Israel pode trocar de primeiro-ministro na quinta com apoio externo ao bloco de Netanyahu. O Irã fecha o país por falta de gás em pleno inverno. Nos EUA, o Fed sobe juro contra a vontade do presidente, e a Suprema Corte decide se a deportação para terceiros países é legal.</li>
+</ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 8 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>9 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">14h — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-09-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>8 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-08-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-08-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-08-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-08-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-08-1040.html">10h40 — Edição</a> · <a href="edicoes/noticias-2026-12-08-1040.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada (execução anterior ainda em andamento)</li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-07-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-07-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-07-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+    <li>20h — Sem captura registrada (execução atrasada)</li>
+  </ul></details>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-06-2000.html">20h · Edição</a> · <a href="edicoes/noticias-2026-12-06-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-05-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" >
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 9/12/2026, 14h (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência: ver relatório interno.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": -15.7939, "lng": -47.8828, "name": "Brasília, Brasil", "title": "Congresso vota o pacote fiscal; CAE aprova a CBS em 10,5%", "story": "pacote-fiscal-votacao-2026", "color": "#ffcf99", "size": 0.9},
+{"lat": 31.7683, "lng": 35.2137, "name": "Jerusalém, Israel", "title": "Eisenkot chega a 54 cadeiras antes da votação de confiança", "story": "israel-eisenkot-coalizao-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 35.6892, "lng": 51.389, "name": "Teerã, Irã", "title": "Feriado nacional por falta de gás e surto de gripe", "story": "ira-paralisacao-gripe-gas-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 52.1205, "lng": 11.6276, "name": "Magdeburg, Alemanha", "title": "AfD assume o governo da Saxônia-Anhalt", "story": "afd-saxonia-anhalt-governo-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 38.9072, "lng": -77.0369, "name": "Washington, EUA", "title": "Suprema Corte analisa deportações para terceiros países; Fed decide juros", "story": "trump-deportacoes-terceiros-paises-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": -25.2637, "lng": -57.5759, "name": "Assunção, Paraguai", "title": "Tempestade de 101 km/h deixa 11 mortos e apaga 80% da capital", "story": "paraguai-tempestade-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 37.5665, "lng": 126.978, "name": "Seul, Coreia do Sul", "title": "País aprova a pílula abortiva sete anos após a decisão de 2019", "story": "coreia-aborto-pilula-2026", "color": "#7ee2a8", "size": 0.9},
+{"lat": 39.9042, "lng": 116.4074, "name": "Pequim, China", "title": "Tianwen-2 coleta amostras do asteroide Kamoʻoalewa", "story": "china-asteroide-tianwen2-2026", "color": "#61dfd3", "size": 0.9},
+{"lat": 51.5072, "lng": -0.1276, "name": "Londres, Reino Unido", "title": "Médicos alertam sobre IA após mortes de jovens; NICE aprova exame de infarto", "story": "chatgpt-mortes-jovens-2026", "color": "#a3e635", "size": 0.9},
+{"lat": 25.2854, "lng": 51.531, "name": "Doha, Catar", "title": "Palmeiras enfrenta o Toluca na Copa Intercontinental", "story": "palmeiras-toluca-2026", "color": "#818cf8", "size": 0.9},
+{"lat": 40.4168, "lng": -3.7038, "name": "Madri, Espanha", "title": "Supremo absolve Daniel Alves por unanimidade", "story": "daniel-alves-absolvido-2026", "color": "#818cf8", "size": 0.9},
+{"lat": -23.5505, "lng": -46.6333, "name": "São Paulo, Brasil", "title": "Brasil tem 535 data centers; Corinthians projeta déficit recorde", "story": "data-centers-535-2026", "color": "#a3e635", "size": 0.9}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div class="globe-label"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "israel-eisenkot-coalizao-2026", "name": "Eisenkot fecha acordo com partido ultraortodoxo e chega a 54 cadeiras antes da votação de quinta", "type": "news", "desc": "O líder da oposição israelense assinou acordo de coalizão com o Judaísmo Unido da Torá (UTJ), de sete cadeiras, e diz que apresentará todos os acordos do bloco de mudança ao Parlam", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/c54gn4yvp32jo"},
+{"id": "ira-paralisacao-gripe-gas-2026", "name": "Irã decreta feriado nacional por falta de gás e surto de gripe", "type": "news", "desc": "A porta-voz do governo, Fatemeh Mohajerani, citou a “necessidade de conservar combustível” e a contenção da doença; repartições fecharam, escolas e universidades passaram ao ensino", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o"},
+{"id": "afd-saxonia-anhalt-governo-2026", "name": "AfD assume o governo da Saxônia-Anhalt e Merz é acusado de falha de liderança", "type": "news", "desc": "Ulrich Siegmund tomou posse como premier do estado, o primeiro governo da extrema direita em uma das 16 unidades da Alemanha desde 1945. A AfD tem 39 cadeiras, três abaixo da maior", "color": "#ff6b6b", "size": 6, "url": "https://www.bbc.com/news/articles/cw5y177rm3rlo"},
+{"id": "trump-deportacoes-terceiros-paises-2026", "name": "Trump envia quase 30 mil imigrantes a países sem vínculo de origem", "type": "news", "desc": "Relatório da Refugees International e da Human Rights First, divulgado em 3 de dezembro, contabiliza quase 30 mil transferências a terceiros países desde janeiro de 2025: quase 21 ", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/09/em-menos-de-2-anos-governo-trump-deporta-quase-30-mil-imigrantes-para-paises-que-nao-sao-os-de-origem.ghtml"},
+{"id": "paraguai-tempestade-2026", "name": "Tempestade com ventos de 101 km/h deixa 11 mortos no Paraguai", "type": "news", "desc": "O temporal atingiu Assunção e os departamentos de Cordillera e Central na madrugada. A maioria das mortes veio da queda de árvores e do desabamento de estruturas, segundo o Corpo d", "color": "#ff6b6b", "size": 6, "url": "https://valor.globo.com/mundo/noticia/2026/12/09/forte-tempestade-atinge-paraguai-e-deixa-ao-menos-11-mortos.ghtml"},
+{"id": "imprescritibilidade-estupro-feminicidio-2026", "name": "CCJ do Senado torna estupro e feminicídio imprescritíveis, e o texto pode ir direto à Câmara", "type": "news", "desc": "A comissão aprovou por 14 votos a zero, em caráter terminativo, o projeto que altera o Código Penal e acaba com o prazo para punir estupro, estupro de vulnerável e feminicídio. Se ", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml"},
+{"id": "pacote-fiscal-votacao-2026", "name": "Câmara e Senado começam a votar o pacote fiscal", "type": "news", "desc": "Na Câmara, o projeto de lei traz a CIDE Digital de 5% sobre a receita de big techs, a alta da CSLL dos bancos de 20% para 25% e o fim da isenção de IR sobre ganhos rurais acima de ", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/09/camara-e-senado-devem-votar-pacote-de-ajuste-fiscal-nesta-quarta.ghtml"},
+{"id": "emendas-40-bilhoes-2026", "name": "Emendas parlamentares somam R$ 40,2 bilhões até novembro, e o ajuste quer cortar 30%", "type": "news", "desc": "O valor é R$ 5 bilhões maior que no mesmo período de 2025, alta de 14,2% sem considerar a inflação, segundo levantamento do g1 com dados do Portal da Transparência. Indicações indi", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/09/emendas-parlamentares-2026-ajuste-fiscal.ghtml"},
+{"id": "flavio-bolsonaro-stf-emendas-2026", "name": "Senado informa ao STF que Flávio Bolsonaro não pediu licença para deixar o país e confirma bloqueio de R$ 79,38 milhões", "type": "news", "desc": "A manifestação foi enviada ao ministro Flávio Dino, relator da ação sobre transparência das emendas, e diz que não há registro de pedido de autorização, licença ou comunicação de v", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-pediu-autorizacao-para-deixar-o-pais-e-confirma-suspensao-de-emendas.ghtml"},
+{"id": "tcu-jorge-oliveira-2026", "name": "Jorge Oliveira toma posse na presidência do TCU e cita Bolsonaro e Lula", "type": "news", "desc": "O ministro, indicado por Jair Bolsonaro em 2020, assumiu com Antonio Anastasia como vice; o mandato dura um ano e pode ser renovado. Ele substitui Vital do Rego. No discurso, se em", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/09/ministro-jorge-oliveira-toma-posse-como-presidente-do-tcu.ghtml"},
+{"id": "cbs-aliquota-105-2026", "name": "CAE aprova CBS de 10,5% em 2027 e mantém a meta de arrecadação de R$ 636 bilhões", "type": "news", "desc": "O relator Eduardo Braga (MDB-AM) reduziu a alíquota de referência da CBS de 11,3%, proposta pelo TCU, para 10,5%, sem mexer na meta de arrecadação; o plenário do Senado pode votar ", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml"},
+{"id": "copom-selic-1375-2026", "name": "Copom decide a Selic nesta quarta com expectativa de manter os 13,75%", "type": "news", "desc": "Pesquisa do Valor com 115 instituições mostra unanimidade na manutenção. Se confirmado, o mandato de Lula termina com a mesma taxa com que começou, 13,75% ao ano, a mais alta do mu", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml"},
+{"id": "dolar-ibovespa-2026", "name": "Dólar cai a R$ 5,688 e Ibovespa sobe 0,97% antes do Copom", "type": "news", "desc": "Por volta das 14h, a moeda americana recuava 0,64% e o índice estava aos 169.348 pontos, com o mercado à espera da decisão de juros e da votação do pacote fiscal. O euro caía 0,53%", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/"},
+{"id": "pep-contas-bancos-2026", "name": "Bancos encerraram 392 contas de pessoas politicamente expostas em 2025", "type": "news", "desc": "Levantamento com dez instituições do comitê antibranqueamento (PLDFT) mostra também 152 aberturas recusadas, o equivalente a 0,03% dos cerca de 1,3 milhão de clientes nessa condiçã", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/09/bancos-encerraram-392-contas-de-pessoas-politicamente-expostas-em-2025-aponta-levantamento.ghtml"},
+{"id": "data-centers-535-2026", "name": "Brasil tem 535 data centers em 128 cidades, mostra o primeiro mapeamento do Cetic.br", "type": "news", "desc": "Do total, 89 (16%) são de grande porte, por adotarem mercado livre de energia. Sudeste e Sul concentram 71% das instalações, e 83% das grandes estão no Sudeste, em cidades como São", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml"},
+{"id": "anthropic-criptografia-2026", "name": "Anthropic proíbe clientes de desenvolver quebra de criptografia com seus modelos", "type": "news", "desc": "A regra vale para técnicas novas ou aprimoradas contra algoritmos atuais e pós-quânticos, para os problemas matemáticos que sustentam a criptografia e também para o programa de ver", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/09/anthropic-vai-impedir-usuarios-de-desenvolver-metodos-novos-ou-aprimorados-para-quebrar-criptografia.ghtml"},
+{"id": "chatgpt-mortes-jovens-2026", "name": "Famílias culpam o ChatGPT por mortes de jovens, e médicos britânicos alertam", "type": "news", "desc": "Duas famílias contaram à BBC que o chatbot teve papel na morte dos filhos e pedem mais aviso sobre o uso de IA como conselheiro, terapeuta ou médico. A mãe de Sam Nelson, que morre", "color": "#a3e635", "size": 6, "url": "https://www.bbc.com/news/articles/cq33gp6jex61o"},
+{"id": "coreia-aborto-pilula-2026", "name": "Coreia do Sul aprova pílula abortiva sete anos após a decisão que derrubou a proibição", "type": "news", "desc": "O Ministério de Segurança de Alimentos e Medicamentos aprovou o Mifegymiso, do laboratório Hyundai Pharm, para interromper gestação intrauterina de até nove semanas. Em 2019, o Tri", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/09/coreia-do-sul-aprova-pilula-abortiva-sete-anos-apos-decisao-historica-contra-proibicao.ghtml"},
+{"id": "tourette-veto-2026", "name": "Lula veta projeto que reconhecia a síndrome de Tourette como deficiência", "type": "news", "desc": "O veto integral foi publicado no Diário Oficial desta terça (8). O projeto do senador Nelsinho Trad (PSD-MS) incluiria a síndrome no Estatuto da Pessoa com Deficiência e tornaria o", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/09/lula-veta-projeto-que-reconhecia-sindrome-de-tourette-como-deficiencia.ghtml"},
+{"id": "ia-infarto-nhs-2026", "name": "IA que estima risco de infarto com até 10 anos de antecedência é recomendada para a rede pública inglesa", "type": "news", "desc": "A CaRi-Heart, desenvolvida a partir de pesquisas de Oxford, analisa imagens de angiotomografia coronariana e mede inflamação nas artérias que passa despercebida na leitura convenci", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/09/ia-identifica-risco-de-infarto-com-ate-10-anos-de-antecedencia-inglaterra-vai-adotar-tecnologia-na-rede-publica-de-saude.ghtml"},
+{"id": "china-asteroide-tianwen2-2026", "name": "China coleta amostras de asteroide e se torna o terceiro país a conseguir o feito", "type": "news", "desc": "A sonda Tianwen-2 tocou o asteroide Kamoʻoalewa, recolheu material e voltou a voar na primeira tentativa, segundo a agência espacial chinesa. É o menor corpo celeste de onde já se ", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml"},
+{"id": "nasa-roman-imagens-2026", "name": "Telescópio Roman segue em testes e a Nasa divulga novas imagens de demonstração", "type": "news", "desc": "As primeiras imagens foram apresentadas em 7 de dezembro e o diretor da agência, Jared Isaacman, disse que o equipamento cobriu “uma porção maior do Universo do que qualquer outro ", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/08/emocionante-nasa-divulga-primeiras-imagens-do-universo-captadas-por-novo-telescopio-espacial.ghtml"},
+{"id": "palmeiras-toluca-2026", "name": "Palmeiras estreia contra o Toluca às 14h, em Doha, com força máxima", "type": "news", "desc": "O jogo da segunda fase da Copa Intercontinental será no estádio Jassim Bin Hamad, com transmissão de Globo, sportv e ge tv. A provável escalação tem Carlos Miguel; Murilo, Gustavo ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/09/palmeiras-x-toluca-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml"},
+{"id": "daniel-alves-absolvido-2026", "name": "Supremo da Espanha absolve Daniel Alves por unanimidade e encerra o caso", "type": "news", "desc": "Os juízes confirmaram a decisão do Tribunal Superior da Catalunha, que havia anulado a condenação de quatro anos e seis meses por agressão sexual em uma boate de Barcelona na madru", "color": "#818cf8", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/09/daniel-alves-volta-a-ser-absolvido-por-decisao-da-suprema-corte-da-espanha.ghtml"},
+{"id": "eriksen-aposentadoria-2026", "name": "Eriksen anuncia aposentadoria aos 34 anos e nega que problema cardíaco tenha pesado", "type": "news", "desc": "Em junho, ele passou mal no amistoso entre Dinamarca e Ucrânia e recebeu um choque do desfibrilador implantável. Em 2021, desmaiou na Eurocopa e voltou a jogar com o aparelho, pelo", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/09/eriksen-anuncia-aposentadoria-do-futebol-aos-34-anos.ghtml"},
+{"id": "corinthians-deficit-2026", "name": "Corinthians projeta o maior déficit da história, de R$ 386 milhões", "type": "news", "desc": "O número está no orçamento de 2027 da gestão Osmar Stabile, contra superávit de R$ 12 milhões previsto para 2026. Até outubro, o prejuízo acumulado era de R$ 392,2 milhões. O clube", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/09/gestao-de-osmar-stabile-preve-fechar-2026-com-maior-deficit-da-historia-do-corinthians.ghtml"},
+{"id": "lulu-santos-volta-2026", "name": "Lulu Santos anuncia volta aos palcos dois anos depois do fim da turnê “Barítono”", "type": "news", "desc": "O novo show se chama “Voltando pra casa”, título tirado do verso de “Casa”, do álbum “Lulu”, de 1986. A estreia é em 22 de maio de 2027 no Nubank Parque, em São Paulo, e a segunda ", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/09/lulu-santos-anuncia-retorno-aos-palcos-dois-anos-apos-o-fim-da-turne-baritono.ghtml"},
+{"id": "belchior-alucinacao-50-2026", "name": "Os 50 anos de “Alucinação”, de Belchior, rendem dois livros", "type": "news", "desc": "Um, de Renato Terra e Rodrigo Salgado pela editora Cobogó, analisa faixa a faixa as dez músicas e o Brasil de 1976; o outro, organizado por Alexandre Barbalho e Paulo Fraga-Queiroz", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/09/album-alucinacao-de-belchior-origina-dois-livros-com-poemas-desenhos-e-analises-das-musicas-do-disco-de-1976.ghtml"},
+{"id": "vevo-encerra-2027", "name": "Vevo anuncia o fim da plataforma para 2027", "type": "news", "desc": "A empresa criada em 2009 fará a transição de vendas e vídeo até o primeiro trimestre. Os clipes já publicados no canal do YouTube, com 20 milhões de inscritos, continuarão no ar, s", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/vevo-plataforma-de-videoclipes-sera-encerrada-em-2027.ghtml"},
+{"id": "cf-195-1988", "name": "05/10/1988 — contribuições sociais do art. 195", "type": "antecedent", "desc": "Base do PIS e da Cofins que a CBS substitui.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+{"id": "ec132-2023", "name": "20/12/2023 — EC 132 cria CBS, IBS e Imposto Seletivo", "type": "antecedent", "desc": "Reforma tributária com transição até 2033.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"},
+{"id": "cf-149-1988", "name": "05/10/1988 — CIDE no art. 149", "type": "antecedent", "desc": "Espécie tributária usada pela CIDE Digital.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+{"id": "cf-5-1988", "name": "05/10/1988 — imprescritibilidade no art. 5º", "type": "antecedent", "desc": "A Constituição lista racismo e grupos armados.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+{"id": "pec-2017-estupro", "name": "2017 — PEC do estupro imprescritível", "type": "antecedent", "desc": "Aprovada por 61 a 0 no Senado e parada na Câmara.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml"},
+{"id": "selic-2023", "name": "Janeiro/2023 — Selic em 13,75%", "type": "antecedent", "desc": "Ponto de partida do terceiro mandato de Lula.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml"},
+{"id": "selic-15-2025", "name": "2025 — Selic a 15% ao ano", "type": "antecedent", "desc": "Ciclo de alta antes do corte parcial de 2026.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/economia/noticia/2026/12/09/bc-deve-manter-juro-em-1375percent-ao-ano-nesta-quarta-mesmo-nivel-do-inicio-do-governo-veja-sobe-e-desce-no-3o-mandato-de-lula.ghtml"},
+{"id": "coreia-2019", "name": "2019 — Corte Constitucional da Coreia do Sul", "type": "antecedent", "desc": "Derrubou a criminalização do aborto.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/saude/noticia/2026/12/09/coreia-do-sul-aprova-pilula-abortiva-sete-anos-apos-decisao-historica-contra-proibicao.ghtml"},
+{"id": "hayabusa-2005", "name": "2005 — Hayabusa, do Japão", "type": "antecedent", "desc": "Primeira coleta de amostras de asteroide.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml"},
+{"id": "osiris-rex-2020", "name": "2020 — OSIRIS-REx, dos EUA", "type": "antecedent", "desc": "Coleta de amostras do asteroide Bennu.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml"},
+{"id": "chang-e-2024", "name": "2024 — Chang’e 6 traz o lado oculto da Lua", "type": "antecedent", "desc": "Antecedente chinês em retorno de amostras.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml"},
+{"id": "lei9613-1998", "name": "03/03/1998 — Lei 9.613 tipifica a lavagem de dinheiro", "type": "antecedent", "desc": "Obriga identificação de clientes e comunicação de operações suspeitas.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "israel-eisenkot-coalizao-2026", "label": "Editoria"},
+{"source": "mundo", "target": "ira-paralisacao-gripe-gas-2026", "label": "Editoria"},
+{"source": "mundo", "target": "afd-saxonia-anhalt-governo-2026", "label": "Editoria"},
+{"source": "mundo", "target": "trump-deportacoes-terceiros-paises-2026", "label": "Editoria"},
+{"source": "mundo", "target": "paraguai-tempestade-2026", "label": "Editoria"},
+{"source": "politica", "target": "imprescritibilidade-estupro-feminicidio-2026", "label": "Editoria"},
+{"source": "politica", "target": "pacote-fiscal-votacao-2026", "label": "Editoria"},
+{"source": "politica", "target": "emendas-40-bilhoes-2026", "label": "Editoria"},
+{"source": "politica", "target": "flavio-bolsonaro-stf-emendas-2026", "label": "Editoria"},
+{"source": "politica", "target": "tcu-jorge-oliveira-2026", "label": "Editoria"},
+{"source": "economia", "target": "cbs-aliquota-105-2026", "label": "Editoria"},
+{"source": "economia", "target": "copom-selic-1375-2026", "label": "Editoria"},
+{"source": "economia", "target": "dolar-ibovespa-2026", "label": "Editoria"},
+{"source": "economia", "target": "pep-contas-bancos-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "data-centers-535-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "anthropic-criptografia-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "chatgpt-mortes-jovens-2026", "label": "Editoria"},
+{"source": "saude", "target": "coreia-aborto-pilula-2026", "label": "Editoria"},
+{"source": "saude", "target": "tourette-veto-2026", "label": "Editoria"},
+{"source": "saude", "target": "ia-infarto-nhs-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "china-asteroide-tianwen2-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "nasa-roman-imagens-2026", "label": "Editoria"},
+{"source": "esporte", "target": "palmeiras-toluca-2026", "label": "Editoria"},
+{"source": "esporte", "target": "daniel-alves-absolvido-2026", "label": "Editoria"},
+{"source": "esporte", "target": "eriksen-aposentadoria-2026", "label": "Editoria"},
+{"source": "esporte", "target": "corinthians-deficit-2026", "label": "Editoria"},
+{"source": "cultura", "target": "lulu-santos-volta-2026", "label": "Editoria"},
+{"source": "cultura", "target": "belchior-alucinacao-50-2026", "label": "Editoria"},
+{"source": "cultura", "target": "vevo-encerra-2027", "label": "Editoria"},
+{"source": "cbs-aliquota-105-2026", "target": "cf-195-1988", "label": "base substituída"},
+{"source": "cbs-aliquota-105-2026", "target": "ec132-2023", "label": "criação da CBS"},
+{"source": "pacote-fiscal-votacao-2026", "target": "cf-149-1988", "label": "espécie da CIDE"},
+{"source": "imprescritibilidade-estupro-feminicidio-2026", "target": "cf-5-1988", "label": "limite constitucional"},
+{"source": "imprescritibilidade-estupro-feminicidio-2026", "target": "pec-2017-estupro", "label": "tentativa anterior"},
+{"source": "copom-selic-1375-2026", "target": "selic-2023", "label": "ponto de partida"},
+{"source": "copom-selic-1375-2026", "target": "selic-15-2025", "label": "ciclo de alta"},
+{"source": "coreia-aborto-pilula-2026", "target": "coreia-2019", "label": "decisão que abriu o caminho"},
+{"source": "china-asteroide-tianwen2-2026", "target": "hayabusa-2005", "label": "primeira coleta"},
+{"source": "china-asteroide-tianwen2-2026", "target": "osiris-rex-2020", "label": "precedente americano"},
+{"source": "china-asteroide-tianwen2-2026", "target": "chang-e-2024", "label": "experiência lunar"},
+{"source": "pep-contas-bancos-2026", "target": "lei9613-1998", "label": "dever de diligência"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

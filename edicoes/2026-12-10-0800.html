@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161c47">
+<meta name="description" content="Edição de 10/12/2026, 8h: Câmara aprova taxar big techs e bancos por 361 a 122, Senado adia a PEC do ajuste para esta manhã e Israel vota o governo de Eisenkot.">
+<title>Jornal Digital — Edição de 10 de dezembro de 2026, 8h</title>
+<script src="https://cdn.jsdelivr.net/npm/globe.gl@2/dist/globe.gl.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/3d-force-graph@1/dist/3d-force-graph.min.js"></script>
+<style>
+#leitura{width:min(42rem,90vw);border:1px solid var(--lm-border-strong);border-radius:var(--radius-xl);padding:1.5rem;background:var(--lm-surface);color:var(--lm-ink)}
+.globe-label{background:var(--lm-ink);color:var(--lm-canvas);padding:6px 10px;border-radius:var(--radius-xs);font-size:12px}
+:root{--bg:var(--lm-canvas);--panel:var(--lm-surface);--line:var(--lm-border);--txt:var(--lm-ink);--mut:var(--lm-muted);--acc:var(--lm-accent);--night:var(--lm-ink);--paper:var(--lm-canvas);--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--txt);font:1rem/1.6 system-ui,'Segoe UI',sans-serif}
+a{color:var(--acc);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--lm-accent);outline-offset:4px}
+.skip-link{position:fixed;top:.75rem;left:.75rem;z-index:20;background:var(--lm-surface);color:var(--txt);padding:.6rem 1rem;border-radius:.4rem;transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.container,.masthead{width:min(100% - 2rem,72rem);margin-inline:auto}
+header{background:var(--night);color:var(--paper);padding:1.2rem 0}
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;flex-wrap:wrap}
+.masthead strong{font:700 1.9rem/1 var(--serif)}
+.masthead p{color:var(--lm-canvas);font-size:.9rem}
+nav{position:sticky;top:0;z-index:10;display:flex;gap:.35rem 1.35rem;overflow-x:auto;white-space:nowrap;padding:.75rem max(1rem,calc((100% - 72rem)/2));background:var(--panel);border-bottom:1px solid var(--line)}
+nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+nav a:focus-visible,.lead a:focus-visible{outline-color:var(--lm-accent)}
+section{margin:clamp(2.25rem,5vw,4.5rem) 0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;text-wrap:balance}
+section h2{font-size:clamp(1.65rem,4vw,2.5rem);margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:start}
+.lead h1{font-size:clamp(2.6rem,6vw,5rem);letter-spacing:-.045em;margin:.55rem 0 .8rem}
+.lead p{max-width:62ch}
+.meta,.source,.section-note{color:var(--mut);font-size:.9rem}
+.brief{background:var(--acc);color:var(--paper);padding:clamp(1.25rem,3vw,2rem);border-radius:1.1rem 1.1rem 1.1rem .25rem}
+.brief h2{border:0;padding:0;font-size:1.65rem}
+.brief ol{padding-left:1.3rem;display:grid;gap:.6rem}
+.brief ul{list-style:none;display:grid;gap:.75rem}
+.brief li span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.78;margin-bottom:.1rem}
+.brief a{color:inherit}
+.edition-note{margin-top:1.25rem;border-left:3px solid var(--acc);padding-left:.75rem;font-size:.9rem;color:var(--mut)}
+.card,.correlation{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1rem,2vw,1.45rem);min-width:0}
+.card h3,.correlation h3{font-size:1.3rem;margin-bottom:.45rem}
+.card .source{margin-bottom:.55rem}
+.card .impact{border-top:1px solid var(--line);padding-top:.55rem;margin-top:.65rem;font-size:.9rem;color:var(--mut)}
+.card.is-new{border-left:4px solid var(--acc)}
+.new-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--acc);color:var(--paper);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.card.is-updated{border-left:4px solid var(--lm-warning)}
+.upd-tag{display:inline-block;padding:.1rem .45rem;border-radius:.25rem;background:var(--lm-warning-soft);color:var(--lm-warning-ink);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:.45rem}
+.tag{display:inline-block;padding:.12rem .5rem;border-radius:.25rem;background:var(--lm-accent-soft);color:var(--lm-on-accent-soft);font-size:.75rem;margin-bottom:.55rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem}
+.timeline{list-style:none;display:grid;gap:1rem;margin:1.2rem 0;border-left:2px solid var(--acc);padding-left:1rem}
+.timeline li{background:var(--panel);padding:.85rem 1rem;border-radius:.5rem}
+.timeline time{display:block;font-weight:750;color:var(--acc);font-size:.88rem}
+.correlation{margin-bottom:.75rem}
+#globe-container,#graph-container{width:100%;height:clamp(330px,55vw,500px);border-radius:.8rem;overflow:hidden;background:var(--night);color:var(--paper);margin:1rem 0}
+.viz-fallback{padding:2rem;color:var(--lm-canvas);font-size:.9rem}
+#locais-noticias{list-style:none;display:grid;gap:.35rem;margin:1rem 0}
+#locais-noticias li button{font:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:.5rem;padding:.55rem .75rem;width:100%;cursor:pointer}
+#locais-noticias li button:hover{border-color:var(--acc)}
+.archive-search details{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.85rem 1rem;margin-bottom:.6rem}
+.archive-search summary{font-weight:700;cursor:pointer}
+.archive-search ul{list-style:none;margin-top:.5rem;display:grid;gap:.3rem}
+.archive-search label{display:block;margin:.6rem 0}
+.archive-search input,.archive-search select{font:inherit;padding:.4rem .5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper)}
+#arquivo-resultados{list-style:none;display:grid;gap:.5rem;margin-top:.75rem}
+#arquivo-resultados li{background:var(--lm-surface);border:1px solid var(--line);border-radius:.5rem;padding:.6rem .75rem}
+.desk-section[hidden]{display:none}
+#filtro-editorias{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.25rem}
+#filtro-editorias button{font:inherit;font-size:.85rem;padding:.35rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--panel);cursor:pointer}
+#filtro-editorias button[aria-pressed="true"]{background:var(--acc);color:var(--paper);border-color:var(--acc)}
+footer{padding:2rem 0;border-top:1px solid var(--line);margin-top:3rem}
+@media (max-width:52rem){.lead{grid-template-columns:1fr}}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem("lavanda-tema");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<style>/* Página coberta pela camada Lavanda: as cores vêm dos tokens. */
+body{background:var(--lm-canvas);color:var(--lm-ink);font-family:var(--font-ui)}
+</style>
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('lavanda-tema')||localStorage.getItem('jarvis-tema');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark'}catch(e){}</script>
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<!-- DM Sans and Roboto Flex are loaded locally through the Lavanda stylesheets. -->
+<link rel="stylesheet" href="./assets/lavanda.css">
+<link rel="stylesheet" href="./assets/tokens.css">
+<link rel="stylesheet" href="./assets/lavanda-bridge.css">
+<script src="./assets/lavanda-tema.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header>
+  <div class="masthead">
+    <strong>Jornal Digital</strong>
+    <p>Edição de 10/12/2026, 8h (Brasília) · captura entre 8h00 e 8h45 · edição das 20h de 9/12 arquivada</p>
+  </div>
+</header>
+<nav aria-label="Seções da edição">
+  <a href="#manchete">Manchete</a>
+  <a href="#mundo">Mundo</a>
+  <a href="#politica">Política</a>
+  <a href="#economia">Economia</a>
+  <a href="#tecnologia">Tecnologia</a>
+  <a href="#saude">Saúde</a>
+  <a href="#ciencia">Ciência</a>
+  <a href="#esporte">Esporte</a>
+  <a href="#cultura">Cultura</a>
+  <a href="#historico">O que veio antes</a>
+  <a href="#globo">Globo</a>
+  <a href="#grafo">Grafo</a>
+  <a href="#correlacoes">Impactos</a>
+  <a href="#edicoes">Arquivo</a>
+</nav>
+
+<main id="conteudo" class="container">
+
+<section class="lead" aria-labelledby="manchete">
+  <div class="lead-main">
+    <p class="lead-label">Edição das 8h de 10/12 — captura entre 8h00 e 8h45</p>
+    <h1 id="manchete">Câmara aprova taxar big techs e bancos, e o Senado deixa a PEC do ajuste para a manhã de hoje</h1>
+    <p>A Câmara aprovou por <strong>361 a 122</strong> o projeto do ajuste fiscal que taxa big techs, aumenta impostos de bancos e tenta compensar a retirada do IR do agronegócio, mas os deputados rejeitaram a legalização do vape e derrubaram de R$ 9,4 bi a R$ 13,7 bi da receita prevista. A arrecadação total estimada para 2027 ficou em <strong>R$ 31,2 bilhões</strong>, contra R$ 18 bilhões do texto original. No Senado, a PEC que limita despesas a 1,8% ao ano acima da inflação foi adiada para esta manhã, depois que o quórum caiu; o relator reduziu de 30% para 10% o corte em emendas. O dólar fechou a <strong>R$ 5,686</strong> e o Ibovespa subiu 0,15%, aos 167.980 pontos.</p>
+    <div class="lead-actions">
+      <a class="lead-read" href="#politica" data-open-story="camara-cide-big-techs-2026">Ler matéria</a>
+      <a href="#historico">Ver linha do tempo</a>
+      <a href="edicoes/2026-12-09-2000.html">Edição das 20h de 9/12</a>
+    </div>
+  </div>
+  <aside class="brief" aria-labelledby="resumo-edicao">
+    <h2 id="resumo-edicao">Novidades desta captura</h2>
+    <ul>
+      <li><span>Mundo</span><a href="#mundo" data-open-story="israel-knesset-vota-eisenkot-2026">Knesset vota hoje o governo de Eisenkot e o fim da era Netanyahu</a></li>
+      <li><span>Política</span><a href="#politica" data-open-story="camara-cide-big-techs-2026">Câmara aprova taxar big techs e bancos por 361 a 122</a></li>
+      <li><span>Economia</span><a href="#economia" data-open-story="euro-digital-acordo-ue-2026">UE fecha acordo para o euro digital, com lançamento em 2029</a></li>
+      <li><span>Tecnologia</span><a href="#tecnologia" data-open-story="australia-um-ano-banimento-2026">Um ano da lei australiana: 91% dos teens não mudaram o uso</a></li>
+      <li><span>Saúde</span><a href="#saude" data-open-story="eua-thc-cannabis-medicinal-2026">Regra dos EUA sobre THC pode afetar 457 mil pacientes no Brasil</a></li>
+      <li><span>Ciência</span><a href="#ciencia" data-open-story="novembro-2c-copernicus-2026">Novembro é o primeiro mês acima de 2°C, diz Copernicus</a></li>
+      <li><span>Esporte</span><a href="#esporte" data-open-story="palmeiras-toluca-2x1-2026">Palmeiras vence o Toluca por 2 a 1 e avança no Mundial</a></li>
+      <li><span>Cultura</span><a href="#cultura" data-open-story="anitta-multishow-2026">Anitta leva cinco troféus e confirma álbum com Pedro Sampaio</a></li>
+    </ul>
+  </aside>
+</section>
+
+<h2 class="desk-heading">Notícias por editoria — o que é novo vem primeiro</h2>
+
+<div id="filtro-editorias" hidden role="group" aria-label="Filtrar notícias por tema">
+  <button type="button" data-editoria="todos" aria-pressed="true">Todas</button>
+  <button type="button" data-editoria="mundo" aria-pressed="false">Mundo</button>
+  <button type="button" data-editoria="politica" aria-pressed="false">Política</button>
+  <button type="button" data-editoria="economia" aria-pressed="false">Economia</button>
+  <button type="button" data-editoria="tecnologia" aria-pressed="false">Tecnologia</button>
+  <button type="button" data-editoria="saude" aria-pressed="false">Saúde</button>
+  <button type="button" data-editoria="ciencia" aria-pressed="false">Ciência</button>
+  <button type="button" data-editoria="esporte" aria-pressed="false">Esporte</button>
+  <button type="button" data-editoria="cultura" aria-pressed="false">Cultura</button>
+</div>
+
+<section id="mundo" class="desk-section">
+  <h2>Mundo</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-israel-knesset-vota-eisenkot-2026"><span class="new-tag">novo · votação às 12h30 de Brasília</span><h3>Knesset vota hoje o governo de Eisenkot e pode encerrar a era Netanyahu</h3><p>O Parlamento de Israel decide nesta quinta (10) se aprova o governo do ex-general Gadi Eisenkot, de 66 anos, que substituiria Benjamin Netanyahu, de 77, no poder em 19 dos últimos 30 anos. A sessão está marcada para as 17h30 locais (12h30 de Brasília), e basta maioria simples entre os presentes. O apoio do partido ultraortodoxo Judaísmo Unido da Torá (UTJ) melhorou as chances de Eisenkot, que lidera o centrista Yashar, perdeu um filho na guerra em Gaza e recebeu do presidente Isaac Herzog a missão de formar governo depois da eleição de 27 de outubro. O governo é minoritário e nasce com apoio externo. <a href="https://g1.globo.com/mundo/noticia/2026/12/10/parlamento-de-israel-vota-nesta-quinta-para-formar-novo-governo-e-pode-encerrar-era-netanyahu-no-poder.ghtml">G1</a> · <a href="https://www.bbc.com/news">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-coreia-norte-misseis-2-dia-2026"><span class="new-tag">novo · segundo dia seguido</span><h3>Coreia do Norte dispara mísseis balísticos pelo segundo dia e Seul convoca conselho de segurança</h3><p>Vários mísseis de curto alcance foram lançados por volta das 4h de Brasília de uma área perto de Pyongyang e percorreram mais de 900 km antes de cair no mar, segundo o Estado-Maior Conjunto da Coreia do Sul; o Japão confirmou os disparos. O Conselho de Segurança de Seul se reuniu nesta quinta e o Exército sul-coreano disse compartilhar inteligência com Estados Unidos e Japão. Os lançamentos violam resoluções do Conselho de Segurança da ONU, que Pyongyang rejeita alegando direito soberano de defesa. <a href="https://g1.globo.com/mundo/noticia/2026/12/10/coreia-do-norte-dispara-misseis-balisticos-2o-dia-seguido.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-ira-paralisacao-nacional-2026"><span class="new-tag">novo · inverno sob racionamento</span><h3>Irã decreta paralisação nacional de serviços públicos por falta de combustível</h3><p>O governo iraniano suspendeu serviços públicos em todo o país por causa da escassez de combustível agravada pela guerra com Estados Unidos e Israel e pela circulação de gripe. Representantes do governo alertaram que este inverno será pior por causa dos ataques americanos à infraestrutura de gás. A medida atinge dezenas de milhões de pessoas e transforma a escassez energética em rotina administrativa, não apenas em crise de abastecimento. <a href="https://g1.globo.com/mundo/noticia/2026/12/10/por-que-ira-decretou-paralisacao-nacional-de-servicos-publicos.ghtml">G1</a> · <a href="https://www.bbc.com/news">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-putin-reforco-otan-2026"><span class="new-tag">novo · ameaça nuclear explícita</span><h3>Putin anuncia reforço militar em território vizinho à Otan e exalta o arsenal nuclear russo</h3><p>Em coletiva, o presidente da Rússia disse que vai reforçar a presença militar em um território que faz fronteira com países da Otan e afirmou que o arsenal russo é superior ao da aliança e capaz de “destruir” os inimigos. A fala ocorre num momento de negociação sobre a guerra na Ucrânia e de expansão da Otan no Leste europeu, e repete um padrão de retórica nuclear usada para pressionar negociações. <a href="https://g1.globo.com/mundo/noticia/2026/12/10/putin-anuncia-reforco-militar-em-territorio-vizinho-a-paises-da-otan.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-australia-china-missil-2026"><span class="new-tag">novo · documento obtido pela AFP</span><h3>Austrália suspeita que a China testou míssil capaz de levar arma de destruição em massa</h3><p>Um documento obtido com exclusividade pela agência AFP descreve um teste chinês com míssil balístico intercontinental no Pacífico Sul em julho deste ano. Canberra avalia que o projétil pode transportar ogiva de destruição em massa. A China não confirmou o teste, e a Austrália não apresentou laudo público; o episódio amplia a tensão no Pacífico no mesmo mês em que Pequim e Washington tentam reabrir canais militares. <a href="https://g1.globo.com/mundo/noticia/2026/12/10/australia-suspeita-china-testou-missil-arma-destruicao-em-massa.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-fbi-diretor-moscou-2026"><span class="new-tag">novo · visita não anunciada</span><h3>Diretor do FBI faz visita não anunciada a Moscou, diz governo Trump</h3><p>A revelação vem depois de um avião do governo americano pousar duas vezes na Rússia em um intervalo de três dias desde o fim de semana. Os dois países evitaram comentar o motivo das viagens até agora. Uma visita do chefe do FBI a Moscou sem anúncio prévio sugere negociação sensível, mas o conteúdo da conversa não foi divulgado e não há confirmação independente do que foi tratado. <a href="https://g1.globo.com/mundo/noticia/2026/12/10/diretor-fbi-visita-nao-anunciada-a-moscou.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="politica" class="desk-section">
+  <h2>Política</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-camara-cide-big-techs-2026"><span class="new-tag">novo · 361 a 122</span><h3>Câmara aprova taxar big techs e bancos, rejeita legalizar o vape e envia o texto ao Senado</h3><p>O texto-base do projeto do ajuste fiscal passou por 361 votos a 122, com 2 abstenções. A arrecadação prevista para 2027 subiu para R$ 31,2 bilhões no conjunto, contra R$ 18 bilhões do projeto original. O relator Claudio Cajado (PP-BA) apresentou seis versões do parecer: retirou o Imposto de Renda sobre a alta renda do agronegócio (R$ 6 bilhões em 2027), dobrou a contribuição do Sistema S de 3,5% para 7% e tentou compensar com a legalização dos cigarros eletrônicos. Os deputados rejeitaram o vape em votação simbólica, o que derruba de R$ 9,4 bilhões a R$ 13,7 bilhões da receita prevista para 2027. <a href="https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml">G1</a> · <a href="https://valor.globo.com/">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-senado-pec-ajuste-adiada-2026"><span class="new-tag">novo · plenário vota nesta manhã</span><h3>Senado adia a PEC do ajuste para esta manhã e reduz de 30% para 10% o corte em emendas</h3><p>A votação foi suspensa por Davi Alcolumbre na noite de quarta, quando o quórum já havia caído, e retomada nesta quinta. O texto cria um limite de 1,8% ao ano acima da inflação para as despesas, contra os 2,5% do arcabouço atual, e passa a valer para os três Poderes. O relator Camilo Santana (PT-CE) incluiu um fundo que pode receber até R$ 20 bilhões em 2027, retirou a previsão de usar 10% da complementação da União ao Fundeb em alimentação e transporte, limitou reajustes do funcionalismo à inflação do ano anterior, devolveu o financiamento privado de campanha e excluiu o corte de 30% do fundo partidário. O impacto estimado é de R$ 78,4 bilhões em 2027. <a href="https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml">G1</a> · <a href="https://valor.globo.com/politica/">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-congresso-enfraquece-ajuste-2026"><span class="new-tag">análise</span><h3>Congresso enfraquece o ajuste fiscal e aumenta o desafio de Trabuco na Fazenda</h3><p>A leitura do blog do Valdo Cruz é que o pacote saiu menor do que o governo pediu: a Câmara tirou receita do agro e recusou o vape, e o Senado suavizou o corte de emendas. O resultado chega justamente quando o ministro da Fazenda precisa convencer o mercado de que a trajetória da dívida está sob controle, e cada R$ 1 bilhão que sai do texto aumenta a pressão sobre a meta fiscal de 2027. <a href="https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/10/congresso-enfraquece-ajuste-fiscal-e-aumenta-desafio-de-trabuco-na-fazenda.ghtml">G1 · Blog do Valdo Cruz</a>.</p></article>
+    <article class="card is-new" id="pauta-pf-venda-sentencas-2026"><span class="new-tag">novo · nove mandados</span><h3>PF faz operação contra suspeita de venda de sentenças e lavagem de dinheiro no DF</h3><p>Policiais federais cumpriram nove mandados de busca e apreensão no Distrito Federal por determinação do STF. A investigação apura suspeita de corrupção e de ocultação de recursos ilícitos ligados à venda de decisões judiciais. Não há, até o fechamento desta edição, decisão que confirme as suspeitas nem lista oficial de investigados; a operação é fase de apuração. <a href="https://g1.globo.com/politica/noticia/2026/12/10/pf-faz-operacao-contra-suspeita-de-corrupcao-e-lavagem-de-dinheiro.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-eleitos-risco-mandato-2026"><span class="new-tag">novo · diplomação até 18/12</span><h3>Ao menos sete eleitos têm candidatura sob recurso e podem perder o mandato depois da diplomação</h3><p>Levantamento do g1 identificou sete eleitos com registro de candidatura ainda sub judice na Justiça Eleitoral. Eles podem ser diplomados e tomar posse, mas correm o risco de perder o mandato se o recurso for rejeitado. O prazo para a diplomação termina em 18 de dezembro, e a lista pode mudar até lá. <a href="https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/10/eleitos-candidaturas-justica-eleitoral-diplomacao-mandato.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="economia" class="desk-section">
+  <h2>Economia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-euro-digital-acordo-ue-2026"><span class="new-tag">novo · lançamento previsto para 2029</span><h3>União Europeia fecha acordo para criar o euro digital e reduzir a dependência dos EUA</h3><p>O acordo político entre Parlamento, Conselho e Comissão abre caminho para uma versão digital da moeda, com lançamento previsto para 2029. Ela permitirá compras e transferências gratuitas e será uma alternativa a serviços de empresas como Visa, Mastercard e PayPal. O projeto também é uma resposta política à dependência europeia de infraestrutura de pagamento americana, tema que ganhou peso com o uso de sanções financeiras como arma. <a href="https://g1.globo.com/economia/noticia/2026/12/10/ue-alcanca-acordo-sobre-o-euro-digital.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-fundo-20-bi-ajuste-2026"><span class="new-tag">novo · dentro da PEC</span><h3>PEC do ajuste cria fundo que funciona como superministério e pode receber R$ 20 bilhões em 2027</h3><p>O fundo de investimentos previsto na PEC será abastecido com parte da economia de gastos da União e poderá receber dinheiro de leilões do pré-sal. O dinheiro iria para áreas estruturantes, como transição energética e minerais críticos. Na prática, o mecanismo concentra decisão de investimento fora do orçamento tradicional e cria um novo centro de poder dentro do Executivo, o que explica a resistência da oposição no plenário. <a href="https://g1.globo.com/politica/noticia/2026/12/10/pec-do-ajuste-fiscal-preve-fundo-que-funciona-como-super-ministerio-e-pode-receber-ate-r-20-bi-em-2027.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-dolar-ibovespa-0912-2026"><span class="new-tag">fechamento de 9/12</span><h3>Dólar cai a R$ 5,686 e Ibovespa sobe 0,15%, aos 167.980 pontos</h3><p>O dólar comercial fechou em queda de 0,66%, a R$ 5,686, e o euro recuou 0,54%, a R$ 6,185. O Ibovespa encerrou o dia em 167.980 pontos, alta de 0,15%, digestão das decisões do Copom e do Fed e da aprovação do projeto do ajuste na Câmara. São preços de fechamento de quarta-feira; o mercado desta quinta abre às 10h. <a href="https://g1.globo.com/economia/">G1 Economia</a> · <a href="https://valor.globo.com/">Valor</a>.</p></article>
+    <article class="card is-new" id="pauta-bolsa-familia-dezembro-2026"><span class="new-tag">novo · calendário</span><h3>Bolsa Família de dezembro começa a ser pago nesta quinta</h3><p>Os pagamentos de dezembro do Bolsa Família são realizados nesta quinta-feira (10), seguindo o calendário por final do Número de Identificação Social (NIS). O benefício mínimo é de R$ 600, com adicionais por criança e por gestante. O calendário completo está no portal do programa. <a href="https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="tecnologia" class="desk-section">
+  <h2>Tecnologia</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-australia-um-ano-banimento-2026"><span class="new-tag">novo · estudo na JAMA Pediatrics</span><h3>Um ano da idade mínima de 16 anos na Austrália: 91% dos adolescentes não mudaram o uso das redes</h3><p>Estudo publicado na JAMA Pediatrics comparou 138 adolescentes de 14 e 15 anos entrevistados antes da lei com 136 ouvidos nos primeiros oito meses de vigência e não encontrou mudança relevante no tempo diário de uso: 91% relataram nenhuma alteração. O uso de Instagram, Snapchat, Facebook e X caiu, o de Reddit subiu e o de YouTube e TikTok ficou igual. A Meta diz ter removido 1,5 milhão de contas de menores de 16 anos na Austrália no último ano. A lei está em vigor desde 10 de dezembro de 2025 e prevê multas de até A$ 49,5 milhões às plataformas. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/10/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas.ghtml">G1</a> · <a href="https://www.esafety.gov.au/">eSafety</a>.</p></article>
+    <article class="card is-new" id="pauta-openai-consumo-agua-2026"><span class="new-tag">novo · relatório da empresa</span><h3>OpenAI divulga consumo do ChatGPT: 0,97 mL de água por resposta, em média</h3><p>O relatório da OpenAI diz que uma resposta do ChatGPT consome em média 0,97 mL de água, mas que a mediana é inferior a 0,002 mL, o que ilustra como poucas consultas longas puxam a média. O gasto médio de eletricidade é de 2,9 watts-hora (mediana de 0,33 Wh), e nos data centers americanos são 11 mL de água para gerar essa energia. A emissão média é de 1,5 g de CO₂ equivalente por resposta, com mediana de 0,15 g. A empresa não divulga o impacto total da operação. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-anthropic-criptografia-2026"><span class="new-tag">novo · política de uso</span><h3>Anthropic vai impedir usuários de criar ou melhorar métodos para quebrar criptografia</h3><p>A empresa anunciou que vai restringir o uso de seus modelos para desenvolver métodos novos ou aprimorados de quebra de criptografia. Especialistas temem que avanços de inteligência artificial exponham falhas em sistemas que protegem informações de bilhões de pessoas. A medida é uma resposta preventiva: não há, até agora, caso público de ataque bem-sucedido a um padrão criptográfico moderno feito com esses modelos. <a href="https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/09/anthropic-vai-impedir-usuarios-de-desenvolver-metodos-novos-ou-aprimorados-para-quebrar-criptografia.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-brasil-535-data-centers-2026"><span class="new-tag">novo · estudo do Cetic.br</span><h3>Brasil tem 535 data centers em 128 cidades, aponta levantamento inédito</h3><p>O estudo do Cetic.br mapeou 535 data centers em operação no país, concentrados no Sudeste e no Sul. O consumo de energia dos centros de grande porte cresceu 8% ao ano desde 2020. O dado importa para a rede elétrica: data centers são carga constante, e a expansão de IA no Brasil depende de conexão e de energia disponível, não só de chips. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="saude" class="desk-section">
+  <h2>Saúde</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-eua-thc-cannabis-medicinal-2026"><span class="new-tag">novo · 457 mil pacientes</span><h3>Nova regra dos EUA pode afetar brasileiros que usam cannabis medicinal, alertam especialistas</h3><p>O novo limite de THC por embalagem nos Estados Unidos pode atingir produtos medicinais com doses pequenas da substância. Cerca de 457 mil pacientes no Brasil recorrem à importação de produtos de cannabis, segundo consultoria do setor. Como boa parte da matéria-prima vem dos EUA, a regra americana muda o custo e a disponibilidade de tratamentos usados principalmente para dor crônica, epilepsia refratária e espasticidade. A Anvisa ainda não se pronunciou sobre o efeito prático no Brasil. <a href="https://g1.globo.com/saude/noticia/2026/12/10/nova-regra-dos-eua-pode-afetar-tratamento-de-brasileiros-que-usam-cannabis-medicinal-alertam-especialistas.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-queimaduras-sol-melanoma-2026"><span class="new-tag">novo · risco acumulado</span><h3>Cinco queimaduras de sol com bolhas na juventude podem quase dobrar o risco de melanoma</h3><p>As lesões que a radiação ultravioleta provoca no DNA das células da pele se acumulam ao longo da vida. Cinco episódios de queimadura com bolhas antes dos 20 anos podem quase dobrar o risco de melanoma na idade adulta. Proteger a pele depois não apaga o dano já causado, mas reduz a velocidade com que novos danos se somam, o que sustenta a recomendação de protetor solar, sombra e roupa no verão. <a href="https://g1.globo.com/saude/noticia/2026/12/10/cinco-queimaduras-de-sol-com-bolhas-na-juventude-podem-quase-dobrar-o-risco-de-melanoma.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-consenso-obesidade-2026"><span class="new-tag">novo · consenso internacional</span><h3>Consenso internacional cobra acesso ao tratamento da obesidade nos sistemas públicos</h3><p>O documento destaca que mais de 1 bilhão de pessoas vivem com obesidade no mundo e que menos de 7% dos países têm sistemas de saúde preparados para atendê-las. A proposta é usar a atenção primária como porta de entrada e ampliar o acesso a cuidado de longo prazo, incluindo acompanhamento nutricional e medicamentos. O texto pressiona países que ainda tratam obesidade como questão estética, e não como doença crônica. <a href="https://g1.globo.com/saude/noticia/2026/12/10/consenso-internacional-cobra-acesso-ao-tratamento-da-obesidade-nos-sistemas-publicos.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-embrioes-30-dias-2026"><span class="new-tag">novo · relatório britânico</span><h3>Relatório defende permitir experimentos com embriões humanos até 30 dias</h3><p>Um relatório de grande porte recomenda estender de 14 para 30 dias o limite legal para pesquisa com embriões humanos no Reino Unido. Segundo os cientistas, observar mais tempo ajudaria a estudar infertilidade, perda gestacional e doenças genéticas. A mudança exigiria alteração na lei e enfrenta objeções éticas de quem considera que o embrião já merece proteção desde a fecundação. O limite de 14 dias existe desde 1984 e é referência internacional. <a href="https://www.bbc.com/news/health">BBC Health</a>.</p></article>
+    <article class="card is-new" id="pauta-coccix-apendice-2026"><span class="new-tag">curiosidade · nova função</span><h3>Cóccix, apêndice e músculos da orelha: ciência encontra funções em partes “inúteis” do corpo</h3><p>Uma nova pesquisa identificou a função de um pequeno músculo abdominal que era considerado inútil havia décadas, e o achado se soma a outros que mudaram o entendimento sobre estruturas como o cóccix e o apêndice. A ideia de “órgão vestigial” envelheceu: muitas dessas partes participam de equilíbrio, imunidade ou sustentação. O texto é de divulgação e não substitui avaliação médica. <a href="https://g1.globo.com/saude/noticia/2026/12/10/coccix-apendice-e-musculos-das-orelhas-ciencia-revela-funcoes-de-partes-do-corpo-antes-consideradas-inuteis.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="ciencia" class="desk-section">
+  <h2>Ciência</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-novembro-2c-copernicus-2026"><span class="new-tag">novo · observatório europeu</span><h3>Novembro é o primeiro mês da história a superar 2°C acima dos níveis pré-industriais</h3><p>O observatório europeu Copernicus confirmou que novembro de 2026 foi o primeiro mês com temperatura média global mais de 2°C acima da média de 1850-1900. O dado é mensal, não anual, e um único mês acima de 2°C não significa que a meta do Acordo de Paris foi rompida de forma permanente. Ainda assim, é o tipo de registro que os cientistas usavam como cenário de fim de século e que agora aparece em um mês comum de El Niño forte. <a href="https://g1.globo.com/meio-ambiente/noticia/2026/12/10/novembro-foi-o-primeiro-mes-da-historia-a-superar-em-2c-os-niveis-pre-industriais-confirma-observatorio-europeu.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-2027-mais-quente-met-office-2026"><span class="new-tag">novo · previsão do Met Office</span><h3>2027 deve ser o ano mais quente já registrado, com 1,7°C acima do período pré-industrial</h3><p>O Met Office, serviço meteorológico do Reino Unido, projeta para 2027 uma média global entre 1,58°C e 1,82°C acima de 1850-1900, com resultado mais provável em 1,7°C. O recorde atual é de 2024, com 1,55°C. O salto de mais de 0,2°C em relação a 2026 equivale ao aquecimento de uma década inteira em um ano, segundo o professor Adam Scaife. A causa principal é a mudança climática; o El Niño mais forte já registrado, que se aproxima do pico no Pacífico, adiciona calor por cima da tendência. <a href="https://g1.globo.com/meio-ambiente/noticia/2026/12/10/2027-devera-ser-o-ano-mais-quente-ja-registrado-no-mundo.ghtml">G1</a> · <a href="https://www.bbc.com/news">BBC</a>.</p></article>
+    <article class="card is-new" id="pauta-venus-habitavel-2026"><span class="new-tag">novo · simulações</span><h3>Vênus pode ter sido habitável por muito menos tempo do que se imaginava</h3><p>Simulações indicam que mudanças na rotação do planeta podem ter desencadeado um efeito estufa descontrolado. As condições favoráveis à presença de água líquida teriam durado até 300 milhões de anos, uma janela curta em escala geológica e bem menor do que estimativas anteriores. O estudo não descarta vida, mas reduz o tempo disponível para ela surgir e se desenvolver — e ajuda a entender por que Vênus, tão parecido com a Terra em tamanho, terminou tão diferente. <a href="https://g1.globo.com/ciencia/noticia/2026/12/10/venus-habitavel-estudo.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-nasa-italia-lua-2026"><span class="new-tag">novo · módulo habitacional</span><h3>Nasa e Itália firmam acordo para construir a primeira “casa” na Lua</h3><p>O módulo habitacional permitirá que astronautas vivam na superfície lunar por até 30 dias e faz parte dos planos da agência americana de estabelecer uma base permanente no satélite. O acordo com a Itália envolve indústria e agências espaciais europeias, e o desenho ainda está em fase de projeto. Viver 30 dias na Lua exige resolver radiação, poeira abrasiva e temperatura, problemas que nenhuma estadia anterior enfrentou por tanto tempo. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/nasa-italia-acordo.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-china-asteroide-2026"><span class="new-tag">novo · terceiro país</span><h3>Sonda chinesa coleta amostras de asteroide e China se torna o terceiro país a conseguir o feito</h3><p>A sonda Tianwen-2 retirou material do asteroide Kamoʻoalewa na primeira tentativa. Antes, apenas Japão e Estados Unidos haviam coletado amostras de um asteroide. O material deve voltar à Terra para análise e pode ajudar a explicar a origem de corpos próximos e a formação do sistema solar. É um marco de programa espacial, mas os resultados científicos dependem da cápsula chegar intacta. <a href="https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml">G1</a>.</p></article>
+  </div>
+</section>
+<section id="esporte" class="desk-section">
+  <h2>Esporte</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-palmeiras-toluca-2x1-2026"><span class="new-tag">novo · Mundial de Clubes</span><h3>Palmeiras vence o Toluca por 2 a 1 e avança à terceira fase da Copa Intercontinental</h3><p>Três dias depois de conquistar a Copa do Brasil, o Palmeiras venceu o Toluca em Doha, no Dérbi das Américas, com gol de Flaco López, o 25º dele no ano. A delegação chegou ao Catar na véspera, e o time sentiu fisicamente, mas Abel Ferreira manteve a escalação da final. O próximo adversário é o Mamelodi Sundowns, no sábado (12), às 14h de Brasília, no estádio Jassim bin Hamad. <a href="https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/jogo/09-12-2026/palmeiras-toluca.ghtml">ge</a> · <a href="https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/10/analise-palmeiras-passa-por-grande-teste-no-catar-gracas-a-um-elenco-que-nao-cansa-de-vencer.ghtml">ge · análise</a>.</p></article>
+    <article class="card is-new" id="pauta-real-arsenal-champions-2026"><span class="new-tag">novo · Vini no banco</span><h3>Com Vini Jr. no banco, Real Madrid vence o Arsenal e afunda o jejum do time inglês</h3><p>O Real Madrid bateu o Arsenal pela Liga dos Campeões com Vini Jr. começando no banco e Mbappé decidindo. José Mourinho, técnico do Real, disse que o time soube “explorar o DNA” do adversário e discordou de que a equipe seja melhor sem o brasileiro. O Arsenal chegou a seis jogos sem vencer, o maior jejum da era Mikel Arteta, e igualou um recorde indesejado de 63 anos. Torcedores ingleses pediram a Vini Jr. que vá para o Arsenal, e ele reagiu com humor. <a href="https://www.bbc.com/sport">BBC Sport</a> · <a href="https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/10/arsenal-vive-maior-jejum-de-vitorias-da-era-arteta-e-acumula-seis-jogos-sem-vencer.ghtml">ge</a>.</p></article>
+    <article class="card is-new" id="pauta-fury-joshua-2026"><span class="new-tag">novo · pesados</span><h3>Coletiva de Fury e Joshua termina em confusão antes da luta de sexta</h3><p>A entrevista coletiva dos pesos-pesados Tyson Fury e Anthony Joshua descambou em tumulto, e a imprensa britânica trata o duelo como o maior do boxe inglês em décadas. Joshua disse que a rivalidade de anos finalmente vai se resolver no ringue; Fury comparou a luta ao seu “Everest”. A previsão dos especialistas está dividida, e o vencedor deve disputar o título mundial em 2027. <a href="https://www.bbc.com/sport/boxing">BBC Sport</a>.</p></article>
+    <article class="card is-new" id="pauta-arsenal-record-63-anos-2026"><span class="new-tag">contexto</span><h3>Arsenal iguala recorde indesejado de 63 anos e vê o calendário apertar</h3><p>O jejum de seis jogos sem vitória iguala uma marca negativa que o clube não atingia desde 1963 e coincide com o período mais congestionado da temporada inglesa. A sequência já custou pontos na Premier League e complica a classificação na Champions. O técnico Mikel Arteta segue com apoio da diretoria, mas a pressão da torcida cresce a cada rodada. <a href="https://www.bbc.com/sport">BBC Sport</a>.</p></article>
+  </div>
+</section>
+<section id="cultura" class="desk-section">
+  <h2>Cultura</h2>
+  <div class="grid">
+    <article class="card is-new" id="pauta-anitta-multishow-2026"><span class="new-tag">novo · cinco troféus</span><h3>Anitta vence o Prêmio Multishow e confirma álbum de funk com Pedro Sampaio em 2027</h3><p>Anitta levou cinco troféus no Prêmio Multishow 2026, na Farmasi Arena, no Rio, incluindo Artista do ano, Álbum do ano e Show do ano pelos dois volumes de “Equilibrium”, lançados em 2026 com três meses de intervalo. Nos bastidores, confirmou um álbum de funk com Pedro Sampaio para 2027 e anunciou “Equilibrium III” para 2028. A leitura do colunista Mauro Ferreira é que a artista desloca o foco do mercado internacional para o Brasil, de onde vieram os discos mais bem recebidos da carreira recente. <a href="https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/10/anitta-indica-foco-no-mercado-do-brasil-ao-confirmar-album-com-pedro-sampaio-em-2027-e-anunciar-equilibrium-iii-para-2028.ghtml">G1 · Mauro Ferreira</a>.</p></article>
+    <article class="card is-new" id="pauta-bruno-marrone-40-anos-2026"><span class="new-tag">novo · quatro décadas</span><h3>Bruno e Marrone completam 40 anos de carreira desacelerando: “faremos só shows pontuais”</h3><p>A dupla sertaneja, acostumada a até 20 apresentações por mês, aposta em uma turnê que celebra quatro décadas de estrada, mas com agenda reduzida. A frase “faremos só shows pontuais” marca uma mudança de modelo: menos praça, mais evento grande. É o mesmo movimento de outros artistas veteranos, que trocam volume por cachê maior e produção mais elaborada. <a href="https://g1.globo.com/pop-arte/sertanejo/noticia/2026/12/10/bruno-e-marrone-chegam-aos-40-anos-de-carreira-desacelerando-faremos-so-shows-pontuais.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-gil-usp-honoris-2026"><span class="new-tag">novo · 14º título</span><h3>Gilberto Gil recebe na USP o 14º título de doutor honoris causa da carreira</h3><p>O cantor e compositor baiano recebeu a homenagem na Cidade Universitária, em São Paulo, e se tornou o segundo cantor a ter o título pela USP, depois de Marisa Monte. O reconhecimento soma-se a uma trajetória que inclui cargos públicos, exílio e uma obra que atravessa tropicália, reggae e música eletrônica. A cerimônia foi na quarta-feira (9). <a href="https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/gilberto-gil-recebe-na-usp-o-14o-titulo-de-doutor-honoris-causa-da-carreira.ghtml">G1</a>.</p></article>
+    <article class="card is-new" id="pauta-diana-vestido-5-8-mi-2026"><span class="new-tag">novo · recorde em leilão</span><h3>Vestido “de vingança” de Diana é leiloado por US$ 5,8 milhões em Nova York</h3><p>O vestido tomara que caia que a princesa Diana usou em um jantar em 1994, horas depois de o então príncipe Charles admitir publicamente o caso com Camilla Parker Bowles, foi vendido por US$ 5,8 milhões. O valor é recorde para uma peça de roupa da realeza e superou em muito a estimativa. A peça virou símbolo de independência da princesa e da relação conturbada entre imagem pública e vida privada. <a href="https://www.bbc.com/culture">BBC Culture</a>.</p></article>
+  </div>
+</section>
+
+
+<section id="historico" aria-labelledby="titulo-historico">
+  <h2 id="titulo-historico">O que veio antes</h2>
+  <p class="section-note">Datas absolutas, fontes primárias quando disponíveis, mecanismo e limites. A proximidade temporal, sozinha, não prova causalidade.</p>
+  <article class="correlation"><h3>Emendas: o STF acabou com o orçamento secreto, o Congresso mudou o instrumento</h3><ol class="timeline">
+    <li><time datetime="2022-12-19">19/12/2022</time>O STF declara inconstitucionais, por 6 votos a 5, as emendas de relator sem transparência e manda redistribuir o que não foi empenhado (ADPF 850 e 854). <a href="https://portal.stf.jus.br/processos/detalhe.asp?incidente=6199750">STF</a>.</li>
+    <li><time datetime="2023-08-30">30/08/2023</time>A Lei Complementar 200 institui o arcabouço fiscal: despesa cresce 70% da receita, com piso de 0,6% e teto de 2,5% ao ano. <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm">Planalto</a>.</li>
+    <li><time datetime="2026-11-30">30/11/2026</time>A proposta orçamentária de 2027 prevê R$ 57,5 bilhões em emendas, alta de 15,7% sobre 2026 e quase três vezes a inflação. <a href="https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-09">09/12/2026</time>A Câmara aprova o projeto do ajuste por 361 a 122, com R$ 31,2 bilhões de receita estimada em 2027. <a href="https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-10">10/12/2026</time>O Senado retoma a PEC com corte de emendas reduzido de 30% para 10% e limite de despesa de 1,8% acima da inflação. <a href="https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml">G1</a>.</li>
+  </ol><p>
+<strong>Mecanismo.</strong> O STF proibiu o instrumento invisível, não o incentivo. Em vez de acabar com o dinheiro, o Congresso o transferiu para as emendas de comissão, que são coletivas e por isso mais difíceis de cortar: o corte atinge a bancada inteira, não o relator. A PEC tenta fechar a torneira pelo lado da despesa total, e é justamente por isso que a negociação trava no tamanho do corte em emendas e na criação de um fundo de R$ 20 bilhões fora do orçamento tradicional. 
+<strong>Evidência contrária e limites.</strong> Emendas parlamentares são constitucionais e são parte do presidencialismo de coalizão: cortá-las reduz a base de apoio do governo, não só o gasto. O número de R$ 57,5 bilhões é proposta orçamentária, não execução. O corte de 30% já foi reduzido para 10% no relator, e o texto ainda pode mudar no plenário. O STF não proibiu emendas em geral, apenas a modalidade sem transparência, o que limita a leitura de que a decisão “não funcionou”.</p></article>
+  <article class="correlation"><h3>Israel: 19 anos de Netanyahu e a conta da reforma judicial</h3><ol class="timeline">
+    <li><time datetime="1996-06-18">1996-1999</time>Primeiro governo de Netanyahu, o mais jovem primeiro-ministro da história de Israel. <a href="https://en.wikipedia.org/wiki/Benjamin_Netanyahu">Wikipedia</a>.</li>
+    <li><time datetime="2009-03-31">2009-2021</time>Netanyahu volta ao poder e emenda 12 anos consecutivos, até a coalizão de Bennett e Lapid. <a href="https://en.wikipedia.org/wiki/Benjamin_Netanyahu">Wikipedia</a>.</li>
+    <li><time datetime="2023-01-04">01/2023</time>O ministro da Justiça, Yariv Levin, apresenta a reforma que limita o Supremo e dá ao governo a escolha de juízes. <a href="https://en.wikipedia.org/wiki/2023_Israeli_judicial_reform">Wikipedia</a>.</li>
+    <li><time datetime="2023-10-07">07/10/2023</time>Ataque do Hamas abre a guerra em Gaza e desloca a agenda política; a reforma fica suspensa na prática. <a href="https://en.wikipedia.org/wiki/2023_Hamas-led_attack_on_Israel">Wikipedia</a>.</li>
+    <li><time datetime="2026-10-27">27/10/2026</time>Eleição para o 26º Knesset tem Eisenkot como principal desafiante de Netanyahu. <a href="https://en.wikipedia.org/wiki/2026_Israeli_legislative_election">Wikipedia</a>.</li>
+    <li><time datetime="2026-12-06">06/12/2026</time>Eisenkot informa ao presidente Herzog que formou governo, com 47 cadeiras e apoio externo. <a href="https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-10">10/12/2026</time>O Knesset vota a confiança no governo Eisenkot; maioria simples entre os presentes basta. <a href="https://g1.globo.com/mundo/noticia/2026/12/10/parlamento-de-israel-vota-nesta-quinta-para-formar-novo-governo-e-pode-encerrar-era-netanyahu-no-poder.ghtml">G1</a>.</li>
+  </ol><p>
+<strong>Mecanismo.</strong> No parlamentarismo, um primeiro-ministro sobrevive enquanto a coalizão tiver maioria. A mesma maioria simples que aprovou a reforma em 2023 pode revogá-la em 2026, e foi o que o Knesset fez na véspera da posse. A guerra não resolveu a questão constitucional, apenas a adiou: quando a eleição devolveu outra maioria, a conta chegou. O governo que nasce é minoritário e depende de apoio externo, o que repete o padrão israelense de coalizões frágeis e de curta duração. 
+<strong>Evidência contrária e limites.</strong> A revogação pode ser mais simbólica do que prática, porque parte da estrutura aprovada em 2025 segue de pé. O governo Eisenkot nasce com 47 cadeiras e precisa de apoio fora da coalizão, o que limita sua margem. A votação pode ser vencida por abstenções, não por maioria absoluta, e o texto não foi confirmado por fonte oficial israelense nesta captura, apenas pela cobertura do g1 e da BBC. A tese de que a reforma foi o fator decisivo da derrota de Netanyahu é plausível, mas não está demonstrada.</p></article>
+  <article class="correlation"><h3>Austrália: um ano da idade mínima de 16 anos mudou o cadastro, não o uso</h3><ol class="timeline">
+    <li><time datetime="2024-11-29">2024</time>O Parlamento australiano aprova a Online Safety Amendment (Social Media Minimum Age) Act, que barra menores de 16 anos. <a href="https://www.legislation.gov.au/">Legislation.gov.au</a>.</li>
+    <li><time datetime="2025-12-10">10/12/2025</time>A lei entra em vigor, com multas de até A$ 49,5 milhões para plataformas que não adotarem medidas razoáveis. <a href="https://www.esafety.gov.au/">eSafety</a>.</li>
+    <li><time datetime="2026-12-06">06/12/2026</time>A Meta informa ter removido 1,5 milhão de contas de menores de 16 anos na Austrália em um ano. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/06/meta-remove-mais-de-15-milhao-de-contas-de-menores-na-australia-apos-proibicao-de-redes-sociais.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-10">10/12/2026</time>Estudo na JAMA Pediatrics com 274 adolescentes mostra que 91% não mudaram o uso geral das redes oito meses após a lei. <a href="https://g1.globo.com/tecnologia/noticia/2026/12/10/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas.ghtml">G1</a>.</li>
+  </ol><p>
+<strong>Mecanismo.</strong> A lei age na porta de entrada, não no comportamento. Verificação de idade e remoção de contas mudam quem consegue criar perfil, mas não necessariamente quanto tempo se passa dentro da plataforma: adolescentes migram para superfícies menos reguladas, usam contas de terceiros ou deslocam o uso para recursos privados que a medição não captura. Como a multa recai sobre a plataforma, o cumprimento é medido por contas removidas, um número que a empresa informa e que não prova redução de dano. 
+<strong>Evidência contrária e limites.</strong> A amostra é pequena (274 adolescentes), de um único país, e o acompanhamento cobre oito meses, prazo curto para mudanças de hábito. O estudo mede tempo autorrelatado, não uso efetivo. O uso de Instagram, Snapchat, Facebook e X caiu, o que indica algum efeito, e a migração para o Reddit pode ser justamente o deslocamento previsto. A lei pode ter efeito maior em crianças mais novas, que não estavam na amostra de 14 e 15 anos.</p></article>
+  <article class="correlation"><h3>Clima: do El Niño recorde ao primeiro mês acima de 2°C</h3><ol class="timeline">
+    <li><time datetime="2015-12-12">12/12/2015</time>O Acordo de Paris fixa a meta de limitar o aquecimento bem abaixo de 2°C e perseguir 1,5°C. <a href="https://unfccc.int/process-and-meetings/the-paris-agreement">UNFCCC</a>.</li>
+    <li><time datetime="2024-01-09">2024</time>2024 fecha como o ano mais quente já registrado, com 1,55°C acima de 1850-1900, segundo o dado citado pelo Met Office. <a href="https://g1.globo.com/meio-ambiente/noticia/2026/12/10/2027-devera-ser-o-ano-mais-quente-ja-registrado-no-mundo.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-03">03/12/2026</time>A agência de meteorologia da ONU confirma o El Niño mais intenso já registrado, com duração até pelo menos março de 2027. <a href="https://g1.globo.com/meio-ambiente/noticia/2026/12/03/el-nino-mais-forte-marco-2027-onu.ghtml">G1</a>.</li>
+    <li><time datetime="2026-12-10">10/12/2026</time>Copernicus confirma novembro como o primeiro mês acima de 2°C; o Met Office projeta 2027 entre 1,58°C e 1,82°C. <a href="https://g1.globo.com/meio-ambiente/noticia/2026/12/10/novembro-foi-o-primeiro-mes-da-historia-a-superar-em-2c-os-niveis-pre-industriais-confirma-observatorio-europeu.ghtml">G1</a>.</li>
+  </ol><p>
+<strong>Mecanismo.</strong> O El Niño libera calor acumulado no Pacífico e empilha esse calor sobre a tendência de aquecimento causada por combustíveis fósseis. É por isso que um mês isolado pode cruzar 2°C sem que a média anual cruze: o ruído mensal é grande, e o que importa para o clima é a média de longo prazo. O sinal de alerta em 2027 é o salto de mais de 0,2°C em um ano, equivalente ao aquecimento de uma década inteira comprimido em doze meses. 
+<strong>Evidência contrária e limites.</strong> Um mês acima de 2°C não significa que a meta de Paris foi rompida: o limite é medido em médias de longo prazo, e o fim do El Niño tende a trazer alívio temporário. A previsão do Met Office é probabilística e tem incerteza de 1,58°C a 1,82°C. O dado de novembro vem do Copernicus e foi lido na cobertura do g1, não no boletim original, e diferentes bases de dados podem dar valores ligeiramente distintos.</p></article>
+</section>
+
+<section id="globo" class="explore">
+  <h2>Onde as notícias acontecem</h2>
+  <p class="section-note">Arraste para explorar. Passe o mouse para pausar o giro. Selecione um ponto no globo ou uma localidade na lista para ler a notícia.</p>
+  <p>Localidades pertinentes e verificadas desta captura; o ponto indica o local da pauta, não causalidade entre notícias.</p>
+  <ul id="locais-noticias" aria-label="Notícias por localidade"></ul>
+  <div id="globe-container" aria-label="Globo de referências geográficas"></div>
+</section>
+
+<section id="grafo" class="explore">
+  <h2>Como as notícias se conectam</h2>
+  <p class="section-note">Clique em um ponto para ver detalhes. As linhas indicam relações editoriais, não provam causa e efeito. Pontos turquesa representam antecedentes documentados.</p>
+  <p>Este grafo liga as pautas desta edição aos antecedentes datados que sustentam cada ligação. Nenhuma aresta é desenhada sem fonte.</p>
+  <div id="graph-container" aria-label="Grafo de notícias e antecedentes"></div>
+  <div id="graph-info" aria-live="polite" hidden></div>
+</section>
+
+<section id="correlacoes"><h2>Impactos possíveis</h2><article class="correlation"><ul>
+  <li><strong>Vida cotidiana:</strong> Com o vape fora do texto, o produto continua proibido no Brasil, e a receita que o relator esperava não vem. Para quem depende de emendas municipais, o corte menor no Senado alivia prefeituras, mas o limite de 1,8% aperta gasto federal em saúde, educação e custeio. Em Brasília, o funcionalismo tem reajuste limitado à inflação do ano anterior.</li>
+  <li><strong>Macroeconomia:</strong> O pacote aprovado entrega menos receita do que o governo projetou, e o mercado já cobra coerência entre a PEC e a meta de 2027. Com a Selic em 13,75% e o Fed sinalizando novas altas, o espaço para cortar juros no Brasil depende de o Congresso fechar um ajuste crível, não apenas de arrecadar.</li>
+  <li><strong>Finanças:</strong> Dólar a R$ 5,686 e Ibovespa aos 167.980 pontos mostram um mercado que digeriu Copom e Fed sem susto. O euro digital, se sair em 2029, mexe com o negócio de bandeiras de cartão e de processadores de pagamento, e a Nvidia segue como termômetro da corrida de IA: o salário simbólico de Huang é governança, não sinal de aperto.</li>
+  <li><strong>Cenário global:</strong> A votação em Israel pode encerrar 19 anos de Netanyahu e testar um governo minoritário em meio à guerra. Na Ásia, dois dias de mísseis norte-coreanos e a suspeita australiana sobre um teste chinês elevam o risco militar. No clima, novembro acima de 2°C e a previsão de 2027 antecipam pressão sobre safras, energia e seguros.</li>
+</ul></article></section>
+
+<section id="edicoes" class="archive-search" aria-labelledby="titulo-edicoes">
+  <h2 id="titulo-edicoes">Arquivo de edições</h2>
+  <p>O arquivo preserva cada captura, da mais recente à mais antiga. As edições de 8 de dezembro e as anteriores estão acessíveis por dia e horário; os blocos sem captura aparecem como tal, sem conteúdo inventado. Edições antigas podem conter informações não reconfirmadas.</p>
+  <details open><summary>10 de dezembro de 2026</summary><ul>
+    <li><a href="#manchete">8h — Edição (nesta capa)</a> · <a href="edicoes/noticias-2026-12-10-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>9 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-09-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-09-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-09-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-09-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>8 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-08-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-08-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-08-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-08-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-08-1040.html">10h40 — Edição</a> · <a href="edicoes/noticias-2026-12-08-1040.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada (execução anterior ainda em andamento)</li>
+  </ul></details>
+  <details open><summary>7 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-07-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-07-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-07-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-07-0800.md" download>Relatório</a></li>
+    <li>20h — Sem captura registrada (execução atrasada)</li>
+  </ul></details>
+  <details open><summary>6 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-06-2000.html">20h · Edição</a> · <a href="edicoes/noticias-2026-12-06-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-06-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-06-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-06-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>5 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-05-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-05-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-05-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-12-05-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>4 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-04-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-04-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1716.html">17h — Edição</a> · <a href="edicoes/noticias-2026-12-04-1716.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-04-1500.html">15h — Edição de recuperação</a> · <a href="edicoes/noticias-2026-12-04-1400.md" download>Relatório</a></li>
+    <li>8h — Sem captura registrada</li>
+  </ul></details>
+  <details open><summary>3 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-03-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-12-03-2000.md" download>Relatório</a></li>
+    <li>14h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-03-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-03-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>2 de dezembro de 2026</summary><ul>
+    <li>20h — Sem captura registrada</li>
+    <li><a href="edicoes/2026-12-02-1400.html">14h — Captura parcial</a> · <a href="edicoes/noticias-2026-12-02-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-12-02-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-12-02-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>1 de dezembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-12-01-2000.html">20h — Edição</a></li>
+  </ul></details>
+  <details open><summary>29 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-29-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-29-2000.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-1400.md" download>Relatório</a></li>
+    <li>8h — Captura sem publicação · <a href="edicoes/noticias-2026-11-29-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>28 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-28-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-28-0800.md" download>Relatório</a></li>
+    <li>14h — Captura sem publicação · <a href="edicoes/noticias-2026-11-28-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>27 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-27-2000.html">20h — Edição</a></li>
+    <li><a href="edicoes/2026-11-27-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-27-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-27-0800.html">8h — Edição</a> · <a href="edicoes/noticias-2026-11-27-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>26 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-26-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-26-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>25 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-25-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-25-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-25-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-25-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-25-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>24 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-24-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-24-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-24-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-24-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/noticias-2026-11-24-0800.md" download>08h — Relatório</a> (captura sem publicação)</li>
+  </ul></details>
+  <details open><summary>23 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-23-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-23-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1600.html">16h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1600.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-23-1400.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-23-0800.html">08h — Edição</a> · <a href="edicoes/noticias-2026-11-23-0800.md" download>Relatório</a></li>
+  </ul></details>
+  <details open><summary>22 de novembro de 2026</summary><ul>
+    <li><a href="edicoes/2026-11-22-2000.html">20h — Edição</a> · <a href="edicoes/noticias-2026-11-22-2000.md" download>Relatório</a></li>
+    <li><a href="edicoes/2026-11-22-1400.html">14h — Edição</a> · <a href="edicoes/noticias-2026-11-22-1400.md" download>Relatório</a></li>
+  </ul></details>
+  <div id="busca-arquivo" hidden>
+    <label>Buscar no histórico <input id="arquivo-termo" type="search" placeholder="Ex.: Mercosul, BMP, Nvidia"></label>
+    <label>Tema <select id="arquivo-tema"><option value="">Todos</option><option value="mundo">Mundo</option><option value="politica">Política</option><option value="economia">Economia</option><option value="tecnologia">Tecnologia</option><option value="saude">Saúde</option><option value="ciencia">Ciência</option><option value="esporte">Esporte</option><option value="cultura">Cultura</option></select></label>
+    <p id="arquivo-status" role="status"></p><ul id="arquivo-resultados" tabindex="0" aria-label="Resultados da busca"></ul>
+  </div>
+</section>
+</main>
+
+<dialog id="leitura" aria-labelledby="leitura-titulo" >
+  <form method="dialog" style="text-align:right"><button type="submit" aria-label="Fechar janela de leitura">Fechar ✕</button></form>
+  <p>Jornal Digital · Resumo editorial</p><h2 id="leitura-titulo"></h2><div id="leitura-conteudo"></div>
+</dialog>
+
+<footer class="container">
+  <p class="meta">Jornal Digital · edição de 10/12/2026, 8h (Brasília). Conteúdo editorial próprio, com links para as fontes originais. Nenhuma imagem de terceiros foi reproduzida. Custo de inferência: ver relatório interno.</p>
+</footer>
+
+<script>
+// ========== DADOS DE NOTÍCIAS PARA O GLOBO 3D ==========
+const newsLocations = [
+{"lat": -15.7939, "lng": -47.8828, "name": "Brasília, Brasil", "title": "Câmara aprova taxar big techs; Senado retoma a PEC do ajuste", "story": "camara-cide-big-techs-2026", "color": "#ffcf99", "size": 0.9},
+{"lat": 31.7683, "lng": 35.2137, "name": "Jerusalém, Israel", "title": "Knesset vota o governo de Eisenkot e o fim da era Netanyahu", "story": "israel-knesset-vota-eisenkot-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 39.0392, "lng": 125.7625, "name": "Pyongyang, Coreia do Norte", "title": "Mísseis balísticos pelo segundo dia seguido", "story": "coreia-norte-misseis-2-dia-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 35.6892, "lng": 51.389, "name": "Teerã, Irã", "title": "Paralisação nacional de serviços públicos por falta de combustível", "story": "ira-paralisacao-nacional-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 55.7558, "lng": 37.6173, "name": "Moscou, Rússia", "title": "Putin anuncia reforço militar perto da Otan e exalta arsenal nuclear", "story": "putin-reforco-otan-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 50.8503, "lng": 4.3517, "name": "Bruxelas, Bélgica", "title": "UE fecha acordo para criar o euro digital até 2029", "story": "euro-digital-acordo-ue-2026", "color": "#ffd166", "size": 0.9},
+{"lat": -33.8688, "lng": 151.2093, "name": "Sydney, Austrália", "title": "Um ano da idade mínima de 16 anos: 91% não mudaram o uso", "story": "australia-um-ano-banimento-2026", "color": "#a3e635", "size": 0.9},
+{"lat": 25.2854, "lng": 51.531, "name": "Doha, Catar", "title": "Palmeiras vence o Toluca por 2 a 1 e avança no Mundial", "story": "palmeiras-toluca-2x1-2026", "color": "#818cf8", "size": 0.9},
+{"lat": 51.4816, "lng": -3.1791, "name": "Cardiff, Reino Unido", "title": "Fury e Joshua discutem na coletiva antes da luta de sexta", "story": "fury-joshua-2026", "color": "#818cf8", "size": 0.9},
+{"lat": -22.9068, "lng": -43.1729, "name": "Rio de Janeiro, Brasil", "title": "Anitta leva cinco troféus no Prêmio Multishow 2026", "story": "anitta-multishow-2026", "color": "#c084fc", "size": 0.9},
+{"lat": -23.5505, "lng": -46.6333, "name": "São Paulo, Brasil", "title": "Gilberto Gil recebe o 14º doutor honoris causa na USP", "story": "gil-usp-honoris-2026", "color": "#c084fc", "size": 0.9},
+{"lat": 40.7128, "lng": -74.006, "name": "Nova York, EUA", "title": "Vestido “de vingança” de Diana é leiloado por US$ 5,8 milhões", "story": "diana-vestido-5-8-mi-2026", "color": "#c084fc", "size": 0.9},
+{"lat": 38.9072, "lng": -77.0369, "name": "Washington, EUA", "title": "Diretor do FBI faz visita não anunciada a Moscou", "story": "fbi-diretor-moscou-2026", "color": "#ff6b6b", "size": 0.9},
+{"lat": 29.7604, "lng": -95.3698, "name": "Houston, EUA", "title": "Nova regra dos EUA sobre THC pode afetar pacientes brasileiros", "story": "eua-thc-cannabis-medicinal-2026", "color": "#7ee2a8", "size": 0.9}
+];
+
+
+const reader = document.getElementById('leitura');
+const cards = [...document.querySelectorAll('article.card')];
+function readStory(card) {
+  if (!card || typeof reader.showModal !== 'function') return;
+  document.getElementById('leitura-titulo').textContent = card.querySelector('h3').textContent;
+  const body = [...card.querySelectorAll('p')].map(p => p.cloneNode(true));
+  document.getElementById('leitura-conteudo').replaceChildren(...body);
+  if (!reader.open) reader.showModal();
+}
+for (const card of cards) {
+  const heading = card.querySelector('h3');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = heading.textContent;
+  button.style.cssText = 'font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline';
+  button.addEventListener('click', () => readStory(card));
+  heading.replaceChildren(button);
+}
+for (const link of document.querySelectorAll('[data-open-story]')) {
+  const card = document.getElementById(`pauta-${link.dataset.openStory}`);
+  if (!card || typeof reader.showModal !== 'function') continue;
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    readStory(card);
+  });
+}
+function readLocation(place) {
+  readStory(document.getElementById(`pauta-${place.story}`));
+}
+newsLocations.forEach(place => {
+  const li = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = `${place.name} — ${place.title}`;
+  button.addEventListener('click', () => readLocation(place));
+  li.append(button);
+  document.getElementById('locais-noticias').append(li);
+});
+
+// ========== GLOBO 3D ==========
+const globeContainer = document.getElementById('globe-container');
+if (!initGlobe()) showVizFallback(globeContainer, 'Globo indisponível neste navegador. As pautas por localização continuam disponíveis nas editorias.');
+
+function initGlobe(){
+try {
+const world = Globe()(globeContainer)
+  .globeImageUrl('//unpkg.com/three-globe/example/img/earth-blue-marble.jpg')
+  .bumpImageUrl('//unpkg.com/three-globe/example/img/earth-topology.png')
+  .backgroundColor('#081321')
+  .atmosphereColor('#6caeff')
+  .atmosphereAltitude(0.16)
+  .onPointClick(readLocation)
+  .onPointHover(point => { globeContainer.style.cursor = point ? 'pointer' : 'grab'; })
+  .pointLat(d => d.lat)
+  .pointLng(d => d.lng)
+  .pointColor(d => d.color)
+  .pointAltitude(0.02)
+  .pointRadius(d => d.size * 0.5)
+  .pointLabel(d => `<div class="globe-label"><b>${d.name}</b><br>${d.title}</div>`)
+  .pointsMerge(false);
+
+world.pointsData(newsLocations);
+
+const controls = world.controls();
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let hovered = false;
+const updateRotation = () => { controls.autoRotate = !hovered && !reducedMotion.matches; };
+globeContainer.addEventListener('mouseenter', () => { hovered = true; updateRotation(); });
+globeContainer.addEventListener('mouseleave', () => { hovered = false; updateRotation(); });
+reducedMotion.addEventListener('change', updateRotation);
+updateRotation();
+controls.autoRotateSpeed = 0.5;
+world.pointOfView({ lat: 20, lng: -40, altitude: 2.5 });
+fitCanvas(globeContainer, world);
+return true;
+} catch { return false; }
+}
+
+function fitCanvas(container, view){
+  const fit = () => view.width(container.clientWidth).height(container.clientHeight);
+  fit();
+  new ResizeObserver(fit).observe(container);
+}
+
+function showVizFallback(container, message){
+  const note = document.createElement('p');
+  note.className = 'viz-fallback';
+  note.textContent = message;
+  container.replaceChildren(note);
+}
+
+const graphNodes = [
+{"id": "mundo", "name": "Mundo", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "politica", "name": "Política", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "economia", "name": "Economia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "tecnologia", "name": "Tecnologia", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "saude", "name": "Saúde", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "ciencia", "name": "Ciência", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "esporte", "name": "Esporte", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "cultura", "name": "Cultura", "type": "hub", "desc": "", "color": "#ffd166", "size": 5, "url": ""},
+{"id": "israel-knesset-vota-eisenkot-2026", "name": "Knesset vota hoje o governo de Eisenkot e pode encerrar a era Netanyahu", "type": "news", "desc": "O Parlamento de Israel decide nesta quinta (10) se aprova o governo do ex-general Gadi Eisenkot, de 66 anos, que substituiria Benjamin Netanyahu, de 77, no poder em 19 dos últimos ", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/10/parlamento-de-israel-vota-nesta-quinta-para-formar-novo-governo-e-pode-encerrar-era-netanyahu-no-poder.ghtml"},
+{"id": "coreia-norte-misseis-2-dia-2026", "name": "Coreia do Norte dispara mísseis balísticos pelo segundo dia e Seul convoca conselho de segurança", "type": "news", "desc": "Vários mísseis de curto alcance foram lançados por volta das 4h de Brasília de uma área perto de Pyongyang e percorreram mais de 900 km antes de cair no mar, segundo o Estado-Maior", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/10/coreia-do-norte-dispara-misseis-balisticos-2o-dia-seguido.ghtml"},
+{"id": "ira-paralisacao-nacional-2026", "name": "Irã decreta paralisação nacional de serviços públicos por falta de combustível", "type": "news", "desc": "O governo iraniano suspendeu serviços públicos em todo o país por causa da escassez de combustível agravada pela guerra com Estados Unidos e Israel e pela circulação de gripe. Repr", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/10/por-que-ira-decretou-paralisacao-nacional-de-servicos-publicos.ghtml"},
+{"id": "putin-reforco-otan-2026", "name": "Putin anuncia reforço militar em território vizinho à Otan e exalta o arsenal nuclear russo", "type": "news", "desc": "Em coletiva, o presidente da Rússia disse que vai reforçar a presença militar em um território que faz fronteira com países da Otan e afirmou que o arsenal russo é superior ao da a", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/10/putin-anuncia-reforco-militar-em-territorio-vizinho-a-paises-da-otan.ghtml"},
+{"id": "australia-china-missil-2026", "name": "Austrália suspeita que a China testou míssil capaz de levar arma de destruição em massa", "type": "news", "desc": "Um documento obtido com exclusividade pela agência AFP descreve um teste chinês com míssil balístico intercontinental no Pacífico Sul em julho deste ano. Canberra avalia que o proj", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/10/australia-suspeita-china-testou-missil-arma-destruicao-em-massa.ghtml"},
+{"id": "fbi-diretor-moscou-2026", "name": "Diretor do FBI faz visita não anunciada a Moscou, diz governo Trump", "type": "news", "desc": "A revelação vem depois de um avião do governo americano pousar duas vezes na Rússia em um intervalo de três dias desde o fim de semana. Os dois países evitaram comentar o motivo da", "color": "#ff6b6b", "size": 6, "url": "https://g1.globo.com/mundo/noticia/2026/12/10/diretor-fbi-visita-nao-anunciada-a-moscou.ghtml"},
+{"id": "camara-cide-big-techs-2026", "name": "Câmara aprova taxar big techs e bancos, rejeita legalizar o vape e envia o texto ao Senado", "type": "news", "desc": "O texto-base do projeto do ajuste fiscal passou por 361 votos a 122, com 2 abstenções. A arrecadação prevista para 2027 subiu para R$ 31,2 bilhões no conjunto, contra R$ 18 bilhões", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml"},
+{"id": "senado-pec-ajuste-adiada-2026", "name": "Senado adia a PEC do ajuste para esta manhã e reduz de 30% para 10% o corte em emendas", "type": "news", "desc": "A votação foi suspensa por Davi Alcolumbre na noite de quarta, quando o quórum já havia caído, e retomada nesta quinta. O texto cria um limite de 1,8% ao ano acima da inflação para", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml"},
+{"id": "congresso-enfraquece-ajuste-2026", "name": "Congresso enfraquece o ajuste fiscal e aumenta o desafio de Trabuco na Fazenda", "type": "news", "desc": "A leitura do blog do Valdo Cruz é que o pacote saiu menor do que o governo pediu: a Câmara tirou receita do agro e recusou o vape, e o Senado suavizou o corte de emendas. O resulta", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/10/congresso-enfraquece-ajuste-fiscal-e-aumenta-desafio-de-trabuco-na-fazenda.ghtml"},
+{"id": "pf-venda-sentencas-2026", "name": "PF faz operação contra suspeita de venda de sentenças e lavagem de dinheiro no DF", "type": "news", "desc": "Policiais federais cumpriram nove mandados de busca e apreensão no Distrito Federal por determinação do STF. A investigação apura suspeita de corrupção e de ocultação de recursos i", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/10/pf-faz-operacao-contra-suspeita-de-corrupcao-e-lavagem-de-dinheiro.ghtml"},
+{"id": "eleitos-risco-mandato-2026", "name": "Ao menos sete eleitos têm candidatura sob recurso e podem perder o mandato depois da diplomação", "type": "news", "desc": "Levantamento do g1 identificou sete eleitos com registro de candidatura ainda sub judice na Justiça Eleitoral. Eles podem ser diplomados e tomar posse, mas correm o risco de perder", "color": "#ffcf99", "size": 6, "url": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/10/eleitos-candidaturas-justica-eleitoral-diplomacao-mandato.ghtml"},
+{"id": "euro-digital-acordo-ue-2026", "name": "União Europeia fecha acordo para criar o euro digital e reduzir a dependência dos EUA", "type": "news", "desc": "O acordo político entre Parlamento, Conselho e Comissão abre caminho para uma versão digital da moeda, com lançamento previsto para 2029. Ela permitirá compras e transferências gra", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/10/ue-alcanca-acordo-sobre-o-euro-digital.ghtml"},
+{"id": "fundo-20-bi-ajuste-2026", "name": "PEC do ajuste cria fundo que funciona como superministério e pode receber R$ 20 bilhões em 2027", "type": "news", "desc": "O fundo de investimentos previsto na PEC será abastecido com parte da economia de gastos da União e poderá receber dinheiro de leilões do pré-sal. O dinheiro iria para áreas estrut", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/politica/noticia/2026/12/10/pec-do-ajuste-fiscal-preve-fundo-que-funciona-como-super-ministerio-e-pode-receber-ate-r-20-bi-em-2027.ghtml"},
+{"id": "dolar-ibovespa-0912-2026", "name": "Dólar cai a R$ 5,686 e Ibovespa sobe 0,15%, aos 167.980 pontos", "type": "news", "desc": "O dólar comercial fechou em queda de 0,66%, a R$ 5,686, e o euro recuou 0,54%, a R$ 6,185. O Ibovespa encerrou o dia em 167.980 pontos, alta de 0,15%, digestão das decisões do Copo", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/"},
+{"id": "bolsa-familia-dezembro-2026", "name": "Bolsa Família de dezembro começa a ser pago nesta quinta", "type": "news", "desc": "Os pagamentos de dezembro do Bolsa Família são realizados nesta quinta-feira (10), seguindo o calendário por final do Número de Identificação Social (NIS). O benefício mínimo é de ", "color": "#ffd166", "size": 6, "url": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml"},
+{"id": "australia-um-ano-banimento-2026", "name": "Um ano da idade mínima de 16 anos na Austrália: 91% dos adolescentes não mudaram o uso das redes", "type": "news", "desc": "Estudo publicado na JAMA Pediatrics comparou 138 adolescentes de 14 e 15 anos entrevistados antes da lei com 136 ouvidos nos primeiros oito meses de vigência e não encontrou mudanç", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/10/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas.ghtml"},
+{"id": "openai-consumo-agua-2026", "name": "OpenAI divulga consumo do ChatGPT: 0,97 mL de água por resposta, em média", "type": "news", "desc": "O relatório da OpenAI diz que uma resposta do ChatGPT consome em média 0,97 mL de água, mas que a mediana é inferior a 0,002 mL, o que ilustra como poucas consultas longas puxam a ", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml"},
+{"id": "anthropic-criptografia-2026", "name": "Anthropic vai impedir usuários de criar ou melhorar métodos para quebrar criptografia", "type": "news", "desc": "A empresa anunciou que vai restringir o uso de seus modelos para desenvolver métodos novos ou aprimorados de quebra de criptografia. Especialistas temem que avanços de inteligência", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/09/anthropic-vai-impedir-usuarios-de-desenvolver-metodos-novos-ou-aprimorados-para-quebrar-criptografia.ghtml"},
+{"id": "brasil-535-data-centers-2026", "name": "Brasil tem 535 data centers em 128 cidades, aponta levantamento inédito", "type": "news", "desc": "O estudo do Cetic.br mapeou 535 data centers em operação no país, concentrados no Sudeste e no Sul. O consumo de energia dos centros de grande porte cresceu 8% ao ano desde 2020. O", "color": "#a3e635", "size": 6, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml"},
+{"id": "eua-thc-cannabis-medicinal-2026", "name": "Nova regra dos EUA pode afetar brasileiros que usam cannabis medicinal, alertam especialistas", "type": "news", "desc": "O novo limite de THC por embalagem nos Estados Unidos pode atingir produtos medicinais com doses pequenas da substância. Cerca de 457 mil pacientes no Brasil recorrem à importação ", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/10/nova-regra-dos-eua-pode-afetar-tratamento-de-brasileiros-que-usam-cannabis-medicinal-alertam-especialistas.ghtml"},
+{"id": "queimaduras-sol-melanoma-2026", "name": "Cinco queimaduras de sol com bolhas na juventude podem quase dobrar o risco de melanoma", "type": "news", "desc": "As lesões que a radiação ultravioleta provoca no DNA das células da pele se acumulam ao longo da vida. Cinco episódios de queimadura com bolhas antes dos 20 anos podem quase dobrar", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/10/cinco-queimaduras-de-sol-com-bolhas-na-juventude-podem-quase-dobrar-o-risco-de-melanoma.ghtml"},
+{"id": "consenso-obesidade-2026", "name": "Consenso internacional cobra acesso ao tratamento da obesidade nos sistemas públicos", "type": "news", "desc": "O documento destaca que mais de 1 bilhão de pessoas vivem com obesidade no mundo e que menos de 7% dos países têm sistemas de saúde preparados para atendê-las. A proposta é usar a ", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/10/consenso-internacional-cobra-acesso-ao-tratamento-da-obesidade-nos-sistemas-publicos.ghtml"},
+{"id": "embrioes-30-dias-2026", "name": "Relatório defende permitir experimentos com embriões humanos até 30 dias", "type": "news", "desc": "Um relatório de grande porte recomenda estender de 14 para 30 dias o limite legal para pesquisa com embriões humanos no Reino Unido. Segundo os cientistas, observar mais tempo ajud", "color": "#7ee2a8", "size": 6, "url": "https://www.bbc.com/news/health"},
+{"id": "coccix-apendice-2026", "name": "Cóccix, apêndice e músculos da orelha: ciência encontra funções em partes “inúteis” do corpo", "type": "news", "desc": "Uma nova pesquisa identificou a função de um pequeno músculo abdominal que era considerado inútil havia décadas, e o achado se soma a outros que mudaram o entendimento sobre estrut", "color": "#7ee2a8", "size": 6, "url": "https://g1.globo.com/saude/noticia/2026/12/10/coccix-apendice-e-musculos-das-orelhas-ciencia-revela-funcoes-de-partes-do-corpo-antes-consideradas-inuteis.ghtml"},
+{"id": "novembro-2c-copernicus-2026", "name": "Novembro é o primeiro mês da história a superar 2°C acima dos níveis pré-industriais", "type": "news", "desc": "O observatório europeu Copernicus confirmou que novembro de 2026 foi o primeiro mês com temperatura média global mais de 2°C acima da média de 1850-1900. O dado é mensal, não anual", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/novembro-foi-o-primeiro-mes-da-historia-a-superar-em-2c-os-niveis-pre-industriais-confirma-observatorio-europeu.ghtml"},
+{"id": "2027-mais-quente-met-office-2026", "name": "2027 deve ser o ano mais quente já registrado, com 1,7°C acima do período pré-industrial", "type": "news", "desc": "O Met Office, serviço meteorológico do Reino Unido, projeta para 2027 uma média global entre 1,58°C e 1,82°C acima de 1850-1900, com resultado mais provável em 1,7°C. O recorde atu", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/2027-devera-ser-o-ano-mais-quente-ja-registrado-no-mundo.ghtml"},
+{"id": "venus-habitavel-2026", "name": "Vênus pode ter sido habitável por muito menos tempo do que se imaginava", "type": "news", "desc": "Simulações indicam que mudanças na rotação do planeta podem ter desencadeado um efeito estufa descontrolado. As condições favoráveis à presença de água líquida teriam durado até 30", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/10/venus-habitavel-estudo.ghtml"},
+{"id": "nasa-italia-lua-2026", "name": "Nasa e Itália firmam acordo para construir a primeira “casa” na Lua", "type": "news", "desc": "O módulo habitacional permitirá que astronautas vivam na superfície lunar por até 30 dias e faz parte dos planos da agência americana de estabelecer uma base permanente no satélite", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/09/nasa-italia-acordo.ghtml"},
+{"id": "china-asteroide-2026", "name": "Sonda chinesa coleta amostras de asteroide e China se torna o terceiro país a conseguir o feito", "type": "news", "desc": "A sonda Tianwen-2 retirou material do asteroide Kamoʻoalewa na primeira tentativa. Antes, apenas Japão e Estados Unidos haviam coletado amostras de um asteroide. O material deve vo", "color": "#61dfd3", "size": 6, "url": "https://g1.globo.com/ciencia/noticia/2026/12/09/china-coleta-amostras-de-asteroide-e-se-torna-o-3o-pais-a-conseguir-o-feito-veja-video.ghtml"},
+{"id": "palmeiras-toluca-2x1-2026", "name": "Palmeiras vence o Toluca por 2 a 1 e avança à terceira fase da Copa Intercontinental", "type": "news", "desc": "Três dias depois de conquistar a Copa do Brasil, o Palmeiras venceu o Toluca em Doha, no Dérbi das Américas, com gol de Flaco López, o 25º dele no ano. A delegação chegou ao Catar ", "color": "#818cf8", "size": 6, "url": "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/jogo/09-12-2026/palmeiras-toluca.ghtml"},
+{"id": "real-arsenal-champions-2026", "name": "Com Vini Jr. no banco, Real Madrid vence o Arsenal e afunda o jejum do time inglês", "type": "news", "desc": "O Real Madrid bateu o Arsenal pela Liga dos Campeões com Vini Jr. começando no banco e Mbappé decidindo. José Mourinho, técnico do Real, disse que o time soube “explorar o DNA” do ", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport"},
+{"id": "fury-joshua-2026", "name": "Coletiva de Fury e Joshua termina em confusão antes da luta de sexta", "type": "news", "desc": "A entrevista coletiva dos pesos-pesados Tyson Fury e Anthony Joshua descambou em tumulto, e a imprensa britânica trata o duelo como o maior do boxe inglês em décadas. Joshua disse ", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport/boxing"},
+{"id": "arsenal-record-63-anos-2026", "name": "Arsenal iguala recorde indesejado de 63 anos e vê o calendário apertar", "type": "news", "desc": "O jejum de seis jogos sem vitória iguala uma marca negativa que o clube não atingia desde 1963 e coincide com o período mais congestionado da temporada inglesa. A sequência já cust", "color": "#818cf8", "size": 6, "url": "https://www.bbc.com/sport"},
+{"id": "anitta-multishow-2026", "name": "Anitta vence o Prêmio Multishow e confirma álbum de funk com Pedro Sampaio em 2027", "type": "news", "desc": "Anitta levou cinco troféus no Prêmio Multishow 2026, na Farmasi Arena, no Rio, incluindo Artista do ano, Álbum do ano e Show do ano pelos dois volumes de “Equilibrium”, lançados em", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/10/anitta-indica-foco-no-mercado-do-brasil-ao-confirmar-album-com-pedro-sampaio-em-2027-e-anunciar-equilibrium-iii-para-2028.ghtml"},
+{"id": "bruno-marrone-40-anos-2026", "name": "Bruno e Marrone completam 40 anos de carreira desacelerando: “faremos só shows pontuais”", "type": "news", "desc": "A dupla sertaneja, acostumada a até 20 apresentações por mês, aposta em uma turnê que celebra quatro décadas de estrada, mas com agenda reduzida. A frase “faremos só shows pontuais", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/pop-arte/sertanejo/noticia/2026/12/10/bruno-e-marrone-chegam-aos-40-anos-de-carreira-desacelerando-faremos-so-shows-pontuais.ghtml"},
+{"id": "gil-usp-honoris-2026", "name": "Gilberto Gil recebe na USP o 14º título de doutor honoris causa da carreira", "type": "news", "desc": "O cantor e compositor baiano recebeu a homenagem na Cidade Universitária, em São Paulo, e se tornou o segundo cantor a ter o título pela USP, depois de Marisa Monte. O reconhecimen", "color": "#c084fc", "size": 6, "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/gilberto-gil-recebe-na-usp-o-14o-titulo-de-doutor-honoris-causa-da-carreira.ghtml"},
+{"id": "diana-vestido-5-8-mi-2026", "name": "Vestido “de vingança” de Diana é leiloado por US$ 5,8 milhões em Nova York", "type": "news", "desc": "O vestido tomara que caia que a princesa Diana usou em um jantar em 1994, horas depois de o então príncipe Charles admitir publicamente o caso com Camilla Parker Bowles, foi vendid", "color": "#c084fc", "size": 6, "url": "https://www.bbc.com/culture"},
+{"id": "stf-orcamento-secreto-2022", "name": "19/12/2022 — STF derruba as emendas de relator", "type": "antecedent", "desc": "O orçamento secreto cai por 6 votos a 5 (ADPF 850 e 854).", "color": "#61dfd3", "size": 5, "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6199750"},
+{"id": "arcabouco-2023", "name": "30/08/2023 — Lei Complementar 200 cria o arcabouço fiscal", "type": "antecedent", "desc": "Despesa cresce 70% da receita, com teto de 2,5% ao ano.", "color": "#61dfd3", "size": 5, "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"},
+{"id": "ploa-emendas-2026", "name": "30/11/2026 — PLOA 2027 prevê R$ 57,5 bi em emendas", "type": "antecedent", "desc": "Alta de 15,7% sobre 2026, fora do ajuste.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml"},
+{"id": "israel-reforma-2023", "name": "01/2023 — Levin apresenta a reforma judicial", "type": "antecedent", "desc": "Pacote limita o Supremo e dá ao governo a escolha de juízes.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2023_Israeli_judicial_reform"},
+{"id": "israel-7-outubro-2023", "name": "07/10/2023 — ataque do Hamas abre a guerra em Gaza", "type": "antecedent", "desc": "A agenda política é deslocada e a reforma fica suspensa.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2023_Hamas-led_attack_on_Israel"},
+{"id": "israel-eleicao-2026", "name": "27/10/2026 — eleição do 26º Knesset", "type": "antecedent", "desc": "Eisenkot é o principal desafiante de Netanyahu.", "color": "#61dfd3", "size": 5, "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"},
+{"id": "eisenkot-governo-2026", "name": "06/12/2026 — Eisenkot informa que formou governo", "type": "antecedent", "desc": "47 cadeiras e apoio externo; Knesset vota em até 7 dias.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml"},
+{"id": "australia-lei-2024", "name": "29/11/2024 — Austrália aprova a idade mínima de 16 anos", "type": "antecedent", "desc": "Multa de até A$ 49,5 milhões para plataformas.", "color": "#61dfd3", "size": 5, "url": "https://www.legislation.gov.au/"},
+{"id": "australia-vigencia-2025", "name": "10/12/2025 — a lei entra em vigor", "type": "antecedent", "desc": "Primeira restrição do mundo a redes sociais para menores de 16.", "color": "#61dfd3", "size": 5, "url": "https://www.esafety.gov.au/"},
+{"id": "meta-contas-2026", "name": "06/12/2026 — Meta diz ter removido 1,5 milhão de contas", "type": "antecedent", "desc": "Número informado pela empresa, não auditado.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/tecnologia/noticia/2026/12/06/meta-remove-mais-de-15-milhao-de-contas-de-menores-na-australia-apos-proibicao-de-redes-sociais.ghtml"},
+{"id": "paris-2015", "name": "12/12/2015 — Acordo de Paris", "type": "antecedent", "desc": "Meta de bem abaixo de 2°C e esforço por 1,5°C.", "color": "#61dfd3", "size": 5, "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"},
+{"id": "el-nino-2026", "name": "03/12/2026 — ONU confirma o El Niño mais forte já registrado", "type": "antecedent", "desc": "Dura até pelo menos março de 2027.", "color": "#61dfd3", "size": 5, "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/03/el-nino-mais-forte-marco-2027-onu.ghtml"},
+{"id": "palmeiras-copa-brasil-2026", "name": "06/12/2026 — Palmeiras conquista a Copa do Brasil", "type": "antecedent", "desc": "Três dias antes da estreia no Mundial, em Doha.", "color": "#61dfd3", "size": 5, "url": "https://ge.globo.com/futebol/futebol-internacional/copa-intercontinental/jogo/09-12-2026/palmeiras-toluca.ghtml"}
+];
+
+const graphLinks = [
+{"source": "mundo", "target": "israel-knesset-vota-eisenkot-2026", "label": "Editoria"},
+{"source": "mundo", "target": "coreia-norte-misseis-2-dia-2026", "label": "Editoria"},
+{"source": "mundo", "target": "ira-paralisacao-nacional-2026", "label": "Editoria"},
+{"source": "mundo", "target": "putin-reforco-otan-2026", "label": "Editoria"},
+{"source": "mundo", "target": "australia-china-missil-2026", "label": "Editoria"},
+{"source": "mundo", "target": "fbi-diretor-moscou-2026", "label": "Editoria"},
+{"source": "politica", "target": "camara-cide-big-techs-2026", "label": "Editoria"},
+{"source": "politica", "target": "senado-pec-ajuste-adiada-2026", "label": "Editoria"},
+{"source": "politica", "target": "congresso-enfraquece-ajuste-2026", "label": "Editoria"},
+{"source": "politica", "target": "pf-venda-sentencas-2026", "label": "Editoria"},
+{"source": "politica", "target": "eleitos-risco-mandato-2026", "label": "Editoria"},
+{"source": "economia", "target": "euro-digital-acordo-ue-2026", "label": "Editoria"},
+{"source": "economia", "target": "fundo-20-bi-ajuste-2026", "label": "Editoria"},
+{"source": "economia", "target": "dolar-ibovespa-0912-2026", "label": "Editoria"},
+{"source": "economia", "target": "bolsa-familia-dezembro-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "australia-um-ano-banimento-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "openai-consumo-agua-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "anthropic-criptografia-2026", "label": "Editoria"},
+{"source": "tecnologia", "target": "brasil-535-data-centers-2026", "label": "Editoria"},
+{"source": "saude", "target": "eua-thc-cannabis-medicinal-2026", "label": "Editoria"},
+{"source": "saude", "target": "queimaduras-sol-melanoma-2026", "label": "Editoria"},
+{"source": "saude", "target": "consenso-obesidade-2026", "label": "Editoria"},
+{"source": "saude", "target": "embrioes-30-dias-2026", "label": "Editoria"},
+{"source": "saude", "target": "coccix-apendice-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "novembro-2c-copernicus-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "2027-mais-quente-met-office-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "venus-habitavel-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "nasa-italia-lua-2026", "label": "Editoria"},
+{"source": "ciencia", "target": "china-asteroide-2026", "label": "Editoria"},
+{"source": "esporte", "target": "palmeiras-toluca-2x1-2026", "label": "Editoria"},
+{"source": "esporte", "target": "real-arsenal-champions-2026", "label": "Editoria"},
+{"source": "esporte", "target": "fury-joshua-2026", "label": "Editoria"},
+{"source": "esporte", "target": "arsenal-record-63-anos-2026", "label": "Editoria"},
+{"source": "cultura", "target": "anitta-multishow-2026", "label": "Editoria"},
+{"source": "cultura", "target": "bruno-marrone-40-anos-2026", "label": "Editoria"},
+{"source": "cultura", "target": "gil-usp-honoris-2026", "label": "Editoria"},
+{"source": "cultura", "target": "diana-vestido-5-8-mi-2026", "label": "Editoria"},
+{"source": "camara-cide-big-techs-2026", "target": "stf-orcamento-secreto-2022", "label": "origem da disputa"},
+{"source": "senado-pec-ajuste-adiada-2026", "target": "stf-orcamento-secreto-2022", "label": "emendas de comissão"},
+{"source": "senado-pec-ajuste-adiada-2026", "target": "arcabouco-2023", "label": "substitui o teto de 2,5%"},
+{"source": "senado-pec-ajuste-adiada-2026", "target": "ploa-emendas-2026", "label": "corte de emendas"},
+{"source": "congresso-enfraquece-ajuste-2026", "target": "ploa-emendas-2026", "label": "receita menor"},
+{"source": "israel-knesset-vota-eisenkot-2026", "target": "eisenkot-governo-2026", "label": "formação do governo"},
+{"source": "israel-knesset-vota-eisenkot-2026", "target": "israel-eleicao-2026", "label": "resultado eleitoral"},
+{"source": "israel-knesset-vota-eisenkot-2026", "target": "israel-reforma-2023", "label": "reforma revogada"},
+{"source": "israel-knesset-vota-eisenkot-2026", "target": "israel-7-outubro-2023", "label": "guerra em Gaza"},
+{"source": "australia-um-ano-banimento-2026", "target": "australia-lei-2024", "label": "lei avaliada"},
+{"source": "australia-um-ano-banimento-2026", "target": "australia-vigencia-2025", "label": "um ano de vigência"},
+{"source": "australia-um-ano-banimento-2026", "target": "meta-contas-2026", "label": "contas removidas"},
+{"source": "novembro-2c-copernicus-2026", "target": "paris-2015", "label": "limite de referência"},
+{"source": "novembro-2c-copernicus-2026", "target": "el-nino-2026", "label": "calor do Pacífico"},
+{"source": "2027-mais-quente-met-office-2026", "target": "el-nino-2026", "label": "El Niño no pico"},
+{"source": "2027-mais-quente-met-office-2026", "target": "paris-2015", "label": "meta de 1,5°C"},
+{"source": "palmeiras-toluca-2x1-2026", "target": "palmeiras-copa-brasil-2026", "label": "72 horas depois"}
+];
+
+
+const graphContainer = document.getElementById('graph-container');
+try {
+const graph = ForceGraph3D()(graphContainer)
+  .backgroundColor('#07080d')
+  .nodeLabel(n => n.name)
+  .linkLabel(l => l.label || (l.weak ? 'Hipótese editorial' : 'Agrupamento por tema'))
+  .nodeColor(n => n.color)
+  .nodeVal(n => n.size)
+  .nodeRelSize(4)
+  .nodeOpacity(0.94)
+  .linkColor(l => l.weak ? 'rgba(140,160,200,.15)' : 'rgba(140,160,200,.4)')
+  .linkWidth(l => l.weak ? 0.4 : 0.8)
+  .linkDirectionalParticles(0)
+  .enableNodeDrag(true)
+  .onNodeClick(n => {
+    const info = document.getElementById('graph-info');
+    const title = document.createElement('h3');
+    title.textContent = n.name;
+    const detail = document.createElement('p');
+    detail.textContent = n.desc || 'Agrupamento por tema.';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.textContent = 'Fechar';
+    close.addEventListener('click', () => { info.hidden = true; });
+    info.replaceChildren(title, detail);
+    if (n.url) {
+      const source = document.createElement('a');
+      source.href = n.url;
+      source.textContent = 'Abrir fonte';
+      const row = document.createElement('p');
+      row.append(source);
+      info.append(row);
+    }
+    info.append(close);
+    info.hidden = false;
+  });
+
+fitCanvas(graphContainer, graph);
+graph.graphData({nodes: graphNodes, links: graphLinks});
+let firstLayout = true;
+graph.onEngineStop(() => {
+  if (!firstLayout) return;
+  firstLayout = false;
+  graph.zoomToFit(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 500, 36);
+});
+} catch {
+  showVizFallback(graphContainer, 'Grafo indisponível neste navegador. As relações documentadas estão na linha do tempo.');
+}
+</script>
+<script>
+(() => {
+  const filter = document.getElementById('filtro-editorias');
+  const buttons = [...filter.querySelectorAll('button')];
+  const topics = buttons.slice(1).map(button => button.dataset.editoria);
+  function select(topic) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.editoria === topic)));
+    topics.forEach(id => { const section = document.getElementById(id); if (section) section.hidden = topic !== 'todos' && topic !== id; });
+  }
+  buttons.forEach(button => button.addEventListener('click', () => select(button.dataset.editoria)));
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    const topic = link.hash.slice(1);
+    if (topics.includes(topic)) link.addEventListener('click', event => { if (!event.defaultPrevented) select(topic); });
+  });
+  filter.hidden = false;
+})();
+</script>
+<script src="arquivo-dados.js" defer></script>
+<script src="arquivo.js" defer></script>
+</body>
+</html>

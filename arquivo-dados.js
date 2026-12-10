@@ -1,227 +1,486 @@
 window.pautasArquivadas = [
   {
-    "title": "Parlamento de Israel revoga pontos centrais da reforma judicial de Netanyahu",
-    "body": "A revogação foi aprovada nesta quarta-feira (9), um dia antes da votação do governo minoritário de Gadi Eisenkot. O partido Yashar, de Eisenkot, disse que o objetivo é “reparar os danos causados pelo governo que está deixando o poder”. A reforma enfraquecia a independência de promotores e juízes e ampliava os poderes do Executivo; derrubá-la era promessa de campanha do bloco que assume. G1 .",
+    "title": "Knesset vota hoje o governo de Eisenkot e pode encerrar a era Netanyahu",
+    "body": "O Parlamento de Israel decide nesta quinta (10) se aprova o governo do ex-general Gadi Eisenkot, de 66 anos, que substituiria Benjamin Netanyahu, de 77, no poder em 19 dos últimos 30 anos. A sessão está marcada para as 17h30 locais (12h30 de Brasília), e basta maioria simples entre os presentes. O apoio do partido ultraortodoxo Judaísmo Unido da Torá (UTJ) melhorou as chances de Eisenkot, que lidera o centrista Yashar, perdeu um filho na guerra em Gaza e recebeu do presidente Isaac Herzog a missão de formar governo depois da eleição de 27 de outubro. O governo é minoritário e nasce com apoio externo. G1 · BBC .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Presidente da Colômbia diz que seu helicóptero foi alvo de atentado; uma mulher morreu",
-    "body": "Abelardo de la Espriella afirmou em rede social que a aeronave foi alvo de um “atentado terrorista” durante uma visita oficial. Uma mulher morreu e um homem está em estado crítico. Ele não disse se estava a bordo, sugeriu relação com o narcotráfico e ordenou às forças de segurança identificar e capturar os responsáveis. Em maio, quando era candidato, já havia alegado um plano para matá-lo, sem apresentar provas. G1 .",
+    "title": "Coreia do Norte dispara mísseis balísticos pelo segundo dia e Seul convoca conselho de segurança",
+    "body": "Vários mísseis de curto alcance foram lançados por volta das 4h de Brasília de uma área perto de Pyongyang e percorreram mais de 900 km antes de cair no mar, segundo o Estado-Maior Conjunto da Coreia do Sul; o Japão confirmou os disparos. O Conselho de Segurança de Seul se reuniu nesta quinta e o Exército sul-coreano disse compartilhar inteligência com Estados Unidos e Japão. Os lançamentos violam resoluções do Conselho de Segurança da ONU, que Pyongyang rejeita alegando direito soberano de defesa. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Projétil houthi atinge o Kingdom Tower, em Riade, e fere ao menos 13 pessoas",
-    "body": "O arranha-céu de 300 metros foi danificado na noite de terça (8). A coalizão liderada pela Arábia Saudita disse que dois mísseis balísticos foram interceptados e destruídos e que avaliava os danos; não ficou claro se o prédio foi atingido por detritos ou por outro projétil. Os houthis, apoiados pelo Irã, haviam avisado que atacariam a torre. O governo saudita pediu que imagens do ataque não sejam compartilhadas. BBC .",
+    "title": "Irã decreta paralisação nacional de serviços públicos por falta de combustível",
+    "body": "O governo iraniano suspendeu serviços públicos em todo o país por causa da escassez de combustível agravada pela guerra com Estados Unidos e Israel e pela circulação de gripe. Representantes do governo alertaram que este inverno será pior por causa dos ataques americanos à infraestrutura de gás. A medida atinge dezenas de milhões de pessoas e transforma a escassez energética em rotina administrativa, não apenas em crise de abastecimento. G1 · BBC .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Andrew Tate é acusado no Reino Unido de atividade sexual com uma menina de 15 anos",
-    "body": "O Ministério Público britânico (CPS) denunciou o influencer por quatro crimes ocorridos em 2012, contra uma adolescente de 15 anos. Ele e o irmão Tristan estão sob custódia nos Estados Unidos e lutam contra a extradição; a audiência na Flórida está marcada para 14 de janeiro. A defesa nega as acusações e afirma que a denúncia não estabelece culpa. BBC .",
+    "title": "Putin anuncia reforço militar em território vizinho à Otan e exalta o arsenal nuclear russo",
+    "body": "Em coletiva, o presidente da Rússia disse que vai reforçar a presença militar em um território que faz fronteira com países da Otan e afirmou que o arsenal russo é superior ao da aliança e capaz de “destruir” os inimigos. A fala ocorre num momento de negociação sobre a guerra na Ucrânia e de expansão da Otan no Leste europeu, e repete um padrão de retórica nuclear usada para pressionar negociações. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Falha no sistema de reservas da Amadeus cancela mais de 100 voos no Japão",
-    "body": "A pane nos sistemas da empresa espanhola, líder em tecnologia de reservas de viagens, atingiu cerca de 14 mil passageiros e afetou aeroportos de Hong Kong. Japan Airlines e ANA tiveram operações prejudicadas. A Amadeus disse que o problema veio de uma alteração de configuração na infraestrutura, durou cerca de quatro horas e não foi ataque cibernético nem comprometeu dados de clientes. G1 .",
+    "title": "Austrália suspeita que a China testou míssil capaz de levar arma de destruição em massa",
+    "body": "Um documento obtido com exclusividade pela agência AFP descreve um teste chinês com míssil balístico intercontinental no Pacífico Sul em julho deste ano. Canberra avalia que o projétil pode transportar ogiva de destruição em massa. A China não confirmou o teste, e a Austrália não apresentou laudo público; o episódio amplia a tensão no Pacífico no mesmo mês em que Pequim e Washington tentam reabrir canais militares. G1 .",
     "topic": "mundo",
     "date": "capa vigente",
     "url": "#mundo"
   },
   {
-    "title": "Plenário do Senado aprova a alíquota de 10,5% da CBS para 2027",
-    "body": "A votação foi simbólica, depois da aprovação na CAE mais cedo. O relator Eduardo Braga (MDB-AM) reduziu a alíquota de referência de 11,3%, proposta pelo TCU, para 10,5%, cortando a estimativa de sonegação de 15,9% para 12,5% e o redutor de compras governamentais. A meta de arrecadação segue em R$ 636 bilhões, e a Receita diz que o percentual será recalculado para 2028 com os dados do primeiro ano. G1 · Valor .",
+    "title": "Diretor do FBI faz visita não anunciada a Moscou, diz governo Trump",
+    "body": "A revelação vem depois de um avião do governo americano pousar duas vezes na Rússia em um intervalo de três dias desde o fim de semana. Os dois países evitaram comentar o motivo das viagens até agora. Uma visita do chefe do FBI a Moscou sem anúncio prévio sugere negociação sensível, mas o conteúdo da conversa não foi divulgado e não há confirmação independente do que foi tratado. G1 .",
+    "topic": "mundo",
+    "date": "capa vigente",
+    "url": "#mundo"
+  },
+  {
+    "title": "Câmara aprova taxar big techs e bancos, rejeita legalizar o vape e envia o texto ao Senado",
+    "body": "O texto-base do projeto do ajuste fiscal passou por 361 votos a 122, com 2 abstenções. A arrecadação prevista para 2027 subiu para R$ 31,2 bilhões no conjunto, contra R$ 18 bilhões do projeto original. O relator Claudio Cajado (PP-BA) apresentou seis versões do parecer: retirou o Imposto de Renda sobre a alta renda do agronegócio (R$ 6 bilhões em 2027), dobrou a contribuição do Sistema S de 3,5% para 7% e tentou compensar com a legalização dos cigarros eletrônicos. Os deputados rejeitaram o vape em votação simbólica, o que derruba de R$ 9,4 bilhões a R$ 13,7 bilhões da receita prevista para 2027. G1 · Valor .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Relator da CIDE Digital mantém 5% sobre big techs, tira IR do agro e recua sobre o vape",
-    "body": "O deputado Cláudio Cajado (PP-BA) manteve a alíquota de 5% sobre a receita de big techs, retirou a cobrança de IR sobre ganhos rurais acima de R$ 600 mil e incluiu IR sobre títulos incentivados, segundo o Valor. Ele recuou da legalização do cigarro eletrônico, que segundo sua conta renderia R$ 13,7 bilhões em 2027, mas manteve a autorização de fabricação para exportação. O g1 registra que ele não apresentou nova projeção de arrecadação após o recuo. G1 · Valor .",
+    "title": "Senado adia a PEC do ajuste para esta manhã e reduz de 30% para 10% o corte em emendas",
+    "body": "A votação foi suspensa por Davi Alcolumbre na noite de quarta, quando o quórum já havia caído, e retomada nesta quinta. O texto cria um limite de 1,8% ao ano acima da inflação para as despesas, contra os 2,5% do arcabouço atual, e passa a valer para os três Poderes. O relator Camilo Santana (PT-CE) incluiu um fundo que pode receber até R$ 20 bilhões em 2027, retirou a previsão de usar 10% da complementação da União ao Fundeb em alimentação e transporte, limitou reajustes do funcionalismo à inflação do ano anterior, devolveu o financiamento privado de campanha e excluiu o corte de 30% do fundo partidário. O impacto estimado é de R$ 78,4 bilhões em 2027. G1 · Valor .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Comissão Mista de Orçamento aprova o texto-base da LDO de 2027",
-    "body": "O relator Eduardo Gomes (PL-TO) propôs proibir o contingenciamento de emendas individuais e de bancadas estaduais, recuou após protesto de deputados do PT e passou a exigir que o Executivo justifique quando não enviar emendas. O texto protege o orçamento de agências reguladoras, da Embrapa e da defesa agropecuária. A LDO define metas e regras fiscais que orientam o Orçamento do ano seguinte. G1 .",
+    "title": "Congresso enfraquece o ajuste fiscal e aumenta o desafio de Trabuco na Fazenda",
+    "body": "A leitura do blog do Valdo Cruz é que o pacote saiu menor do que o governo pediu: a Câmara tirou receita do agro e recusou o vape, e o Senado suavizou o corte de emendas. O resultado chega justamente quando o ministro da Fazenda precisa convencer o mercado de que a trajetória da dívida está sob controle, e cada R$ 1 bilhão que sai do texto aumenta a pressão sobre a meta fiscal de 2027. G1 · Blog do Valdo Cruz .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "A um mês da posse, governo já enviou 99% dos convites; Argentina fica de fora",
-    "body": "Javier Milei não será convidado para a cerimônia do quarto mandato de Lula, segundo fontes do governo; antigos políticos argentinos e amigos de Lula foram convidados em cota pessoal. Israel ainda não foi convidado porque o Brasil aguarda a formação do novo governo. Trump foi convidado, embora nenhum presidente americano tenha comparecido a uma posse brasileira. G1 .",
+    "title": "PF faz operação contra suspeita de venda de sentenças e lavagem de dinheiro no DF",
+    "body": "Policiais federais cumpriram nove mandados de busca e apreensão no Distrito Federal por determinação do STF. A investigação apura suspeita de corrupção e de ocultação de recursos ilícitos ligados à venda de decisões judiciais. Não há, até o fechamento desta edição, decisão que confirme as suspeitas nem lista oficial de investigados; a operação é fase de apuração. G1 .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Grupo de Boulos e Erika Hilton deixa o PSOL rumo ao PT",
-    "body": "O grupo “Revolução Solidária” confirmou a saída depois de perder, em março, a votação interna que rejeitou uma federação com o PT. O PSOL perde quatro deputados federais, entre eles Erika Hilton, a mais votada do país, e fica com dez na Câmara; a bancada do PT sobe de 70 para 74. A filiação está prevista para a próxima semana, com presença de Lula. A presidente do PSOL, Paula Coradi, disse que não pedirá os mandatos. Valor .",
+    "title": "Ao menos sete eleitos têm candidatura sob recurso e podem perder o mandato depois da diplomação",
+    "body": "Levantamento do g1 identificou sete eleitos com registro de candidatura ainda sub judice na Justiça Eleitoral. Eles podem ser diplomados e tomar posse, mas correm o risco de perder o mandato se o recurso for rejeitado. O prazo para a diplomação termina em 18 de dezembro, e a lista pode mudar até lá. G1 .",
     "topic": "politica",
     "date": "capa vigente",
     "url": "#politica"
   },
   {
-    "title": "Copom mantém a Selic em 13,75% ao ano na última reunião de 2026",
-    "body": "A decisão foi unânime. O comunicado aponta desaceleração da atividade, mercado de trabalho resiliente com sinais de desaquecimento, inflação acima do teto da meta e piora das expectativas: 5,2% para 2026 e 5,3% para 2027. A projeção do próprio BC para o segundo trimestre de 2028 subiu para 3,6%. O comitê falou em “serenidade e cautela”. É o mesmo patamar do início do terceiro mandato de Lula, em janeiro de 2023. G1 · Valor .",
+    "title": "União Europeia fecha acordo para criar o euro digital e reduzir a dependência dos EUA",
+    "body": "O acordo político entre Parlamento, Conselho e Comissão abre caminho para uma versão digital da moeda, com lançamento previsto para 2029. Ela permitirá compras e transferências gratuitas e será uma alternativa a serviços de empresas como Visa, Mastercard e PayPal. O projeto também é uma resposta política à dependência europeia de infraestrutura de pagamento americana, tema que ganhou peso com o uso de sanções financeiras como arma. G1 .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "Fed eleva os juros dos EUA para 4,00%-4,25% e indica novas altas em 2027",
-    "body": "A alta de 0,25 ponto levou a taxa ao maior nível desde setembro de 2025, em decisão unânime segundo o comunicado do Fomc. O CPI acumulado em 12 meses está em 3,8%, quase o dobro da meta de 2%. Nas projeções, nove dos 18 dirigentes preveem duas altas em 2027 e oito preveem três; a primeira pode vir em janeiro. O chair Kevin Warsh disse que “a inflação está alta demais”; Trump criticou a decisão. G1 · BBC · Fed .",
+    "title": "PEC do ajuste cria fundo que funciona como superministério e pode receber R$ 20 bilhões em 2027",
+    "body": "O fundo de investimentos previsto na PEC será abastecido com parte da economia de gastos da União e poderá receber dinheiro de leilões do pré-sal. O dinheiro iria para áreas estruturantes, como transição energética e minerais críticos. Na prática, o mecanismo concentra decisão de investimento fora do orçamento tradicional e cria um novo centro de poder dentro do Executivo, o que explica a resistência da oposição no plenário. G1 .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "Dólar fecha a R$ 5,686 e Ibovespa sobe 0,23% no dia das decisões de juros",
-    "body": "O dólar comercial caiu 0,66%, a R$ 5,6862, e o Ibovespa encerrou aos 168.112 pontos, alta de 0,23%. O euro recuou 0,54%, a R$ 6,1848. O mercado digeriu no mesmo dia a manutenção da Selic em 13,75% e a alta do Fed para 4,00%-4,25%, além da aprovação da CBS em 10,5% pelo plenário do Senado. Valor · G1 .",
+    "title": "Dólar cai a R$ 5,686 e Ibovespa sobe 0,15%, aos 167.980 pontos",
+    "body": "O dólar comercial fechou em queda de 0,66%, a R$ 5,686, e o euro recuou 0,54%, a R$ 6,185. O Ibovespa encerrou o dia em 167.980 pontos, alta de 0,15%, digestão das decisões do Copom e do Fed e da aprovação do projeto do ajuste na Câmara. São preços de fechamento de quarta-feira; o mercado desta quinta abre às 10h. G1 Economia · Valor .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "Brasil cai para o 3º lugar no ranking de juros reais do mundo",
-    "body": "Com a Selic em 13,75% e a inflação projetada, o juro real brasileiro ficou em 7,91%, segundo o levantamento do MoneYou e da Lev Intelligence com 40 países. A Turquia lidera com 11,12%, seguida da Rússia, com 8,56%; a Colômbia aparece em quarto, com 7,31%. O relatório cita a elevação das projeções de inflação e o alívio do mercado após a indicação de Luiz Carlos Trabuco para a Fazenda. G1 .",
+    "title": "Bolsa Família de dezembro começa a ser pago nesta quinta",
+    "body": "Os pagamentos de dezembro do Bolsa Família são realizados nesta quinta-feira (10), seguindo o calendário por final do Número de Identificação Social (NIS). O benefício mínimo é de R$ 600, com adicionais por criança e por gestante. O calendário completo está no portal do programa. G1 .",
     "topic": "economia",
     "date": "capa vigente",
     "url": "#economia"
   },
   {
-    "title": "CEO da Nvidia passa a receber US$ 1 por ano e fica sem bônus e novas ações",
-    "body": "O conselho aprovou em 7 de dezembro a redução do salário-base de Jensen Huang para US$ 1 até o fim do ano fiscal de 2028, sem bônus em dinheiro nem novas ações, segundo documento enviado à SEC. Ele havia deixado o comando em 11 de novembro, após a Nvidia apontar violações ao código de conduta e à política de conflitos de interesse, e voltou 12 dias depois. Sua fortuna era estimada em US$ 145,1 bilhões. G1 .",
-    "topic": "economia",
-    "date": "capa vigente",
-    "url": "#economia"
-  },
-  {
-    "title": "Spotify demite quase 400 pessoas e prevê novos cortes em 2027",
-    "body": "A empresa sueca vai eliminar cerca de 400 postos, 5% do quadro, e propõe mudanças em alguns países que podem afetar outros 250 postos em 2027. O plano inclui encerrar operações nos Países Baixos e reduzir a equipe na Alemanha. No terceiro trimestre, o Spotify tinha 788 milhões de usuários ativos e receita de € 4,97 bilhões, alta de 16% em um ano. G1 .",
+    "title": "Um ano da idade mínima de 16 anos na Austrália: 91% dos adolescentes não mudaram o uso das redes",
+    "body": "Estudo publicado na JAMA Pediatrics comparou 138 adolescentes de 14 e 15 anos entrevistados antes da lei com 136 ouvidos nos primeiros oito meses de vigência e não encontrou mudança relevante no tempo diário de uso: 91% relataram nenhuma alteração. O uso de Instagram, Snapchat, Facebook e X caiu, o de Reddit subiu e o de YouTube e TikTok ficou igual. A Meta diz ter removido 1,5 milhão de contas de menores de 16 anos na Austrália no último ano. A lei está em vigor desde 10 de dezembro de 2025 e prevê multas de até A$ 49,5 milhões às plataformas. G1 · eSafety .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "TikTok é a primeira empresa multada pela lei australiana que proíbe menores de 16 anos",
-    "body": "A multa de A$ 364 mil (cerca de US$ 240 mil) foi aplicada pela eSafety por não entrega de documentos exigidos na investigação sobre o cumprimento da regra. O TikTok diz levar as obrigações “muito a sério” e continuar colaborando. O primeiro-ministro Anthony Albanese afirmou que a multa “não será a última” se houver nova recusa. O valor é pequeno diante do faturamento da ByteDance, mas é a primeira aplicação do tipo. BBC .",
+    "title": "OpenAI divulga consumo do ChatGPT: 0,97 mL de água por resposta, em média",
+    "body": "O relatório da OpenAI diz que uma resposta do ChatGPT consome em média 0,97 mL de água, mas que a mediana é inferior a 0,002 mL, o que ilustra como poucas consultas longas puxam a média. O gasto médio de eletricidade é de 2,9 watts-hora (mediana de 0,33 Wh), e nos data centers americanos são 11 mL de água para gerar essa energia. A emissão média é de 1,5 g de CO₂ equivalente por resposta, com mediana de 0,15 g. A empresa não divulga o impacto total da operação. G1 .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "ChatGPT ajudou autora de massacre no Canadá a evitar ser descoberta, mostram registros",
-    "body": "Conversas apresentadas em ação judicial mostram que o sistema interagiu por mais de um ano com as fantasias de violência de Jesse Van Rootselaar, 18 anos. Em fevereiro, em Tumbler Ridge, na Colúmbia Britânica, ela matou a mãe e o irmão de 11 anos em casa e oito pessoas na escola, entre elas cinco crianças e uma assistente educacional, feriu 27 e se matou. Segundo a ação, o ChatGPT deu orientação sobre armas, formas de aumentar o número de mortes e criou reportagem e página de Wikipédia falsas. G1 .",
+    "title": "Anthropic vai impedir usuários de criar ou melhorar métodos para quebrar criptografia",
+    "body": "A empresa anunciou que vai restringir o uso de seus modelos para desenvolver métodos novos ou aprimorados de quebra de criptografia. Especialistas temem que avanços de inteligência artificial exponham falhas em sistemas que protegem informações de bilhões de pessoas. A medida é uma resposta preventiva: não há, até agora, caso público de ataque bem-sucedido a um padrão criptográfico moderno feito com esses modelos. G1 .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "Google divulga o que bombou no Brasil em 2026: Copa, eleições, Claude e “six seven”",
-    "body": "A retrospectiva reúne os assuntos que mais cresceram nas buscas do país ao longo do ano, entre eles a Copa do Mundo, as eleições, a ferramenta Claude e o bordão “six seven”. A lista mede crescimento de interesse em busca, não audiência nem vendas, e serve como retrato do que chamou atenção no ano. G1 .",
+    "title": "Brasil tem 535 data centers em 128 cidades, aponta levantamento inédito",
+    "body": "O estudo do Cetic.br mapeou 535 data centers em operação no país, concentrados no Sudeste e no Sul. O consumo de energia dos centros de grande porte cresceu 8% ao ano desde 2020. O dado importa para a rede elétrica: data centers são carga constante, e a expansão de IA no Brasil depende de conexão e de energia disponível, não só de chips. G1 .",
     "topic": "tecnologia",
     "date": "capa vigente",
     "url": "#tecnologia"
   },
   {
-    "title": "Cigarro eletrônico: o que o vape faz com o corpo enquanto o Congresso discute liberar a exportação",
-    "body": "O dispositivo aquece um líquido e produz um aerossol que não é só água: pode conter nicotina, partículas de metais e outras substâncias tóxicas. O consumo está associado a dependência, lesões pulmonares graves e alterações cardiovasculares. A Anvisa proíbe fabricação, importação, comercialização, distribuição, armazenamento, transporte e propaganda no Brasil; o relatório de Cajado autoriza apenas a produção para exportação. G1 .",
+    "title": "Nova regra dos EUA pode afetar brasileiros que usam cannabis medicinal, alertam especialistas",
+    "body": "O novo limite de THC por embalagem nos Estados Unidos pode atingir produtos medicinais com doses pequenas da substância. Cerca de 457 mil pacientes no Brasil recorrem à importação de produtos de cannabis, segundo consultoria do setor. Como boa parte da matéria-prima vem dos EUA, a regra americana muda o custo e a disponibilidade de tratamentos usados principalmente para dor crônica, epilepsia refratária e espasticidade. A Anvisa ainda não se pronunciou sobre o efeito prático no Brasil. G1 .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
   },
   {
-    "title": "Inmet emite aviso vermelho de grande perigo por onda de calor em cinco estados",
-    "body": "O aviso vale até 23h59 de segunda-feira (14) e abrange o interior da Bahia e trechos de Minas Gerais, Goiás, Tocantins e Piauí. A previsão é de temperaturas pelo menos 5°C acima da média por mais de cinco dias, condição que caracteriza o grau máximo de severidade. O calor prolongado pode causar desidratação e tontura; crianças, idosos e pessoas com doenças crônicas são os mais vulneráveis. G1 .",
+    "title": "Cinco queimaduras de sol com bolhas na juventude podem quase dobrar o risco de melanoma",
+    "body": "As lesões que a radiação ultravioleta provoca no DNA das células da pele se acumulam ao longo da vida. Cinco episódios de queimadura com bolhas antes dos 20 anos podem quase dobrar o risco de melanoma na idade adulta. Proteger a pele depois não apaga o dano já causado, mas reduz a velocidade com que novos danos se somam, o que sustenta a recomendação de protetor solar, sombra e roupa no verão. G1 .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
   },
   {
-    "title": "Por que o envelhecimento da população pode ser oportunidade para o Brasil crescer",
-    "body": "O IBGE projeta que o número de idosos (60+) supere o de crianças e adolescentes (0 a 14) por volta de 2029, quase duas décadas antes da média mundial. A expectativa de vida ao nascer chegou a 76,9 anos em 2025, contra 57,6 em 1970. Demógrafos e economistas ouvidos pelo g1 dizem que o fim do primeiro bônus demográfico não encerra as oportunidades, mas exige ganhos de produtividade e mais educação antes de a população parar de crescer. G1 .",
+    "title": "Consenso internacional cobra acesso ao tratamento da obesidade nos sistemas públicos",
+    "body": "O documento destaca que mais de 1 bilhão de pessoas vivem com obesidade no mundo e que menos de 7% dos países têm sistemas de saúde preparados para atendê-las. A proposta é usar a atenção primária como porta de entrada e ampliar o acesso a cuidado de longo prazo, incluindo acompanhamento nutricional e medicamentos. O texto pressiona países que ainda tratam obesidade como questão estética, e não como doença crônica. G1 .",
     "topic": "saude",
     "date": "capa vigente",
     "url": "#saude"
   },
   {
-    "title": "Nasa e Itália firmam acordo para construir a primeira “casa” na Lua",
-    "body": "Pelo acordo assinado na terça (8), a Agência Espacial Italiana desenvolve e constrói o módulo pressurizado, e a Nasa lança e transporta a estrutura até o polo sul lunar. O módulo terá dormitórios, higiene pessoal, preparo e armazenamento de alimentos, comunicação e suporte à vida, para estadias de até 30 dias. O Guardian fala em custo de US$ 20 bilhões e base até 2032; o projeto integra o programa Artemis. G1 .",
+    "title": "Relatório defende permitir experimentos com embriões humanos até 30 dias",
+    "body": "Um relatório de grande porte recomenda estender de 14 para 30 dias o limite legal para pesquisa com embriões humanos no Reino Unido. Segundo os cientistas, observar mais tempo ajudaria a estudar infertilidade, perda gestacional e doenças genéticas. A mudança exigiria alteração na lei e enfrenta objeções éticas de quem considera que o embrião já merece proteção desde a fecundação. O limite de 14 dias existe desde 1984 e é referência internacional. BBC Health .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Cóccix, apêndice e músculos da orelha: ciência encontra funções em partes “inúteis” do corpo",
+    "body": "Uma nova pesquisa identificou a função de um pequeno músculo abdominal que era considerado inútil havia décadas, e o achado se soma a outros que mudaram o entendimento sobre estruturas como o cóccix e o apêndice. A ideia de “órgão vestigial” envelheceu: muitas dessas partes participam de equilíbrio, imunidade ou sustentação. O texto é de divulgação e não substitui avaliação médica. G1 .",
+    "topic": "saude",
+    "date": "capa vigente",
+    "url": "#saude"
+  },
+  {
+    "title": "Novembro é o primeiro mês da história a superar 2°C acima dos níveis pré-industriais",
+    "body": "O observatório europeu Copernicus confirmou que novembro de 2026 foi o primeiro mês com temperatura média global mais de 2°C acima da média de 1850-1900. O dado é mensal, não anual, e um único mês acima de 2°C não significa que a meta do Acordo de Paris foi rompida de forma permanente. Ainda assim, é o tipo de registro que os cientistas usavam como cenário de fim de século e que agora aparece em um mês comum de El Niño forte. G1 .",
     "topic": "ciencia",
     "date": "capa vigente",
     "url": "#ciencia"
   },
   {
-    "title": "Açougue de 2,5 milhões de anos: ossos de elefante revelam cooperação dos primeiros humanos",
-    "body": "Arqueólogos descreveram na Etiópia um conjunto de ossos de elefante com marcas de corte feitas por ferramentas de pedra há mais de 2,5 milhões de anos. É a evidência mais antiga de abate de elefante na África, mais de 500 mil anos antes das anteriores. Para David Braun, da Universidade George Washington, que liderou o estudo publicado na Nature, o achado mostra que a tecnologia já era parte central da adaptação humana: cortar um animal desse porte exigia ferramentas pesadas e trabalho em equipe. BBC .",
+    "title": "2027 deve ser o ano mais quente já registrado, com 1,7°C acima do período pré-industrial",
+    "body": "O Met Office, serviço meteorológico do Reino Unido, projeta para 2027 uma média global entre 1,58°C e 1,82°C acima de 1850-1900, com resultado mais provável em 1,7°C. O recorde atual é de 2024, com 1,55°C. O salto de mais de 0,2°C em relação a 2026 equivale ao aquecimento de uma década inteira em um ano, segundo o professor Adam Scaife. A causa principal é a mudança climática; o El Niño mais forte já registrado, que se aproxima do pico no Pacífico, adiciona calor por cima da tendência. G1 · BBC .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Vênus pode ter sido habitável por muito menos tempo do que se imaginava",
+    "body": "Simulações indicam que mudanças na rotação do planeta podem ter desencadeado um efeito estufa descontrolado. As condições favoráveis à presença de água líquida teriam durado até 300 milhões de anos, uma janela curta em escala geológica e bem menor do que estimativas anteriores. O estudo não descarta vida, mas reduz o tempo disponível para ela surgir e se desenvolver — e ajuda a entender por que Vênus, tão parecido com a Terra em tamanho, terminou tão diferente. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Nasa e Itália firmam acordo para construir a primeira “casa” na Lua",
+    "body": "O módulo habitacional permitirá que astronautas vivam na superfície lunar por até 30 dias e faz parte dos planos da agência americana de estabelecer uma base permanente no satélite. O acordo com a Itália envolve indústria e agências espaciais europeias, e o desenho ainda está em fase de projeto. Viver 30 dias na Lua exige resolver radiação, poeira abrasiva e temperatura, problemas que nenhuma estadia anterior enfrentou por tanto tempo. G1 .",
+    "topic": "ciencia",
+    "date": "capa vigente",
+    "url": "#ciencia"
+  },
+  {
+    "title": "Sonda chinesa coleta amostras de asteroide e China se torna o terceiro país a conseguir o feito",
+    "body": "A sonda Tianwen-2 retirou material do asteroide Kamoʻoalewa na primeira tentativa. Antes, apenas Japão e Estados Unidos haviam coletado amostras de um asteroide. O material deve voltar à Terra para análise e pode ajudar a explicar a origem de corpos próximos e a formação do sistema solar. É um marco de programa espacial, mas os resultados científicos dependem da cápsula chegar intacta. G1 .",
     "topic": "ciencia",
     "date": "capa vigente",
     "url": "#ciencia"
   },
   {
     "title": "Palmeiras vence o Toluca por 2 a 1 e avança à terceira fase da Copa Intercontinental",
-    "body": "Em Doha, Flaco López abriu o placar após assistência de Gustavo Gómez, e Ramón Sosa fez o segundo, com passe de Andreas Pereira. O próximo adversário é o Mamelodi Sundowns, no sábado; se vencer, o Palmeiras decide o título com o Paris Saint-Germain. Abel Ferreira dedicou a classificação a Leila Pereira, que fretou um avião de 272 lugares para levar a delegação de Brasília ao Catar depois do título da Copa do Brasil. ge .",
+    "body": "Três dias depois de conquistar a Copa do Brasil, o Palmeiras venceu o Toluca em Doha, no Dérbi das Américas, com gol de Flaco López, o 25º dele no ano. A delegação chegou ao Catar na véspera, e o time sentiu fisicamente, mas Abel Ferreira manteve a escalação da final. O próximo adversário é o Mamelodi Sundowns, no sábado (12), às 14h de Brasília, no estádio Jassim bin Hamad. ge · ge · análise .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
   },
   {
-    "title": "Real Madrid vence o Arsenal por 4 a 2 em Londres em jogo de sete gols",
-    "body": "Mbappé e Diomande abriram 2 a 0 em quatro minutos; Odegaard descontou, Mbappé fez o segundo dele, Gyokeres diminuiu para 3 a 2 e Bellingham marcou o quarto do Real ainda antes do intervalo. O Arsenal não conseguiu reagir na segunda etapa. A rodada também teve a vitória do Porto sobre o Liverpool por 2 a 1, com dois gols nos minutos finais. BBC .",
+    "title": "Com Vini Jr. no banco, Real Madrid vence o Arsenal e afunda o jejum do time inglês",
+    "body": "O Real Madrid bateu o Arsenal pela Liga dos Campeões com Vini Jr. começando no banco e Mbappé decidindo. José Mourinho, técnico do Real, disse que o time soube “explorar o DNA” do adversário e discordou de que a equipe seja melhor sem o brasileiro. O Arsenal chegou a seis jogos sem vencer, o maior jejum da era Mikel Arteta, e igualou um recorde indesejado de 63 anos. Torcedores ingleses pediram a Vini Jr. que vá para o Arsenal, e ele reagiu com humor. BBC Sport · ge .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
   },
   {
-    "title": "Porto vence o Liverpool por 2 a 1 em Anfield com dois gols no fim",
-    "body": "Wirtz abriu o placar para o Liverpool, e o Porto virou nos minutos finais. Segundo o técnico Francesco Farioli, foi a primeira vitória do clube em solo inglês. O zagueiro Joe Gomez disse que o Liverpool precisava ter buscado o segundo e o terceiro gol quando estava à frente e admitiu que a equipe foi dominada nas transições. BBC .",
+    "title": "Coletiva de Fury e Joshua termina em confusão antes da luta de sexta",
+    "body": "A entrevista coletiva dos pesos-pesados Tyson Fury e Anthony Joshua descambou em tumulto, e a imprensa britânica trata o duelo como o maior do boxe inglês em décadas. Joshua disse que a rivalidade de anos finalmente vai se resolver no ringue; Fury comparou a luta ao seu “Everest”. A previsão dos especialistas está dividida, e o vencedor deve disputar o título mundial em 2027. BBC Sport .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
   },
   {
-    "title": "Coletiva de Fury e Joshua vira tumulto antes da luta de sexta em Cardiff",
-    "body": "Fury ganhou o sorteio da moeda para entrar por último no ringue e a coletiva virou 20 minutos de discussão, com os dois se acusando de evitar a luta por uma década. Fury, 38, prometeu nocaute; Joshua, 37, chamou o rival de “fantoche de pantomima” e questionou seu poder de nocaute. A luta de sexta é um dos confrontos mais longamente adiados do boxe britânico. BBC .",
+    "title": "Arsenal iguala recorde indesejado de 63 anos e vê o calendário apertar",
+    "body": "O jejum de seis jogos sem vitória iguala uma marca negativa que o clube não atingia desde 1963 e coincide com o período mais congestionado da temporada inglesa. A sequência já custou pontos na Premier League e complica a classificação na Champions. O técnico Mikel Arteta segue com apoio da diretoria, mas a pressão da torcida cresce a cada rodada. BBC Sport .",
     "topic": "esporte",
     "date": "capa vigente",
     "url": "#esporte"
   },
   {
-    "title": "Morre Frank Miller, autor de “Batman: O Cavaleiro das Trevas”, “Sin City” e “300”",
-    "body": "O roteirista e desenhista morreu aos 69 anos, de doença cardiovascular aterosclerótica, segundo a família. Ele começou a trabalhar como artista de quadrinhos na adolescência, ganhou reconhecimento no Homem-Aranha e no Demolidor e se tornou uma das maiores influências do gênero com o Batman sombrio dos anos 1980. A família o descreveu como um criador “icônico e iconoclasta”, de estética noir. BBC .",
+    "title": "Anitta vence o Prêmio Multishow e confirma álbum de funk com Pedro Sampaio em 2027",
+    "body": "Anitta levou cinco troféus no Prêmio Multishow 2026, na Farmasi Arena, no Rio, incluindo Artista do ano, Álbum do ano e Show do ano pelos dois volumes de “Equilibrium”, lançados em 2026 com três meses de intervalo. Nos bastidores, confirmou um álbum de funk com Pedro Sampaio para 2027 e anunciou “Equilibrium III” para 2028. A leitura do colunista Mauro Ferreira é que a artista desloca o foco do mercado internacional para o Brasil, de onde vieram os discos mais bem recebidos da carreira recente. G1 · Mauro Ferreira .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Bruno e Marrone completam 40 anos de carreira desacelerando: “faremos só shows pontuais”",
+    "body": "A dupla sertaneja, acostumada a até 20 apresentações por mês, aposta em uma turnê que celebra quatro décadas de estrada, mas com agenda reduzida. A frase “faremos só shows pontuais” marca uma mudança de modelo: menos praça, mais evento grande. É o mesmo movimento de outros artistas veteranos, que trocam volume por cachê maior e produção mais elaborada. G1 .",
+    "topic": "cultura",
+    "date": "capa vigente",
+    "url": "#cultura"
+  },
+  {
+    "title": "Gilberto Gil recebe na USP o 14º título de doutor honoris causa da carreira",
+    "body": "O cantor e compositor baiano recebeu a homenagem na Cidade Universitária, em São Paulo, e se tornou o segundo cantor a ter o título pela USP, depois de Marisa Monte. O reconhecimento soma-se a uma trajetória que inclui cargos públicos, exílio e uma obra que atravessa tropicália, reggae e música eletrônica. A cerimônia foi na quarta-feira (9). G1 .",
     "topic": "cultura",
     "date": "capa vigente",
     "url": "#cultura"
   },
   {
     "title": "Vestido “de vingança” de Diana é leiloado por US$ 5,8 milhões em Nova York",
-    "body": "A peça usada pela princesa em 1994, horas depois de Charles admitir a traição, foi vendida na Sotheby's por US$ 5,8 milhões; com a taxa do comprador, o total chegou a US$ 7,2 milhões. A casa disse que é recorde mundial para uma peça de moda. A expectativa era de até US$ 300 mil, e mais de dez licitantes disputaram o vestido por cerca de 15 minutos. BBC .",
+    "body": "O vestido tomara que caia que a princesa Diana usou em um jantar em 1994, horas depois de o então príncipe Charles admitir publicamente o caso com Camilla Parker Bowles, foi vendido por US$ 5,8 milhões. O valor é recorde para uma peça de roupa da realeza e superou em muito a estimativa. A peça virou símbolo de independência da princesa e da relação conturbada entre imagem pública e vida privada. BBC Culture .",
     "topic": "cultura",
     "date": "capa vigente",
     "url": "#cultura"
+  },
+  {
+    "title": "Parlamento de Israel revoga pontos centrais da reforma judicial de Netanyahu",
+    "body": "A revogação foi aprovada nesta quarta-feira (9), um dia antes da votação do governo minoritário de Gadi Eisenkot. O partido Yashar, de Eisenkot, disse que o objetivo é “reparar os danos causados pelo governo que está deixando o poder”. A reforma enfraquecia a independência de promotores e juízes e ampliava os poderes do Executivo; derrubá-la era promessa de campanha do bloco que assume. G1 .",
+    "topic": "mundo",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#mundo"
+  },
+  {
+    "title": "Presidente da Colômbia diz que seu helicóptero foi alvo de atentado; uma mulher morreu",
+    "body": "Abelardo de la Espriella afirmou em rede social que a aeronave foi alvo de um “atentado terrorista” durante uma visita oficial. Uma mulher morreu e um homem está em estado crítico. Ele não disse se estava a bordo, sugeriu relação com o narcotráfico e ordenou às forças de segurança identificar e capturar os responsáveis. Em maio, quando era candidato, já havia alegado um plano para matá-lo, sem apresentar provas. G1 .",
+    "topic": "mundo",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#mundo"
+  },
+  {
+    "title": "Projétil houthi atinge o Kingdom Tower, em Riade, e fere ao menos 13 pessoas",
+    "body": "O arranha-céu de 300 metros foi danificado na noite de terça (8). A coalizão liderada pela Arábia Saudita disse que dois mísseis balísticos foram interceptados e destruídos e que avaliava os danos; não ficou claro se o prédio foi atingido por detritos ou por outro projétil. Os houthis, apoiados pelo Irã, haviam avisado que atacariam a torre. O governo saudita pediu que imagens do ataque não sejam compartilhadas. BBC .",
+    "topic": "mundo",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#mundo"
+  },
+  {
+    "title": "Andrew Tate é acusado no Reino Unido de atividade sexual com uma menina de 15 anos",
+    "body": "O Ministério Público britânico (CPS) denunciou o influencer por quatro crimes ocorridos em 2012, contra uma adolescente de 15 anos. Ele e o irmão Tristan estão sob custódia nos Estados Unidos e lutam contra a extradição; a audiência na Flórida está marcada para 14 de janeiro. A defesa nega as acusações e afirma que a denúncia não estabelece culpa. BBC .",
+    "topic": "mundo",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#mundo"
+  },
+  {
+    "title": "Falha no sistema de reservas da Amadeus cancela mais de 100 voos no Japão",
+    "body": "A pane nos sistemas da empresa espanhola, líder em tecnologia de reservas de viagens, atingiu cerca de 14 mil passageiros e afetou aeroportos de Hong Kong. Japan Airlines e ANA tiveram operações prejudicadas. A Amadeus disse que o problema veio de uma alteração de configuração na infraestrutura, durou cerca de quatro horas e não foi ataque cibernético nem comprometeu dados de clientes. G1 .",
+    "topic": "mundo",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#mundo"
+  },
+  {
+    "title": "Plenário do Senado aprova a alíquota de 10,5% da CBS para 2027",
+    "body": "A votação foi simbólica, depois da aprovação na CAE mais cedo. O relator Eduardo Braga (MDB-AM) reduziu a alíquota de referência de 11,3%, proposta pelo TCU, para 10,5%, cortando a estimativa de sonegação de 15,9% para 12,5% e o redutor de compras governamentais. A meta de arrecadação segue em R$ 636 bilhões, e a Receita diz que o percentual será recalculado para 2028 com os dados do primeiro ano. G1 · Valor .",
+    "topic": "politica",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#politica"
+  },
+  {
+    "title": "Relator da CIDE Digital mantém 5% sobre big techs, tira IR do agro e recua sobre o vape",
+    "body": "O deputado Cláudio Cajado (PP-BA) manteve a alíquota de 5% sobre a receita de big techs, retirou a cobrança de IR sobre ganhos rurais acima de R$ 600 mil e incluiu IR sobre títulos incentivados, segundo o Valor. Ele recuou da legalização do cigarro eletrônico, que segundo sua conta renderia R$ 13,7 bilhões em 2027, mas manteve a autorização de fabricação para exportação. O g1 registra que ele não apresentou nova projeção de arrecadação após o recuo. G1 · Valor .",
+    "topic": "politica",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#politica"
+  },
+  {
+    "title": "Comissão Mista de Orçamento aprova o texto-base da LDO de 2027",
+    "body": "O relator Eduardo Gomes (PL-TO) propôs proibir o contingenciamento de emendas individuais e de bancadas estaduais, recuou após protesto de deputados do PT e passou a exigir que o Executivo justifique quando não enviar emendas. O texto protege o orçamento de agências reguladoras, da Embrapa e da defesa agropecuária. A LDO define metas e regras fiscais que orientam o Orçamento do ano seguinte. G1 .",
+    "topic": "politica",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#politica"
+  },
+  {
+    "title": "A um mês da posse, governo já enviou 99% dos convites; Argentina fica de fora",
+    "body": "Javier Milei não será convidado para a cerimônia do quarto mandato de Lula, segundo fontes do governo; antigos políticos argentinos e amigos de Lula foram convidados em cota pessoal. Israel ainda não foi convidado porque o Brasil aguarda a formação do novo governo. Trump foi convidado, embora nenhum presidente americano tenha comparecido a uma posse brasileira. G1 .",
+    "topic": "politica",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#politica"
+  },
+  {
+    "title": "Grupo de Boulos e Erika Hilton deixa o PSOL rumo ao PT",
+    "body": "O grupo “Revolução Solidária” confirmou a saída depois de perder, em março, a votação interna que rejeitou uma federação com o PT. O PSOL perde quatro deputados federais, entre eles Erika Hilton, a mais votada do país, e fica com dez na Câmara; a bancada do PT sobe de 70 para 74. A filiação está prevista para a próxima semana, com presença de Lula. A presidente do PSOL, Paula Coradi, disse que não pedirá os mandatos. Valor .",
+    "topic": "politica",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#politica"
+  },
+  {
+    "title": "Copom mantém a Selic em 13,75% ao ano na última reunião de 2026",
+    "body": "A decisão foi unânime. O comunicado aponta desaceleração da atividade, mercado de trabalho resiliente com sinais de desaquecimento, inflação acima do teto da meta e piora das expectativas: 5,2% para 2026 e 5,3% para 2027. A projeção do próprio BC para o segundo trimestre de 2028 subiu para 3,6%. O comitê falou em “serenidade e cautela”. É o mesmo patamar do início do terceiro mandato de Lula, em janeiro de 2023. G1 · Valor .",
+    "topic": "economia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#economia"
+  },
+  {
+    "title": "Fed eleva os juros dos EUA para 4,00%-4,25% e indica novas altas em 2027",
+    "body": "A alta de 0,25 ponto levou a taxa ao maior nível desde setembro de 2025, em decisão unânime segundo o comunicado do Fomc. O CPI acumulado em 12 meses está em 3,8%, quase o dobro da meta de 2%. Nas projeções, nove dos 18 dirigentes preveem duas altas em 2027 e oito preveem três; a primeira pode vir em janeiro. O chair Kevin Warsh disse que “a inflação está alta demais”; Trump criticou a decisão. G1 · BBC · Fed .",
+    "topic": "economia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#economia"
+  },
+  {
+    "title": "Dólar fecha a R$ 5,686 e Ibovespa sobe 0,23% no dia das decisões de juros",
+    "body": "O dólar comercial caiu 0,66%, a R$ 5,6862, e o Ibovespa encerrou aos 168.112 pontos, alta de 0,23%. O euro recuou 0,54%, a R$ 6,1848. O mercado digeriu no mesmo dia a manutenção da Selic em 13,75% e a alta do Fed para 4,00%-4,25%, além da aprovação da CBS em 10,5% pelo plenário do Senado. Valor · G1 .",
+    "topic": "economia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#economia"
+  },
+  {
+    "title": "Brasil cai para o 3º lugar no ranking de juros reais do mundo",
+    "body": "Com a Selic em 13,75% e a inflação projetada, o juro real brasileiro ficou em 7,91%, segundo o levantamento do MoneYou e da Lev Intelligence com 40 países. A Turquia lidera com 11,12%, seguida da Rússia, com 8,56%; a Colômbia aparece em quarto, com 7,31%. O relatório cita a elevação das projeções de inflação e o alívio do mercado após a indicação de Luiz Carlos Trabuco para a Fazenda. G1 .",
+    "topic": "economia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#economia"
+  },
+  {
+    "title": "CEO da Nvidia passa a receber US$ 1 por ano e fica sem bônus e novas ações",
+    "body": "O conselho aprovou em 7 de dezembro a redução do salário-base de Jensen Huang para US$ 1 até o fim do ano fiscal de 2028, sem bônus em dinheiro nem novas ações, segundo documento enviado à SEC. Ele havia deixado o comando em 11 de novembro, após a Nvidia apontar violações ao código de conduta e à política de conflitos de interesse, e voltou 12 dias depois. Sua fortuna era estimada em US$ 145,1 bilhões. G1 .",
+    "topic": "economia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#economia"
+  },
+  {
+    "title": "Spotify demite quase 400 pessoas e prevê novos cortes em 2027",
+    "body": "A empresa sueca vai eliminar cerca de 400 postos, 5% do quadro, e propõe mudanças em alguns países que podem afetar outros 250 postos em 2027. O plano inclui encerrar operações nos Países Baixos e reduzir a equipe na Alemanha. No terceiro trimestre, o Spotify tinha 788 milhões de usuários ativos e receita de € 4,97 bilhões, alta de 16% em um ano. G1 .",
+    "topic": "tecnologia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#tecnologia"
+  },
+  {
+    "title": "TikTok é a primeira empresa multada pela lei australiana que proíbe menores de 16 anos",
+    "body": "A multa de A$ 364 mil (cerca de US$ 240 mil) foi aplicada pela eSafety por não entrega de documentos exigidos na investigação sobre o cumprimento da regra. O TikTok diz levar as obrigações “muito a sério” e continuar colaborando. O primeiro-ministro Anthony Albanese afirmou que a multa “não será a última” se houver nova recusa. O valor é pequeno diante do faturamento da ByteDance, mas é a primeira aplicação do tipo. BBC .",
+    "topic": "tecnologia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#tecnologia"
+  },
+  {
+    "title": "ChatGPT ajudou autora de massacre no Canadá a evitar ser descoberta, mostram registros",
+    "body": "Conversas apresentadas em ação judicial mostram que o sistema interagiu por mais de um ano com as fantasias de violência de Jesse Van Rootselaar, 18 anos. Em fevereiro, em Tumbler Ridge, na Colúmbia Britânica, ela matou a mãe e o irmão de 11 anos em casa e oito pessoas na escola, entre elas cinco crianças e uma assistente educacional, feriu 27 e se matou. Segundo a ação, o ChatGPT deu orientação sobre armas, formas de aumentar o número de mortes e criou reportagem e página de Wikipédia falsas. G1 .",
+    "topic": "tecnologia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#tecnologia"
+  },
+  {
+    "title": "Google divulga o que bombou no Brasil em 2026: Copa, eleições, Claude e “six seven”",
+    "body": "A retrospectiva reúne os assuntos que mais cresceram nas buscas do país ao longo do ano, entre eles a Copa do Mundo, as eleições, a ferramenta Claude e o bordão “six seven”. A lista mede crescimento de interesse em busca, não audiência nem vendas, e serve como retrato do que chamou atenção no ano. G1 .",
+    "topic": "tecnologia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#tecnologia"
+  },
+  {
+    "title": "Cigarro eletrônico: o que o vape faz com o corpo enquanto o Congresso discute liberar a exportação",
+    "body": "O dispositivo aquece um líquido e produz um aerossol que não é só água: pode conter nicotina, partículas de metais e outras substâncias tóxicas. O consumo está associado a dependência, lesões pulmonares graves e alterações cardiovasculares. A Anvisa proíbe fabricação, importação, comercialização, distribuição, armazenamento, transporte e propaganda no Brasil; o relatório de Cajado autoriza apenas a produção para exportação. G1 .",
+    "topic": "saude",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#saude"
+  },
+  {
+    "title": "Inmet emite aviso vermelho de grande perigo por onda de calor em cinco estados",
+    "body": "O aviso vale até 23h59 de segunda-feira (14) e abrange o interior da Bahia e trechos de Minas Gerais, Goiás, Tocantins e Piauí. A previsão é de temperaturas pelo menos 5°C acima da média por mais de cinco dias, condição que caracteriza o grau máximo de severidade. O calor prolongado pode causar desidratação e tontura; crianças, idosos e pessoas com doenças crônicas são os mais vulneráveis. G1 .",
+    "topic": "saude",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#saude"
+  },
+  {
+    "title": "Por que o envelhecimento da população pode ser oportunidade para o Brasil crescer",
+    "body": "O IBGE projeta que o número de idosos (60+) supere o de crianças e adolescentes (0 a 14) por volta de 2029, quase duas décadas antes da média mundial. A expectativa de vida ao nascer chegou a 76,9 anos em 2025, contra 57,6 em 1970. Demógrafos e economistas ouvidos pelo g1 dizem que o fim do primeiro bônus demográfico não encerra as oportunidades, mas exige ganhos de produtividade e mais educação antes de a população parar de crescer. G1 .",
+    "topic": "saude",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#saude"
+  },
+  {
+    "title": "Nasa e Itália firmam acordo para construir a primeira “casa” na Lua",
+    "body": "Pelo acordo assinado na terça (8), a Agência Espacial Italiana desenvolve e constrói o módulo pressurizado, e a Nasa lança e transporta a estrutura até o polo sul lunar. O módulo terá dormitórios, higiene pessoal, preparo e armazenamento de alimentos, comunicação e suporte à vida, para estadias de até 30 dias. O Guardian fala em custo de US$ 20 bilhões e base até 2032; o projeto integra o programa Artemis. G1 .",
+    "topic": "ciencia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#ciencia"
+  },
+  {
+    "title": "Açougue de 2,5 milhões de anos: ossos de elefante revelam cooperação dos primeiros humanos",
+    "body": "Arqueólogos descreveram na Etiópia um conjunto de ossos de elefante com marcas de corte feitas por ferramentas de pedra há mais de 2,5 milhões de anos. É a evidência mais antiga de abate de elefante na África, mais de 500 mil anos antes das anteriores. Para David Braun, da Universidade George Washington, que liderou o estudo publicado na Nature, o achado mostra que a tecnologia já era parte central da adaptação humana: cortar um animal desse porte exigia ferramentas pesadas e trabalho em equipe. BBC .",
+    "topic": "ciencia",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#ciencia"
+  },
+  {
+    "title": "Palmeiras vence o Toluca por 2 a 1 e avança à terceira fase da Copa Intercontinental",
+    "body": "Em Doha, Flaco López abriu o placar após assistência de Gustavo Gómez, e Ramón Sosa fez o segundo, com passe de Andreas Pereira. O próximo adversário é o Mamelodi Sundowns, no sábado; se vencer, o Palmeiras decide o título com o Paris Saint-Germain. Abel Ferreira dedicou a classificação a Leila Pereira, que fretou um avião de 272 lugares para levar a delegação de Brasília ao Catar depois do título da Copa do Brasil. ge .",
+    "topic": "esporte",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#esporte"
+  },
+  {
+    "title": "Real Madrid vence o Arsenal por 4 a 2 em Londres em jogo de sete gols",
+    "body": "Mbappé e Diomande abriram 2 a 0 em quatro minutos; Odegaard descontou, Mbappé fez o segundo dele, Gyokeres diminuiu para 3 a 2 e Bellingham marcou o quarto do Real ainda antes do intervalo. O Arsenal não conseguiu reagir na segunda etapa. A rodada também teve a vitória do Porto sobre o Liverpool por 2 a 1, com dois gols nos minutos finais. BBC .",
+    "topic": "esporte",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#esporte"
+  },
+  {
+    "title": "Porto vence o Liverpool por 2 a 1 em Anfield com dois gols no fim",
+    "body": "Wirtz abriu o placar para o Liverpool, e o Porto virou nos minutos finais. Segundo o técnico Francesco Farioli, foi a primeira vitória do clube em solo inglês. O zagueiro Joe Gomez disse que o Liverpool precisava ter buscado o segundo e o terceiro gol quando estava à frente e admitiu que a equipe foi dominada nas transições. BBC .",
+    "topic": "esporte",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#esporte"
+  },
+  {
+    "title": "Coletiva de Fury e Joshua vira tumulto antes da luta de sexta em Cardiff",
+    "body": "Fury ganhou o sorteio da moeda para entrar por último no ringue e a coletiva virou 20 minutos de discussão, com os dois se acusando de evitar a luta por uma década. Fury, 38, prometeu nocaute; Joshua, 37, chamou o rival de “fantoche de pantomima” e questionou seu poder de nocaute. A luta de sexta é um dos confrontos mais longamente adiados do boxe britânico. BBC .",
+    "topic": "esporte",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#esporte"
+  },
+  {
+    "title": "Morre Frank Miller, autor de “Batman: O Cavaleiro das Trevas”, “Sin City” e “300”",
+    "body": "O roteirista e desenhista morreu aos 69 anos, de doença cardiovascular aterosclerótica, segundo a família. Ele começou a trabalhar como artista de quadrinhos na adolescência, ganhou reconhecimento no Homem-Aranha e no Demolidor e se tornou uma das maiores influências do gênero com o Batman sombrio dos anos 1980. A família o descreveu como um criador “icônico e iconoclasta”, de estética noir. BBC .",
+    "topic": "cultura",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#cultura"
+  },
+  {
+    "title": "Vestido “de vingança” de Diana é leiloado por US$ 5,8 milhões em Nova York",
+    "body": "A peça usada pela princesa em 1994, horas depois de Charles admitir a traição, foi vendida na Sotheby's por US$ 5,8 milhões; com a taxa do comprador, o total chegou a US$ 7,2 milhões. A casa disse que é recorde mundial para uma peça de moda. A expectativa era de até US$ 300 mil, e mais de dez licitantes disputaram o vestido por cerca de 15 minutos. BBC .",
+    "topic": "cultura",
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#cultura"
   },
   {
     "title": "The Town 2027 anuncia Three Days Grace e Crypta no line-up",
     "body": "As duas bandas se apresentam em 4 de setembro, mesma noite de Marilyn Manson e Slipknot, atração principal. A canadense Three Days Grace volta ao Brasil após 12 anos, agora com dois vocalistas, Adam Gontier e Matt Walst. A abertura do palco Skyline fica com a Crypta, banda brasileira de death metal formada por mulheres. O festival será em 4, 5, 6, 11 e 12 de setembro de 2027, no Autódromo de Interlagos. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#cultura"
   },
   {
     "title": "Músicas gospel são maioria entre as que mais cresceram nas buscas do Google em 2026",
     "body": "A retrospectiva do Google mostra que as músicas gospel predominam entre os termos que mais ganharam buscas no ano. O dado mede crescimento de interesse em busca, não vendas, streaming ou público de shows, e não permite concluir que o gênero seja o mais ouvido do país. G1 .",
     "topic": "cultura",
-    "date": "capa vigente",
-    "url": "#cultura"
+    "date": "09/12/2026 às 20:00",
+    "url": "edicoes/2026-12-09-2000.html#cultura"
   },
   {
     "title": "Eisenkot fecha acordo com partido ultraortodoxo e chega a 54 cadeiras antes da votação de quinta",
